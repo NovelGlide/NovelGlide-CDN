@@ -1,0 +1,57 @@
+name: CI
+
+# Tests for the publishing pipeline. Runs on every pull request and every push,
+# reads no secret and binds no environment, so a pull request from a fork can
+# run it safely.
+
+on:
+  pull_request:
+  push:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # SHA-pinned (not a mutable tag), same pins as the publish workflows.
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      # Pinned to the Dart SDK that Flutter 3.47.2 ships.
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+        with:
+          sdk: '3.13.2'
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Resolve packages + generate code
+        # The asset_signing DTOs are freezed / json_serializable generated
+        # (gitignored), so the tests need the generated parts.
+        run: |
+          dart pub get
+          dart run build_runner build --delete-conflicting-outputs
+
+      - name: Check no signing key is tracked
+        run: tool/asset_signing/check-keys-untracked.sh
+
+      # From the repository root: names both test directories (a bare `dart test`
+      # scans only test/).
+      - name: Dart tests
+        run: dart test test tool/asset_signing/test
+
+      - name: Install node deps (dictionary tools)
+        working-directory: tool/dictionary
+        run: npm ci
+
+      # A directory argument does not work with `node --test` on Node 24, so the
+      # test files are named by glob (same glob as the package's `test` script).
+      - name: Reading-map generator tests
+        working-directory: tool/dictionary
+        run: node --test 'reading-map/test/*.test.mjs'

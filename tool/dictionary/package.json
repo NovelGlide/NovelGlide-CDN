@@ -1,0 +1,16 @@
+{
+  "name": "novelglide-cdn-dictionary-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build-time dependencies of the dictionary pack builder and the reading-map generators.",
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "scripts": {
+    "test": "node --test 'reading-map/test/*.test.mjs'"
+  },
+  "dependencies": {
+    "pinyin-pro": "3.28.1",
+    "read-excel-file": "9.2.0"
+  }
+}

@@ -1,0 +1,5 @@
+# Downloaded + subset font sources (re-fetched by build_fonts.sh on demand)
+.scratch/
+# Content-addressed build outputs; published to Cloudflare R2 fonts/ by
+# .github/workflows/publish-fonts.yml — never committed.
+dist/

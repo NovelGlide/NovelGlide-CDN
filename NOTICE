@@ -1,0 +1,37 @@
+NovelGlide-CDN
+Copyright (C) NovelGlide contributors
+
+The code in this repository is licensed under the GNU Affero General Public
+License, version 3 (see LICENSE). The content under cdn-resources/ is not: all
+rights are reserved (see cdn-resources/COPYRIGHT.md).
+
+Third-party data
+----------------
+
+The build tools in this repository download the following data at build time.
+None of it is committed to this repository; each keeps its own licence, and
+the AGPL does not apply to it.
+
+* CC-CEDICT (https://cc-cedict.org) -- Chinese-English dictionary, licensed
+  CC BY-SA 4.0. The dictionary packs and the zhuyin reading map built from it
+  are derived works and carry the same share-alike obligation.
+
+* JMdict (https://www.edrdg.org/jmdict/j_jmdict.html, Electronic Dictionary
+  Research and Development Group) -- Japanese-English dictionary, licensed
+  CC BY-SA 4.0. The dictionary packs built from it carry the same
+  share-alike obligation.
+
+* Dictionaries of the Ministry of Education, R.O.C. (Concised Mandarin
+  Chinese Dictionary, Revised Mandarin Chinese Dictionary, Dictionary of
+  Chinese Idioms) -- licensed CC BY-ND 3.0 TW. The build downloads them at
+  build time and reproduces the readings verbatim (format conversion only,
+  as allowed by the Ministry's terms of use); the downloaded files and the
+  reading map built from them are not committed to this repository.
+
+* pinyin-pro (https://github.com/zh-lingua/pinyin-pro) -- MIT. Used at build
+  time only.
+
+* Google Fonts sources: Varela Round, Zen Maru Gothic and Chiron GoRound TC,
+  licensed under the SIL Open Font License 1.1. The font build downloads the
+  sources and the licence files at build time and publishes the licence files
+  beside the fonts.

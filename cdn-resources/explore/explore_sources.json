@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "uri": "https://www.gutenberg.org/ebooks.opds/",
+      "description": "70,000+ free public domain books",
+      "language": "en",
+      "supportsSearch": true,
+      "searchUrlTemplate": "https://www.gutenberg.org/ebooks/search.opds/?query={searchTerms}"
+    },
+    {
+      "id": "gutenberg_zh",
+      "name": "Project Gutenberg 中文",
+      "uri": "https://www.gutenberg.org/ebooks/search.opds/?query=l.zh",
+      "description": "Chinese public domain classics",
+      "language": "zh",
+      "supportsSearch": true,
+      "searchUrlTemplate": "https://www.gutenberg.org/ebooks/search.opds/?query=l.zh+{searchTerms}"
+    },
+    {
+      "id": "gutenberg_ja",
+      "name": "Project Gutenberg 日本語",
+      "uri": "https://www.gutenberg.org/ebooks/search.opds/?query=l.ja",
+      "description": "Japanese public domain works",
+      "language": "ja",
+      "supportsSearch": true,
+      "searchUrlTemplate": "https://www.gutenberg.org/ebooks/search.opds/?query=l.ja+{searchTerms}"
+    },
+    {
+      "id": "manybooks",
+      "name": "ManyBooks",
+      "uri": "https://manybooks.net/opds/index.php",
+      "description": "Thousands of free ebooks in multiple formats",
+      "language": "en",
+      "supportsSearch": true,
+      "searchUrlTemplate": "https://manybooks.net/opds/search.php?q={searchTerms}"
+    }
+  ]
+}

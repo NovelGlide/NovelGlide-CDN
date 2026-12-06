@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "platform": "android",
+      "latestVersion": "1.4.0+67",
+      "storeListingId": "com.kai_wu.novelglide"
+    },
+    {
+      "platform": "ios",
+      "latestVersion": "1.4.0+67",
+      "storeListingId": "6748090356"
+    }
+  ]
+}

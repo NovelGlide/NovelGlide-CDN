@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "namespaces": {
+    "fonts": [
+      {
+        "keyId": "fonts-1",
+        "publicKey": "KNeVR2dS47rfdB+ObRgxyk1j1qIkDuknM1Bh1bLSkIQ="
+      }
+    ],
+    "tipJar": [
+      {
+        "keyId": "tipjar-1",
+        "publicKey": "GuMSmD0U3Jl/ZqW19qaKQSkI0zyO0LQp1EgZMkW7hT4="
+      }
+    ],
+    "dictionary": [
+      {
+        "keyId": "dictionary-1",
+        "publicKey": "AdTiHX4DYrcYTLqwlczR7G3Sgddq6a7w8vZW+jJVJwY="
+      }
+    ]
+  },
+  "notAfter": null
+}

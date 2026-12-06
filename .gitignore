@@ -1,0 +1,22 @@
+# Reading maps are build products; they are generated, never committed.
+taiwan_reading_map.txt
+zhuyin_reading_map.txt
+
+# Font build output (published to R2 by publish-fonts.yml) and download cache.
+tool/fonts/dist/
+tool/fonts/.scratch/
+
+# Dictionary packs and their download/work cache.
+.build/
+tool/dictionary/dist/
+
+# Signing private keys never enter the repository.
+tool/asset_signing/keys/
+
+# Generated Dart.
+*.g.dart
+*.freezed.dart
+.dart_tool/
+
+# Node
+node_modules/

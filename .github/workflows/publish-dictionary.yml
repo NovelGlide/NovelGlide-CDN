@@ -1,0 +1,267 @@
+name: Publish dictionary packs to R2
+
+# Manual, deliberate publish of the downloadable dictionary packs to Cloudflare
+# R2. Consumers download them at runtime from
+#   https://novelglide-cdn.kai-wu.net/dictionaries/manifest.json
+#   https://novelglide-cdn.kai-wu.net/dictionaries/<pair>.<sha>.db
+# (the manifest id keeps its `dictionary/` prefix, which a consumer strips, so
+# the R2 key is just the basename).
+#
+# Mirrors publish-fonts.yml: content-addressed + immutable — a rebuilt pack =>
+# new sha => new filename, so we never overwrite a pack blob, only add. The
+# manifest is uploaded LAST with a short TTL so a client never sees a manifest
+# that points at a pack not yet present. A final prune step then removes packs no
+# longer referenced by the new OR previous manifest (tool/cdn/prune-orphans.sh),
+# so R2 stays bounded to ~2 generations instead of growing on every republish.
+#
+# The manifest is SIGNED (manifest.json.sig, by the delegated `dictionary-1` key)
+# and self-verified against the anchor -> delegation -> manifest chain before
+# upload, so a client can verify it against the pinned anchor.
+#
+# Prerequisites:
+#   1. delegation.json authorizes `dictionary-1` (anchor-signed and published
+#      via publish-content.yml).
+#   2. The DICTIONARY_SIGNING_SEED secret holds the dictionary-1 private seed.
+#   3. Node is preinstalled on ubuntu-latest; opencc, sqlite3 and bsdtar (apt
+#      `libarchive-tools`) are apt-installed by the toolchain step (build_packs.mjs
+#      asserts opencc availability before it runs).
+#
+# build_packs.mjs emits content-addressed `<pair>.<sha>.db` on disk, so
+# `aws s3 sync` maps dist 1:1 onto R2.
+#
+# Secrets are read only by the job bound to the `cdn-publish` environment, and
+# each step lists only the secrets it needs.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build + show what would upload, but do not upload"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-dictionary
+  cancel-in-progress: false
+
+env:
+  # MUST match the CDN root consumers read from (dictionaries/ under it).
+  PUBLIC_BASE: https://novelglide-cdn.kai-wu.net
+  DIST: .build/dictionary/dist
+  # R2 is S3-compatible. Secrets live in the `cdn-publish` environment.
+  AWS_DEFAULT_REGION: auto
+  # R2 + aws-cli v2: only attach integrity checksums when the API requires them.
+  AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+  # Asset signing: the delegated dictionary key signs the manifest so a client
+  # can verify it against the pinned anchor.
+  # DICTIONARY_SIGNING_SEED is rotatable by re-issuing trust/delegation.json —
+  # never the root. ANCHOR_PUBLIC_KEY is the offline root's public half (safe to
+  # commit; pinned into the verifier), used here only for the pre-upload verify.
+  DICTIONARY_KEY_ID: dictionary-1
+  ANCHOR_PUBLIC_KEY: TBps7Y0K17I8Ioa7uoX6ANrZjkM7EMGzJ+Q9q0s0koM=
+  ANCHOR_KEY_ID: anchor-1
+  # Cache purge — same separate cache-purge-only token as the other publish
+  # workflows. The mutable manifest + .sig must be purged after upload, or the
+  # edge serves a stale cached 404 / old manifest (the content-addressed .db are
+  # immutable and never purged).
+
+jobs:
+  publish:
+    # Secrets live in the `cdn-publish` environment, limited to main.
+    environment: cdn-publish
+    # ubuntu-latest (2 vCPU), not ubuntu-slim: an earlier dry run spent about
+    # 10 minutes before the pack build even started (package resolution, code
+    # generation and `npm ci`), so ubuntu-slim's 15-minute cap is too tight;
+    # ubuntu-latest is the cheapest non-macOS option without that cap.
+    # build_packs.mjs needs Node (preinstalled) + opencc, the sqlite3 CLI and
+    # bsdtar (apt-installed below); setup-dart (added below) provides dart for
+    # the signing CLI.
+    runs-on: ubuntu-latest
+    steps:
+      # SHA-pinned (not a mutable tag) — this workflow holds the dictionary
+      # signing seed, so a hijacked action tag is a real exfiltration path.
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      # Pinned to the Dart SDK that Flutter 3.47.2 ships.
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+        with:
+          sdk: '3.13.2'
+
+      - name: Resolve packages + generate code (for the signing CLI)
+        # sign.dart imports the asset_signing module, whose DTOs are freezed /
+        # json_serializable generated (gitignored) — regenerate them so the CLI
+        # compiles. Same steps as the other publish workflows.
+        run: |
+          dart pub get
+          dart run build_runner build --delete-conflicting-outputs
+
+      - name: Install toolchain (opencc + sqlite3 + bsdtar)
+        # opencc powers the 教育部 釋義 -> 简 t2s pass; schema.mjs shells out to
+        # the sqlite3 CLI; build_taiwan_reading_map.mjs calls bsdtar (apt
+        # `libarchive-tools`).
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y opencc sqlite3 libarchive-tools
+
+      - name: Install node deps (read-excel-file, pinyin-pro)
+        # build_packs.mjs -> sources.mjs reads the 教育部 簡編本 xlsx via
+        # read-excel-file, a build-time-only dependency of tool/dictionary (its
+        # own package.json and lockfile). A clean runner has no node_modules, so
+        # install the locked deps.
+        working-directory: tool/dictionary
+        run: npm ci
+
+      - name: Build content-addressed dictionary packs (+ manifest)
+        # build_packs.mjs fetches every source (教育部 簡編本, CC-CEDICT, JMdict —
+        # cached), assembles the 7 packs, and content-addresses them. No
+        # pre-staged sources — a clean runner rebuilds deterministically.
+        run: node tool/dictionary/build_packs.mjs
+
+      - name: Sign the manifest + preflight-verify the chain
+        # Sign the freshly-built manifest + prove the whole anchor -> delegation ->
+        # manifest chain verifies BEFORE upload — a misconfigured key never
+        # reaches the CDN. Shared script; seed via stdin (never argv). Safe in
+        # dry-run. The post-publish preflight below re-checks the LIVE chain
+        # against the pinned keyring.
+        env:
+          DICTIONARY_SIGNING_SEED: ${{ secrets.DICTIONARY_SIGNING_SEED }}
+        run: |
+          printf %s "$DICTIONARY_SIGNING_SEED" | tool/asset_signing/sign-and-verify.sh \
+            dictionary "$DICTIONARY_KEY_ID" "$DIST/manifest.json"
+
+      - name: Show manifest + dist contents
+        run: |
+          cat "$DIST/manifest.json"; echo
+          ls -la "$DIST"
+
+      # Capture the currently-published manifest BEFORE we overwrite it, so the
+      # prune step can retain the previous generation's packs (one generation of
+      # grace for a client still holding the old manifest). Absent on first publish.
+      - name: Capture the live manifest (prune grace)
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws s3 cp "s3://$R2_BUCKET/dictionaries/manifest.json" dict-old-manifest.json \
+            --endpoint-url "$R2_ENDPOINT" --no-progress \
+            || echo "no prior dictionary manifest (first publish) — nothing to retain for grace"
+
+      # Upload order matters: packs FIRST, manifest LAST, so the manifest never
+      # points at a pack that is not yet present. `sync --size-only` skips
+      # already-uploaded (immutable, content-addressed) keys and never deletes.
+      - name: Upload packs (immutable)
+        if: ${{ !inputs.dry_run }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws s3 sync "$DIST/" "s3://$R2_BUCKET/dictionaries/" \
+            --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
+            --exclude "*" --include "*.db" \
+            --content-type "application/octet-stream" \
+            --cache-control "public, max-age=31536000, immutable"
+
+      - name: Upload manifest signature (short TTL) — before the manifest
+        if: ${{ !inputs.dry_run }}
+        # The .sig must be present BEFORE the manifest it signs, so a client
+        # never fetches a manifest whose signature is not yet on the CDN
+        # (they change as a pair).
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws s3 cp "$DIST/manifest.json.sig" "s3://$R2_BUCKET/dictionaries/manifest.json.sig" \
+            --endpoint-url "$R2_ENDPOINT" --no-progress \
+            --content-type "application/json" \
+            --cache-control "public, max-age=60"
+
+      - name: Upload manifest (short TTL) — last
+        if: ${{ !inputs.dry_run }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          aws s3 cp "$DIST/manifest.json" "s3://$R2_BUCKET/dictionaries/manifest.json" \
+            --endpoint-url "$R2_ENDPOINT" --no-progress \
+            --content-type "application/json" \
+            --cache-control "public, max-age=60"
+
+      # Purge the edge for the mutable dictionary URLs (manifest + .sig) so a new
+      # publish is visible immediately and a stale cached 404 on the .sig can't
+      # linger (the content-addressed .db are immutable — never purged).
+      # NON-FATAL: the short max-age=60 TTL refreshes the edge anyway.
+      - name: Purge CDN cache for the dictionary manifest + signature
+        if: ${{ !inputs.dry_run }}
+        env:
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+          CF_PURGE_TOKEN: ${{ secrets.CF_PURGE_TOKEN }}
+        run: |
+          payload=$(printf '%s\n' \
+            "$PUBLIC_BASE/dictionaries/manifest.json" \
+            "$PUBLIC_BASE/dictionaries/manifest.json.sig" | jq -R . | jq -s '{files: .}')
+          echo "Purging:"; echo "$payload"
+          if curl -fsS -X POST \
+               "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
+               -H "Authorization: Bearer $CF_PURGE_TOKEN" \
+               -H "Content-Type: application/json" \
+               --data "$payload"; then
+            echo; echo "Purge OK"
+          else
+            echo "::warning::cache-purge failed — the max-age=60 TTL refreshes"
+            echo "the edge shortly; the manifest + .sig are already on R2."
+          fi
+
+      # Post-publish preflight: verify the chain the CDN now SERVES (live,
+      # cache-busted bytes) against the keyring pinned in the verifier — the post-publish
+      # counterpart to the pre-upload verify above. Only a conclusive bad verdict
+      # (exit 1) fails the publish (fail-closed on a real trust break); exit 2
+      # (CDN unreachable from the runner) is a warning, not a block.
+      - name: Preflight — verify the live published dictionary chain
+        if: ${{ !inputs.dry_run }}
+        run: |
+          tool/asset_signing/preflight.sh dictionary || {
+            code=$?
+            if [ "$code" -eq 2 ]; then
+              echo "::warning::Preflight inconclusive (CDN unreachable from runner);"
+              echo "verify from a real client: CDN_ROOT=$PUBLIC_BASE tool/asset_signing/preflight.sh dictionary"
+            else
+              exit "$code"
+            fi
+          }
+
+      # Prune orphaned packs so R2 does not grow unbounded (add-only publish).
+      # Retains the new + previous generation; only .db blobs referenced by
+      # neither manifest are removed (manifest/.sig are structurally excluded).
+      # NON-FATAL: a prune failure leaves orphans for the next run, never blocks a
+      # good publish. In dry_run it only previews (no --commit).
+      - name: Prune orphaned dictionary packs (retain current + previous generation)
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          flags=(dictionary --keep "$DIST/manifest.json" --keep dict-old-manifest.json)
+          [ "$DRY_RUN" = "true" ] || flags+=(--commit)
+          tool/cdn/prune-orphans.sh "${flags[@]}" \
+            || echo "::warning::dictionary prune failed — orphans remain, retried next publish"
+
+      - name: Dry-run summary
+        if: ${{ inputs.dry_run }}
+        env:
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: |
+          echo "DRY RUN — would upload these to s3://$R2_BUCKET/dictionaries/:"
+          ls -1 "$DIST"

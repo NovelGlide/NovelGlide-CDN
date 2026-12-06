@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "namespaces": {
+    "fonts": [
+      {
+        "keyId": "test-fonts-1",
+        "publicKey": "C7w0aldmfDgBIL2cf9flHSxf3+o3zS9b9AWyxr9vLXg="
+      }
+    ]
+  },
+  "notAfter": "2000-01-01T00:00:00.000Z"
+}
