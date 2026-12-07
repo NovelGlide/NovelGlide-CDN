@@ -5,10 +5,10 @@ import {
     assertArchiveType, extractLatestCommit, extractLatestFilename, readPin, repinText, rewritePin,
 } from '../update_sources.mjs';
 
-const link = (name, text) => `<a href="download/${name}.zip" onclick="x()">${text}</a>`;
+const buildLink = (name, text) => `<a href="download/${name}.zip" onclick="x()">${text}</a>`;
 
 test('the 「下載」 link names the latest file; blank-text links are older releases', () => {
-    const html = `${link('dict_idioms_2020_20260929', '\n下載')}${link('dict_idioms_2020_20260625', ' ')}`;
+    const html = `${buildLink('dict_idioms_2020_20260929', '\n下載')}${buildLink('dict_idioms_2020_20260625', ' ')}`;
     assert.equal(
         extractLatestFilename(html, 'dict_idioms_2020', '成語典'),
         'dict_idioms_2020_20260929',
@@ -16,7 +16,7 @@ test('the 「下載」 link names the latest file; blank-text links are older re
 });
 
 test('the same file linked twice is one candidate', () => {
-    const html = `${link('dict_concised_2014_20260929', '下載')}${link('dict_concised_2014_20260929', '下載')}`;
+    const html = `${buildLink('dict_concised_2014_20260929', '下載')}${buildLink('dict_concised_2014_20260929', '下載')}`;
     assert.equal(
         extractLatestFilename(html, 'dict_concised_2014', '簡編本'),
         'dict_concised_2014_20260929',
@@ -32,13 +32,13 @@ test('zero candidates fail closed', () => {
 
 test('a changed release year in the name fails closed', () => {
     assert.throws(
-        () => extractLatestFilename(link('dict_idioms_2021_20270101', '下載'), 'dict_idioms_2020', '成語典'),
+        () => extractLatestFilename(buildLink('dict_idioms_2021_20270101', '下載'), 'dict_idioms_2020', '成語典'),
         /found 0/,
     );
 });
 
 test('several different 「下載」 candidates fail closed', () => {
-    const html = `${link('dict_idioms_2020_20260929', '下載')}${link('dict_idioms_2020_20260625', '下載')}`;
+    const html = `${buildLink('dict_idioms_2020_20260929', '下載')}${buildLink('dict_idioms_2020_20260625', '下載')}`;
     assert.throws(
         () => extractLatestFilename(html, 'dict_idioms_2020', '成語典'),
         /found 2/,
@@ -82,10 +82,10 @@ test('pins are rewritten only when every source measured; a later failure return
     ];
     const outdated = [{ source: sources[0], latest: 'a1' }, { source: sources[1], latest: 'b1' }];
 
-    const done = await repinText(pins, outdated, async (source) => `hash-${source.label}`);
+    const done = await repinText(pins, outdated, async (source, latest) => `hash-${source.label}-${latest}`);
     assert.equal(
         done,
-        "const A_FILE = 'a1';\nconst A_SHA = 'hash-A';\nconst B_FILE = 'b1';\nconst B_SHA = 'hash-B';\n",
+        "const A_FILE = 'a1';\nconst A_SHA = 'hash-A-a1';\nconst B_FILE = 'b1';\nconst B_SHA = 'hash-B-b1';\n",
     );
 
     const measured = [];

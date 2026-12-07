@@ -50,13 +50,12 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    `https://novelglide-cdn.kai-wu.net/dictionaries/manifest.json`, download the
    `zh-Hant-zh-Hant` pack named there
    (`https://novelglide-cdn.kai-wu.net/dictionaries/zh-Hant-zh-Hant.<sha>.db`), then:
-   `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-zh-Hant.*.db --limit 20`.
+   `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-zh-Hant.*.db --limit 100000`.
    This is the one pack that covers every reading: `zh-Hant-en` has no 成語典
    surfaces (about 11k fewer), so comparing it would leave the idioms
    unreviewed. `zh-Hant-zh-Hans` carries the same readings as `zh-Hant-zh-Hant`
-   (both gave identical output when last compared); use `--limit` with a large
-   number to list every changed surface, idioms included. The output lists
-   added, removed and changed surfaces. A person reviews it, in particular
+   (both gave identical output when last compared); the large `--limit` lists every changed surface,
+   idioms included. The output lists added, removed and changed surfaces. A person reviews it, in particular
    removed common words, changed readings and any changed idiom.
 6. Open a PR holding the new pins and a summary of the step 5 output (counts and
    notable examples). Do not dispatch any publish workflow.

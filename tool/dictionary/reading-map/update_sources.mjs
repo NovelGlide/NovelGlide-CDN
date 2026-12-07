@@ -164,12 +164,12 @@ const findLatest = async (source) => {
     return extractLatestFilename(html, source.filePrefix, source.label);
 };
 
-const downloadUrlFor = (source, latest) => (source.kind === 'g0v'
+const buildDownloadUrl = (source, latest) => (source.kind === 'g0v'
     ? `https://github.com/g0v/moedict-data/raw/${latest}/dict-revised.json.xz`
     : `${MOE_BASE}/download/${latest}.zip`);
 
 const measureSha256 = async (source, latest) => {
-    const bytes = await downloadBytes(downloadUrlFor(source, latest), source.label);
+    const bytes = await downloadBytes(buildDownloadUrl(source, latest), source.label);
     assertArchiveType(bytes, source.kind, source.label);
     return createHash('sha256').update(bytes).digest('hex');
 };
