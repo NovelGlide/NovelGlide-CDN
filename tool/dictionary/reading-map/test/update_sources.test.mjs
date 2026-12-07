@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-    extractLatestCommit, extractLatestFilename, readPin, rewritePin,
+    assertArchiveType, extractLatestCommit, extractLatestFilename, readPin, repinText, rewritePin,
 } from '../update_sources.mjs';
 
 const link = (name, text) => `<a href="download/${name}.zip" onclick="x()">${text}</a>`;
@@ -62,4 +62,42 @@ test('a pin is rewritten in place and nothing else changes', () => {
 test('a pin line that is missing or duplicated fails closed', () => {
     assert.throws(() => readPin("const B = 'x';\n", 'A', 'x'), /matched 0/);
     assert.throws(() => rewritePin("const A = 'x';\nconst A = 'y';\n", 'A', 'z', 'x'), /matched 2/);
+});
+
+test('a download that is not the source\'s archive type stops the run', () => {
+    const zip = Buffer.from([0x50, 0x4b, 0x03, 0x04, 0x00]);
+    const xz = Buffer.from([0xfd, 0x37, 0x7a, 0x58, 0x5a, 0x00, 0x01]);
+    assert.doesNotThrow(() => assertArchiveType(zip, 'moe', '簡編本'));
+    assert.doesNotThrow(() => assertArchiveType(xz, 'g0v', '重編'));
+    assert.throws(() => assertArchiveType(xz, 'moe', '簡編本'), /not a zip archive/);
+    assert.throws(() => assertArchiveType(zip, 'g0v', '重編'), /not a xz archive/);
+    assert.throws(() => assertArchiveType(Buffer.from('<html>404</html>'), 'moe', '簡編本'), /not a zip archive/);
+});
+
+test('pins are rewritten only when every source measured; a later failure returns no text', async () => {
+    const pins = "const A_FILE = 'a0';\nconst A_SHA = 's0';\nconst B_FILE = 'b0';\nconst B_SHA = 't0';\n";
+    const sources = [
+        { label: 'A', fileConstant: 'A_FILE', shaConstant: 'A_SHA' },
+        { label: 'B', fileConstant: 'B_FILE', shaConstant: 'B_SHA' },
+    ];
+    const outdated = [{ source: sources[0], latest: 'a1' }, { source: sources[1], latest: 'b1' }];
+
+    const done = await repinText(pins, outdated, async (source) => `hash-${source.label}`);
+    assert.equal(
+        done,
+        "const A_FILE = 'a1';\nconst A_SHA = 'hash-A';\nconst B_FILE = 'b1';\nconst B_SHA = 'hash-B';\n",
+    );
+
+    const measured = [];
+    await assert.rejects(
+        repinText(pins, outdated, async (source) => {
+            measured.push(source.label);
+            if (source.label === 'B') {
+                throw new Error('B download failed');
+            }
+            return 'hash-A';
+        }),
+        /B download failed/,
+    );
+    assert.deepEqual(measured, ['A', 'B']);
 });

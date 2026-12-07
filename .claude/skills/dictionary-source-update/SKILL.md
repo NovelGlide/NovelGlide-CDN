@@ -39,7 +39,7 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    nothing when a page is not in the expected format or when zero or several
    candidates match. Then stop and look at the page by hand; never guess the name.
 3. Re-pin: `node tool/dictionary/reading-map/update_sources.mjs --write`. It
-   downloads each outdated source into a fresh temp dir, checks the archive
+   downloads each outdated source into memory, checks the archive
    type, computes SHA-256 and rewrites the filename / commit and hash constants.
    Check `git diff`: only those constants and nothing else may change.
 4. Rebuild everything: `node tool/dictionary/build_packs.mjs` (packs in
@@ -48,12 +48,16 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    Both must finish. Run `npm test` in `tool/dictionary/`.
 5. Compare readings with what is live. Read the manifest at
    `https://novelglide-cdn.kai-wu.net/dictionaries/manifest.json`, download the
-   `zh-Hant-en` pack named there
-   (`https://novelglide-cdn.kai-wu.net/dictionaries/zh-Hant-en.<sha>.db`), then:
-   `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-en.*.db --limit 20`.
-   All `zh-Hant-*` packs carry the same readings, so one pack is enough. The
-   output lists added, removed and changed surfaces. A person reviews it,
-   in particular removed common words and changed readings.
+   `zh-Hant-zh-Hant` pack named there
+   (`https://novelglide-cdn.kai-wu.net/dictionaries/zh-Hant-zh-Hant.<sha>.db`), then:
+   `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-zh-Hant.*.db --limit 20`.
+   This is the one pack that covers every reading: `zh-Hant-en` has no 成語典
+   surfaces (about 11k fewer), so comparing it would leave the idioms
+   unreviewed. `zh-Hant-zh-Hans` carries the same readings as `zh-Hant-zh-Hant`
+   (both gave identical output when last compared); use `--limit` with a large
+   number to list every changed surface, idioms included. The output lists
+   added, removed and changed surfaces. A person reviews it, in particular
+   removed common words, changed readings and any changed idiom.
 6. Open a PR holding the new pins and a summary of the step 5 output (counts and
    notable examples). Do not dispatch any publish workflow.
 7. Only after the PR is reviewed and merged, dispatch `publish-dictionary.yml`

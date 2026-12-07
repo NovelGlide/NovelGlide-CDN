@@ -21,11 +21,8 @@
 // of a reviewed change.
 // =============================================================================
 import { createHash } from 'node:crypto';
-import {
-    mkdtempSync, readFileSync, rmSync, writeFileSync,
-} from 'node:fs';
-import { tmpdir } from 'node:os';
-import { dirname, join, resolve } from 'node:path';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
@@ -66,8 +63,6 @@ export const SOURCES = [
         shaConstant: 'REVISED_XZ_SHA256',
     },
 ];
-
-// ── Pure parts ────────────────────────────────────────────────────────────────
 
 // The page marks the current release with an anchor whose text is 「下載」; older
 // releases follow as anchors with blank text. Exactly one distinct filename must
@@ -111,7 +106,28 @@ export const rewritePin = (source, constant, value, label) => {
     );
 };
 
-// ── I/O ───────────────────────────────────────────────────────────────────────
+// The download must start with the magic bytes of the archive type its source
+// is known to serve; anything else (an HTML error page, a redirect body) stops.
+export const assertArchiveType = (bytes, kind, label) => {
+    const magic = kind === 'g0v' ? XZ_MAGIC : ZIP_MAGIC;
+    if (!bytes.subarray(0, magic.length).equals(magic)) {
+        throw new Error(`${label}: the download is not a ${kind === 'g0v' ? 'xz' : 'zip'} archive.`);
+    }
+};
+
+// Measures every outdated source in turn and returns the rewritten pins text.
+// It returns only after every measurement succeeded, so the caller writes the
+// file once and a failure on any source leaves the pins exactly as they were.
+export const repinText = async (pinsText, outdated, measure) => {
+    let text = pinsText;
+    for (const { source, latest } of outdated) {
+        const sha256 = await measure(source, latest);
+        console.log(`${source.label}: sha256 ${sha256}`);
+        text = rewritePin(text, source.fileConstant, latest, source.label);
+        text = rewritePin(text, source.shaConstant, sha256, source.label);
+    }
+    return text;
+};
 
 const fetchText = async (url, label) => {
     const response = await fetch(url, {
@@ -152,14 +168,9 @@ const downloadUrlFor = (source, latest) => (source.kind === 'g0v'
     ? `https://github.com/g0v/moedict-data/raw/${latest}/dict-revised.json.xz`
     : `${MOE_BASE}/download/${latest}.zip`);
 
-const measureSha256 = async (source, latest, workDir) => {
+const measureSha256 = async (source, latest) => {
     const bytes = await downloadBytes(downloadUrlFor(source, latest), source.label);
-    const magic = source.kind === 'g0v' ? XZ_MAGIC : ZIP_MAGIC;
-    if (!bytes.subarray(0, magic.length).equals(magic)) {
-        throw new Error(`${source.label}: the download is not a ${source.kind === 'g0v' ? 'xz' : 'zip'} archive.`);
-    }
-    // Keep the bytes on disk in the fresh temp dir so a human can inspect them.
-    writeFileSync(join(workDir, `${source.label.replace(/\W+/g, '_')}.download`), bytes);
+    assertArchiveType(bytes, source.kind, source.label);
     return createHash('sha256').update(bytes).digest('hex');
 };
 
@@ -170,7 +181,7 @@ const main = async () => {
         throw new Error(`unknown argument: ${unknown.join(' ')} (only --write is accepted).`);
     }
 
-    let pinsText = readFileSync(PINS_FILE, 'utf8');
+    const pinsText = readFileSync(PINS_FILE, 'utf8');
     const findings = [];
     for (const source of SOURCES) {
         const current = readPin(pinsText, source.fileConstant, source.label);
@@ -189,21 +200,9 @@ const main = async () => {
         return;
     }
 
-    // Every download and hash is finished before the file is touched, so a
-    // failure leaves the pins exactly as they were.
-    const workDir = mkdtempSync(join(tmpdir(), 'dictionary-sources-'));
-    try {
-        for (const { source, latest } of outdated) {
-            const sha256 = await measureSha256(source, latest, workDir);
-            console.log(`${source.label}: sha256 ${sha256}`);
-            pinsText = rewritePin(pinsText, source.fileConstant, latest, source.label);
-            pinsText = rewritePin(pinsText, source.shaConstant, sha256, source.label);
-        }
-        writeFileSync(PINS_FILE, pinsText);
-        console.log(`re-pinned ${outdated.length} source(s) in ${PINS_FILE}`);
-    } finally {
-        rmSync(workDir, { recursive: true, force: true });
-    }
+    const newText = await repinText(pinsText, outdated, measureSha256);
+    writeFileSync(PINS_FILE, newText);
+    console.log(`re-pinned ${outdated.length} source(s) in ${PINS_FILE}`);
 };
 
 // Run only as a CLI, not when imported by tests.

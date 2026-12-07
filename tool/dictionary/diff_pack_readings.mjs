@@ -23,7 +23,7 @@ import { DICT_FS, SQLITE3 } from './lib/schema.mjs';
 const DEFAULT_LIMIT = 20;
 const MAX_QUERY_OUTPUT_BYTES = 256 * 1024 * 1024;
 
-// surface -> sorted list of "注音 / 拼音" strings.
+// surface -> sorted list of distinct "注音 / 拼音" strings.
 export const readReadings = (dbPath) => {
     const output = execFileSync(
         SQLITE3,
@@ -36,14 +36,11 @@ export const readReadings = (dbPath) => {
             continue;
         }
         const [surface, zhuyin, pinyin] = line.split(DICT_FS);
-        const readings = bySurface.get(surface) ?? [];
-        readings.push(`${zhuyin} / ${pinyin}`);
+        const readings = bySurface.get(surface) ?? new Set();
+        readings.add(`${zhuyin} / ${pinyin}`);
         bySurface.set(surface, readings);
     }
-    for (const readings of bySurface.values()) {
-        readings.sort();
-    }
-    return bySurface;
+    return new Map([...bySurface].map(([surface, readings]) => [surface, [...readings].sort()]));
 };
 
 export const diffReadings = (oldReadings, newReadings) => {
