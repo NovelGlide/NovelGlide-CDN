@@ -67,21 +67,25 @@ const REPO_ROOT = execFileSync('git', ['-C', SCRIPT_DIR, 'rev-parse', '--show-to
     .trim();
 
 // 簡編本 (concised): a single XLSX inside the official zip. The dated filename
-// changes on each 教育部 release — update both when re-fetching.
-const CSLD_FILE = 'dict_concised_2014_20260325';
+// changes on each 教育部 release; tool/dictionary/reading-map/update_sources.mjs
+// rewrites these pins (filename and SHA-256) in place.
+const CSLD_FILE = 'dict_concised_2014_20260929';
 const CSLD_URL = `https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/${CSLD_FILE}.zip`;
 const CSLD_CACHE_DIR = resolve(REPO_ROOT, '.build/dictionary/moedict');
 const CSLD_XLSX = resolve(CSLD_CACHE_DIR, `${CSLD_FILE}.xlsx`);
 
-// 重編 (revised): g0v's xz-compressed JSON (char-default fallback only).
-const REVISED_URL = 'https://github.com/g0v/moedict-data/raw/refs/heads/master/dict-revised.json.xz';
-const REVISED_XZ = resolve(CSLD_CACHE_DIR, 'dict-revised.json.xz');
-const REVISED_JSON = resolve(CSLD_CACHE_DIR, 'dict-revised.json');
+// 重編 (revised): g0v's xz-compressed JSON (char-default fallback only). Pinned
+// to a commit, not a branch: a branch moves and would break the SHA-256 pin below.
+// The cache names carry the commit so a re-pin never reuses the old download.
+const REVISED_COMMIT = '925fa834d228d7e781d1bf9b6d0a7fe718cea308';
+const REVISED_URL = `https://github.com/g0v/moedict-data/raw/${REVISED_COMMIT}/dict-revised.json.xz`;
+const REVISED_XZ = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(0, 12)}.json.xz`);
+const REVISED_JSON = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(0, 12)}.json`);
 
 // 成語典 (idioms): a single XLSX inside the official zip — the AUTHORITY for idiom
 // readings (教育部, Taiwan-colloquial: 血=ㄒㄧㄝˇ, 場=ㄔㄤˇ, not the 重編 文言 forms).
 // Its 注音 column carries the read-aloud (變調) form inline via a 「（變）」 marker.
-const IDIOMS_FILE = 'dict_idioms_2020_20260324';
+const IDIOMS_FILE = 'dict_idioms_2020_20260929';
 const IDIOMS_URL = `https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/${IDIOMS_FILE}.zip`;
 const IDIOMS_XLSX = resolve(CSLD_CACHE_DIR, `${IDIOMS_FILE}.xlsx`);
 
@@ -89,10 +93,10 @@ const IDIOMS_XLSX = resolve(CSLD_CACHE_DIR, `${IDIOMS_FILE}.xlsx`);
 // upstream artifact this map was derived from — a mismatch means upstream
 // changed (re-pin only after VERIFYING the new release) or the transfer was
 // tampered/corrupt; either way fail closed rather than parse unknown bytes.
-// Re-pin: `shasum -a 256 <file>` on the new download, paste below.
-const CSLD_ZIP_SHA256 = '633c4068b8f1c262c620bff165bd1702b798e159f066434ad06a881b2551420b';
-const REVISED_XZ_SHA256 = '22110289de69229bf62f767779fb0742a5873863184eae1b1a6a55a25f84df21';
-const IDIOMS_ZIP_SHA256 = 'cc2fd191d98d465fbf8ecbe32ff5df8b76702bd87902408fde4c41f1a5491a52';
+// Re-pin: `node tool/dictionary/reading-map/update_sources.mjs --write`.
+const CSLD_ZIP_SHA256 = '5bab99dac44ad7a6ccdcf481e770e8aca05ede7445c4cc25b8199e0e5df64cf2';
+const REVISED_XZ_SHA256 = '5cc4ec0efd7e549621edf9b46d261989230c1729d9dc2c8e2056f4b21c8a93da';
+const IDIOMS_ZIP_SHA256 = '33dc230ceb126cccfe3dc6e17e3b38b99618b8d6c6ff85ee911493065dc2850e';
 
 // Decompression ceilings (zip-bomb guard) — the decompressed input is rejected
 // past a generous bound (簡編本 XLSX ~7 MB, 重編 JSON ~80 MB today) before it
