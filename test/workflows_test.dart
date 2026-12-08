@@ -23,7 +23,6 @@ const List<String> _secretNames = <String>[
   'CF_ZONE_ID',
   'CF_PURGE_TOKEN',
   'FONTS_SIGNING_SEED',
-  'TIPJAR_SIGNING_SEED',
   'DICTIONARY_SIGNING_SEED',
 ];
 
@@ -72,8 +71,9 @@ String? _environmentOf(Map<String, Object?> job) {
 bool _isUpload(Map<String, Object?> step) =>
     _uploadCommand.hasMatch('${step['run'] ?? ''}');
 
-bool _isSigning(Map<String, Object?> step) =>
-    '${step['run'] ?? ''}'.contains('sign-and-verify.sh');
+bool _isDelegationCheck(Map<String, Object?> step) => RegExp(
+  r'dart\s+test\s+test/trust_delegation_test\.dart',
+).hasMatch('${step['run'] ?? ''}');
 
 bool _usesR2Secret(Map<String, Object?> step) =>
     _isUpload(step) || _r2SecretReference.hasMatch(_text(step));
@@ -117,73 +117,71 @@ void main() {
       });
     }
 
-    test('publish-content signs and verifies before any upload', () {
+    test('publish-content checks the delegation before any upload', () {
       final Map<String, Object?> job =
           _jobs(_load('publish-content.yml')).values.first!
               as Map<String, Object?>;
       final List<Map<String, Object?>> steps = _steps(job);
 
-      final int signing = steps.indexWhere(_isSigning);
+      final int check = steps.indexWhere(_isDelegationCheck);
       final int firstUpload = steps.indexWhere(_isUpload);
 
-      expect(signing, isNonNegative, reason: 'a signing step exists');
+      expect(check, isNonNegative, reason: 'a delegation check step exists');
       expect(firstUpload, isNonNegative, reason: 'an upload step exists');
       expect(
-        signing,
+        check,
         lessThan(firstUpload),
         reason:
             'step "${steps[firstUpload]['name']}" uploads before the '
-            'signing and verification step "${steps[signing]['name']}"',
+            'delegation check step "${steps[check]['name']}"',
       );
     });
 
     test('no step that uploads or uses an R2 secret precedes the '
-        'signing step in publish-content', () {
+        'delegation check in publish-content', () {
       final Map<String, Object?> job =
           _jobs(_load('publish-content.yml')).values.first!
               as Map<String, Object?>;
       final List<Map<String, Object?>> steps = _steps(job);
-      final int signing = steps.indexWhere(_isSigning);
+      final int check = steps.indexWhere(_isDelegationCheck);
 
-      expect(signing, isNonNegative);
+      expect(check, isNonNegative);
       final List<Object?> early = <Object?>[
-        for (final Map<String, Object?> step in steps.take(signing))
+        for (final Map<String, Object?> step in steps.take(check))
           if (_usesR2Secret(step)) step['name'],
       ];
       expect(early, isEmpty);
     });
 
-    test('the signing step itself neither uploads nor reads an R2 '
+    test('the delegation check itself neither uploads nor reads an R2 '
         'secret', () {
       final Map<String, Object?> job =
           _jobs(_load('publish-content.yml')).values.first!
               as Map<String, Object?>;
-      final Map<String, Object?> signing = _steps(job).firstWhere(_isSigning);
+      final Map<String, Object?> check = _steps(
+        job,
+      ).firstWhere(_isDelegationCheck);
 
-      expect(_usesR2Secret(signing), isFalse);
+      expect(_usesR2Secret(check), isFalse);
     });
 
-    test('a push before any secret exists stops at signing: the '
-        'steps before it need no secret but the signing seed', () {
+    test('nothing uploads ahead of the delegation check, which reads no '
+        'secret', () {
       final Map<String, Object?> job =
           _jobs(_load('publish-content.yml')).values.first!
               as Map<String, Object?>;
       final List<Map<String, Object?>> steps = _steps(job);
-      final int signing = steps.indexWhere(_isSigning);
+      final int check = steps.indexWhere(_isDelegationCheck);
 
-      expect(signing, isNonNegative);
-      for (final Map<String, Object?> step in steps.take(signing)) {
+      expect(check, isNonNegative);
+      for (final Map<String, Object?> step in steps.take(check)) {
         expect(
           _isUpload(step),
           isFalse,
-          reason: '"${step['name']}" uploads ahead of the signing step',
+          reason: '"${step['name']}" uploads ahead of the delegation check',
         );
       }
-      expect(
-        '${steps[signing]['run']}',
-        contains('SIGNING_SEED'),
-        reason: 'the signing step reads its seed, so a missing seed fails it',
-      );
+      expect(_text(steps[check]), isNot(contains('secrets.')));
     });
 
     for (final String file in _publishFiles) {
@@ -212,7 +210,7 @@ void main() {
       });
     }
 
-    test('the nine secrets are all read, by name, in the publish '
+    test('the eight secrets are all read, by name, in the publish '
         'workflows together', () {
       final String all = _publishFiles
           .map((String f) => File('$_workflowDir/$f').readAsStringSync())

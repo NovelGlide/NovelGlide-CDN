@@ -9,7 +9,7 @@
 //   dart run tool/asset_signing/sign.dart gen-keypair [--seed <base64>]
 //   dart run tool/asset_signing/sign.dart sign-manifest   (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
 //   dart run tool/asset_signing/sign.dart sign-delegation (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
-//   dart run tool/asset_signing/sign.dart verify-chain --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|tipJar] [--anchor-key <b64> --anchor-keyid <id>]
+//   dart run tool/asset_signing/sign.dart verify-chain --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|dictionary] [--anchor-key <b64> --anchor-keyid <id>]
 //   dart run tool/asset_signing/sign.dart gen-fixtures [--out-dir tool/asset_signing/fixtures]
 //
 // This tool lives under tool/ and is never imported by lib/. It imports the
@@ -547,6 +547,6 @@ asset signing CLI — usage:
   gen-keypair      [--seed <base64>]
   sign-manifest    (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
   sign-delegation  (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
-  verify-chain     --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|tipJar] [--anchor-key <b64> --anchor-keyid <id>]
+  verify-chain     --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|dictionary] [--anchor-key <b64> --anchor-keyid <id>]
   gen-fixtures     [--out-dir tool/asset_signing/fixtures]''');
 }

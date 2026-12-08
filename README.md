@@ -1,8 +1,8 @@
 # NovelGlide-CDN
 
 The publishing pipeline for the static content that NovelGlide serves from its
-CDN: legal documents, the source catalog, the signed trust delegation and tip-jar
-manifest, the brand fonts and the downloadable dictionary packs.
+CDN: legal documents, the source catalog, the signed trust delegation, the brand
+fonts and the downloadable dictionary packs.
 
 ## What is here
 
@@ -16,10 +16,12 @@ manifest, the brand fonts and the downloadable dictionary packs.
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml` and `publish-dictionary.yml`. |
 
-Content is signed with a key delegated by an offline root, verified locally
-before anything is uploaded, uploaded to Cloudflare R2, and checked again
-against the live CDN after publishing. Private keys never live in this
-repository; the signing seeds are supplied to the workflows as secrets.
+The font and dictionary manifests are signed with keys delegated by an offline
+root and verified locally before anything is uploaded; publishing the
+hand-authored content first checks the trust delegation. Everything is uploaded
+to Cloudflare R2, and signed chains are checked again against the live CDN after
+publishing. Private keys never live in this repository; the signing seeds are
+supplied to the workflows as secrets.
 
 ## Signing tool
 

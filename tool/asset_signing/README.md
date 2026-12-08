@@ -12,7 +12,7 @@ Commands (run from the repo root):
 dart run tool/asset_signing/sign.dart gen-keypair [--seed <base64>]
 dart run tool/asset_signing/sign.dart sign-manifest   (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
 dart run tool/asset_signing/sign.dart sign-delegation (--key <seedB64> | --key-stdin) --key-id <id> --in <file> --out <file>
-dart run tool/asset_signing/sign.dart verify-chain    --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|tipJar] [--anchor-key <b64> --anchor-keyid <id>]
+dart run tool/asset_signing/sign.dart verify-chain    --manifest <f> --manifest-sig <f> --delegation <f> --delegation-sig <f> [--namespace fonts|dictionary] [--anchor-key <b64> --anchor-keyid <id>]
 dart run tool/asset_signing/sign.dart gen-fixtures    [--out-dir tool/asset_signing/fixtures]
 ```
 
@@ -42,7 +42,6 @@ repo-relative path with no cross-OS path issues.
 | Seed file | Signs |
 |-----------|-------|
 | `anchor.seed` | `trust/delegation.json` (the anchor — root of trust for every namespace) |
-| `tipjar.seed` | `tip-jar/manifest.json` (the tip-jar tier catalog) |
 | `fonts.seed`  | the signed font manifest (added by the fonts namespace) |
 
 Each file holds the base64 seed printed by `gen-keypair` (`seed_b64=…`). For

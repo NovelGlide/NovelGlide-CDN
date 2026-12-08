@@ -1,9 +1,0 @@
-{
-  "version": 1,
-  "generation": 2,
-  "items": [
-    { "productId": "com.kaiwu.novelglide.tipjar.small" },
-    { "productId": "com.kaiwu.novelglide.tipjar.medium" },
-    { "productId": "com.kaiwu.novelglide.tipjar.large" }
-  ]
-}

@@ -18,7 +18,6 @@ class AppAssetDelegationNamespaceConverter
   /// The name a delegation uses for [value].
   String encode(AssetNamespace value) => switch (value) {
     AssetNamespace.fonts => 'fonts',
-    AssetNamespace.tipJar => 'tipJar',
     AssetNamespace.dictionary => 'dictionary',
   };
 

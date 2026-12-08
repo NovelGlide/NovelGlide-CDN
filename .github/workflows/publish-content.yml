@@ -10,12 +10,12 @@ name: Publish static content to R2
 # uploaded on every push to the content dirs, then the CDN edge is purged so
 # edits go live immediately. A short cache TTL is the backstop if a purge
 # fails. The bucket layout mirrors cdn-resources/ 1:1 (explore/,
-# privacy-policy/, terms-of-use/, cloud-tts-credits/, trust/, tip-jar/). fonts/ on R2 is the
+# privacy-policy/, terms-of-use/, cloud-tts-credits/, trust/). fonts/ on R2 is the
 # SEPARATE publish-fonts.yml pipeline (which signs + uploads
 # fonts/manifest.json.sig there).
 #
-# Order: the tip-jar manifest is signed and the whole chain is verified before
-# the first upload, so a failed verification uploads nothing.
+# Order: the trust delegation is checked before the first upload, so a failed
+# check uploads nothing.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment, and
 # each step lists only the secrets it needs.
@@ -31,7 +31,6 @@ on:
       - 'cdn-resources/terms-of-use/**'
       - 'cdn-resources/cloud-tts-credits/**'
       - 'cdn-resources/trust/**'
-      - 'cdn-resources/tip-jar/**'
       - 'cdn-resources/app/**'
       - '.github/workflows/publish-content.yml'
   workflow_dispatch:
@@ -54,12 +53,6 @@ env:
   # R2 is S3-compatible — same secrets as publish-fonts.yml.
   AWS_DEFAULT_REGION: auto
   AWS_REQUEST_CHECKSUM_CALCULATION: when_required
-  # Tip-jar manifest signing — same chain as publish-fonts.yml. The
-  # delegated tip-jar key (tipjar-1) signs the manifest; ANCHOR_PUBLIC_KEY is the
-  # offline root's public half, used here only for the publish preflight.
-  TIPJAR_KEY_ID: tipjar-1
-  ANCHOR_PUBLIC_KEY: TBps7Y0K17I8Ioa7uoX6ANrZjkM7EMGzJ+Q9q0s0koM=
-  ANCHOR_KEY_ID: anchor-1
 
 jobs:
   publish:
@@ -67,9 +60,8 @@ jobs:
     environment: cdn-publish
     # ubuntu-slim runner (the cheapest GitHub-hosted runner: 1 vCPU, 15-minute
     # job cap): aws-cli v2 + jq + curl are preinstalled on its image;
-    # setup-dart (added below) provides dart for the tip-jar signing CLI. The tip-jar
-    # manifest is SIGNED here (manifest.json.sig); the .sig is verified
-    # against the anchor → delegation → manifest chain before any upload.
+    # setup-dart (added below) provides dart for the delegation check and the
+    # post-publish preflight.
     runs-on: ubuntu-slim
     steps:
       # SHA-pinned (not a mutable tag): this job holds the publishing secrets,
@@ -81,10 +73,10 @@ jobs:
         with:
           sdk: '3.13.2'
 
-      - name: Resolve packages + generate code (for the signing CLI)
-        # sign.dart imports the asset_signing module, whose DTOs are freezed /
-        # json_serializable generated (gitignored) — regenerate so the CLI
-        # compiles. Mirrors publish-fonts.yml.
+      - name: Resolve packages + generate code (for the verifier)
+        # The delegation check and sign.dart import the asset_signing module,
+        # whose DTOs are freezed / json_serializable generated (gitignored) —
+        # regenerate so they compile. Mirrors publish-fonts.yml.
         run: |
           dart pub get
           dart run build_runner build --delete-conflicting-outputs
@@ -92,20 +84,13 @@ jobs:
       - name: Show what will publish
         run: |
           aws --version
-          find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" "$CONTENT/tip-jar" -type f | sort
+          find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" -type f | sort
 
-      - name: Sign the tip-jar manifest + preflight-verify the chain
-        # Sign the committed manifest with the delegated tip-jar key + prove the
-        # whole anchor -> delegation -> manifest chain verifies BEFORE any upload
-        # — a misconfigured key never reaches the CDN, and a failure here leaves
-        # the CDN untouched. Shared script; seed via stdin (never argv); the .sig
-        # is NOT committed, CI signs each publish. Safe in dry-run (validation,
-        # not an upload). Needs only the signing seed.
-        env:
-          TIPJAR_SIGNING_SEED: ${{ secrets.TIPJAR_SIGNING_SEED }}
-        run: |
-          printf %s "$TIPJAR_SIGNING_SEED" | tool/asset_signing/sign-and-verify.sh \
-            tipJar "$TIPJAR_KEY_ID" "$CONTENT/tip-jar/manifest.json"
+      - name: Check the trust delegation
+        # Proves, before any upload, that the committed delegation is accepted
+        # under the pinned anchor and has not expired: a failure here leaves the
+        # CDN untouched. Safe in dry-run, and needs no secret.
+        run: dart test test/trust_delegation_test.dart
 
       # Mutable content: `cp --recursive` always uploads the current state.
       # `sync` is wrong here — a checkout's mtime always differs (re-uploads
@@ -202,35 +187,6 @@ jobs:
             --content-type "application/json" \
             --cache-control "public, max-age=60"
 
-      - name: Upload tip-jar manifest signature (short TTL) — before the manifest
-        if: ${{ !inputs.dry_run }}
-        # The .sig must be present BEFORE the manifest it signs, so a client
-        # never fetches a manifest whose signature is not yet on the CDN
-        # (they change as a pair).
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          aws s3 cp "$CONTENT/tip-jar/manifest.json.sig" "s3://$R2_BUCKET/tip-jar/manifest.json.sig" \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            --content-type "application/json" \
-            --cache-control "public, max-age=60"
-
-      - name: Upload tip-jar manifest (short TTL) — last
-        if: ${{ !inputs.dry_run }}
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          aws s3 cp "$CONTENT/tip-jar/manifest.json" "s3://$R2_BUCKET/tip-jar/manifest.json" \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            --content-type "application/json" \
-            --cache-control "public, max-age=60"
-
       # Purge the CDN edge for exactly the published URLs so edits are visible
       # immediately. NON-FATAL: on failure the max-age=300 TTL refreshes the
       # edge within minutes. Uses a SEPARATE Cloudflare token scoped to ONLY
@@ -245,7 +201,7 @@ jobs:
           CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
           CF_PURGE_TOKEN: ${{ secrets.CF_PURGE_TOKEN }}
         run: |
-          files=$(find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" "$CONTENT/tip-jar" -type f \
+          files=$(find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" -type f \
             | sed "s|^$CONTENT|$PUBLIC_BASE|")
           payload=$(printf '%s\n' "$files" | jq -R . | jq -s '{files: .}')
           echo "Purging:"; echo "$payload"
@@ -261,19 +217,19 @@ jobs:
           fi
 
       # Post-publish preflight: verify the chain the CDN now SERVES (live,
-      # cache-busted bytes) against the keyring pinned in the verifier — the
-      # post-publish counterpart to the pre-upload verify above (committed
-      # bytes, explicit anchor). Only a conclusive bad verdict (exit 1) fails
-      # the publish (fail-closed on a real trust break); exit 2 (CDN
+      # cache-busted bytes) against the keyring pinned in the verifier. The
+      # fonts manifest is published by publish-fonts.yml; verifying it here
+      # proves the delegation just uploaded still authorizes it. Only a
+      # conclusive bad verdict (exit 1) fails the publish (fail-closed on a real trust break); exit 2 (CDN
       # unreachable from the runner) is a warning, not a block.
-      - name: Preflight — verify the live published tip-jar chain
+      - name: Preflight — verify the live published fonts chain
         if: ${{ !inputs.dry_run }}
         run: |
-          tool/asset_signing/preflight.sh tipJar || {
+          tool/asset_signing/preflight.sh fonts || {
             code=$?
             if [ "$code" -eq 2 ]; then
               echo "::warning::Preflight inconclusive (CDN unreachable from runner);"
-              echo "verify from a real client: CDN_ROOT=$PUBLIC_BASE tool/asset_signing/preflight.sh tipJar"
+              echo "verify from a real client: CDN_ROOT=$PUBLIC_BASE tool/asset_signing/preflight.sh fonts"
             else
               exit "$code"
             fi
@@ -285,4 +241,4 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
           echo "DRY RUN — would upload to s3://$R2_BUCKET/ (paths mirror $CONTENT/):"
-          find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" "$CONTENT/tip-jar" -type f | sort
+          find "$CONTENT/app" "$CONTENT/explore" "$CONTENT/privacy-policy" "$CONTENT/terms-of-use" "$CONTENT/cloud-tts-credits" "$CONTENT/trust" -type f | sort

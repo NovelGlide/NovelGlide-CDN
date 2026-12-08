@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Fail-closed guard for the signing private keys.
 #
-# The anchor / tipjar / fonts private-key seeds live untracked + gitignored
+# The anchor / fonts private-key seeds live untracked + gitignored
 # under tool/asset_signing/keys/. They sign the real CDN manifests at release
 # and a leak defeats the whole signed-asset trust root until rotation. This
 # check fails the build if ANY file under that directory has become

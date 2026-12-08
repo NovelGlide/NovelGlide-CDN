@@ -3,8 +3,8 @@
 Copyright (C) NovelGlide. All rights reserved.
 
 The documents and data under `cdn-resources/` (the privacy policy, the terms
-of use, the read-aloud credits explanation, the source catalog, the tip-jar
-manifest, the release manifest and the trust delegation) are published in this
+of use, the read-aloud credits explanation, the source catalog, the release
+manifest and the trust delegation) are published in this
 repository for transparency only. Publishing them here grants no licence to
 copy, modify, redistribute or reuse them.
 
