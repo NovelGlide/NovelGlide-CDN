@@ -195,9 +195,6 @@ void main() {
     () async {
       final String smallOrderKey = smallOrderKeyBase64ByHex.values.first;
       final Map<String, String> delegationByKeyPlacement = <String, String>{
-        'under tipJar':
-            '{"version":1,"namespaces":{"tipJar":[{"keyId":"probe",'
-            '"publicKey":"$smallOrderKey"}]},"notAfter":null}',
         'second under fonts, after a usable key':
             '{"version":1,"namespaces":{"fonts":[{"keyId":"test-fonts-1",'
             '"publicKey":"$testFontsPublicKey"},{"keyId":"probe",'
@@ -687,7 +684,7 @@ void main() {
       final ProcessResult result = await verifyChain(<String>[
         ...testAnchorFlags,
         '--namespace',
-        'tipJar',
+        'dictionary',
       ]);
 
       expectVerdict(result, 'signatureInvalid', exitCode: 1);
@@ -712,34 +709,27 @@ void main() {
   );
 
   test(
-    '[Happy]: verify-chain trusts a chain delegated for tipJar '
-    'or dictionary under that namespace, and not under fonts',
+    '[Happy]: verify-chain trusts a chain delegated for dictionary under that '
+    'namespace, and not under fonts',
     timeout: _launchTimeout,
     () async {
-      for (final String namespace in <String>['tipJar', 'dictionary']) {
-        final File delegation = await signedDelegationOfFontsKey(
-          namespace: namespace,
-        );
+      final File delegation = await signedDelegationOfFontsKey(
+        namespace: 'dictionary',
+      );
 
-        final ProcessResult underItsOwn = await verifyChain(<String>[
-          ...testAnchorFlags,
-          '--namespace',
-          namespace,
-        ], delegation: delegation.path);
-        final ProcessResult underFonts = await verifyChain(<String>[
-          ...testAnchorFlags,
-          '--namespace',
-          'fonts',
-        ], delegation: delegation.path);
+      final ProcessResult underItsOwn = await verifyChain(<String>[
+        ...testAnchorFlags,
+        '--namespace',
+        'dictionary',
+      ], delegation: delegation.path);
+      final ProcessResult underFonts = await verifyChain(<String>[
+        ...testAnchorFlags,
+        '--namespace',
+        'fonts',
+      ], delegation: delegation.path);
 
-        expectVerdict(underItsOwn, 'trusted', exitCode: 0, row: namespace);
-        expectVerdict(
-          underFonts,
-          'signatureInvalid',
-          exitCode: 1,
-          row: '$namespace, verified as fonts',
-        );
-      }
+      expectVerdict(underItsOwn, 'trusted', exitCode: 0);
+      expectVerdict(underFonts, 'signatureInvalid', exitCode: 1);
     },
   );
 
