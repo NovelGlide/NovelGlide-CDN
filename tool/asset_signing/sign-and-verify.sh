@@ -2,8 +2,8 @@
 #
 # Sign a signed-asset manifest with its delegated key, then prove the full
 # anchor -> delegation -> manifest chain verifies BEFORE the manifest is uploaded.
-# A misconfigured key never reaches the CDN. Shared by every publish
-# workflow (fonts / tip-jar / dictionary) so signing and chain-verification are
+# A misconfigured key never reaches the CDN. Shared by the publish workflows
+# that sign a manifest (fonts / dictionary) so signing and chain-verification are
 # ONE atomic operation — a new namespace physically cannot sign-but-forget-to-verify.
 #
 # The signing seed is read from STDIN (never argv / a process listing) and piped

@@ -135,7 +135,7 @@ void main() {
             'step "${steps[firstUpload]['name']}" uploads before the '
             'delegation check step "${steps[check]['name']}"',
       );
-    }, skip: 'not implemented yet');
+    });
 
     test('no step that uploads or uses an R2 secret precedes the '
         'delegation check in publish-content', () {
@@ -151,7 +151,7 @@ void main() {
           if (_usesR2Secret(step)) step['name'],
       ];
       expect(early, isEmpty);
-    }, skip: 'not implemented yet');
+    });
 
     test('the delegation check itself neither uploads nor reads an R2 '
         'secret', () {
@@ -163,7 +163,7 @@ void main() {
       ).firstWhere(_isDelegationCheck);
 
       expect(_usesR2Secret(check), isFalse);
-    }, skip: 'not implemented yet');
+    });
 
     test('nothing uploads ahead of the delegation check, which reads no '
         'secret', () {
@@ -182,7 +182,7 @@ void main() {
         );
       }
       expect(_text(steps[check]), isNot(contains('secrets.')));
-    }, skip: 'not implemented yet');
+    });
 
     for (final String file in _publishFiles) {
       test('$file reads secrets only in jobs bound to the '

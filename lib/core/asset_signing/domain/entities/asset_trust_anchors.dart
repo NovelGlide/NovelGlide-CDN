@@ -27,7 +27,7 @@ abstract final class AssetTrustAnchors {
   /// anchor through their own keyring param instead.
   ///
   /// Each anchor signs the delegation published to the CDN, which in turn
-  /// authorises the per-namespace signing keys (`fonts-1`, `tipjar-1`). The
+  /// authorises the per-namespace signing keys (such as `fonts-1`). The
   /// chain can be verified against the *live* CDN copy before an enforcing
   /// build ships.
   static final List<AssetAnchorKey> keys = <AssetAnchorKey>[

@@ -14,7 +14,7 @@
 # anchor), this checks the bytes the CDN actually SERVES, against the keyring
 # the verifier is compiled with (no --anchor-key -> AssetTrustAnchors.keys).
 #
-# Usage:  tool/asset_signing/preflight.sh [namespace ...]    # default: fonts tipJar
+# Usage:  tool/asset_signing/preflight.sh [namespace ...]    # default: fonts
 # Env:    CDN_ROOT  (default https://novelglide-cdn.kai-wu.net)
 #
 # Exit:   0 = verified
@@ -32,7 +32,7 @@ CLI="tool/asset_signing/sign.dart"
 
 NAMESPACES=("$@")
 if [ "${#NAMESPACES[@]}" -eq 0 ]; then
-  NAMESPACES=(fonts tipJar)
+  NAMESPACES=(fonts)
 fi
 
 TMP="$(mktemp -d)"
@@ -44,7 +44,6 @@ trap 'rm -rf "$TMP"' EXIT
 manifest_path_for() {
   case "$1" in
     fonts) printf 'fonts/manifest.json' ;;
-    tipJar) printf 'tip-jar/manifest.json' ;;
     dictionary) printf 'dictionaries/manifest.json' ;;
     *) return 1 ;;
   esac
