@@ -1,6 +1,6 @@
 # NovelGlide Terms of Use
 
-Last updated: November 12, 2026
+Last updated: December 12, 2026
 
 These terms are an agreement between you and Kai Wu, the individual developer who makes NovelGlide ("we" or "us"). By using NovelGlide, you agree to them. If you don't agree, please don't use the app.
 
@@ -16,7 +16,7 @@ The books you import, and your highlights, notes and other reading data, stay yo
 
 You don't need an account to read. Some features, such as Cloud Sync, High-quality read-aloud and buying Pro, need you to sign in.
 
-You can delete your account in the app. You can't delete it while a subscription is still set to renew, so cancel the subscription in the App Store or Google Play first. Deleting your account also deletes any credits you have left.
+You can delete your account in the app or on the account page of our website. You can't delete it while a subscription is still set to renew or a renewal payment isn't complete, so cancel the subscription or complete the payment in the App Store or Google Play first. Deleting your account also deletes any credits you have left.
 
 ## 4. Pro subscriptions
 
