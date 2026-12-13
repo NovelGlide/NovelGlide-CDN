@@ -1,6 +1,6 @@
 # NovelGlide Privacy Policy
 
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 Thank you for using NovelGlide. We understand that your privacy is of utmost importance to you, and we are committed to doing our best to protect the security of your personal data. This Privacy Policy explains in detail what data the app collects, where it is stored, and how it is used.
 
@@ -16,7 +16,7 @@ When you use this application, we may collect the following data:
 - **Push identifier (only on devices where you are signed in)**: Each device you sign in on registers a push identifier with us. We use it only to let your other devices update when something about your account changes. These messages never appear on screen. The identifier is removed when you sign out or delete your account.
 - **Server logs**: Kept for 30 days. They contain no email address, name, or book data.
 - **High-quality read-aloud records**: They contain no narrated text and are kept for 7 days. The record of your credits is kept until you delete your account.
-- **Contact form**: What you send through the contact form on our website: your message and its category, plus your device type, a name and an email address if you choose to give them. We use them only to handle and reply to your message.
+- **Contact form**: What you send through the contact form on our website: your message and its category, the language of the page, plus your device type, a name and an email address if you choose to give them. We use them only to handle and reply to your message.
 - **Our website**: When you sign in on our website, the sign-in is kept only in that page's memory, so reloading or closing the page signs you out. The website's visit statistics use no cookies and don't identify or follow you.
 - **Deletion request code**: When you delete your account, you get a request code that you can use on our website to check how the deletion is going. We keep only a hash of the code and the deletion's progress, with no account data, and delete them 30 days after the deletion completes. If you choose to have your browser remember the code, it is stored only in your browser.
 - **On-device data**: Your books, reading progress, bookmarks, highlights, notes, collections, and reading preferences are stored only on your device. We do not collect, read, or upload them, except when you use High-quality read-aloud.
@@ -44,14 +44,12 @@ NovelGlide uses the following third-party services. Each operates under its own 
 - **Google Analytics for Firebase** — collects the device and usage data described above to help us understand aggregate usage. Events sent include things like opening the app, opening a book, completing a reading session, performing a search, requesting a translation, and changing a small number of preferences (such as theme and locale). Our website also counts visits without cookies.
 - **Firebase Crashlytics** — receives crash and non-fatal error reports as described above.
 - **Google Sign-In and Google Drive** — Google Sign-In is used to sign in to your NovelGlide account. Google Drive is used only when you turn on Cloud Sync, and only with the access needed to read and write the app-private folder on your own Drive.
-- **Firebase** — runs your NovelGlide account and our servers, delivers the app's remote settings, confirms that requests come from the genuine NovelGlide app or website, and lets your other signed-in devices know when your account changes. Sign in with Apple is used for Apple sign-in.
+- **Firebase** — runs your NovelGlide account and our servers, delivers the app's remote settings, confirms that requests come from the genuine NovelGlide app or website, lets your other signed-in devices know when your account changes, and stores what you send through the contact form on our website. Sign in with Apple is used for Apple sign-in.
 - **RevenueCat** — manages purchases and subscriptions, keeps the purchase record described above, and gives Apple the purchase information described above when you ask Apple for a refund.
 - **Google Books** — when you import a book without metadata, the app may look it up by title, author, or ISBN to fetch a cover and description. No personal identifier is sent.
 - **On-device translation** — translation runs entirely on your device. On Android (and older iOS) the app uses Google ML Kit, which downloads language packs from Google when you install a language. On supported iOS versions the app uses Apple's built-in translation framework. In either case, the text you translate is never sent to a server.
 - **Google Cloud Text-to-Speech** — used only for High-quality read-aloud. The text of the passage being read is sent through our server to Google to be turned into speech. Our server keeps neither the text nor the audio, and does not log the text.
-- **Notion** — stores what you send through the contact form on our website.
-- **Cloudflare Turnstile** — checks that the contact form on our website is used by a person, not a bot.
-- **Google reCAPTCHA Enterprise** — confirms that requests on the account page of our website come from the genuine website, using technical data about your browser and device.
+- **Google reCAPTCHA Enterprise** — confirms that requests on the account page and the contact form of our website come from the genuine website, using technical data about your browser and device.
 - **Vercel** — hosts our website and measures visits and page performance without cookies.
 
 Our servers are in the United States, and the services above may also process your data outside your country or region.
