@@ -18,6 +18,7 @@ const KEPT = new Set([
 ]);
 const DROPPED = new Set(['script', 'style', 'noscript', 'link', 'meta', 'template', 'iframe', 'object', 'embed', 'form', 'input', 'button', 'select', 'textarea', 'video', 'audio', 'canvas', 'svg', 'math']);
 const VOID = new Set(['br', 'hr', 'img']);
+const BLOCKS = 'blockquote, div, dl, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, section, table, ul';
 const ATTRIBUTES = new Set(['class', 'id', 'lang', 'dir', 'colspan', 'rowspan', 'alt', 'title']);
 
 // Inline style is kept only for these properties; the physical margins and
@@ -89,14 +90,17 @@ const writeNode = (node, out, context) => {
         out.push('</div>');
         return;
     }
-    out.push(`<${tag}${writeAttributes(node, tag, context)}`);
+    // A span holding block content (Wikisource puts lists inside a footnote's
+    // span) is not valid XHTML; it is written as a div.
+    const written = tag === 'span' && node.querySelector(BLOCKS) ? 'div' : tag;
+    out.push(`<${written}${writeAttributes(node, tag, context)}`);
     if (VOID.has(tag)) {
         out.push('/>');
         return;
     }
     out.push('>');
     writeChildren(node, out, context);
-    out.push(`</${tag}>`);
+    out.push(`</${written}>`);
 };
 
 const isIndentList = (node) =>

@@ -66,3 +66,13 @@ describe('indent lists', () => {
         assert.equal(toXhtml(fragment('<dl><dt>t</dt><dd>d</dd></dl>')), '<dl><dt>t</dt><dd>d</dd></dl>');
     });
 });
+
+describe('spans holding blocks', () => {
+    it('writes a span that holds a list as a div', () => {
+        assert.equal(
+            toXhtml(fragment('<li><span class="reference-text">回目：<ul><li>甲</li></ul></span></li>')),
+            '<li><div class="reference-text">回目：<ul><li>甲</li></ul></div></li>',
+        );
+        assert.equal(toXhtml(fragment('<p><span class="a">字</span></p>')), '<p><span class="a">字</span></p>');
+    });
+});
