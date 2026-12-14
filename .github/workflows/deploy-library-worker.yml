@@ -8,8 +8,10 @@ name: Deploy the library Worker
 # of this public repository and are masked in its public logs.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment.
-# CF_WORKERS_TOKEN is its own token, allowed to edit this account's
-# Workers and the custom domain's Workers routes, nothing else.
+# CF_WORKERS_TOKEN is an account-owned token scoped to this one Worker
+# (Specified Workers, Editor role). Editor can't create a Worker, so the
+# first deploy, which creates it with its bucket binding and custom domain,
+# is run by hand with an account login.
 
 on:
   push:
