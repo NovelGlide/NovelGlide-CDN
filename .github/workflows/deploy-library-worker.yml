@@ -8,7 +8,7 @@ name: Deploy the library Worker
 # of this public repository and are masked in its public logs.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment.
-# CF_WORKERS_TOKEN is an account-owned token scoped to this one Worker
+# LIBRARY_CF_WORKER_TOKEN is an account-owned token scoped to this one Worker
 # (Specified Workers, Editor role). Editor can't create a Worker, so the
 # first deploy, which creates it with its bucket binding and custom domain,
 # is run by hand with an account login.
@@ -68,7 +68,7 @@ jobs:
       - name: Deploy
         if: ${{ !inputs.dry_run }}
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_WORKERS_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.LIBRARY_CF_WORKER_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: 'false'
         run: npx wrangler deploy --config wrangler.deploy.json
