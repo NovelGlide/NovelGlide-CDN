@@ -61,7 +61,9 @@ export class WikisourceSource {
             const root = this.cleanPage(parsed.html);
             if (single) {
                 for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', edition.title)) {
-                    chapters.push({ title, body: this.writeNodes(root, nodes) });
+                    for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
+                        chapters.push({ title, body: this.writeNodes(root, part), continued: index > 0 });
+                    }
                 }
             } else {
                 chapters.push({ title: this.chapterTitle(parsed, page), body: xhtmlWriter.toXhtml(root) });
@@ -70,6 +72,7 @@ export class WikisourceSource {
         const language = edition.language;
         return {
             chapters: chapters.map((chapter) => ({
+                ...chapter,
                 title: chineseScriptConverter.convertScript(chapter.title, language).trim(),
                 body: chineseScriptConverter.convertScript(chapter.body, language),
             })),
@@ -127,7 +130,9 @@ export class WikisourceSource {
         // Parsoid wraps each heading in a div with the edit link; unwrap it so the
         // heading is a direct child and the chapter split sees it.
         const output = root.querySelector('.mw-parser-output') ?? root;
-        for (const wrapper of output.querySelectorAll('.mw-heading')) {
+        // A transcluded scan (ProofreadPage) puts the whole text in one more
+        // div; unwrap it too.
+        for (const wrapper of output.querySelectorAll('.mw-heading, .prp-pages-output')) {
             wrapper.replaceWith(...wrapper.childNodes);
         }
         return output;

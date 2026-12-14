@@ -51,6 +51,21 @@ describe('buildEpub', () => {
         assert.deepEqual(epubBuilder.buildEpub(book('ja')), epubBuilder.buildEpub(book('ja')));
     });
 
+    it('leaves the parts cut from a long chapter out of the table of contents', () => {
+        const parted = {
+            ...book('ja'),
+            chapters: [
+                { title: '一', body: '<p>前</p>' },
+                { title: '一', body: '<p>後</p>', continued: true },
+            ],
+        };
+        const files = unzipSync(epubBuilder.buildEpub(parted));
+        const nav = new TextDecoder().decode(files['OEBPS/nav.xhtml']);
+        const opf = new TextDecoder().decode(files['OEBPS/content.opf']);
+        assert.equal((nav.match(/<li>/g) ?? []).length, 2);
+        assert.match(opf, /<itemref idref="c2"\/>/);
+    });
+
     it('points a note link at the chapter that holds the note', () => {
         const [first, second] = epubBuilder.linkAcrossChapters([
             { path: 'text/chapter-001.xhtml', body: '<a href="#n1">1</a><a href="#gone">x</a><a href="#here">h</a><span id="here"/>' },

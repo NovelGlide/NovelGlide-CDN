@@ -83,3 +83,20 @@ describe('spans holding blocks', () => {
         assert.equal(xhtmlWriter.toXhtml(fragment('<p><span class="a">字</span></p>')), '<p><span class="a">字</span></p>');
     });
 });
+
+describe('splitIntoParts', () => {
+    it('cuts a long run after line breaks, never inside a block', () => {
+        const root = fragment(`${'一行の文章です。<br/>'.repeat(30)}<div>${'長'.repeat(500)}</div>終わり<br/>`);
+        const parts = chapterSplitter.splitIntoParts([...root.childNodes], 200);
+        assert.ok(parts.length > 2);
+        for (const part of parts.slice(0, -1)) {
+            assert.ok(chapterSplitter.isBreak(part.at(-1)));
+        }
+        assert.equal(parts.flat().length, root.childNodes.length);
+    });
+
+    it('leaves a short run whole', () => {
+        const root = fragment('短い<br/>文<br/>');
+        assert.equal(chapterSplitter.splitIntoParts([...root.childNodes]).length, 1);
+    });
+});

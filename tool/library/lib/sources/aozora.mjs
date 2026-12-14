@@ -18,6 +18,9 @@ import { xhtmlWriter } from '../xhtml.mjs';
 
 const HEADINGS = '.o-midashi, .naka-midashi';
 const ALLOWED_HOST = 'www.aozora.gr.jp';
+// Input notes that only say how to lay the page out; a reflowed book has no
+// pages to break or centre, so they are dropped. Every other note stays.
+const LAYOUT_NOTE = /^［＃(?:改ページ|改丁|改段|改見開き|ページの左右中央)］$/;
 
 export class AozoraSource {
     async readAozoraAsync(edition, downloader) {
@@ -35,6 +38,7 @@ export class AozoraSource {
                 chapters.push({
                     title: multiple && file.chapters.length > 1 ? `${file.title} ${chapter.title}` : chapter.title,
                     body: chapter.body,
+                    continued: chapter.continued,
                 });
             }
             records.push({ title: file.title, url, record: file.record });
@@ -55,33 +59,52 @@ export class AozoraSource {
         if (!main) {
             throw new LibraryBuildError(`${url}: no main_text`);
         }
-        function onImage(src) {
-            if (!src) {
-                return null;
-            }
-            const absolute = new URL(src, url).href;
-            if (new URL(absolute).host !== ALLOWED_HOST) {
-                return null;
-            }
-            if (!images.has(absolute)) {
-                const extension = absolute.match(/\.(png|jpe?g|gif)$/i)?.[1].toLowerCase() ?? 'png';
-                images.set(absolute, `images/aozora-${String(images.size + 1).padStart(4, '0')}.${extension}`);
-            }
-            return `../${images.get(absolute)}`;
-        }
-        const chapters = chapterSplitter.splitAtHeadings(main, HEADINGS, title).map(({ title: chapterTitle, nodes }) => {
-            const holder = document.createElement('div');
-            for (const node of nodes) {
-                holder.appendChild(node);
-            }
-            return { title: chapterTitle, body: xhtmlWriter.toXhtml(holder, { onImage }) };
-        });
+        this.dropLayoutNotes(main);
+        const chapters = this.writeChapters(document, main, title, (src) => this.toImagePath(src, url, images));
         const recordNode = document.querySelector('.bibliographical_information');
         const record = recordNode ? xhtmlWriter.toXhtml(recordNode, { onImage: () => null }) : '';
         if (!record.includes('入力')) {
             throw new LibraryBuildError(`${url}: the bibliographical record (底本・入力・校正) is missing`);
         }
         return { title, chapters, record };
+    }
+
+    // The path in the book of an Aozora image (a 外字 glyph, an illustration),
+    // or null for an image from anywhere else.
+    toImagePath(src, url, images) {
+        if (!src) {
+            return null;
+        }
+        const absolute = new URL(src, url).href;
+        if (new URL(absolute).host !== ALLOWED_HOST) {
+            return null;
+        }
+        if (!images.has(absolute)) {
+            const extension = absolute.match(/\.(png|jpe?g|gif)$/i)?.[1].toLowerCase() ?? 'png';
+            images.set(absolute, `images/aozora-${String(images.size + 1).padStart(4, '0')}.${extension}`);
+        }
+        return `../${images.get(absolute)}`;
+    }
+
+    dropLayoutNotes(main) {
+        for (const note of main.querySelectorAll('.notes')) {
+            if (LAYOUT_NOTE.test(note.textContent.trim())) {
+                note.remove();
+            }
+        }
+    }
+
+    // Cuts the text at its headings, and a long chapter into parts.
+    writeChapters(document, main, title, onImage) {
+        const chapters = [];
+        for (const { title: chapterTitle, nodes } of chapterSplitter.splitAtHeadings(main, HEADINGS, title)) {
+            for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
+                const holder = document.createElement('div');
+                holder.append(...part);
+                chapters.push({ title: chapterTitle, body: xhtmlWriter.toXhtml(holder, { onImage }), continued: index > 0 });
+            }
+        }
+        return chapters;
     }
 
     writeColophon(edition, records) {

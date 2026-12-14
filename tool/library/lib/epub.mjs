@@ -117,7 +117,12 @@ export class EpubBuilder {
             files.set(`OEBPS/${chapter.path}`, xhtmlWriter.toContentDocument({ title: chapter.title, language: book.language, body: chapter.body }));
         }
         files.set('OEBPS/text/colophon.xhtml', xhtmlWriter.toContentDocument({ title: book.colophonTitle, language: book.language, body: book.colophon }));
-        const navItems = [...chapters.map((chapter) => ({ title: chapter.title, path: chapter.path })), { title: book.colophonTitle, path: 'text/colophon.xhtml' }];
+        // A part cut from a long chapter is in the spine but not in the table
+        // of contents: the chapter's first part stands for it.
+        const navItems = [
+            ...chapters.filter((chapter) => !chapter.continued).map((chapter) => ({ title: chapter.title, path: chapter.path })),
+            { title: book.colophonTitle, path: 'text/colophon.xhtml' },
+        ];
         files.set('OEBPS/nav.xhtml', this.writeNav(book, navItems));
         files.set('OEBPS/toc.ncx', this.writeNcx(book, navItems));
         files.set('OEBPS/content.opf', this.writePackage(book, chapters, vertical));

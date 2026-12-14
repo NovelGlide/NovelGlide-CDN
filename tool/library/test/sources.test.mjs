@@ -43,6 +43,18 @@ describe('aozora', () => {
         assert.doesNotMatch(file.record, /<a /);
     });
 
+    it('drops page-layout notes and keeps the others', () => {
+        const file = aozoraSource.parseAozoraFile(
+            aozora(
+                '<span class="notes">［＃ページの左右中央］</span><br />歌<br /><span class="notes">［＃改ページ］</span><br />本文<span class="notes">［＃「※」は底本では「＊」］</span><br />',
+            ),
+            'https://www.aozora.gr.jp/cards/000001/files/1_1.html',
+        );
+        const body = file.chapters.map((chapter) => chapter.body).join('');
+        assert.doesNotMatch(body, /改ページ|左右中央/);
+        assert.match(body, /底本では/);
+    });
+
     it('fails when the record of the volunteers is missing', () => {
         assert.throws(() => aozoraSource.parseAozoraFile(aozora('本文', '底本：「全集」'), 'https://www.aozora.gr.jp/x.html'), /入力/);
     });
@@ -83,6 +95,12 @@ describe('wikisource', () => {
         assert.equal(root.querySelector('.mw-editsection'), null);
         assert.equal(root.querySelector('h2').parentNode, root);
         assert.ok(root.querySelector('sup.reference'));
+    });
+
+    it('unwraps the text of a transcluded scan', () => {
+        const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div class="prp-pages-output"><h2>第一章</h2><p>甲</p><h2>第二章</h2><p>乙</p></div></div>');
+        assert.equal(root.querySelectorAll('h2').length, 2);
+        assert.ok([...root.querySelectorAll('h2')].every((heading) => heading.parentNode === root));
     });
 
     it('lists subpages in numeric order, filtered by the pattern', async () => {
