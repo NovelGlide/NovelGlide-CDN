@@ -1,0 +1,74 @@
+name: Publish the library to R2
+
+# Builds the self-hosted public-domain library (library-build.yml) and uploads
+# it to the library's PRIVATE R2 bucket, which only the library Worker
+# (worker/library/, deploy-library-worker.yml) can read: the bucket has no
+# public domain, so every feed, cover and book goes through the Worker and
+# its App Check check.
+#
+# `aws s3 sync --delete` makes the bucket match the build: a book taken out
+# of library/catalog.json is removed from the bucket too. library.json (the
+# build report) stays in the artifact only.
+#
+# Secrets are read only by the job bound to the `cdn-publish` environment.
+# The library has its own R2 token, scoped to the library bucket alone.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'library/**'
+      - 'tool/library/**'
+      - '.github/workflows/library-build.yml'
+      - '.github/workflows/publish-library.yml'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build, but do not upload"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-library
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: ./.github/workflows/library-build.yml
+
+  publish:
+    needs: build
+    if: ${{ !inputs.dry_run }}
+    environment: cdn-publish
+    # aws-cli v2 is preinstalled on the ubuntu-slim image.
+    runs-on: ubuntu-slim
+    env:
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: library
+          path: dist
+
+      - name: Show what will publish
+        run: |
+          cat dist/library.json | head -c 4000; echo
+          find dist -type f | wc -l
+
+      - name: Upload the library
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.LIBRARY_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.LIBRARY_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          LIBRARY_BUCKET: ${{ secrets.LIBRARY_BUCKET }}
+        # The Worker sets each response's type and cache lifetime from the
+        # path, so the objects need no metadata. Every file is uploaded: a
+        # rebuilt checkout has new mtimes, and the set is small (~100 files).
+        run: |
+          aws s3 sync dist/ "s3://$LIBRARY_BUCKET/" \
+            --delete --exclude library.json --no-progress \
+            --endpoint-url "$R2_ENDPOINT"

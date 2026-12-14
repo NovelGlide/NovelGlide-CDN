@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
+import { splitAtHeadings } from '../lib/chapters.mjs';
+import { cleanStyle, parseDocument, toXhtml } from '../lib/xhtml.mjs';
+
+const fragment = (html) => parseDocument(`<html><body><div id="root">${html}</div></body></html>`).getElementById('root');
+
+describe('toXhtml', () => {
+    it('keeps ruby and closes void elements', () => {
+        assert.equal(
+            toXhtml(fragment('<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby><br>')),
+            '<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby><br/>',
+        );
+    });
+
+    it('drops scripts, unwraps unknown elements and links to the web', () => {
+        assert.equal(
+            toXhtml(fragment('<script>x()</script><font>a</font><a href="https://example.com/">b</a><a href="#n1">c</a><a id="m">d</a>')),
+            'ab<a href="#n1">c</a><a id="m">d</a>',
+        );
+    });
+
+    it('escapes text and attributes, removes zero-width spaces and repeated ids', () => {
+        assert.equal(toXhtml(fragment('<p class="a&quot;b" id="x">1 &lt; 2 &amp;​</p><p id="x">y</p>')), '<p class="a&quot;b" id="x">1 &lt; 2 &amp;</p><p>y</p>');
+    });
+
+    it('keeps only safe styles and makes margins logical', () => {
+        assert.equal(cleanStyle('margin-left: 3em; color: red; text-align:right; background:url(x)'), 'margin-inline-start: 3em; text-align: right');
+    });
+
+    it('hands images to the caller and keeps alt text when one is dropped', () => {
+        const seen = [];
+        const out = toXhtml(fragment('<img src="a.png" alt="※" class="gaiji"><img src="b.png" alt="外">'), {
+            onImage: (src) => {
+                seen.push(src);
+                return src === 'a.png' ? '../images/1.png' : null;
+            },
+        });
+        assert.deepEqual(seen, ['a.png', 'b.png']);
+        assert.equal(out, '<img src="../images/1.png" alt="※" class="gaiji"/>外');
+    });
+});
+
+describe('splitAtHeadings', () => {
+    const titles = (root, selector) => splitAtHeadings(root, selector, 'Book').map((chapter) => chapter.title);
+
+    it('starts a chapter at each heading and keeps the text before the first', () => {
+        const root = fragment('<p>preface</p><h3 class="h">一</h3><p>a</p><div><h3 class="h">二</h3></div><p>b</p>');
+        assert.deepEqual(titles(root, '.h'), ['Book', '一', '二']);
+    });
+
+    it('joins a heading that directly follows another', () => {
+        const root = fragment('<h3 class="o">上</h3><h4 class="n">一</h4><p>a</p><h4 class="n">二</h4><p>b</p>');
+        assert.deepEqual(titles(root, '.o, .n'), ['上 一', '二']);
+    });
+
+    it('gives a text with no heading one chapter', () => {
+        assert.deepEqual(titles(fragment('<p>a</p>'), 'h2'), ['Book']);
+    });
+});
+
+describe('indent lists', () => {
+    it('writes a <dl> with no <dt> as indented blocks', () => {
+        assert.equal(toXhtml(fragment('<dl><dd>詩一</dd><dd>詩二</dd></dl>')), '<div class="indent-group"><div class="indent">詩一</div><div class="indent">詩二</div></div>');
+        assert.equal(toXhtml(fragment('<dl><dt>t</dt><dd>d</dd></dl>')), '<dl><dt>t</dt><dd>d</dd></dl>');
+    });
+});

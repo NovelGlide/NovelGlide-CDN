@@ -1,0 +1,18 @@
+{
+  "name": "novelglide-cdn-library-tools",
+  "private": true,
+  "type": "module",
+  "description": "Builds the self-hosted public-domain library: EPUBs, covers, OPDS feeds and the search index.",
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "scripts": {
+    "build": "node build_library.mjs",
+    "test": "node --test 'test/*.test.mjs'"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "linkedom": "0.18.15",
+    "playwright": "1.63.0"
+  }
+}

@@ -1,0 +1,78 @@
+// =============================================================================
+// tool/library/lib/chinese_script.mjs
+//
+// Wikisource keeps the glyphs of the edition it was typed from (爲, 眞, 囘,
+// 靑…) and does not convert between Traditional and Simplified. The library
+// serves each Chinese book twice:
+//
+//   zh-Hant: the old printed forms are replaced with the forms Taiwan readers
+//            know (OLD_FORMS below, then opencc's t2tw, which turns OpenCC's
+//            standard Traditional into Taiwan's: 爲→為, 裏→裡);
+//   zh-Hans: the same old forms, then opencc's t2s (Traditional to Simplified,
+//            the direction that is safe to do by machine).
+//
+// Both run over the serialized XHTML; markup is ASCII, which opencc leaves
+// alone. The opencc CLI is the one the dictionary build already uses
+// (`apt-get install opencc` in CI, `brew install opencc` on a Mac).
+// =============================================================================
+import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+
+// Old printed forms (舊字形) that neither t2tw nor t2s replaces. Each maps to
+// the Traditional form both conversions start from.
+const OLD_FORMS = new Map(Object.entries({
+    '靑': '青',
+    '眞': '真',
+    '囘': '回',
+    '鄕': '鄉',
+    '硏': '研',
+    '敎': '教',
+    '旣': '既',
+    '卽': '即',
+    '槪': '概',
+    '郞': '郎',
+    '晩': '晚',
+    '淸': '清',
+    '强': '強',
+    '値': '值',
+    '僞': '偽',
+    '吿': '告',
+}));
+const OLD_FORM_PATTERN = new RegExp(`[${[...OLD_FORMS.keys()].join('')}]`, 'gu');
+
+const findOpencc = () => {
+    for (const candidate of ['/opt/homebrew/bin/opencc', '/usr/local/bin/opencc', '/usr/bin/opencc']) {
+        if (existsSync(candidate)) {
+            return candidate;
+        }
+    }
+    return 'opencc';
+};
+
+const OPENCC = findOpencc();
+const CONFIG = Object.freeze({ 'zh-Hant': 't2tw.json', 'zh-Hans': 't2s.json' });
+
+export const replaceOldForms = (text) => text.replace(OLD_FORM_PATTERN, (glyph) => OLD_FORMS.get(glyph));
+
+// Converts `text` (any string, markup included) to the script of `language`.
+export const convertScript = (text, language) => {
+    const config = CONFIG[language];
+    if (!config) {
+        throw new Error(`no script conversion for ${language}`);
+    }
+    if (text === '') {
+        return text;
+    }
+    return execFileSync(OPENCC, ['-c', config], {
+        input: replaceOldForms(text),
+        maxBuffer: 256 * 1024 * 1024,
+    }).toString();
+};
+
+export const assertOpenccWorks = () => {
+    const simplified = convertScript('圖書館', 'zh-Hans').trim();
+    const taiwan = convertScript('以爲', 'zh-Hant').trim();
+    if (simplified !== '图书馆' || taiwan !== '以為') {
+        throw new Error(`opencc check failed (got "${simplified}", "${taiwan}"). Install it: apt-get install opencc, or brew install opencc`);
+    }
+};

@@ -55,3 +55,18 @@ jobs:
       - name: Reading-map generator tests
         working-directory: tool/dictionary
         run: node --test 'reading-map/test/*.test.mjs'
+
+      # The library build's unit tests (the full build, which downloads every
+      # source, runs in library-build.yml on pull requests that touch it).
+      - name: Library build tests
+        working-directory: tool/library
+        run: |
+          npm ci
+          node --test 'test/*.test.mjs'
+
+      - name: Library Worker tests and type check
+        working-directory: worker/library
+        run: |
+          npm ci
+          npm test
+          npm run typecheck

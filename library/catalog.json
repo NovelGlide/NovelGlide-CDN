@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "languages": {
+    "ja": {
+      "title": "NovelGlide 精選",
+      "subtitle": "青空文庫などのパブリックドメイン作品",
+      "all": "すべての本",
+      "starter": "はじめての一冊",
+      "categoryGroup": "ジャンル",
+      "authorGroup": "作家",
+      "searchTitle": "検索結果"
+    },
+    "zh-Hant": {
+      "title": "NovelGlide 精選",
+      "subtitle": "維基文庫等公有領域作品",
+      "all": "全部的書",
+      "starter": "新手推薦",
+      "categoryGroup": "分類",
+      "authorGroup": "作者",
+      "searchTitle": "搜尋結果"
+    },
+    "zh-Hans": {
+      "title": "NovelGlide 精选",
+      "subtitle": "维基文库等公有领域作品",
+      "all": "全部的书",
+      "starter": "新手推荐",
+      "categoryGroup": "分类",
+      "authorGroup": "作者",
+      "searchTitle": "搜索结果"
+    },
+    "en": {
+      "title": "NovelGlide Picks",
+      "subtitle": "Public domain books from Standard Ebooks and more",
+      "all": "All books",
+      "starter": "Start here",
+      "categoryGroup": "Category",
+      "authorGroup": "Author",
+      "searchTitle": "Search results"
+    }
+  },
+  "categories": [
+    {
+      "id": "short-stories",
+      "label": { "ja": "短編小説", "zh-Hant": "短篇小說", "zh-Hans": "短篇小说", "en": "Short Stories" }
+    },
+    {
+      "id": "novels",
+      "label": { "ja": "長編小説", "zh-Hant": "長篇小說", "zh-Hans": "长篇小说", "en": "Novels" }
+    },
+    {
+      "id": "childrens",
+      "label": { "ja": "童話", "zh-Hant": "童話", "zh-Hans": "童话", "en": "Children's" }
+    },
+    {
+      "id": "mystery",
+      "label": { "ja": "推理", "zh-Hant": "推理", "zh-Hans": "推理", "en": "Mystery" }
+    },
+    {
+      "id": "essays",
+      "label": { "ja": "随筆", "zh-Hant": "散文", "zh-Hans": "散文", "en": "Essays" }
+    },
+    {
+      "id": "poetry",
+      "label": { "ja": "詩", "zh-Hant": "詩詞", "zh-Hans": "诗词", "en": "Poetry" }
+    },
+    {
+      "id": "classics",
+      "label": { "ja": "古典", "zh-Hant": "古典小說", "zh-Hans": "古典小说", "en": "Classics" }
+    }
+  ],
+  "authors": {
+    "akutagawa-ryunosuke": { "name": { "ja": "芥川龍之介" }, "reading": "あくたがわりゅうのすけ", "country": "JP", "died": 1927 },
+    "natsume-soseki": { "name": { "ja": "夏目漱石" }, "reading": "なつめそうせき", "country": "JP", "died": 1916 },
+    "miyazawa-kenji": { "name": { "ja": "宮沢賢治" }, "reading": "みやざわけんじ", "country": "JP", "died": 1933 },
+    "nakajima-atsushi": { "name": { "ja": "中島敦" }, "reading": "なかじまあつし", "country": "JP", "died": 1942 },
+    "kajii-motojiro": { "name": { "ja": "梶井基次郎" }, "reading": "かじいもとじろう", "country": "JP", "died": 1932 },
+    "mori-ogai": { "name": { "ja": "森鴎外" }, "reading": "もりおうがい", "country": "JP", "died": 1922 },
+    "yumeno-kyusaku": { "name": { "ja": "夢野久作" }, "reading": "ゆめのきゅうさく", "country": "JP", "died": 1936 },
+    "okamoto-kido": { "name": { "ja": "岡本綺堂" }, "reading": "おかもときどう", "country": "JP", "died": 1939 },
+    "higuchi-ichiyo": { "name": { "ja": "樋口一葉" }, "reading": "ひぐちいちよう", "country": "JP", "died": 1896 },
+    "lu-xun": { "name": { "zh-Hant": "魯迅", "zh-Hans": "鲁迅" }, "reading": "luxun", "country": "CN", "died": 1936 },
+    "zhu-ziqing": { "name": { "zh-Hant": "朱自清", "zh-Hans": "朱自清" }, "reading": "zhuziqing", "country": "CN", "died": 1948 },
+    "wu-chengen": { "name": { "zh-Hant": "吳承恩", "zh-Hans": "吴承恩" }, "reading": "wuchengen", "country": "CN", "died": 1582 },
+    "luo-guanzhong": { "name": { "zh-Hant": "羅貫中", "zh-Hans": "罗贯中" }, "reading": "luoguanzhong", "country": "CN", "died": 1400 },
+    "shi-naian": { "name": { "zh-Hant": "施耐庵", "zh-Hans": "施耐庵" }, "reading": "shinaian", "country": "CN", "died": 1370 },
+    "cao-xueqin": { "name": { "zh-Hant": "曹雪芹", "zh-Hans": "曹雪芹" }, "reading": "caoxueqin", "country": "CN", "died": 1763 },
+    "arthur-conan-doyle": { "name": { "en": "Arthur Conan Doyle" }, "country": "GB", "died": 1930 },
+    "lewis-carroll": { "name": { "en": "Lewis Carroll" }, "country": "GB", "died": 1898 },
+    "o-henry": { "name": { "en": "O. Henry" }, "country": "US", "died": 1910 },
+    "jane-austen": { "name": { "en": "Jane Austen" }, "country": "GB", "died": 1817 },
+    "mary-shelley": { "name": { "en": "Mary Shelley" }, "country": "GB", "died": 1851 },
+    "bram-stoker": { "name": { "en": "Bram Stoker" }, "country": "IE", "died": 1912 },
+    "herman-melville": { "name": { "en": "Herman Melville" }, "country": "US", "died": 1891 },
+    "f-scott-fitzgerald": { "name": { "en": "F. Scott Fitzgerald" }, "country": "US", "died": 1940 }
+  },
+  "books": [
+    {
+      "id": "rashomon",
+      "title": { "ja": "羅生門" },
+      "reading": "らしょうもん",
+      "author": "akutagawa-ryunosuke",
+      "published": 1915,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/127_15260.html"] }
+    },
+    {
+      "id": "kumo-no-ito",
+      "title": { "ja": "蜘蛛の糸" },
+      "reading": "くものいと",
+      "author": "akutagawa-ryunosuke",
+      "published": 1918,
+      "starter": true,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/92_14545.html"] }
+    },
+    {
+      "id": "toshishun",
+      "title": { "ja": "杜子春" },
+      "reading": "とししゅん",
+      "author": "akutagawa-ryunosuke",
+      "published": 1920,
+      "starter": true,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/43015_17432.html"] }
+    },
+    {
+      "id": "hana",
+      "title": { "ja": "鼻" },
+      "reading": "はな",
+      "author": "akutagawa-ryunosuke",
+      "published": 1916,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/42_15228.html"] }
+    },
+    {
+      "id": "yume-juya",
+      "title": { "ja": "夢十夜" },
+      "reading": "ゆめじゅうや",
+      "author": "natsume-soseki",
+      "published": 1908,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/799_14972.html"] }
+    },
+    {
+      "id": "chumon-no-oi-ryoriten",
+      "title": { "ja": "注文の多い料理店" },
+      "reading": "ちゅうもんのおおいりょうりてん",
+      "author": "miyazawa-kenji",
+      "published": 1924,
+      "starter": true,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/43754_17659.html"] }
+    },
+    {
+      "id": "sangetsuki",
+      "title": { "ja": "山月記" },
+      "reading": "さんげつき",
+      "author": "nakajima-atsushi",
+      "published": 1942,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000119/files/624_14544.html"] }
+    },
+    {
+      "id": "remon",
+      "title": { "ja": "檸檬" },
+      "reading": "れもん",
+      "author": "kajii-motojiro",
+      "published": 1925,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000074/files/424_19826.html"] }
+    },
+    {
+      "id": "takasebune",
+      "title": { "ja": "高瀬舟" },
+      "reading": "たかせぶね",
+      "author": "mori-ogai",
+      "published": 1916,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000129/files/45245_22007.html"] }
+    },
+    {
+      "id": "kokoro",
+      "title": { "ja": "こころ" },
+      "reading": "こころ",
+      "author": "natsume-soseki",
+      "published": 1914,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/773_14560.html"] }
+    },
+    {
+      "id": "botchan",
+      "title": { "ja": "坊っちゃん" },
+      "reading": "ぼっちゃん",
+      "author": "natsume-soseki",
+      "published": 1906,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/752_14964.html"] }
+    },
+    {
+      "id": "wagahai-wa-neko-de-aru",
+      "title": { "ja": "吾輩は猫である" },
+      "reading": "わがはいはねこである",
+      "author": "natsume-soseki",
+      "published": 1905,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/789_14547.html"] }
+    },
+    {
+      "id": "ginga-tetsudo-no-yoru",
+      "title": { "ja": "銀河鉄道の夜" },
+      "reading": "ぎんがてつどうのよる",
+      "author": "miyazawa-kenji",
+      "published": 1934,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/456_15050.html"] }
+    },
+    {
+      "id": "dogura-magura",
+      "title": { "ja": "ドグラ・マグラ" },
+      "reading": "どぐらまぐら",
+      "author": "yumeno-kyusaku",
+      "published": 1935,
+      "categories": ["novels", "mystery"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"] }
+    },
+    {
+      "id": "hanshichi-torimonocho-1",
+      "title": { "ja": "半七捕物帳（一）" },
+      "reading": "はんしちとりものちょう",
+      "author": "okamoto-kido",
+      "published": 1917,
+      "categories": ["mystery", "short-stories"],
+      "source": {
+        "type": "aozora",
+        "files": [
+          "https://www.aozora.gr.jp/cards/000082/files/1293_14978.html",
+          "https://www.aozora.gr.jp/cards/000082/files/4641_14979.html",
+          "https://www.aozora.gr.jp/cards/000082/files/983_14980.html",
+          "https://www.aozora.gr.jp/cards/000082/files/1295_14981.html",
+          "https://www.aozora.gr.jp/cards/000082/files/1003_14982.html",
+          "https://www.aozora.gr.jp/cards/000082/files/965_14983.html"
+        ]
+      }
+    },
+    {
+      "id": "takekurabe",
+      "title": { "ja": "たけくらべ" },
+      "reading": "たけくらべ",
+      "author": "higuchi-ichiyo",
+      "published": 1896,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000064/files/56041_54765.html"] }
+    },
+    {
+      "id": "beiying",
+      "title": { "zh-Hant": "背影", "zh-Hans": "背影" },
+      "reading": "beiying",
+      "author": "zhu-ziqing",
+      "published": 1925,
+      "starter": true,
+      "categories": ["essays"],
+      "source": { "type": "wikisource", "pages": [{ "title": "背影", "revision": 2570094 }] }
+    },
+    {
+      "id": "kuangren-riji",
+      "title": { "zh-Hant": "狂人日記", "zh-Hans": "狂人日记" },
+      "reading": "kuangrenriji",
+      "author": "lu-xun",
+      "published": 1918,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "狂人日記", "revision": 2605391 }] }
+    },
+    {
+      "id": "kong-yiji",
+      "title": { "zh-Hant": "孔乙己", "zh-Hans": "孔乙己" },
+      "reading": "kongyiji",
+      "author": "lu-xun",
+      "published": 1919,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "孔乙己", "revision": 2605389 }] }
+    },
+    {
+      "id": "guxiang",
+      "title": { "zh-Hant": "故鄉", "zh-Hans": "故乡" },
+      "reading": "guxiang",
+      "author": "lu-xun",
+      "published": 1921,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "故鄉", "revision": 2570945 }] }
+    },
+    {
+      "id": "a-q-zhengzhuan",
+      "title": { "zh-Hant": "阿Q正傳", "zh-Hans": "阿Q正传" },
+      "reading": "aqzhengzhuan",
+      "author": "lu-xun",
+      "published": 1922,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "阿Q正傳", "revision": 2633268 }] }
+    },
+    {
+      "id": "nahan",
+      "title": { "zh-Hant": "吶喊", "zh-Hans": "呐喊" },
+      "reading": "nahan",
+      "author": "lu-xun",
+      "published": 1923,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "吶喊", "section": "自序" },
+          { "title": "狂人日記" },
+          { "title": "孔乙己" },
+          { "title": "藥" },
+          { "title": "明天" },
+          { "title": "一件小事" },
+          { "title": "頭髮的故事" },
+          { "title": "風波" },
+          { "title": "故鄉" },
+          { "title": "阿Ｑ正傳" },
+          { "title": "端午節" },
+          { "title": "白光" },
+          { "title": "兔和貓" },
+          { "title": "鴨的喜劇" },
+          { "title": "社戲" }
+        ]
+      }
+    },
+    {
+      "id": "zhaohua-xishi",
+      "title": { "zh-Hant": "朝花夕拾", "zh-Hans": "朝花夕拾" },
+      "reading": "zhaohuaxishi",
+      "author": "lu-xun",
+      "published": 1928,
+      "categories": ["essays"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "朝花夕拾/小引" },
+          { "title": "狗·貓·鼠" },
+          { "title": "阿長與《山海經》" },
+          { "title": "二十四孝圖" },
+          { "title": "五猖會" },
+          { "title": "無常" },
+          { "title": "從百草園到三味書屋" },
+          { "title": "父親的病" },
+          { "title": "瑣記" },
+          { "title": "藤野先生" },
+          { "title": "范愛農" },
+          { "title": "朝花夕拾/後記" }
+        ]
+      }
+    },
+    {
+      "id": "xiyouji",
+      "title": { "zh-Hant": "西遊記", "zh-Hans": "西游记" },
+      "reading": "xiyouji",
+      "author": "wu-chengen",
+      "published": 1592,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "西遊記", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "sanguo-yanyi",
+      "title": { "zh-Hant": "三國演義", "zh-Hans": "三国演义" },
+      "reading": "sanguoyanyi",
+      "author": "luo-guanzhong",
+      "published": 1522,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "三國演義", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "shuihu-zhuan",
+      "title": { "zh-Hant": "水滸傳", "zh-Hans": "水浒传" },
+      "reading": "shuihuzhuan",
+      "author": "shi-naian",
+      "published": 1589,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "水滸傳 (100回本)", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "hongloumeng",
+      "title": { "zh-Hant": "紅樓夢", "zh-Hans": "红楼梦" },
+      "reading": "hongloumeng",
+      "author": "cao-xueqin",
+      "published": 1791,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "紅樓夢", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "the-adventures-of-sherlock-holmes",
+      "title": { "en": "The Adventures of Sherlock Holmes" },
+      "author": "arthur-conan-doyle",
+      "published": 1892,
+      "starter": true,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "arthur-conan-doyle_the-adventures-of-sherlock-holmes", "commit": "c01033faf1a518ce2d24cc1bfa0f7b96c6a370a4" }
+    },
+    {
+      "id": "alices-adventures-in-wonderland",
+      "title": { "en": "Alice’s Adventures in Wonderland" },
+      "author": "lewis-carroll",
+      "published": 1865,
+      "starter": true,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "lewis-carroll_alices-adventures-in-wonderland", "commit": "22e95777836f210049106f953983af7fc13cf40a" }
+    },
+    {
+      "id": "the-gift-of-the-magi",
+      "title": { "en": "The Gift of the Magi" },
+      "author": "o-henry",
+      "published": 1905,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "gutenberg", "ebook": 7256 }
+    },
+    {
+      "id": "pride-and-prejudice",
+      "title": { "en": "Pride and Prejudice" },
+      "author": "jane-austen",
+      "published": 1813,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jane-austen_pride-and-prejudice", "commit": "91ffbebc833e7e4d06730afbb81a6024dc92e7cc" }
+    },
+    {
+      "id": "frankenstein",
+      "title": { "en": "Frankenstein" },
+      "author": "mary-shelley",
+      "published": 1818,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "mary-shelley_frankenstein", "commit": "ada1de28360d7392f761c68af9fea2bc9bb4f3a5" }
+    },
+    {
+      "id": "dracula",
+      "title": { "en": "Dracula" },
+      "author": "bram-stoker",
+      "published": 1897,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "bram-stoker_dracula", "commit": "e12bd01d16d938f8e0889e83584226fc7d42002d" }
+    },
+    {
+      "id": "moby-dick",
+      "title": { "en": "Moby Dick" },
+      "author": "herman-melville",
+      "published": 1851,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "herman-melville_moby-dick", "commit": "3303b6a7dccbcb9e341819ba4cc840b38b36907f" }
+    },
+    {
+      "id": "the-great-gatsby",
+      "title": { "en": "The Great Gatsby" },
+      "author": "f-scott-fitzgerald",
+      "published": 1925,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "f-scott-fitzgerald_the-great-gatsby", "commit": "e20e2dea21971a51c56f64fb2614941e90c695a2" }
+    }
+  ]
+}

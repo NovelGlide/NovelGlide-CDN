@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
+import { checkCatalog, findCopyrightProblem, listEditions, readCatalog } from '../lib/catalog.mjs';
+
+const CATALOG = new URL('../../../library/catalog.json', import.meta.url).pathname;
+
+const minimal = () => ({
+    languages: Object.fromEntries(
+        ['ja', 'zh-Hant', 'zh-Hans', 'en'].map((language) => [
+            language,
+            { title: 't', subtitle: 's', all: 'a', starter: 'st', categoryGroup: 'c', authorGroup: 'au', searchTitle: 'r' },
+        ]),
+    ),
+    categories: [{ id: 'novels', label: { ja: '長編', 'zh-Hant': '長篇', 'zh-Hans': '长篇', en: 'Novels' } }],
+    authors: { soseki: { name: { ja: '夏目漱石' }, country: 'JP', died: 1916 } },
+    books: [{ id: 'kokoro', title: { ja: 'こころ' }, author: 'soseki', published: 1914, categories: ['novels'], source: { type: 'aozora', files: [] } }],
+});
+
+describe('catalog', () => {
+    it('the committed catalog passes every check', () => {
+        const catalog = readCatalog(CATALOG);
+        assert.ok(catalog.books.length > 0);
+        for (const language of ['ja', 'zh-Hant', 'zh-Hans', 'en']) {
+            assert.ok(listEditions(catalog, language).length > 0, language);
+        }
+    });
+
+    it('accepts a minimal catalog', () => {
+        assert.doesNotThrow(() => checkCatalog(minimal()));
+    });
+
+    it('reports every problem at once', () => {
+        const catalog = minimal();
+        catalog.books.push({ ...catalog.books[0] });
+        catalog.books[0].categories = ['poetry'];
+        catalog.books[0].source = { type: 'web' };
+        assert.throws(() => checkCatalog(catalog), (error) => /duplicate id/.test(error.message) && /category "poetry"/.test(error.message) && /source type/.test(error.message));
+    });
+
+    it('refuses translations', () => {
+        const catalog = minimal();
+        catalog.books[0].translator = 'someone';
+        assert.throws(() => checkCatalog(catalog), /translations/);
+    });
+});
+
+describe('copyright rule', () => {
+    const author = (country, died) => ({ country, died });
+
+    it('rule 1: the author died in 1955 or earlier', () => {
+        assert.match(findCopyrightProblem({ published: 1920 }, author('JP', 1956)), /rule 1/);
+        assert.equal(findCopyrightProblem({ published: 1920 }, author('JP', 1955)), null);
+    });
+
+    it('rule 2: published in 1930 or earlier', () => {
+        assert.equal(findCopyrightProblem({ published: 1930 }, author('US', 1940)), null);
+        assert.match(findCopyrightProblem({ published: 1931 }, author('US', 1940)), /rule 2/);
+    });
+
+    it('rule 2: later Japanese and Chinese works when the author died by 1945', () => {
+        assert.equal(findCopyrightProblem({ published: 1942 }, author('JP', 1942)), null);
+        assert.equal(findCopyrightProblem({ published: 1934 }, author('CN', 1936)), null);
+        // Dazai: public domain in Japan, restored in the US by the URAA.
+        assert.match(findCopyrightProblem({ published: 1948 }, author('JP', 1948)), /rule 2/);
+        assert.match(findCopyrightProblem({ published: 1935 }, author('GB', 1940)), /rule 2/);
+    });
+});

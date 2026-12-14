@@ -1,0 +1,185 @@
+// =============================================================================
+// tool/library/lib/sources/wikisource.mjs
+//
+// 維基文庫 (zh.wikisource.org): reads each listed page through the MediaWiki
+// API (action=parse), strips the site's own furniture (header box, navigation,
+// edit links, licence boxes), and converts the glyphs to the edition's script
+// (chinese_script.mjs).
+//
+// The original works are public domain; the punctuation and corrections
+// Wikisource's editors added are CC BY-SA 4.0. So each book says where every
+// page came from (with the revision used) and that the book itself is
+// distributed under CC BY-SA 4.0 too.
+// =============================================================================
+import { splitAtHeadings } from '../chapters.mjs';
+import { convertScript } from '../chinese_script.mjs';
+import { escapeAttribute, escapeText, parseDocument, toXhtml } from '../xhtml.mjs';
+
+const API = 'https://zh.wikisource.org/w/api.php';
+const FURNITURE = [
+    '#headerContainer',
+    '.ws-noexport',
+    '.noprint',
+    '.mw-editsection',
+    '.navbox',
+    '.licenseContainer',
+    '.wst-header',
+    '.ws-header',
+    '.mw-empty-elt',
+    '.metadata',
+    'table.ambox',
+    'style',
+    'link',
+].join(', ');
+const MAX_SUBPAGES = 500;
+
+export const readWikisourceAsync = async (edition, downloader) => {
+    const pages = await listPagesAsync(edition.book.source, downloader);
+    const single = pages.length === 1;
+    const chapters = [];
+    const used = [];
+    for (const page of pages) {
+        const parsed = await parsePageAsync(page, downloader);
+        used.push({ title: parsed.title, revision: parsed.revision });
+        const root = cleanPage(parsed.html);
+        if (single) {
+            for (const { title, nodes } of splitAtHeadings(root, 'h2', edition.title)) {
+                chapters.push({ title, body: writeNodes(root, nodes) });
+            }
+        } else {
+            chapters.push({ title: chapterTitle(parsed, page), body: toXhtml(root) });
+        }
+    }
+    const language = edition.language;
+    return {
+        chapters: chapters.map((chapter) => ({
+            title: convertScript(chapter.title, language).trim(),
+            body: convertScript(chapter.body, language),
+        })),
+        images: [],
+        colophon: writeColophon(language, used),
+    };
+};
+
+// The pages of a book, in reading order: either the list in the catalog, or
+// the subpages of one page whose remainder matches `pattern` (第001回…),
+// ordered by the number in it.
+export const listPagesAsync = async (source, downloader) => {
+    if (Array.isArray(source.pages)) {
+        return source.pages;
+    }
+    const pattern = new RegExp(source.pattern);
+    const url = `${API}?action=query&format=json&formatversion=2&list=allpages&apnamespace=0&aplimit=${MAX_SUBPAGES}&apprefix=${encodeURIComponent(`${source.subpagesOf}/`)}`;
+    const json = await downloader.fetchJsonAsync(url);
+    const pages = json.query.allpages
+        .map(({ title }) => ({ title, rest: title.slice(source.subpagesOf.length + 1) }))
+        .filter(({ rest }) => pattern.test(rest))
+        .sort((a, b) => Number(a.rest.match(/\d+/)?.[0] ?? 0) - Number(b.rest.match(/\d+/)?.[0] ?? 0))
+        .map(({ title }) => ({ title }));
+    if (pages.length === 0) {
+        throw new Error(`${source.subpagesOf}: no subpage matches ${source.pattern}`);
+    }
+    return pages;
+};
+
+const parsePageAsync = async (page, downloader) => {
+    const target = page.revision ? `oldid=${page.revision}` : `page=${encodeURIComponent(page.title)}&redirects=1`;
+    const base = `${API}?action=parse&format=json&formatversion=2&disablelimitreport=1&disableeditsection=1&${target}`;
+    let section = '';
+    if (page.section) {
+        const sections = await downloader.fetchJsonAsync(`${base}&prop=sections`);
+        const found = sections.parse.sections.find((s) => s.line.replace(/<[^>]+>/g, '').trim() === page.section);
+        if (!found) {
+            throw new Error(`${page.title}: no section "${page.section}"`);
+        }
+        section = `&section=${found.index}`;
+    }
+    const json = await downloader.fetchJsonAsync(`${base}&prop=text|revid${section}`);
+    if (json.error) {
+        throw new Error(`${page.title}: ${json.error.info}`);
+    }
+    return { title: json.parse.title, revision: json.parse.revid, html: json.parse.text, header: extractHeader(json.parse.text) };
+};
+
+export const cleanPage = (html) => {
+    const document = parseDocument(`<div id="ws-root">${html}</div>`);
+    const root = document.getElementById('ws-root');
+    for (const node of root.querySelectorAll(FURNITURE)) {
+        node.remove();
+    }
+    // Parsoid wraps each heading in a div with the edit link; unwrap it so the
+    // heading is a direct child and the chapter split sees it.
+    const output = root.querySelector('.mw-parser-output') ?? root;
+    for (const wrapper of output.querySelectorAll('.mw-heading')) {
+        wrapper.replaceWith(...wrapper.childNodes);
+    }
+    return output;
+};
+
+// The chapter title Wikisource's header box shows (第一回 / 靈根育孕源流出…),
+// read before the box is removed. The box's middle cell holds the work's
+// title, the chapter lines and the author, one per line.
+export const extractHeader = (html) => {
+    const document = parseDocument(`<div>${html}</div>`);
+    const cell = document.querySelector('#headerContainer td[style*="50%"]');
+    if (!cell) {
+        return [];
+    }
+    return cell.innerHTML
+        .split(/<br\s*\/?>/i)
+        .map((line) => line.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
+        .filter((line) => line !== '' && !line.startsWith('作者'));
+};
+
+const chapterTitle = (parsed, page) => {
+    // The first header line is the work's own title; the rest name the chapter.
+    if (page.section) {
+        return page.section;
+    }
+    const lines = parsed.header.slice(1);
+    if (lines.length > 0) {
+        return lines.join('　');
+    }
+    const slash = parsed.title.lastIndexOf('/');
+    return slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
+};
+
+const writeNodes = (root, nodes) => {
+    const holder = root.ownerDocument.createElement('div');
+    for (const node of nodes) {
+        holder.appendChild(node);
+    }
+    return toXhtml(holder);
+};
+
+const pageUrl = ({ title, revision }) =>
+    `https://zh.wikisource.org/w/index.php?title=${encodeURIComponent(title)}&oldid=${revision}`;
+
+const COLOPHON = {
+    'zh-Hant': {
+        heading: '關於這本書',
+        intro: '本書的文字取自維基文庫，原作品屬於公有領域。維基文庫編者加上的標點與校訂，以創用 CC 姓名標示-相同方式分享 4.0 國際授權條款（CC BY-SA 4.0）釋出。本電子書由 NovelGlide 轉為 EPUB 格式，並把舊字形換成通行字形，同樣以 CC BY-SA 4.0 授權散布。',
+        license: 'https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant',
+        sources: '來源（作者為維基文庫的貢獻者，詳見各頁面的編輯歷史）：',
+    },
+    'zh-Hans': {
+        heading: '关于这本书',
+        intro: '本书的文字取自维基文库，原作品属于公有领域。维基文库编者加上的标点与校订，以知识共享署名-相同方式共享 4.0 国际许可协议（CC BY-SA 4.0）发布。本电子书由 NovelGlide 转为 EPUB 格式，并转换为简体字，同样以 CC BY-SA 4.0 许可协议发布。',
+        license: 'https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans',
+        sources: '来源（作者为维基文库的贡献者，详见各页面的编辑历史）：',
+    },
+};
+
+const writeColophon = (language, pages) => {
+    const text = COLOPHON[language];
+    const items = pages.map((page) => `<li>${escapeText(page.title)}<br/>${escapeText(pageUrl(page))}</li>`).join('');
+    return [
+        `<section class="colophon" id="colophon" lang="${escapeAttribute(language)}">`,
+        `<h2>${text.heading}</h2>`,
+        `<p>${text.intro}</p>`,
+        `<p>${escapeText(text.license)}</p>`,
+        `<p>${text.sources}</p>`,
+        `<ul>${items}</ul>`,
+        '</section>',
+    ].join('');
+};

@@ -1,0 +1,23 @@
+{
+  "name": "novelglide-library-worker",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that serves the self-hosted library from a private R2 bucket: App Check, OPDS search.",
+  "engines": {
+    "node": ">=22.7.0"
+  },
+  "scripts": {
+    "test": "node --experimental-transform-types --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "deploy-config": "node scripts/write_deploy_config.mjs"
+  },
+  "dependencies": {
+    "jose": "6.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261211.1",
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "wrangler": "4.173.1"
+  }
+}

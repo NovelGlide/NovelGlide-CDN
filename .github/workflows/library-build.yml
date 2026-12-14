@@ -1,0 +1,89 @@
+name: Build the library
+
+# Builds the self-hosted public-domain library (tool/library/) from
+# library/catalog.json: downloads each book's source, packages the EPUBs,
+# draws the covers, writes the OPDS feeds and the search indexes, checks every
+# EPUB with EPUBCheck, and uploads the result as the `library` artifact.
+#
+# Runs on a pull request that changes the library, so a reviewer can download
+# the books, and is called by publish-library.yml before it uploads to R2.
+# Reads no secret and binds no environment.
+
+on:
+  pull_request:
+    paths:
+      - 'library/**'
+      - 'tool/library/**'
+      - '.github/workflows/library-build.yml'
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      # SHA-pinned (not a mutable tag), same pins as the other workflows.
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Install opencc and EPUBCheck
+        # opencc converts the Wikisource books to Taiwan Traditional and to
+        # Simplified (tool/library/lib/chinese_script.mjs). EPUBCheck needs the
+        # Java the runner image already has.
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y opencc
+          curl -fsSL -o "$RUNNER_TEMP/epubcheck.zip" \
+            https://github.com/w3c/epubcheck/releases/download/v5.3.0/epubcheck-5.3.0.zip
+          echo "6c07e68584b2e2ce2f89fe06e1246dfead3eb36b46b340e7d93524f29dcff6c5  $RUNNER_TEMP/epubcheck.zip" | sha256sum --check --quiet
+          unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
+
+      - name: Install the build tools
+        working-directory: tool/library
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Unit tests
+        working-directory: tool/library
+        run: npm test
+
+      # Downloaded sources, keyed by URL. A source pinned by revision or commit
+      # never changes; a page read at its latest revision is refreshed when the
+      # cache is evicted (seven days unused).
+      - name: Restore the source cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .build/library
+          key: library-sources-${{ hashFiles('library/catalog.json') }}
+          restore-keys: library-sources-
+
+      - name: Build the library
+        working-directory: tool/library
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          node build_library.mjs --out dist
+
+      - name: Check every EPUB
+        run: |
+          status=0
+          for epub in tool/library/dist/books/*/*.epub; do
+            if ! java -jar "$RUNNER_TEMP/epubcheck-5.3.0/epubcheck.jar" --quiet "$epub"; then
+              echo "::error::EPUBCheck failed: $epub"
+              status=1
+            fi
+          done
+          exit "$status"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: library
+          path: tool/library/dist/
+          retention-days: 7
+          if-no-files-found: error
