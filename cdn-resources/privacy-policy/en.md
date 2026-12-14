@@ -1,6 +1,6 @@
 # NovelGlide Privacy Policy
 
-Last updated: December 13, 2026
+Last updated: December 14, 2026
 
 Thank you for using NovelGlide. We understand that your privacy is of utmost importance to you, and we are committed to doing our best to protect the security of your personal data. This Privacy Policy explains in detail what data the app collects, where it is stored, and how it is used.
 
@@ -8,8 +8,9 @@ Thank you for using NovelGlide. We understand that your privacy is of utmost imp
 
 When you use this application, we may collect the following data:
 
-- **Device & usage data**: Technical data about your device (device model, operating system version, app version, device language) and data about how you interact with the app (which features you use, which pages you view, reading sessions, search queries you submit, translation requests). This data is sent to Google Analytics for Firebase to help us understand usage patterns and improve the app. It is not tied to your real-world identity.
+- **Device & usage data**: Technical data about your device (device model, operating system version, app version, device language), a random identifier created when you install the app, an approximate location (country and city) that Google Analytics works out from your IP address, and data about how you interact with the app (which features you use, which pages you view, reading sessions, the language of the books you read and whether they are set horizontally or vertically, searches, translation requests). This data is sent to Google Analytics for Firebase to help us understand usage patterns and improve the app. It doesn't include book titles, file names, the text you search for, or the text you translate, and it is not tied to your real-world identity.
 - **Crash & error reports**: When the app crashes or encounters a non-fatal error, a diagnostic report (stack trace, app state, device model, operating system) is sent to Firebase Crashlytics so we can fix the problem. These reports do not include the contents of your books, your highlights, or your notes.
+- **App performance data**: How long the app takes to start, how its screens render, and how long its network requests take (the address requested, the response time and the size, but not what is sent or received) are sent to Firebase Performance Monitoring so we can find what slows the app down.
 - **Account data (only if you sign in)**: NovelGlide works fully offline without an account. If you choose to sign in (with Google, or with Apple on iOS and on our website) to use Cloud Sync or High-quality read-aloud, or to buy Pro, we create a NovelGlide account for you that holds an account ID, the email address you signed in with, and which sign-in methods are linked to it. If you sign in with Google, the display name and profile photo link that Google provides are stored too. We also keep the account's status, when it was created, and your Pro status (whether you have Pro, when it expires, and whether it renews).
 - **Sign-in authorization**: If you sign in with Apple, we keep Apple's sign-in authorization, encrypted, so that we can revoke NovelGlide's access when you delete your account. While your account is being deleted, we also briefly keep Google's authorization, used only to delete NovelGlide's sync data from your Drive, and remove it once that's done.
 - **Purchase data**: Pro, credit packs and "Support the Developer" are bought through the App Store or Google Play, and the purchase record is kept by RevenueCat. If you ask Apple for a refund, we give Apple information about that purchase through RevenueCat (such as whether it was delivered) for Apple to consider when it reviews the request.
@@ -41,13 +42,14 @@ We take reasonable technical and administrative measures to protect your data fr
 
 NovelGlide uses the following third-party services. Each operates under its own privacy policy:
 
-- **Google Analytics for Firebase** — collects the device and usage data described above to help us understand aggregate usage. Events sent include things like opening the app, opening a book, completing a reading session, performing a search, requesting a translation, and changing a small number of preferences (such as theme and locale). Our website also counts visits without cookies.
+- **Google Analytics for Firebase** — collects the device and usage data described above to help us understand aggregate usage. Events sent include things like opening the app, opening a book, completing a reading session, performing a search (only how long the search is and how many results it finds, never what you searched for), requesting a translation, adding books (only how many files and what types, never their names), and changing a small number of preferences (such as theme and locale). Our website also counts visits without cookies.
 - **Firebase Crashlytics** — receives crash and non-fatal error reports as described above.
+- **Firebase Performance Monitoring** — receives the app performance data described above.
 - **Google Sign-In and Google Drive** — Google Sign-In is used to sign in to your NovelGlide account. Google Drive is used only when you turn on Cloud Sync, and only with the access needed to read and write the app-private folder on your own Drive.
 - **Firebase** — runs your NovelGlide account and our servers, delivers the app's remote settings, confirms that requests come from the genuine NovelGlide app or website, lets your other signed-in devices know when your account changes, and stores what you send through the contact form on our website and the feedback page in the app. Sign in with Apple is used for Apple sign-in.
 - **RevenueCat** — manages purchases and subscriptions, keeps the purchase record described above, and gives Apple the purchase information described above when you ask Apple for a refund.
 - **Google Books** — when you import a book without metadata, the app may look it up by title, author, or ISBN to fetch a cover and description. No personal identifier is sent.
-- **On-device translation** — translation runs entirely on your device. On Android (and older iOS) the app uses Google ML Kit, which downloads language packs from Google when you install a language. On supported iOS versions the app uses Apple's built-in translation framework. In either case, the text you translate is never sent to a server.
+- **On-device translation** — translation runs entirely on your device. On Android (and older iOS) the app uses Google ML Kit, which downloads language packs from Google when you install a language. ML Kit also sends Google usage and diagnostic information about its features (such as the device model, the app version and how long a translation took), but never the text. On supported iOS versions the app uses Apple's built-in translation framework. In either case, the text you translate is never sent to a server.
 - **Google Cloud Text-to-Speech** — used only for High-quality read-aloud. The text of the passage being read is sent through our server to Google to be turned into speech. Our server keeps neither the text nor the audio, and does not log the text.
 - **Google reCAPTCHA Enterprise** — confirms that requests on the account page and the contact form of our website come from the genuine website, using technical data about your browser and device.
 - **Vercel** — hosts our website and measures visits and page performance without cookies.
@@ -65,7 +67,7 @@ NovelGlide requests only the permissions it needs:
 
 ## 6. Data Retention and Deletion
 
-Your on-device data stays on your device until you delete a book, clear app data, or uninstall the app. Cloud Sync data lives in your own Google Drive — you can delete it at any time by signing in to Drive and removing the app's data, or by revoking the app's access from your Google account settings. Anonymized analytics and crash data may be retained by Google according to their respective retention policies.
+Your on-device data stays on your device until you delete a book, clear app data, or uninstall the app. Cloud Sync data lives in your own Google Drive — you can delete it at any time by signing in to Drive and removing the app's data, or by revoking the app's access from your Google account settings. Analytics, crash and performance data are kept by Google under its retention policies.
 
 **High-quality read-aloud.** Read-aloud request records (no narrated text) are kept for 7 days. The record of your credits is kept until you delete your account. Data on Google's side is handled under Google Cloud's data policy.
 
