@@ -1,0 +1,82 @@
+# The library build
+
+Builds NovelGlide's own library of public-domain books from
+[`library/catalog.json`](../../library/catalog.json): one OPDS 1.2 catalog with
+a sub-catalog per language (日本語, 正體中文, 简体中文, English), the EPUBs, a
+cover for each book, and a search index per language. The output goes to a
+private R2 bucket that only the library Worker ([`worker/library/`](../../worker/library/))
+reads.
+
+```sh
+cd tool/library
+npm ci
+npx playwright install chromium   # the covers are drawn in headless Chromium
+node build_library.mjs            # all books → dist/
+node build_library.mjs --only rashomon --only kokoro
+npm run lint && npm test
+```
+
+The code follows the shared `@kai-tw/eslint-config` (`configs.api`, pinned by
+tag in `package.json`): functions live in classes, each module exports one
+shared instance beside its class, and errors are `LibraryBuildError`. The
+Worker in `worker/library/` uses the same config.
+
+Chinese books also need `opencc` (`apt-get install opencc` or
+`brew install opencc`). Downloads are cached in `.build/library/` at the
+repository root.
+
+## Adding a book
+
+Add an entry to `books` in `library/catalog.json`, with its author in
+`authors`. The build refuses a book that fails the copyright rule
+(`lib/catalog.mjs`), because the files are served worldwide:
+
+1. every author died in 1955 or earlier;
+2. the work was published in 1930 or earlier, or it is a Japanese or Chinese
+   work whose author died in 1945 or earlier (its home copyright had ended by
+   1996, so the URAA did not restore a US copyright);
+3. no translations.
+
+| `source.type` | Fields | What the build does |
+|---|---|---|
+| `aozora` | `files`: the XHTML file URLs from the book's 図書カード | Keeps ruby, emphasis marks and indents; cuts chapters at 大見出し / 中見出し; keeps each file's 底本・入力・校正 record in the colophon. Vertical, right to left. |
+| `wikisource` | `pages` ([{ `title`, `revision`?, `section`? }]) or `subpagesOf` + `pattern` | Removes the site's header and navigation; replaces old printed glyphs; builds a zh-Hant (opencc t2tw) and a zh-Hans (t2s) edition; names every page and revision in the colophon under CC BY-SA 4.0. |
+| `standard-ebooks` | `repository`, `commit` (40 hex) | Packages the repository's EPUB source at that commit unchanged, except that large SVG illustrations become JPEGs. |
+| `gutenberg` | `ebook` (number) | Only for an English book Standard Ebooks lacks. Removes Gutenberg's header, footer and licence, and fails if the name is still in the text. |
+
+A book with `"starter": true` is listed first and in `opds/<lang>/starter.xml`.
+`categories` are OPDS facets; their labels are in `categories`.
+
+## Output
+
+```
+dist/opds/index.xml                  navigation: the four languages
+dist/opds/<lang>/index.xml           all books, starters first (index-2.xml… by rel="next")
+dist/opds/<lang>/starter.xml         the starter books
+dist/opds/<lang>/category/<id>.xml   one list per category (facet)
+dist/opds/<lang>/author/<id>.xml     one list per author (facet)
+dist/books/<lang>/<id>.epub
+dist/covers/<lang>/<id>.jpg
+dist/search/<lang>.json              what the Worker searches
+dist/library.json                    build report (not uploaded)
+```
+
+Links in the feeds are written against `{{LIBRARY_BASE}}`, which the Worker
+replaces with the origin of each request, so no file names a host.
+
+## Publishing
+
+`publish-library.yml` builds (through `library-build.yml`, which also checks
+every EPUB with EPUBCheck) and syncs `dist/` to the library bucket on a push
+to `main` that changes the catalog or the build. `deploy-library-worker.yml`
+deploys the Worker. Both read their secrets from the `cdn-publish`
+environment:
+
+| Secret | What it is |
+|---|---|
+| `LIBRARY_BUCKET` | The library's R2 bucket. Private: no public domain, no `r2.dev` address. |
+| `LIBRARY_R2_ACCESS_KEY_ID`, `LIBRARY_R2_SECRET_ACCESS_KEY` | An R2 token with Object Read & Write on that bucket only. |
+| `LIBRARY_HOST` | The custom domain the Worker answers on. |
+| `FIREBASE_PROJECT_NUMBER` | The audience App Check tokens are issued for. |
+| `CF_WORKERS_TOKEN` | A Cloudflare API token allowed to edit Workers scripts on the account and Workers routes on the domain's zone. |
+| `R2_ACCOUNT_ID` | Shared with the other publish workflows. |

@@ -2,7 +2,8 @@
 
 The publishing pipeline for the static content that NovelGlide serves from its
 CDN: legal documents, the source catalog, the signed trust delegation, the brand
-fonts and the downloadable dictionary packs.
+fonts and the downloadable dictionary packs. It also builds NovelGlide's own
+public-domain library and the Worker that serves it.
 
 ## What is here
 
@@ -14,7 +15,10 @@ fonts and the downloadable dictionary packs.
 | `tool/fonts/` | Builds the content-addressed brand fonts and their manifest. `tool/fonts/ui-charset/` holds one committed character list per UI language; the subsets are cut from them. |
 | `tool/dictionary/` | Builds the dictionary packs and the reading maps (own `package.json`; run `npm ci` there first). Each reading-map generator takes `--out <dir>`. Its tests: `npm test`. |
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
-| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml` and `publish-dictionary.yml`. |
+| `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
+| `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
+| `worker/library/` | The Cloudflare Worker that serves the library from a private R2 bucket, checks App Check and answers OPDS searches. |
+| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`) and `deploy-library-worker.yml`. |
 
 The font and dictionary manifests are signed with keys delegated by an offline
 root and verified locally before anything is uploaded; publishing the
@@ -30,8 +34,8 @@ commands and for how private keys are kept out of the tree.
 
 ## Generated files
 
-Build products are not committed: the reading maps, font and dictionary
-output, and generated Dart files are ignored (see `.gitignore`).
+Build products are not committed: the reading maps, font, dictionary and
+library output, and generated Dart files are ignored (see `.gitignore`).
 
 ## Licence
 

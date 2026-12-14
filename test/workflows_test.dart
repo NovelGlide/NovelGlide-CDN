@@ -13,6 +13,8 @@ const List<String> _publishFiles = <String>[
   'publish-content.yml',
   'publish-fonts.yml',
   'publish-dictionary.yml',
+  'publish-library.yml',
+  'deploy-library-worker.yml',
 ];
 const String _environmentName = 'cdn-publish';
 const List<String> _secretNames = <String>[

@@ -35,3 +35,26 @@ the AGPL does not apply to it.
   licensed under the SIL Open Font License 1.1. The font build downloads the
   sources and the licence files at build time and publishes the licence files
   beside the fonts.
+
+* The library (tool/library/) downloads public-domain works at build time and
+  publishes them as EPUB. None of the texts is committed here.
+  - Aozora Bunko (https://www.aozora.gr.jp/) -- the files of public-domain
+    works may be converted and redistributed under Aozora Bunko's terms
+    (青空文庫収録ファイルの取り扱い規準); each book keeps the record of its
+    source edition and of the volunteers who typed and proofread it.
+  - Chinese Wikisource (https://zh.wikisource.org/) -- the works are public
+    domain; the punctuation and corrections its editors added are licensed
+    CC BY-SA 4.0, and the books built from them are distributed under the same
+    licence, with the pages and revisions they came from.
+  - Standard Ebooks (https://standardebooks.org/) -- dedicated to the public
+    domain (CC0 1.0); read from their GitHub source repositories.
+  - Project Gutenberg (https://www.gutenberg.org/) -- only for books Standard
+    Ebooks does not have; its licence and every mention of its name are
+    removed, as its licence requires for a changed text.
+
+* OpenCC (https://github.com/BYVoid/OpenCC) -- Apache License 2.0. Used at
+  build time only, to convert the Chinese books' script.
+
+* Playwright (https://playwright.dev/) -- Apache License 2.0, and Noto Serif
+  fonts from Google Fonts (SIL Open Font License 1.1). Used at build time only,
+  to draw the covers.
