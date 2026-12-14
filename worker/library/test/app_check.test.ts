@@ -10,14 +10,13 @@ let keys: JWTVerifyGetKey;
 let privateKey: CryptoKey;
 let otherKey: CryptoKey;
 
-const sign = (claims: { iss?: string; aud?: string[]; exp?: number }, key = privateKey) =>
-    new SignJWT({})
+function sign(claims: { iss?: string; aud?: string[]; exp?: number }, key = privateKey) { return new SignJWT({})
         .setProtectedHeader({ alg: 'RS256', typ: 'JWT', kid: 'k1' })
         .setIssuer(claims.iss ?? `https://firebaseappcheck.googleapis.com/${PROJECT}`)
         .setAudience(claims.aud ?? [`projects/${PROJECT}`, 'projects/some-id'])
         .setSubject('1:123:android:abc')
         .setExpirationTime(claims.exp ?? Math.floor(Date.now() / 1000) + 3600)
-        .sign(key);
+        .sign(key); }
 
 before(async () => {
     const pair = await generateKeyPair('RS256');
@@ -52,9 +51,9 @@ describe('AppCheckVerifier', () => {
     });
 
     it('does not blame the client when the key set cannot be fetched', async () => {
-        const failing: JWTVerifyGetKey = async () => {
+        async function failingAsync(): Promise<never> {
             throw new TypeError('fetch failed');
-        };
-        assert.equal(await new AppCheckVerifier(PROJECT, failing).verifyAsync(await sign({})), AppCheckResult.Unverifiable);
+        }
+        assert.equal(await new AppCheckVerifier(PROJECT, failingAsync).verifyAsync(await sign({})), AppCheckResult.Unverifiable);
     });
 });

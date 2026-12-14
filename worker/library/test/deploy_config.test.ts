@@ -2,10 +2,9 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 
-// @ts-expect-error: a plain ES module without types.
-import { buildDeployConfig, readJsonc } from '../scripts/write_deploy_config.mjs';
+import { deployConfigWriter } from '../scripts/write_deploy_config.mjs';
 
-const base = readJsonc(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
+const base = deployConfigWriter.readJsonc(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
 const env = { LIBRARY_BUCKET: 'my-library', LIBRARY_HOST: 'library.example.com', FIREBASE_PROJECT_NUMBER: '123' };
 
 describe('deploy config', () => {
@@ -18,7 +17,7 @@ describe('deploy config', () => {
     });
 
     it('adds them from the environment', () => {
-        const config = buildDeployConfig(base, env);
+        const config = deployConfigWriter.buildDeployConfig(base, env);
         assert.deepEqual(config.r2_buckets, [{ binding: 'LIBRARY_BUCKET', bucket_name: 'my-library' }]);
         assert.deepEqual(config.routes, [{ pattern: 'library.example.com', custom_domain: true }]);
         assert.equal(config.vars.FIREBASE_PROJECT_NUMBER, '123');
@@ -26,8 +25,8 @@ describe('deploy config', () => {
     });
 
     it('refuses missing or malformed values', () => {
-        assert.throws(() => buildDeployConfig(base, { ...env, LIBRARY_BUCKET: '' }), /missing LIBRARY_BUCKET/);
-        assert.throws(() => buildDeployConfig(base, { ...env, LIBRARY_HOST: 'https://x.com/' }), /bare host/);
-        assert.throws(() => buildDeployConfig(base, { ...env, FIREBASE_PROJECT_NUMBER: 'my-project' }), /numeric/);
+        assert.throws(() => deployConfigWriter.buildDeployConfig(base, { ...env, LIBRARY_BUCKET: '' }), /missing LIBRARY_BUCKET/);
+        assert.throws(() => deployConfigWriter.buildDeployConfig(base, { ...env, LIBRARY_HOST: 'https://x.com/' }), /bare host/);
+        assert.throws(() => deployConfigWriter.buildDeployConfig(base, { ...env, FIREBASE_PROJECT_NUMBER: 'my-project' }), /numeric/);
     });
 });

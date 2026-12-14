@@ -2,50 +2,11 @@ import assert from 'node:assert/strict';
 import { beforeEach, describe, it } from 'node:test';
 
 import { AppCheckResult, type AppCheckVerifier } from '../src/app_check.ts';
-import { AppCheckMode, type LibraryBucket, type LibraryCache, LibraryHandler, type LibraryObject } from '../src/library_handler.ts';
+import { AppCheckMode, LibraryHandler } from '../src/library_handler.ts';
+import { FakeBucket } from './support/fake_bucket.ts';
+import { FakeCache } from './support/fake_cache.ts';
 
-class FakeObject implements LibraryObject {
-    constructor(private readonly _text: string) {}
-
-    get body(): ReadableStream {
-        return new Response(this._text).body!;
-    }
-
-    get size(): number {
-        return new TextEncoder().encode(this._text).byteLength;
-    }
-
-    readonly httpEtag = '"etag"';
-
-    async text(): Promise<string> {
-        return this._text;
-    }
-}
-
-class FakeBucket implements LibraryBucket {
-    readonly reads: string[] = [];
-
-    constructor(private readonly _files: Record<string, string>) {}
-
-    async get(key: string): Promise<LibraryObject | null> {
-        this.reads.push(key);
-        return key in this._files ? new FakeObject(this._files[key]) : null;
-    }
-}
-
-class FakeCache implements LibraryCache {
-    readonly entries = new Map<string, Response>();
-
-    async match(request: Request): Promise<Response | undefined> {
-        return this.entries.get(request.url)?.clone();
-    }
-
-    async put(request: Request, response: Response): Promise<void> {
-        this.entries.set(request.url, response);
-    }
-}
-
-const verifierAnswering = (result: AppCheckResult) => ({ verifyAsync: async () => result }) as unknown as AppCheckVerifier;
+function verifierAnswering(result: AppCheckResult) { return ({ verifyAsync: async () => result }) as unknown as AppCheckVerifier; }
 
 const FILES = {
     'opds/ja/index.xml': '<feed><link href="{{LIBRARY_BASE}}/books/ja/rashomon.epub"/></feed>',
@@ -66,8 +27,7 @@ describe('LibraryHandler', () => {
     let pending: Promise<unknown>[];
     const context = { waitUntil: (promise: Promise<unknown>) => pending.push(promise) };
 
-    const handler = (result = AppCheckResult.Valid, mode = AppCheckMode.Log) =>
-        new LibraryHandler(bucket, cache, verifierAnswering(result), mode, { log: (record) => logs.push(record) });
+    function handler(result = AppCheckResult.Valid, mode = AppCheckMode.Log) { return new LibraryHandler(bucket, cache, verifierAnswering(result), mode, { log: (record) => logs.push(record) }); }
 
     beforeEach(() => {
         bucket = new FakeBucket(FILES);

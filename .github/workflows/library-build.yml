@@ -50,9 +50,11 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
 
-      - name: Unit tests
+      - name: Lint and unit tests
         working-directory: tool/library
-        run: npm test
+        run: |
+          npm run lint
+          npm test
 
       # Downloaded sources, keyed by URL. A source pinned by revision or commit
       # never changes; a page read at its latest revision is refreshed when the

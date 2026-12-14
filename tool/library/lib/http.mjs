@@ -10,6 +10,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
+import { LibraryBuildError } from './library_build_error.mjs';
 
 const USER_AGENT = 'NovelGlideLibraryBuild/1.0 (+https://github.com/NovelGlide/NovelGlide-CDN)';
 const PAUSE_MS = 1000;
@@ -59,12 +60,12 @@ export class Downloader {
                 if (response.ok) {
                     return new Uint8Array(await response.arrayBuffer());
                 }
-                lastError = new Error(`${url}: HTTP ${response.status}`);
+                lastError = new LibraryBuildError(`${url}: HTTP ${response.status}`);
                 if (response.status < 500 && response.status !== 429) {
                     break;
                 }
             } catch (error) {
-                lastError = new Error(`${url}: ${error.message}`);
+                lastError = new LibraryBuildError(`${url}: ${error.message}`);
             }
             await sleep(this.pauseMs * 2 ** attempt);
         }

@@ -17,62 +17,66 @@
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
+import { LibraryBuildError } from './library_build_error.mjs';
 
 // Old printed forms (舊字形) that neither t2tw nor t2s replaces. Each maps to
 // the Traditional form both conversions start from.
-const OLD_FORMS = new Map(Object.entries({
-    '靑': '青',
-    '眞': '真',
-    '囘': '回',
-    '鄕': '鄉',
-    '硏': '研',
-    '敎': '教',
-    '旣': '既',
-    '卽': '即',
-    '槪': '概',
-    '郞': '郎',
-    '晩': '晚',
-    '淸': '清',
-    '强': '強',
-    '値': '值',
-    '僞': '偽',
-    '吿': '告',
-}));
+const OLD_FORMS = new Map(
+    Object.entries({
+        靑: '青',
+        眞: '真',
+        囘: '回',
+        鄕: '鄉',
+        硏: '研',
+        敎: '教',
+        旣: '既',
+        卽: '即',
+        槪: '概',
+        郞: '郎',
+        晩: '晚',
+        淸: '清',
+        强: '強',
+        値: '值',
+        僞: '偽',
+        吿: '告',
+    }),
+);
 const OLD_FORM_PATTERN = new RegExp(`[${[...OLD_FORMS.keys()].join('')}]`, 'gu');
 
-const findOpencc = () => {
-    for (const candidate of ['/opt/homebrew/bin/opencc', '/usr/local/bin/opencc', '/usr/bin/opencc']) {
-        if (existsSync(candidate)) {
-            return candidate;
+const CONFIG = Object.freeze({ 'zh-Hant': 't2tw.json', 'zh-Hans': 't2s.json' });
+const OPENCC_PATHS = Object.freeze(['/opt/homebrew/bin/opencc', '/usr/local/bin/opencc', '/usr/bin/opencc']);
+
+export class ChineseScriptConverter {
+    constructor() {
+        this.opencc = OPENCC_PATHS.find((candidate) => existsSync(candidate)) ?? 'opencc';
+    }
+
+    replaceOldForms(text) {
+        return text.replace(OLD_FORM_PATTERN, (glyph) => OLD_FORMS.get(glyph));
+    }
+
+    // Converts `text` (any string, markup included) to the script of `language`.
+    convertScript(text, language) {
+        const config = CONFIG[language];
+        if (!config) {
+            throw new LibraryBuildError(`no script conversion for ${language}`);
+        }
+        if (text === '') {
+            return text;
+        }
+        return execFileSync(this.opencc, ['-c', config], {
+            input: this.replaceOldForms(text),
+            maxBuffer: 256 * 1024 * 1024,
+        }).toString();
+    }
+
+    checkOpencc() {
+        const simplified = this.convertScript('圖書館', 'zh-Hans').trim();
+        const taiwan = this.convertScript('以爲', 'zh-Hant').trim();
+        if (simplified !== '图书馆' || taiwan !== '以為') {
+            throw new LibraryBuildError(`opencc check failed (got "${simplified}", "${taiwan}"). Install it: apt-get install opencc, or brew install opencc`);
         }
     }
-    return 'opencc';
-};
+}
 
-const OPENCC = findOpencc();
-const CONFIG = Object.freeze({ 'zh-Hant': 't2tw.json', 'zh-Hans': 't2s.json' });
-
-export const replaceOldForms = (text) => text.replace(OLD_FORM_PATTERN, (glyph) => OLD_FORMS.get(glyph));
-
-// Converts `text` (any string, markup included) to the script of `language`.
-export const convertScript = (text, language) => {
-    const config = CONFIG[language];
-    if (!config) {
-        throw new Error(`no script conversion for ${language}`);
-    }
-    if (text === '') {
-        return text;
-    }
-    return execFileSync(OPENCC, ['-c', config], {
-        input: replaceOldForms(text),
-        maxBuffer: 256 * 1024 * 1024,
-    }).toString();
-};
-
-export const assertOpenccWorks = () => {
-    const simplified = convertScript('圖書館', 'zh-Hans').trim();
-    const taiwan = convertScript('以爲', 'zh-Hant').trim();
-    if (simplified !== '图书馆' || taiwan !== '以為') {
-        throw new Error(`opencc check failed (got "${simplified}", "${taiwan}"). Install it: apt-get install opencc, or brew install opencc`);
-    }
-};
+export const chineseScriptConverter = new ChineseScriptConverter();

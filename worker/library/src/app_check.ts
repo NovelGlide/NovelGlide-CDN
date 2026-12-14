@@ -51,12 +51,12 @@ export class AppCheckVerifier {
             });
             return AppCheckResult.Valid;
         } catch (error) {
-            return isKeySetFailure(error) ? AppCheckResult.Unverifiable : AppCheckResult.Invalid;
+            return this.isKeySetFailure(error) ? AppCheckResult.Unverifiable : AppCheckResult.Invalid;
         }
     }
-}
 
-const isKeySetFailure = (error: unknown): boolean => {
-    const code = (error as { code?: string } | null)?.code;
-    return code === 'ERR_JWKS_TIMEOUT' || code === 'ERR_JOSE_GENERIC' || error instanceof TypeError;
-};
+    private isKeySetFailure(error: unknown): boolean {
+        const code = (error as { code?: string } | null)?.code;
+        return code === 'ERR_JWKS_TIMEOUT' || code === 'ERR_JOSE_GENERIC' || error instanceof TypeError;
+    }
+}

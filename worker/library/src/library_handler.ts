@@ -6,8 +6,13 @@
 // The cache key is the path alone (plus the query for a search), so adding a
 // random query string to dodge the cache gets the cached copy anyway.
 import { APP_CHECK_HEADER, AppCheckResult, type AppCheckVerifier } from './app_check.ts';
-import { BASE_PLACEHOLDER, FileRoute, findRoute, type Language, RouteKind, SEARCH_MAX_AGE, SEARCH_TYPE, SearchRoute } from './routes.ts';
-import { findBooks, MAX_QUERY_LENGTH, SearchIndex, writeResultsFeed } from './search.ts';
+import type { FileRoute } from './file_route.ts';
+import type { Language } from './language.ts';
+import { RouteKind } from './route_kind.ts';
+import { BASE_PLACEHOLDER, routeFinder, SEARCH_MAX_AGE, SEARCH_TYPE } from './routes.ts';
+import { librarySearch, MAX_QUERY_LENGTH } from './search.ts';
+import { SearchIndex } from './search_index.ts';
+import { SearchRoute } from './search_route.ts';
 
 export enum AppCheckMode {
     Log = 'log',
@@ -55,16 +60,16 @@ export class LibraryHandler {
 
     async handleAsync(request: Request, context: WaitUntil): Promise<Response> {
         if (request.method !== 'GET' && request.method !== 'HEAD') {
-            return answer(405, 'Method not allowed', { allow: 'GET, HEAD' });
+            return this.answer(405, 'Method not allowed', { allow: 'GET, HEAD' });
         }
         const url = new URL(request.url);
-        const route = findRoute(url.pathname);
+        const route = routeFinder.findRoute(url.pathname);
         if (!route) {
-            return answer(404, 'Not found');
+            return this.answer(404, 'Not found');
         }
         const appCheck = await this._appCheckVerifier.verifyAsync(request.headers.get(APP_CHECK_HEADER));
         const refused = this._appCheckMode === AppCheckMode.Enforce && appCheck !== AppCheckResult.Valid && appCheck !== AppCheckResult.Unverifiable;
-        const response = refused ? answer(401, 'Unauthorized') : await this.serveAsync(route, url, context);
+        const response = refused ? this.answer(401, 'Unauthorized') : await this.serveAsync(route, url, context);
         // Never the query, the token or the address: the route kind, the
         // outcome and the status are enough to see how many requests fail.
         this._logger.log({ event: 'library_request', route: route.kind, appCheck, status: response.status });
@@ -79,19 +84,19 @@ export class LibraryHandler {
         );
         const cached = await this._cache.match(cacheKey);
         if (cached) {
-            return toPrivate(cached);
+            return this.toPrivate(cached);
         }
         const fresh = route instanceof SearchRoute ? await this.searchAsync(route, url) : await this.readFileAsync(route, url.origin);
         if (fresh.status === 200) {
             context.waitUntil(this._cache.put(cacheKey, fresh.clone()));
         }
-        return toPrivate(fresh);
+        return this.toPrivate(fresh);
     }
 
     private async readFileAsync(route: FileRoute, origin: string): Promise<Response> {
         const object = await this._bucket.get(route.key);
         if (!object) {
-            return answer(404, 'Not found');
+            return this.answer(404, 'Not found');
         }
         const headers = {
             'content-type': route.contentType,
@@ -107,10 +112,10 @@ export class LibraryHandler {
     private async searchAsync(route: SearchRoute, url: URL): Promise<Response> {
         const index = await this.loadIndexAsync(route.language);
         if (!index) {
-            return answer(404, 'Not found');
+            return this.answer(404, 'Not found');
         }
         const query = url.searchParams.get('q') ?? '';
-        const feed = writeResultsFeed(index, query, findBooks(index, query)).replaceAll(BASE_PLACEHOLDER, url.origin);
+        const feed = librarySearch.writeResultsFeed(index, query, librarySearch.findBooks(index, query)).replaceAll(BASE_PLACEHOLDER, url.origin);
         return new Response(feed, {
             headers: { 'content-type': SEARCH_TYPE, 'cache-control': `public, max-age=${SEARCH_MAX_AGE}` },
         });
@@ -129,18 +134,19 @@ export class LibraryHandler {
         this._indexes.set(language, { index, loadedAt: this._now() });
         return index;
     }
-}
 
-const answer = (status: number, text: string, headers: Record<string, string> = {}): Response =>
-    new Response(text, { status, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...headers } });
-
-// Shared caches outside Cloudflare must not keep what App Check gated; the
-// app may keep its own copy for the same time.
-const toPrivate = (response: Response): Response => {
-    const copy = new Response(response.body, response);
-    const cacheControl = copy.headers.get('cache-control') ?? '';
-    if (cacheControl.startsWith('public')) {
-        copy.headers.set('cache-control', cacheControl.replace('public', 'private'));
+    private answer(status: number, text: string, headers: Record<string, string> = {}): Response {
+        return new Response(text, { status, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...headers } });
     }
-    return copy;
-};
+
+    // Shared caches outside Cloudflare must not keep what App Check gated;
+    // the app may keep its own copy for the same time.
+    private toPrivate(response: Response): Response {
+        const copy = new Response(response.body, response);
+        const cacheControl = copy.headers.get('cache-control') ?? '';
+        if (cacheControl.startsWith('public')) {
+            copy.headers.set('cache-control', cacheControl.replace('public', 'private'));
+        }
+        return copy;
+    }
+}

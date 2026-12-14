@@ -3,30 +3,32 @@ import { describe, it } from 'node:test';
 
 import { unzipSync } from 'fflate';
 
-import { listEditions } from '../lib/catalog.mjs';
-import { buildEpub, linkAcrossChapters } from '../lib/epub.mjs';
-import { PAGE_SIZE, writeEntry, writeLanguageFeeds, writeRootFeed, writeSearchIndex } from '../lib/opds.mjs';
+import { libraryCatalog } from '../lib/catalog.mjs';
+import { epubBuilder } from '../lib/epub.mjs';
+import { PAGE_SIZE, opdsWriter } from '../lib/opds.mjs';
 
-const book = (language) => ({
-    identifier: `urn:test:${language}`,
-    title: '羅生門',
-    author: '芥川龍之介',
-    language,
-    published: 1915,
-    modified: new Date('2026-12-14T00:00:00Z'),
-    chapters: [
-        { title: '一', body: '<p>本文<a href="#n1">注</a></p>' },
-        { title: '二', body: '<p id="n1">注の本文</p>' },
-    ],
-    images: [{ path: 'images/aozora-0001.png', bytes: new Uint8Array([1]) }],
-    colophon: '<section class="colophon">c</section>',
-    colophonTitle: 'この本について',
-    cover: new Uint8Array([0xff, 0xd8]),
-});
+function book(language) {
+    return {
+        identifier: `urn:test:${language}`,
+        title: '羅生門',
+        author: '芥川龍之介',
+        language,
+        published: 1915,
+        modified: new Date('2026-12-14T00:00:00Z'),
+        chapters: [
+            { title: '一', body: '<p>本文<a href="#n1">注</a></p>' },
+            { title: '二', body: '<p id="n1">注の本文</p>' },
+        ],
+        images: [{ path: 'images/aozora-0001.png', bytes: new Uint8Array([1]) }],
+        colophon: '<section class="colophon">c</section>',
+        colophonTitle: 'この本について',
+        cover: new Uint8Array([0xff, 0xd8]),
+    };
+}
 
 describe('buildEpub', () => {
     it('puts mimetype first, stored, and lists every file', () => {
-        const zip = buildEpub(book('ja'));
+        const zip = epubBuilder.buildEpub(book('ja'));
         assert.equal(new TextDecoder().decode(zip.slice(30, 38)), 'mimetype');
         assert.equal(zip[8], 0, 'mimetype is stored, not deflated');
         const files = unzipSync(zip);
@@ -40,17 +42,17 @@ describe('buildEpub', () => {
     });
 
     it('is horizontal for languages other than Japanese', () => {
-        const files = unzipSync(buildEpub(book('zh-Hant')));
+        const files = unzipSync(epubBuilder.buildEpub(book('zh-Hant')));
         assert.doesNotMatch(new TextDecoder().decode(files['OEBPS/content.opf']), /page-progression-direction/);
         assert.doesNotMatch(new TextDecoder().decode(files['OEBPS/style.css']), /vertical-rl/);
     });
 
     it('is the same bytes for the same input', () => {
-        assert.deepEqual(buildEpub(book('ja')), buildEpub(book('ja')));
+        assert.deepEqual(epubBuilder.buildEpub(book('ja')), epubBuilder.buildEpub(book('ja')));
     });
 
     it('points a note link at the chapter that holds the note', () => {
-        const [first, second] = linkAcrossChapters([
+        const [first, second] = epubBuilder.linkAcrossChapters([
             { path: 'text/chapter-001.xhtml', body: '<a href="#n1">1</a><a href="#gone">x</a><a href="#here">h</a><span id="here"/>' },
             { path: 'text/chapter-002.xhtml', body: '<p id="n1">n</p>' },
         ]);
@@ -73,13 +75,13 @@ const catalog = {
     ],
 };
 
-const feeds = (books = catalog.books) => {
+function feeds(books = catalog.books) {
     const local = { ...catalog, books };
-    const editions = listEditions(local, 'ja');
+    const editions = libraryCatalog.listEditions(local, 'ja');
     const updated = '2026-12-14T00:00:00Z';
-    const entries = new Map(editions.map((edition) => [edition.book.id, writeEntry({ edition, catalog: local, updated })]));
-    return { files: writeLanguageFeeds({ catalog: local, language: 'ja', editions, entries, updated }), editions, entries, local, updated };
-};
+    const entries = new Map(editions.map((edition) => [edition.book.id, opdsWriter.writeEntry({ edition, catalog: local, updated })]));
+    return { files: opdsWriter.writeLanguageFeeds({ catalog: local, language: 'ja', editions, entries, updated }), editions, entries, local, updated };
+}
 
 describe('OPDS feeds', () => {
     it('lists the starter books first, with a featured link', () => {
@@ -116,14 +118,14 @@ describe('OPDS feeds', () => {
     });
 
     it('writes a root with one subsection per language', () => {
-        const root = writeRootFeed({ catalog: { languages: { ...catalog.languages, en: { title: 'NovelGlide Picks' } } }, languages: ['ja'], updated: 'u' });
+        const root = opdsWriter.writeRootFeed({ catalog: { languages: { ...catalog.languages, en: { title: 'NovelGlide Picks' } } }, languages: ['ja'], updated: 'u' });
         assert.match(root, /<title>日本語<\/title>/);
         assert.match(root, /rel="subsection" href="{{LIBRARY_BASE}}\/opds\/ja\/index.xml"/);
     });
 
     it('writes a search index with the readings and the entries', () => {
         const { editions, entries, local, updated } = feeds();
-        const index = writeSearchIndex({ catalog: local, language: 'ja', editions, entries, updated });
+        const index = opdsWriter.writeSearchIndex({ catalog: local, language: 'ja', editions, entries, updated });
         const rashomon = index.books.find((b) => b.id === 'rashomon');
         assert.equal(rashomon.text, '羅生門 らしょうもん 芥川龍之介 あくたがわ');
         assert.equal(rashomon.entry, entries.get('rashomon'));

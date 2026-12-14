@@ -1,37 +1,39 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { splitAtHeadings } from '../lib/chapters.mjs';
-import { cleanStyle, parseDocument, toXhtml } from '../lib/xhtml.mjs';
+import { chapterSplitter } from '../lib/chapters.mjs';
+import { xhtmlWriter } from '../lib/xhtml.mjs';
 
-const fragment = (html) => parseDocument(`<html><body><div id="root">${html}</div></body></html>`).getElementById('root');
+function fragment(html) {
+    return xhtmlWriter.parseDocument(`<html><body><div id="root">${html}</div></body></html>`).getElementById('root');
+}
 
 describe('toXhtml', () => {
     it('keeps ruby and closes void elements', () => {
         assert.equal(
-            toXhtml(fragment('<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby><br>')),
+            xhtmlWriter.toXhtml(fragment('<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby><br>')),
             '<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby><br/>',
         );
     });
 
     it('drops scripts, unwraps unknown elements and links to the web', () => {
         assert.equal(
-            toXhtml(fragment('<script>x()</script><font>a</font><a href="https://example.com/">b</a><a href="#n1">c</a><a id="m">d</a>')),
+            xhtmlWriter.toXhtml(fragment('<script>x()</script><font>a</font><a href="https://example.com/">b</a><a href="#n1">c</a><a id="m">d</a>')),
             'ab<a href="#n1">c</a><a id="m">d</a>',
         );
     });
 
     it('escapes text and attributes, removes zero-width spaces and repeated ids', () => {
-        assert.equal(toXhtml(fragment('<p class="a&quot;b" id="x">1 &lt; 2 &amp;​</p><p id="x">y</p>')), '<p class="a&quot;b" id="x">1 &lt; 2 &amp;</p><p>y</p>');
+        assert.equal(xhtmlWriter.toXhtml(fragment('<p class="a&quot;b" id="x">1 &lt; 2 &amp;​</p><p id="x">y</p>')), '<p class="a&quot;b" id="x">1 &lt; 2 &amp;</p><p>y</p>');
     });
 
     it('keeps only safe styles and makes margins logical', () => {
-        assert.equal(cleanStyle('margin-left: 3em; color: red; text-align:right; background:url(x)'), 'margin-inline-start: 3em; text-align: right');
+        assert.equal(xhtmlWriter.cleanStyle('margin-left: 3em; color: red; text-align:right; background:url(x)'), 'margin-inline-start: 3em; text-align: right');
     });
 
     it('hands images to the caller and keeps alt text when one is dropped', () => {
         const seen = [];
-        const out = toXhtml(fragment('<img src="a.png" alt="※" class="gaiji"><img src="b.png" alt="外">'), {
+        const out = xhtmlWriter.toXhtml(fragment('<img src="a.png" alt="※" class="gaiji"><img src="b.png" alt="外">'), {
             onImage: (src) => {
                 seen.push(src);
                 return src === 'a.png' ? '../images/1.png' : null;
@@ -43,7 +45,9 @@ describe('toXhtml', () => {
 });
 
 describe('splitAtHeadings', () => {
-    const titles = (root, selector) => splitAtHeadings(root, selector, 'Book').map((chapter) => chapter.title);
+    function titles(root, selector) {
+        return chapterSplitter.splitAtHeadings(root, selector, 'Book').map((chapter) => chapter.title);
+    }
 
     it('starts a chapter at each heading and keeps the text before the first', () => {
         const root = fragment('<p>preface</p><h3 class="h">一</h3><p>a</p><div><h3 class="h">二</h3></div><p>b</p>');
@@ -62,17 +66,20 @@ describe('splitAtHeadings', () => {
 
 describe('indent lists', () => {
     it('writes a <dl> with no <dt> as indented blocks', () => {
-        assert.equal(toXhtml(fragment('<dl><dd>詩一</dd><dd>詩二</dd></dl>')), '<div class="indent-group"><div class="indent">詩一</div><div class="indent">詩二</div></div>');
-        assert.equal(toXhtml(fragment('<dl><dt>t</dt><dd>d</dd></dl>')), '<dl><dt>t</dt><dd>d</dd></dl>');
+        assert.equal(
+            xhtmlWriter.toXhtml(fragment('<dl><dd>詩一</dd><dd>詩二</dd></dl>')),
+            '<div class="indent-group"><div class="indent">詩一</div><div class="indent">詩二</div></div>',
+        );
+        assert.equal(xhtmlWriter.toXhtml(fragment('<dl><dt>t</dt><dd>d</dd></dl>')), '<dl><dt>t</dt><dd>d</dd></dl>');
     });
 });
 
 describe('spans holding blocks', () => {
     it('writes a span that holds a list as a div', () => {
         assert.equal(
-            toXhtml(fragment('<li><span class="reference-text">回目：<ul><li>甲</li></ul></span></li>')),
+            xhtmlWriter.toXhtml(fragment('<li><span class="reference-text">回目：<ul><li>甲</li></ul></span></li>')),
             '<li><div class="reference-text">回目：<ul><li>甲</li></ul></div></li>',
         );
-        assert.equal(toXhtml(fragment('<p><span class="a">字</span></p>')), '<p><span class="a">字</span></p>');
+        assert.equal(xhtmlWriter.toXhtml(fragment('<p><span class="a">字</span></p>')), '<p><span class="a">字</span></p>');
     });
 });

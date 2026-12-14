@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { findBooks, foldText, SearchIndex, splitQuery, writeResultsFeed } from '../src/search.ts';
+import { librarySearch } from '../src/search.ts';
+import { SearchIndex } from '../src/search_index.ts';
+import { textFolder } from '../src/text_folder.ts';
 
 const index = SearchIndex.fromJson({
     version: 1,
@@ -17,24 +19,24 @@ const index = SearchIndex.fromJson({
 
 describe('search', () => {
     it('folds width, case, katakana and punctuation', () => {
-        assert.equal(foldText('ＡＢＣ　ラショウモン・「羅生門」'), 'abcらしょうもん羅生門');
+        assert.equal(textFolder.foldText('ＡＢＣ　ラショウモン・「羅生門」'), 'abcらしょうもん羅生門');
     });
 
     it('splits a query into folded words', () => {
-        assert.deepEqual(splitQuery('  芥川　羅生門 '), ['芥川', '羅生門']);
-        assert.deepEqual(splitQuery(' 　'), []);
+        assert.deepEqual(librarySearch.splitQuery('  芥川　羅生門 '), ['芥川', '羅生門']);
+        assert.deepEqual(librarySearch.splitQuery(' 　'), []);
     });
 
     it('needs every word to match', () => {
-        assert.deepEqual(findBooks(index, '芥川').map((b) => b.id), ['rashomon', 'kumo-no-ito']);
-        assert.deepEqual(findBooks(index, '芥川 羅生門').map((b) => b.id), ['rashomon']);
-        assert.deepEqual(findBooks(index, 'ラショウモン').map((b) => b.id), ['rashomon']);
-        assert.deepEqual(findBooks(index, '漱石 羅生門'), []);
-        assert.deepEqual(findBooks(index, ''), []);
+        assert.deepEqual(librarySearch.findBooks(index, '芥川').map((b) => b.id), ['rashomon', 'kumo-no-ito']);
+        assert.deepEqual(librarySearch.findBooks(index, '芥川 羅生門').map((b) => b.id), ['rashomon']);
+        assert.deepEqual(librarySearch.findBooks(index, 'ラショウモン').map((b) => b.id), ['rashomon']);
+        assert.deepEqual(librarySearch.findBooks(index, '漱石 羅生門'), []);
+        assert.deepEqual(librarySearch.findBooks(index, ''), []);
     });
 
     it('writes a feed with the entries and an escaped self link', () => {
-        const feed = writeResultsFeed(index, 'a&b', findBooks(index, 'こころ'));
+        const feed = librarySearch.writeResultsFeed(index, 'a&b', librarySearch.findBooks(index, 'こころ'));
         assert.match(feed, /<entry><id>c<\/id><\/entry>/);
         assert.match(feed, /search\?q=a%26b/);
         assert.doesNotMatch(feed, /<id>a<\/id>/);

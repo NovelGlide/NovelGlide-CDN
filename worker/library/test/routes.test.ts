@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { FileRoute, findRoute, RouteKind, SearchRoute } from '../src/routes.ts';
+import { FileRoute } from '../src/file_route.ts';
+import { RouteKind } from '../src/route_kind.ts';
+import { routeFinder } from '../src/routes.ts';
+import { SearchRoute } from '../src/search_route.ts';
 
 describe('findRoute', () => {
     it('serves the root and every language feed', () => {
         for (const path of ['/opds/index.xml', '/opds/ja/index.xml', '/opds/zh-Hant/index-2.xml', '/opds/en/category/short-stories.xml', '/opds/zh-Hans/author/lu-xun.xml']) {
-            const route = findRoute(path);
+            const route = routeFinder.findRoute(path);
             assert.ok(route instanceof FileRoute, path);
             assert.equal(route.kind, RouteKind.Feed);
             assert.equal(route.key, path.slice(1));
@@ -14,16 +17,16 @@ describe('findRoute', () => {
     });
 
     it('serves books and covers with their types', () => {
-        const book = findRoute('/books/ja/rashomon.epub');
+        const book = routeFinder.findRoute('/books/ja/rashomon.epub');
         assert.ok(book instanceof FileRoute);
         assert.equal(book.contentType, 'application/epub+zip');
-        const cover = findRoute('/covers/en/dracula.jpg');
+        const cover = routeFinder.findRoute('/covers/en/dracula.jpg');
         assert.ok(cover instanceof FileRoute);
         assert.equal(cover.contentType, 'image/jpeg');
     });
 
     it('routes a search by language', () => {
-        const route = findRoute('/opds/zh-Hant/search');
+        const route = routeFinder.findRoute('/opds/zh-Hant/search');
         assert.ok(route instanceof SearchRoute);
         assert.equal(route.language, 'zh-Hant');
     });
@@ -41,7 +44,7 @@ describe('findRoute', () => {
             '/covers/ja/x.png',
             '/opds/ja/search/extra',
         ]) {
-            assert.equal(findRoute(path), null, path);
+            assert.equal(routeFinder.findRoute(path), null, path);
         }
     });
 });

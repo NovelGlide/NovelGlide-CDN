@@ -11,9 +11,10 @@
 // page came from (with the revision used) and that the book itself is
 // distributed under CC BY-SA 4.0 too.
 // =============================================================================
-import { splitAtHeadings } from '../chapters.mjs';
-import { convertScript } from '../chinese_script.mjs';
-import { escapeAttribute, escapeText, parseDocument, toXhtml } from '../xhtml.mjs';
+import { chapterSplitter } from '../chapters.mjs';
+import { chineseScriptConverter } from '../chinese_script.mjs';
+import { LibraryBuildError } from '../library_build_error.mjs';
+import { xhtmlWriter } from '../xhtml.mjs';
 
 const API = 'https://zh.wikisource.org/w/api.php';
 const FURNITURE = [
@@ -33,128 +34,6 @@ const FURNITURE = [
 ].join(', ');
 const MAX_SUBPAGES = 500;
 
-export const readWikisourceAsync = async (edition, downloader) => {
-    const pages = await listPagesAsync(edition.book.source, downloader);
-    const single = pages.length === 1;
-    const chapters = [];
-    const used = [];
-    for (const page of pages) {
-        const parsed = await parsePageAsync(page, downloader);
-        used.push({ title: parsed.title, revision: parsed.revision });
-        const root = cleanPage(parsed.html);
-        if (single) {
-            for (const { title, nodes } of splitAtHeadings(root, 'h2', edition.title)) {
-                chapters.push({ title, body: writeNodes(root, nodes) });
-            }
-        } else {
-            chapters.push({ title: chapterTitle(parsed, page), body: toXhtml(root) });
-        }
-    }
-    const language = edition.language;
-    return {
-        chapters: chapters.map((chapter) => ({
-            title: convertScript(chapter.title, language).trim(),
-            body: convertScript(chapter.body, language),
-        })),
-        images: [],
-        colophon: writeColophon(language, used),
-    };
-};
-
-// The pages of a book, in reading order: either the list in the catalog, or
-// the subpages of one page whose remainder matches `pattern` (第001回…),
-// ordered by the number in it.
-export const listPagesAsync = async (source, downloader) => {
-    if (Array.isArray(source.pages)) {
-        return source.pages;
-    }
-    const pattern = new RegExp(source.pattern);
-    const url = `${API}?action=query&format=json&formatversion=2&list=allpages&apnamespace=0&aplimit=${MAX_SUBPAGES}&apprefix=${encodeURIComponent(`${source.subpagesOf}/`)}`;
-    const json = await downloader.fetchJsonAsync(url);
-    const pages = json.query.allpages
-        .map(({ title }) => ({ title, rest: title.slice(source.subpagesOf.length + 1) }))
-        .filter(({ rest }) => pattern.test(rest))
-        .sort((a, b) => Number(a.rest.match(/\d+/)?.[0] ?? 0) - Number(b.rest.match(/\d+/)?.[0] ?? 0))
-        .map(({ title }) => ({ title }));
-    if (pages.length === 0) {
-        throw new Error(`${source.subpagesOf}: no subpage matches ${source.pattern}`);
-    }
-    return pages;
-};
-
-const parsePageAsync = async (page, downloader) => {
-    const target = page.revision ? `oldid=${page.revision}` : `page=${encodeURIComponent(page.title)}&redirects=1`;
-    const base = `${API}?action=parse&format=json&formatversion=2&disablelimitreport=1&disableeditsection=1&${target}`;
-    let section = '';
-    if (page.section) {
-        const sections = await downloader.fetchJsonAsync(`${base}&prop=sections`);
-        const found = sections.parse.sections.find((s) => s.line.replace(/<[^>]+>/g, '').trim() === page.section);
-        if (!found) {
-            throw new Error(`${page.title}: no section "${page.section}"`);
-        }
-        section = `&section=${found.index}`;
-    }
-    const json = await downloader.fetchJsonAsync(`${base}&prop=text|revid${section}`);
-    if (json.error) {
-        throw new Error(`${page.title}: ${json.error.info}`);
-    }
-    return { title: json.parse.title, revision: json.parse.revid, html: json.parse.text, header: extractHeader(json.parse.text) };
-};
-
-export const cleanPage = (html) => {
-    const document = parseDocument(`<div id="ws-root">${html}</div>`);
-    const root = document.getElementById('ws-root');
-    for (const node of root.querySelectorAll(FURNITURE)) {
-        node.remove();
-    }
-    // Parsoid wraps each heading in a div with the edit link; unwrap it so the
-    // heading is a direct child and the chapter split sees it.
-    const output = root.querySelector('.mw-parser-output') ?? root;
-    for (const wrapper of output.querySelectorAll('.mw-heading')) {
-        wrapper.replaceWith(...wrapper.childNodes);
-    }
-    return output;
-};
-
-// The chapter title Wikisource's header box shows (第一回 / 靈根育孕源流出…),
-// read before the box is removed. The box's middle cell holds the work's
-// title, the chapter lines and the author, one per line.
-export const extractHeader = (html) => {
-    const document = parseDocument(`<div>${html}</div>`);
-    const cell = document.querySelector('#headerContainer td[style*="50%"]');
-    if (!cell) {
-        return [];
-    }
-    return cell.innerHTML
-        .split(/<br\s*\/?>/i)
-        .map((line) => line.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim())
-        .filter((line) => line !== '' && !line.startsWith('作者'));
-};
-
-const chapterTitle = (parsed, page) => {
-    // The first header line is the work's own title; the rest name the chapter.
-    if (page.section) {
-        return page.section;
-    }
-    const lines = parsed.header.slice(1);
-    if (lines.length > 0) {
-        return lines.join('　');
-    }
-    const slash = parsed.title.lastIndexOf('/');
-    return slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
-};
-
-const writeNodes = (root, nodes) => {
-    const holder = root.ownerDocument.createElement('div');
-    for (const node of nodes) {
-        holder.appendChild(node);
-    }
-    return toXhtml(holder);
-};
-
-const pageUrl = ({ title, revision }) =>
-    `https://zh.wikisource.org/w/index.php?title=${encodeURIComponent(title)}&oldid=${revision}`;
-
 const COLOPHON = {
     'zh-Hant': {
         heading: '關於這本書',
@@ -170,16 +49,148 @@ const COLOPHON = {
     },
 };
 
-const writeColophon = (language, pages) => {
-    const text = COLOPHON[language];
-    const items = pages.map((page) => `<li>${escapeText(page.title)}<br/>${escapeText(pageUrl(page))}</li>`).join('');
-    return [
-        `<section class="colophon" id="colophon" lang="${escapeAttribute(language)}">`,
-        `<h2>${text.heading}</h2>`,
-        `<p>${text.intro}</p>`,
-        `<p>${escapeText(text.license)}</p>`,
-        `<p>${text.sources}</p>`,
-        `<ul>${items}</ul>`,
-        '</section>',
-    ].join('');
-};
+export class WikisourceSource {
+    async readWikisourceAsync(edition, downloader) {
+        const pages = await this.listPagesAsync(edition.book.source, downloader);
+        const single = pages.length === 1;
+        const chapters = [];
+        const used = [];
+        for (const page of pages) {
+            const parsed = await this.parsePageAsync(page, downloader);
+            used.push({ title: parsed.title, revision: parsed.revision });
+            const root = this.cleanPage(parsed.html);
+            if (single) {
+                for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', edition.title)) {
+                    chapters.push({ title, body: this.writeNodes(root, nodes) });
+                }
+            } else {
+                chapters.push({ title: this.chapterTitle(parsed, page), body: xhtmlWriter.toXhtml(root) });
+            }
+        }
+        const language = edition.language;
+        return {
+            chapters: chapters.map((chapter) => ({
+                title: chineseScriptConverter.convertScript(chapter.title, language).trim(),
+                body: chineseScriptConverter.convertScript(chapter.body, language),
+            })),
+            images: [],
+            colophon: this.writeColophon(language, used),
+        };
+    }
+
+    // The pages of a book, in reading order: either the list in the catalog, or
+    // the subpages of one page whose remainder matches `pattern` (第001回…),
+    // ordered by the number in it.
+    async listPagesAsync(source, downloader) {
+        if (Array.isArray(source.pages)) {
+            return source.pages;
+        }
+        const pattern = new RegExp(source.pattern);
+        const url = `${API}?action=query&format=json&formatversion=2&list=allpages&apnamespace=0&aplimit=${MAX_SUBPAGES}&apprefix=${encodeURIComponent(`${source.subpagesOf}/`)}`;
+        const json = await downloader.fetchJsonAsync(url);
+        const pages = json.query.allpages
+            .map(({ title }) => ({ title, rest: title.slice(source.subpagesOf.length + 1) }))
+            .filter(({ rest }) => pattern.test(rest))
+            .sort((a, b) => Number(a.rest.match(/\d+/)?.[0] ?? 0) - Number(b.rest.match(/\d+/)?.[0] ?? 0))
+            .map(({ title }) => ({ title }));
+        if (pages.length === 0) {
+            throw new LibraryBuildError(`${source.subpagesOf}: no subpage matches ${source.pattern}`);
+        }
+        return pages;
+    }
+
+    async parsePageAsync(page, downloader) {
+        const target = page.revision ? `oldid=${page.revision}` : `page=${encodeURIComponent(page.title)}&redirects=1`;
+        const base = `${API}?action=parse&format=json&formatversion=2&disablelimitreport=1&disableeditsection=1&${target}`;
+        let section = '';
+        if (page.section) {
+            const sections = await downloader.fetchJsonAsync(`${base}&prop=sections`);
+            const found = sections.parse.sections.find((s) => s.line.replace(/<[^>]+>/g, '').trim() === page.section);
+            if (!found) {
+                throw new LibraryBuildError(`${page.title}: no section "${page.section}"`);
+            }
+            section = `&section=${found.index}`;
+        }
+        const json = await downloader.fetchJsonAsync(`${base}&prop=text|revid${section}`);
+        if (json.error) {
+            throw new LibraryBuildError(`${page.title}: ${json.error.info}`);
+        }
+        return { title: json.parse.title, revision: json.parse.revid, html: json.parse.text, header: this.extractHeader(json.parse.text) };
+    }
+
+    cleanPage(html) {
+        const document = xhtmlWriter.parseDocument(`<div id="ws-root">${html}</div>`);
+        const root = document.getElementById('ws-root');
+        for (const node of root.querySelectorAll(FURNITURE)) {
+            node.remove();
+        }
+        // Parsoid wraps each heading in a div with the edit link; unwrap it so the
+        // heading is a direct child and the chapter split sees it.
+        const output = root.querySelector('.mw-parser-output') ?? root;
+        for (const wrapper of output.querySelectorAll('.mw-heading')) {
+            wrapper.replaceWith(...wrapper.childNodes);
+        }
+        return output;
+    }
+
+    // The chapter title Wikisource's header box shows (第一回 / 靈根育孕源流出…),
+    // read before the box is removed. The box's middle cell holds the work's
+    // title, the chapter lines and the author, one per line.
+    extractHeader(html) {
+        const document = xhtmlWriter.parseDocument(`<div>${html}</div>`);
+        const cell = document.querySelector('#headerContainer td[style*="50%"]');
+        if (!cell) {
+            return [];
+        }
+        return cell.innerHTML
+            .split(/<br\s*\/?>/i)
+            .map((line) =>
+                line
+                    .replace(/<[^>]+>/g, '')
+                    .replace(/\s+/g, ' ')
+                    .trim(),
+            )
+            .filter((line) => line !== '' && !line.startsWith('作者'));
+    }
+
+    chapterTitle(parsed, page) {
+        // The first header line is the work's own title; the rest name the chapter.
+        if (page.section) {
+            return page.section;
+        }
+        const lines = parsed.header.slice(1);
+        if (lines.length > 0) {
+            return lines.join('　');
+        }
+        const slash = parsed.title.lastIndexOf('/');
+        return slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
+    }
+
+    writeNodes(root, nodes) {
+        const holder = root.ownerDocument.createElement('div');
+        for (const node of nodes) {
+            holder.appendChild(node);
+        }
+        return xhtmlWriter.toXhtml(holder);
+    }
+
+    pageUrl({ title, revision }) {
+        return `https://zh.wikisource.org/w/index.php?title=${encodeURIComponent(title)}&oldid=${revision}`;
+    }
+
+    writeColophon(language, pages) {
+        const text = COLOPHON[language];
+        const items = pages.map((page) => `<li>${xhtmlWriter.escapeText(page.title)}<br/>${xhtmlWriter.escapeText(this.pageUrl(page))}</li>`).join('');
+        return [
+            `<section class="colophon" id="colophon" lang="${xhtmlWriter.escapeAttribute(language)}">`,
+            `<h2>${text.heading}</h2>`,
+            `<p>${text.intro}</p>`,
+            `<p>${xhtmlWriter.escapeText(text.license)}</p>`,
+            `<p>${text.sources}</p>`,
+            `<ul>${items}</ul>`,
+            '</section>',
+        ].join('');
+    }
+}
+
+export const wikisourceSource = new WikisourceSource();

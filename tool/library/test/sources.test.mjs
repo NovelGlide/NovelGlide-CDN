@@ -1,23 +1,25 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { parseAozoraFile, readAozoraAsync } from '../lib/sources/aozora.mjs';
-import { stripGutenberg } from '../lib/sources/gutenberg.mjs';
-import { listManifest, rasterizeLargeSvgsAsync } from '../lib/sources/standard_ebooks.mjs';
-import { cleanPage, extractHeader, listPagesAsync } from '../lib/sources/wikisource.mjs';
+import { aozoraSource } from '../lib/sources/aozora.mjs';
+import { gutenbergSource } from '../lib/sources/gutenberg.mjs';
+import { standardEbooksSource } from '../lib/sources/standard_ebooks.mjs';
+import { wikisourceSource } from '../lib/sources/wikisource.mjs';
 
 // The shape of an Aozora XHTML file, with made-up text.
-const aozora = (main, record = '底本：「全集」<br />入力：甲<br />校正：乙<br />') => `<?xml version="1.0" encoding="Shift_JIS"?>
+function aozora(main, record = '底本：「全集」<br />入力：甲<br />校正：乙<br />') {
+    return `<?xml version="1.0" encoding="Shift_JIS"?>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja"><head><title>作者 題</title></head><body>
 <div class="metadata"><h1 class="title">題</h1><h2 class="author">作者</h2></div>
 <div class="main_text">${main}</div>
 <div class="bibliographical_information"><hr />${record}<a href="https://www.aozora.gr.jp/">青空文庫</a></div>
 <div id="card"><a href="JavaScript:goLibCard();">●図書カード</a></div></body></html>`;
+}
 
 describe('aozora', () => {
     it('keeps ruby, emphasis and indents, and cuts at the headings', () => {
         const images = new Map();
-        const file = parseAozoraFile(
+        const file = aozoraSource.parseAozoraFile(
             aozora(
                 '<h3 class="o-midashi"><a class="midashi_anchor" id="midashi1">上</a></h3><h4 class="naka-midashi"><a class="midashi_anchor" id="midashi2">一</a></h4>' +
                     '　<ruby><rb>下人</rb><rp>（</rp><rt>げにん</rt><rp>）</rp></ruby>が<em class="sesame_dot">雨</em>を<br />' +
@@ -28,7 +30,10 @@ describe('aozora', () => {
             images,
         );
         assert.equal(file.title, '題');
-        assert.deepEqual(file.chapters.map((c) => c.title), ['上 一', '二']);
+        assert.deepEqual(
+            file.chapters.map((c) => c.title),
+            ['上 一', '二'],
+        );
         assert.match(file.chapters[0].body, /<ruby><rb>下人<\/rb><rp>（<\/rp><rt>げにん<\/rt><rp>）<\/rp><\/ruby>/);
         assert.match(file.chapters[0].body, /<em class="sesame_dot">雨<\/em>/);
         assert.match(file.chapters[0].body, /style="margin-inline-start: 2em"/);
@@ -39,7 +44,7 @@ describe('aozora', () => {
     });
 
     it('fails when the record of the volunteers is missing', () => {
-        assert.throws(() => parseAozoraFile(aozora('本文', '底本：「全集」'), 'https://www.aozora.gr.jp/x.html'), /入力/);
+        assert.throws(() => aozoraSource.parseAozoraFile(aozora('本文', '底本：「全集」'), 'https://www.aozora.gr.jp/x.html'), /入力/);
     });
 
     it('reads every file of a book and keeps each record in the colophon', async () => {
@@ -49,7 +54,7 @@ describe('aozora', () => {
         };
         const downloader = { fetchTextAsync: async (url) => files[url] };
         const edition = { book: { id: 'x', source: { files: Object.keys(files) } }, title: '題' };
-        const result = await readAozoraAsync(edition, downloader);
+        const result = await aozoraSource.readAozoraAsync(edition, downloader);
         assert.equal(result.chapters.length, 2);
         assert.match(result.colophon, /入力：甲/);
         assert.match(result.colophon, /入力：丙/);
@@ -58,7 +63,7 @@ describe('aozora', () => {
 
     it('refuses a file from another site', async () => {
         const edition = { book: { id: 'x', source: { files: ['https://example.com/a.html'] } } };
-        await assert.rejects(readAozoraAsync(edition, {}), /not an Aozora file/);
+        await assert.rejects(aozoraSource.readAozoraAsync(edition, {}), /not an Aozora file/);
     });
 });
 
@@ -68,11 +73,11 @@ describe('wikisource', () => {
 <table class="ws-noexport noprint ws-footer"><tr><td>↑返回頂部</td></tr></table></div>`;
 
     it('reads the chapter title from the header box', () => {
-        assert.deepEqual(extractHeader(page), ['西遊記', '第一回', '靈根育孕源流出 心性修持大道生']);
+        assert.deepEqual(wikisourceSource.extractHeader(page), ['西遊記', '第一回', '靈根育孕源流出 心性修持大道生']);
     });
 
     it('removes the site furniture and unwraps headings', () => {
-        const root = cleanPage(page);
+        const root = wikisourceSource.cleanPage(page);
         assert.equal(root.querySelector('#headerContainer'), null);
         assert.equal(root.querySelector('.ws-footer'), null);
         assert.equal(root.querySelector('.mw-editsection'), null);
@@ -84,38 +89,58 @@ describe('wikisource', () => {
         const downloader = {
             fetchJsonAsync: async () => ({ query: { allpages: [{ title: '書/第010回' }, { title: '書/序' }, { title: '書/第002回' }, { title: '書/第001回' }] } }),
         };
-        const pages = await listPagesAsync({ subpagesOf: '書', pattern: '^第\\d+回$' }, downloader);
-        assert.deepEqual(pages.map((p) => p.title), ['書/第001回', '書/第002回', '書/第010回']);
+        const pages = await wikisourceSource.listPagesAsync({ subpagesOf: '書', pattern: '^第\\d+回$' }, downloader);
+        assert.deepEqual(
+            pages.map((p) => p.title),
+            ['書/第001回', '書/第002回', '書/第010回'],
+        );
     });
 });
 
 describe('gutenberg', () => {
     it('removes the header and footer', () => {
-        const body = stripGutenberg('<html><body><header id="pg-header">The Project Gutenberg eBook</header><h1>Title</h1><p>Text</p><footer id="pg-footer">Project Gutenberg License</footer></body></html>');
+        const body = gutenbergSource.stripGutenberg(
+            '<html><body><header id="pg-header">The Project Gutenberg eBook</header><h1>Title</h1><p>Text</p><footer id="pg-footer">Project Gutenberg License</footer></body></html>',
+        );
         assert.equal(body.textContent, 'TitleText');
     });
 
     it('fails when the name is still in the text', () => {
-        assert.throws(() => stripGutenberg('<html><body><p>Produced for Project Gutenberg</p></body></html>'), /still in the text/);
+        assert.throws(() => gutenbergSource.stripGutenberg('<html><body><p>Produced for Project Gutenberg</p></body></html>'), /still in the text/);
     });
 });
 
 describe('standard ebooks', () => {
     it('lists the manifest with decoded paths', () => {
-        const items = listManifest('<manifest><item href="text/chapter-1.xhtml" id="c1" media-type="application/xhtml+xml"/>\n<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/></manifest>');
-        assert.deepEqual(items.map((i) => [i.href, i.properties]), [['text/chapter-1.xhtml', ''], ['images/cover.svg', 'cover-image']]);
+        const items = standardEbooksSource.listManifest(
+            '<manifest><item href="text/chapter-1.xhtml" id="c1" media-type="application/xhtml+xml"/>\n<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/></manifest>',
+        );
+        assert.deepEqual(
+            items.map((i) => [i.href, i.properties]),
+            [
+                ['text/chapter-1.xhtml', ''],
+                ['images/cover.svg', 'cover-image'],
+            ],
+        );
     });
 
     it('swaps large SVG illustrations for JPEGs and rewrites references', async () => {
-        const encode = (text) => new TextEncoder().encode(text);
+        function encode(text) {
+            return new TextEncoder().encode(text);
+        }
         const packaged = new Map([
-            ['epub/content.opf', encode('<item href="images/illustration-1.svg" id="illustration-1.svg" media-type="image/svg+xml"/><item href="images/illustration-11.svg" id="i11" media-type="image/svg+xml"/>')],
+            [
+                'epub/content.opf',
+                encode(
+                    '<item href="images/illustration-1.svg" id="illustration-1.svg" media-type="image/svg+xml"/><item href="images/illustration-11.svg" id="i11" media-type="image/svg+xml"/>',
+                ),
+            ],
             ['epub/text/chapter-1.xhtml', encode('<img src="../images/illustration-1.svg"/><img src="../images/illustration-11.svg"/>')],
             ['epub/images/illustration-1.svg', new Uint8Array(300 * 1024)],
             ['epub/images/illustration-11.svg', new Uint8Array(10)],
             ['epub/images/titlepage.svg', new Uint8Array(300 * 1024)],
         ]);
-        const count = await rasterizeLargeSvgsAsync(packaged, async () => new Uint8Array([1, 2, 3]));
+        const count = await standardEbooksSource.rasterizeLargeSvgsAsync(packaged, async () => new Uint8Array([1, 2, 3]));
         assert.equal(count, 1);
         assert.ok(packaged.has('epub/images/illustration-1.jpg'));
         assert.ok(!packaged.has('epub/images/illustration-1.svg'));

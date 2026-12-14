@@ -13,8 +13,13 @@ npm ci
 npx playwright install chromium   # the covers are drawn in headless Chromium
 node build_library.mjs            # all books → dist/
 node build_library.mjs --only rashomon --only kokoro
-npm test
+npm run lint && npm test
 ```
+
+The code follows the shared `@kai-tw/eslint-config` (`configs.api`, pinned by
+tag in `package.json`): functions live in classes, each module exports one
+shared instance beside its class, and errors are `LibraryBuildError`. The
+Worker in `worker/library/` uses the same config.
 
 Chinese books also need `opencc` (`apt-get install opencc` or
 `brew install opencc`). Downloads are cached in `.build/library/` at the
