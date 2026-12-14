@@ -49,6 +49,10 @@ const COLOPHON = {
     },
 };
 
+// A 回目 line: 第一回, 第二十三回 (in the header box or the text).
+const CHAPTER_LINE = /^第[一二三四五六七八九十百零〇两兩]+回/;
+const CHAPTER_LINKS = /^(?:上一回|下一回|回目[录錄])+$/;
+
 export class WikisourceSource {
     async readWikisourceAsync(edition, downloader) {
         const pages = await this.listPagesAsync(edition.book.source, downloader);
@@ -66,7 +70,8 @@ export class WikisourceSource {
                     }
                 }
             } else {
-                chapters.push({ title: this.chapterTitle(parsed, page), body: xhtmlWriter.toXhtml(root) });
+                const title = this.findChapterTitle(parsed, page, root);
+                chapters.push({ title, body: this.writeHeading(root, title) + xhtmlWriter.toXhtml(root) });
             }
         }
         const language = edition.language;
@@ -95,7 +100,7 @@ export class WikisourceSource {
             .map(({ title }) => ({ title, rest: title.slice(source.subpagesOf.length + 1) }))
             .filter(({ rest }) => pattern.test(rest))
             .sort((a, b) => Number(a.rest.match(/\d+/)?.[0] ?? 0) - Number(b.rest.match(/\d+/)?.[0] ?? 0))
-            .map(({ title }) => ({ title }));
+            .map(({ title }) => ({ title, isSubpage: true }));
         if (pages.length === 0) {
             throw new LibraryBuildError(`${source.subpagesOf}: no subpage matches ${source.pattern}`);
         }
@@ -135,7 +140,22 @@ export class WikisourceSource {
         for (const wrapper of output.querySelectorAll('.mw-heading, .prp-pages-output')) {
             wrapper.replaceWith(...wrapper.childNodes);
         }
+        this.dropChapterLinks(output);
         return output;
+    }
+
+    // Some novels open each chapter with links to the previous and next
+    // chapter and the contents (上一回　回目录　下一回) and a rule under them.
+    dropChapterLinks(root) {
+        for (const paragraph of root.querySelectorAll('p')) {
+            if (CHAPTER_LINKS.test(paragraph.textContent.replace(/\s+/g, ''))) {
+                const next = paragraph.nextElementSibling;
+                if (next?.localName === 'hr') {
+                    next.remove();
+                }
+                paragraph.remove();
+            }
+        }
     }
 
     // The chapter title Wikisource's header box shows (第一回 / 靈根育孕源流出…),
@@ -158,17 +178,45 @@ export class WikisourceSource {
             .filter((line) => line !== '' && !line.startsWith('作者'));
     }
 
-    chapterTitle(parsed, page) {
-        // The first header line is the work's own title; the rest name the chapter.
+    // A page the catalog lists is titled with its page name (狂人日記, 小引);
+    // a numbered subpage of a novel with its 回目, from the header box or, when
+    // the page has none, from the bold line that opens the text (taken out
+    // of the text, as the chapter heading replaces it).
+    findChapterTitle(parsed, page, root) {
         if (page.section) {
             return page.section;
         }
+        const slash = parsed.title.lastIndexOf('/');
+        const pageName = slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
+        if (!page.isSubpage) {
+            return pageName;
+        }
+        // The first header line is the work's own title; the rest name the chapter.
         const lines = parsed.header.slice(1);
-        if (lines.length > 0) {
+        if (lines.length > 0 && CHAPTER_LINE.test(lines[0])) {
             return lines.join('　');
         }
-        const slash = parsed.title.lastIndexOf('/');
-        return slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
+        return this.takeOpeningTitle(root) ?? pageName;
+    }
+
+    takeOpeningTitle(root) {
+        const line = [...root.querySelectorAll('b, strong')].find((node) => CHAPTER_LINE.test(node.textContent.trim()));
+        if (!line) {
+            return null;
+        }
+        const title = line.textContent.replace(/\s+/g, ' ').trim();
+        const holder = line.parentNode !== root && line.parentNode.textContent.trim() === line.textContent.trim() ? line.parentNode : line;
+        holder.remove();
+        return title;
+    }
+
+    // The chapter's heading, unless the page opens with one of its own.
+    writeHeading(root, title) {
+        const first = root.firstElementChild;
+        if (first && /^h[1-3]$/i.test(first.localName)) {
+            return '';
+        }
+        return `<h2>${xhtmlWriter.escapeText(title)}</h2>`;
     }
 
     writeNodes(root, nodes) {

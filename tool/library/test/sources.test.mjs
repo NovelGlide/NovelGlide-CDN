@@ -103,6 +103,31 @@ describe('wikisource', () => {
         assert.ok([...root.querySelectorAll('h2')].every((heading) => heading.parentNode === root));
     });
 
+    it('titles a listed page with its name and a novel chapter with its 回目', () => {
+        const listed = wikisourceSource.findChapterTitle(
+            { title: '朝花夕拾/小引', header: ['朝花夕拾', '1927年5月1日'] },
+            { title: '朝花夕拾/小引' },
+            wikisourceSource.cleanPage('<p>文</p>'),
+        );
+        assert.equal(listed, '小引');
+        const fromHeader = wikisourceSource.findChapterTitle(
+            { title: '西遊記/第001回', header: ['西遊記', '第一回', '靈根育孕源流出'] },
+            { title: '西遊記/第001回', isSubpage: true },
+            wikisourceSource.cleanPage('<p>文</p>'),
+        );
+        assert.equal(fromHeader, '第一回　靈根育孕源流出');
+        const root = wikisourceSource.cleanPage('<p>回目录　下一回</p><hr/><div class="center"><b>第一回　甄士隱夢幻識通靈</b></div><p>作者自云</p>');
+        const fromText = wikisourceSource.findChapterTitle({ title: '紅樓夢/第001回', header: [] }, { title: '紅樓夢/第001回', isSubpage: true }, root);
+        assert.equal(fromText, '第一回 甄士隱夢幻識通靈');
+        assert.equal(root.textContent.trim(), '作者自云');
+        assert.equal(root.querySelector('hr'), null);
+    });
+
+    it('opens a chapter with its heading unless the page has one', () => {
+        assert.equal(wikisourceSource.writeHeading(wikisourceSource.cleanPage('<p>文</p>'), '第一回'), '<h2>第一回</h2>');
+        assert.equal(wikisourceSource.writeHeading(wikisourceSource.cleanPage('<h2>自序</h2><p>文</p>'), '自序'), '');
+    });
+
     it('lists subpages in numeric order, filtered by the pattern', async () => {
         const downloader = {
             fetchJsonAsync: async () => ({ query: { allpages: [{ title: '書/第010回' }, { title: '書/序' }, { title: '書/第002回' }, { title: '書/第001回' }] } }),
