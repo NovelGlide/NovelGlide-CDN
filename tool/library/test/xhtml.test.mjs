@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
 import { chapterSplitter } from '../lib/chapters.mjs';
+import { chineseScriptConverter } from '../lib/chinese_script.mjs';
 import { xhtmlWriter } from '../lib/xhtml.mjs';
 
 function fragment(html) {
@@ -98,5 +99,11 @@ describe('splitIntoParts', () => {
     it('leaves a short run whole', () => {
         const root = fragment('短い<br/>文<br/>');
         assert.equal(chapterSplitter.splitIntoParts([...root.childNodes]).length, 1);
+    });
+});
+
+describe('old printed forms', () => {
+    it('replaces the old forms opencc leaves alone', () => {
+        assert.equal(chineseScriptConverter.replaceOldForms('魯鎭的册子，衞兵敍舊'), '魯鎮的冊子，衛兵敘舊');
     });
 });

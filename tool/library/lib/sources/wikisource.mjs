@@ -29,6 +29,7 @@ const FURNITURE = [
     '.mw-empty-elt',
     '.metadata',
     'table.ambox',
+    'table.messagebox',
     'style',
     'link',
 ].join(', ');
@@ -158,27 +159,27 @@ export class WikisourceSource {
         }
     }
 
-    // The chapter title Wikisource's header box shows (第一回 / 靈根育孕源流出…),
-    // read before the box is removed. The box's middle cell holds the work's
-    // title, the chapter lines and the author, one per line.
+    // The chapter title Wikisource's header, read before the header is
+    // removed, one line each: the work's title, then the chapter lines. Two
+    // templates are in use: a box whose middle cell holds the lines and the
+    // author (西遊記), and rows whose middle cell holds one line each (三國演義).
     extractHeader(html) {
         const document = xhtmlWriter.parseDocument(`<div>${html}</div>`);
         const cell = document.querySelector('#headerContainer td[style*="50%"]');
-        if (!cell) {
-            return [];
-        }
-        return cell.innerHTML
-            .split(/<br\s*\/?>/i)
+        const lines = cell ? cell.innerHTML.split(/<br\s*\/?>/i) : [...document.querySelectorAll('.ws-header td[style*="70%"]')].map((row) => row.innerHTML);
+        return lines
             .map((line) =>
                 line
                     .replace(/<[^>]+>/g, '')
-                    .replace(/\s+/g, ' ')
+                    .replace(/[^\S\u3000]+/g, ' ')
                     .trim(),
             )
             .filter((line) => line !== '' && !line.startsWith('作者'));
     }
 
-    // A page the catalog lists is titled with its page name (狂人日記, 小引);
+    // A page the catalog lists is titled with its page name (狂人日記, 小引),
+    // or with the catalog's `name` where the page name is not in the book's
+    // glyphs (a few of 朝花夕拾's pages are named in Simplified: 狗·猫·鼠);
     // a numbered subpage of a novel with its 回目, from the header box or, when
     // the page has none, from the bold line that opens the text (taken out
     // of the text, as the chapter heading replaces it).
@@ -189,7 +190,7 @@ export class WikisourceSource {
         const slash = parsed.title.lastIndexOf('/');
         const pageName = slash < 0 ? parsed.title : parsed.title.slice(slash + 1);
         if (!page.isSubpage) {
-            return pageName;
+            return page.name ?? pageName;
         }
         // The first header line is the work's own title; the rest name the chapter.
         const lines = parsed.header.slice(1);

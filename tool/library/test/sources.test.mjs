@@ -88,6 +88,25 @@ describe('wikisource', () => {
         assert.deepEqual(wikisourceSource.extractHeader(page), ['西遊記', '第一回', '靈根育孕源流出 心性修持大道生']);
     });
 
+    it('reads the chapter title from header rows', () => {
+        const rows = `<div class="mw-parser-output"><table class="ws-header"><tr><td style="width:15%;">目錄</td><td style="width:70%; text-align:center"><b>三國演義</b></td></tr><tr><td style="width:15%;">◀上一回</td><td style="width:70%; text-align:center">第一回　<b>宴桃園豪傑三結義　斬黃巾英雄首立功</b></td></tr></table><p>正文</p></div>`;
+        const header = wikisourceSource.extractHeader(rows);
+        assert.deepEqual(header, ['三國演義', '第一回　宴桃園豪傑三結義　斬黃巾英雄首立功']);
+        const root = wikisourceSource.cleanPage(rows);
+        const title = wikisourceSource.findChapterTitle({ title: '三國演義/第001回', header }, { isSubpage: true }, root);
+        assert.equal(title, '第一回　宴桃園豪傑三結義　斬黃巾英雄首立功');
+    });
+
+    it('names a listed page by the catalog name when it has one', () => {
+        const root = wikisourceSource.cleanPage('<p>正文</p>');
+        assert.equal(wikisourceSource.findChapterTitle({ title: '狗·猫·鼠', header: [] }, { title: '狗·猫·鼠', name: '狗·貓·鼠' }, root), '狗·貓·鼠');
+    });
+
+    it('drops the proofreading notice', () => {
+        const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><table class="messagebox"><tr><td>本作品由于校订不足而错误百出。</td></tr></table><p>正文</p></div>');
+        assert.equal(root.textContent.includes('校订'), false);
+    });
+
     it('removes the site furniture and unwraps headings', () => {
         const root = wikisourceSource.cleanPage(page);
         assert.equal(root.querySelector('#headerContainer'), null);
