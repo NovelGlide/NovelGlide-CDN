@@ -78,5 +78,5 @@ environment:
 | `LIBRARY_R2_ACCESS_KEY_ID`, `LIBRARY_R2_SECRET_ACCESS_KEY` | An R2 token with Object Read & Write on that bucket only. |
 | `LIBRARY_HOST` | The custom domain the Worker answers on. |
 | `FIREBASE_PROJECT_NUMBER` | The audience App Check tokens are issued for. |
-| `CLOUDFLARE_WORKERS_TOKEN` | A Cloudflare API token allowed to edit Workers scripts on the account and Workers routes on the domain's zone. |
+| `CF_WORKERS_TOKEN` | A Cloudflare API token allowed to edit Workers scripts on the account and Workers routes on the domain's zone. |
 | `R2_ACCOUNT_ID` | Shared with the other publish workflows. |
