@@ -6,8 +6,7 @@
 //   - a Standard Ebooks book keeps its own cover (a public-domain painting
 //     with CC0 typography), rendered from the SVG in its package;
 //   - every other book gets a typographic cover in the style the website's
-//     home page uses (NovelGlide-Flutter tool/screenshots/website/
-//     build_covers.cjs): the title and author in Noto Serif, vertical for
+//     home page uses: the title and author in Noto Serif, vertical for
 //     Japanese and Chinese, on one of six palettes picked from the book id.
 //
 // The fonts come from Google Fonts while rendering; nothing is committed.
