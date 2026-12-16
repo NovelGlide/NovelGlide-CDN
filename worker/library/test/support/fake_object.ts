@@ -7,7 +7,7 @@ export class FakeObject implements LibraryObject {
     constructor(private readonly _text: string) {}
 
     get body(): ReadableStream {
-        return new Response(this._text).body!;
+        return new Blob([this._text]).stream();
     }
 
     get size(): number {
