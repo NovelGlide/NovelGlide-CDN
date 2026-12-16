@@ -12,14 +12,14 @@ interface Env {
     APP_CHECK_MODE?: string;
 }
 
-// One handler per isolate, so its search indexes and App Check keys are kept
-// between requests.
-let handler: LibraryHandler | undefined;
-
 export default class LibraryWorker extends WorkerEntrypoint<Env> {
+    // One handler per isolate, so its search indexes and App Check keys are
+    // kept between requests (the runtime builds an entrypoint per request).
+    private static _handler: LibraryHandler | undefined;
+
     fetch(request: Request): Promise<Response> {
-        handler ??= this.createHandler();
-        return this.answerAsync(handler, request);
+        LibraryWorker._handler ??= this.createHandler();
+        return this.answerAsync(LibraryWorker._handler, request);
     }
 
     private createHandler(): LibraryHandler {

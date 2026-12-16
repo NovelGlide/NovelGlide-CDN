@@ -40,7 +40,7 @@ export class RouteFinder {
         }
         const search = SEARCH.exec(path);
         if (search) {
-            return new SearchRoute(LANGUAGES.find((language) => language === search[1]) ?? Language.En);
+            return new SearchRoute(LANGUAGES.find((language) => language.toString() === search[1]) ?? Language.En);
         }
         return null;
     }

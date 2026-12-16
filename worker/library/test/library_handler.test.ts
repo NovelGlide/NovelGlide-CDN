@@ -1,12 +1,22 @@
 import assert from 'node:assert/strict';
 import { beforeEach, describe, it } from 'node:test';
 
-import { AppCheckResult, type AppCheckVerifier } from '../src/app_check.ts';
+import { AppCheckResult, AppCheckVerifier } from '../src/app_check.ts';
 import { AppCheckMode, LibraryHandler } from '../src/library_handler.ts';
 import { FakeBucket } from './support/fake_bucket.ts';
 import { FakeCache } from './support/fake_cache.ts';
 
-function verifierAnswering(result: AppCheckResult) { return ({ verifyAsync: async () => result }) as unknown as AppCheckVerifier; }
+class AnsweringVerifier extends AppCheckVerifier {
+    constructor(private readonly _result: AppCheckResult) {
+        super(undefined);
+    }
+
+    override verifyAsync(): Promise<AppCheckResult> {
+        return Promise.resolve(this._result);
+    }
+}
+
+function verifierAnswering(result: AppCheckResult) { return new AnsweringVerifier(result); }
 
 const FILES = {
     'opds/ja/index.xml': '<feed><link href="{{LIBRARY_BASE}}/books/ja/rashomon.epub"/></feed>',
