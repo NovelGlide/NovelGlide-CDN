@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
+import { LibraryBuildError } from '../lib/library_build_error.mjs';
 import { aozoraSource } from '../lib/sources/aozora.mjs';
 import { gutenbergSource } from '../lib/sources/gutenberg.mjs';
 import { standardEbooksSource } from '../lib/sources/standard_ebooks.mjs';
@@ -114,6 +115,24 @@ describe('wikisource', () => {
         assert.equal(root.querySelector('.mw-editsection'), null);
         assert.equal(root.querySelector('h2').parentNode, root);
         assert.ok(root.querySelector('sup.reference'));
+    });
+
+    it("cuts a modern editor's notes from a pinned page", () => {
+        const root = wikisourceSource.cleanPage(
+            '<div class="mw-parser-output"><h2>自序</h2><p>序</p><h2>詩文</h2><p>那能(按：哪能)徘徊<sup class="reference"><a href="#cite_note-1">[1]</a></sup></p><h2>編輯者註記</h2><p>註記</p><ol class="references"><li>窮苦人</li></ol></div>',
+        );
+        wikisourceSource.cutEditorNotes(root, { title: '詩', revision: 1, cut: ['(按：哪能)'], cutSections: ['編輯者註記'], cutFootnotes: true });
+        assert.equal(root.textContent, '自序序詩文那能徘徊');
+    });
+
+    it('fails when a note to cut is not on the page or the page is not pinned', () => {
+        const root = wikisourceSource.cleanPage('<p>正文</p>');
+        assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cut: ['(註)'] }), LibraryBuildError);
+        assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cutSections: ['註記'] }), LibraryBuildError);
+        assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cutFootnotes: true }), LibraryBuildError);
+        assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', cut: ['正'] }), LibraryBuildError);
+        wikisourceSource.cutEditorNotes(root, { title: '甲' });
+        assert.equal(root.textContent, '正文');
     });
 
     it('unwraps the text of a transcluded scan', () => {

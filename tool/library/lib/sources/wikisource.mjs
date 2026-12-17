@@ -64,6 +64,7 @@ export class WikisourceSource {
             const parsed = await this.parsePageAsync(page, downloader);
             used.push({ title: parsed.title, revision: parsed.revision });
             const root = this.cleanPage(parsed.html);
+            this.cutEditorNotes(root, page);
             if (single) {
                 for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', edition.title)) {
                     for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
@@ -143,6 +144,68 @@ export class WikisourceSource {
         }
         this.dropChapterLinks(output);
         return output;
+    }
+
+    // A modern edition's notes that Wikisource copied into the text are not
+    // part of the public-domain work, so a page can list what to take out:
+    // `cut` (exact text, such as "(林瑞明註：不行)"), `cutSections` (an h2 and
+    // everything up to the next one) and `cutFootnotes` (every footnote).
+    // Each is pinned to the page's revision and fails the build when it no
+    // longer matches, so a later edit on Wikisource can't slip a note back in.
+    cutEditorNotes(root, page) {
+        const { cut = [], cutSections = [], cutFootnotes = false } = page;
+        if (cut.length === 0 && cutSections.length === 0 && !cutFootnotes) {
+            return;
+        }
+        if (!page.revision) {
+            throw new LibraryBuildError(`${page.title}: cutting notes needs a "revision"`);
+        }
+        if (cutFootnotes) {
+            this.cutFootnotes(root, page.title);
+        }
+        for (const text of cut) {
+            this.cutText(root, page.title, text);
+        }
+        for (const heading of cutSections) {
+            this.cutSection(root, page.title, heading);
+        }
+    }
+
+    cutText(root, title, text) {
+        const document = root.ownerDocument;
+        const walker = document.createTreeWalker(root, 4);
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+            if (node.nodeValue.includes(text)) {
+                node.nodeValue = node.nodeValue.replace(text, '');
+                return;
+            }
+        }
+        throw new LibraryBuildError(`${title}: no text "${text}" to cut`);
+    }
+
+    cutSection(root, title, text) {
+        const heading = [...root.querySelectorAll('h2')].find((node) => node.textContent.trim() === text);
+        if (!heading) {
+            throw new LibraryBuildError(`${title}: no section "${text}" to cut`);
+        }
+        let node = heading.nextSibling;
+        while (node && node.localName !== 'h2') {
+            const next = node.nextSibling;
+            node.remove();
+            node = next;
+        }
+        heading.remove();
+    }
+
+    cutFootnotes(root, title) {
+        const marks = root.querySelectorAll('sup.reference');
+        const lists = root.querySelectorAll('ol.references, .mw-references-wrap, .references-small');
+        if (marks.length === 0 || lists.length === 0) {
+            throw new LibraryBuildError(`${title}: no footnotes to cut`);
+        }
+        for (const node of [...marks, ...lists]) {
+            node.remove();
+        }
     }
 
     // Some novels open each chapter with links to the previous and next

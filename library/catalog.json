@@ -80,6 +80,8 @@
     "higuchi-ichiyo": { "name": { "ja": "樋口一葉" }, "reading": "ひぐちいちよう", "country": "JP", "died": 1896 },
     "lu-xun": { "name": { "zh-Hant": "魯迅", "zh-Hans": "鲁迅" }, "reading": "luxun", "country": "CN", "died": 1936 },
     "zhu-ziqing": { "name": { "zh-Hant": "朱自清", "zh-Hans": "朱自清" }, "reading": "zhuziqing", "country": "CN", "died": 1948 },
+    "lai-he": { "name": { "zh-Hant": "賴和", "zh-Hans": "赖和" }, "reading": "laihe", "country": "TW", "died": 1943 },
+    "yang-hua": { "name": { "zh-Hant": "楊華", "zh-Hans": "杨华" }, "reading": "yanghua", "country": "TW", "died": 1936 },
     "wu-chengen": { "name": { "zh-Hant": "吳承恩", "zh-Hans": "吴承恩" }, "reading": "wuchengen", "country": "CN", "died": 1582 },
     "luo-guanzhong": { "name": { "zh-Hant": "羅貫中", "zh-Hans": "罗贯中" }, "reading": "luoguanzhong", "country": "CN", "died": 1400 },
     "shi-naian": { "name": { "zh-Hant": "施耐庵", "zh-Hans": "施耐庵" }, "reading": "shinaian", "country": "CN", "died": 1370 },
@@ -358,6 +360,88 @@
           { "title": "朝花夕拾/後記" }
         ]
       }
+    },
+    {
+      "id": "yigan-chengzai",
+      "title": { "zh-Hant": "一桿稱仔", "zh-Hans": "一杆称仔" },
+      "reading": "yiganchengzai",
+      "author": "lai-he",
+      "published": 1926,
+      "starter": true,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "一桿稱仔", "revision": 11117070, "cut": ["(ㄉㄧˊ)"] }] }
+    },
+    {
+      "id": "laihe-xiaoshuoji",
+      "title": { "zh-Hant": "賴和小說集", "zh-Hans": "赖和小说集" },
+      "reading": "laihexiaoshuoji",
+      "author": "lai-he",
+      "published": 1934,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "鬥鬧熱", "revision": 2551436, "cut": ["（頭老，地方領導人。舍，對搢紳子弟或有錢人的尊稱。）"] },
+          { "title": "一桿稱仔", "revision": 11117070, "cut": ["(ㄉㄧˊ)"] },
+          {
+            "title": "補大人 (小說)",
+            "name": "補大人",
+            "revision": 2403943,
+            "cut": ["(林瑞明註：指補大人的妻子。)", "(林瑞明註：誤字，應為「罵」。)", "(林瑞明註：不行)"]
+          },
+          { "title": "不如意的過年", "revision": 2390939 },
+          { "title": "前進", "revision": 1751836 },
+          { "title": "蛇先生", "revision": 2515361, "cut": ["（疑為法律二字）"] },
+          { "title": "惹事", "revision": 1752285, "cut": ["（日語，小姐）"] },
+          { "title": "善訟的人的故事", "revision": 1752286, "cutFootnotes": true }
+        ]
+      }
+    },
+    {
+      "id": "yige-laodongzhe-de-si",
+      "title": { "zh-Hant": "一個勞働者的死", "zh-Hans": "一个劳働者的死" },
+      "reading": "yigelaodongzhedesi",
+      "author": "yang-hua",
+      "published": 1935,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "一個勞働者的死", "revision": 427210 }] }
+    },
+    {
+      "id": "boming",
+      "title": { "zh-Hant": "薄命", "zh-Hans": "薄命" },
+      "reading": "boming",
+      "author": "yang-hua",
+      "published": 1935,
+      "categories": ["short-stories"],
+      "source": { "type": "wikisource", "pages": [{ "title": "薄命", "revision": 427213, "cut": ["(「鋼琴」的翻譯詞)"] }] }
+    },
+    {
+      "id": "heichaoji",
+      "title": { "zh-Hant": "黑潮集", "zh-Hans": "黑潮集" },
+      "reading": "heichaoji",
+      "author": "yang-hua",
+      "published": 1937,
+      "categories": ["poetry"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          {
+            "title": "黑潮集",
+            "revision": 421710,
+            "cut": ["(按：原文應該是「抹著嘴」)", " (按：另一說是黑潮集38的內容)", "(按：正確應該是「哪能」)"],
+            "cutSections": ["時人在《臺灣新文學》的註記", "編輯者註記"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chenguangji",
+      "title": { "zh-Hant": "晨光集", "zh-Hans": "晨光集" },
+      "reading": "chenguangji",
+      "author": "yang-hua",
+      "published": 1935,
+      "categories": ["poetry"],
+      "source": { "type": "wikisource", "pages": [{ "title": "晨光集", "revision": 421712 }] }
     },
     {
       "id": "xiyouji",

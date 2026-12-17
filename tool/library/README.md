@@ -40,7 +40,7 @@ Add an entry to `books` in `library/catalog.json`, with its author in
 | `source.type` | Fields | What the build does |
 |---|---|---|
 | `aozora` | `files`: the XHTML file URLs from the book's 図書カード | Keeps ruby, emphasis marks and indents; cuts chapters at 大見出し / 中見出し; keeps each file's 底本・入力・校正 record in the colophon. Vertical, right to left. |
-| `wikisource` | `pages` ([{ `title`, `revision`?, `section`? }]) or `subpagesOf` + `pattern` | Removes the site's header and navigation; replaces old printed glyphs; builds a zh-Hant (opencc t2tw) and a zh-Hans (t2s) edition; names every page and revision in the colophon under CC BY-SA 4.0. |
+| `wikisource` | `pages` ([{ `title`, `revision`?, `section`?, `name`?, `cut`?, `cutSections`?, `cutFootnotes`? }]) or `subpagesOf` + `pattern` | Removes the site's header and navigation; replaces old printed glyphs; builds a zh-Hant (opencc t2tw) and a zh-Hans (t2s) edition; names every page and revision in the colophon under CC BY-SA 4.0. `cut` (exact text), `cutSections` (h2 headings) and `cutFootnotes` take out notes a modern edition added, which aren't public domain; they need a `revision` and fail the build when they no longer match. |
 | `standard-ebooks` | `repository`, `commit` (40 hex) | Packages the repository's EPUB source at that commit unchanged, except that large SVG illustrations become JPEGs. |
 | `gutenberg` | `ebook` (number) | Only for an English book Standard Ebooks lacks. Removes Gutenberg's header, footer and licence, and fails if the name is still in the text. |
 
