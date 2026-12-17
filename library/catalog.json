@@ -78,6 +78,28 @@
     "yumeno-kyusaku": { "name": { "ja": "夢野久作" }, "reading": "ゆめのきゅうさく", "country": "JP", "died": 1936 },
     "okamoto-kido": { "name": { "ja": "岡本綺堂" }, "reading": "おかもときどう", "country": "JP", "died": 1939 },
     "higuchi-ichiyo": { "name": { "ja": "樋口一葉" }, "reading": "ひぐちいちよう", "country": "JP", "died": 1896 },
+    "hagiwara-sakutaro": { "name": { "ja": "萩原朔太郎" }, "reading": "はぎわらさくたろう", "country": "JP", "died": 1942 },
+    "niimi-nankichi": { "name": { "ja": "新美南吉" }, "reading": "にいみなんきち", "country": "JP", "died": 1943 },
+    "kamo-no-chomei": { "name": { "ja": "鴨長明" }, "reading": "かものちょうめい", "country": "JP", "died": 1216 },
+    "ki-no-tsurayuki": { "name": { "ja": "紀貫之" }, "reading": "きのつらゆき", "country": "JP", "died": 945 },
+    "fukuzawa-yukichi": { "name": { "ja": "福沢諭吉" }, "reading": "ふくざわゆきち", "country": "JP", "died": 1901 },
+    "hayama-yoshiki": { "name": { "ja": "葉山嘉樹" }, "reading": "はやまよしき", "country": "JP", "died": 1945 },
+    "ishikawa-takuboku": { "name": { "ja": "石川啄木" }, "reading": "いしかわたくぼく", "country": "JP", "died": 1912 },
+    "kobayashi-takiji": { "name": { "ja": "小林多喜二" }, "reading": "こばやしたきじ", "country": "JP", "died": 1933 },
+    "kosakai-fuboku": { "name": { "ja": "小酒井不木" }, "reading": "こさかいふぼく", "country": "JP", "died": 1929 },
+    "ozaki-koyo": { "name": { "ja": "尾崎紅葉" }, "reading": "おざきこうよう", "country": "JP", "died": 1903 },
+    "shimazaki-toson": { "name": { "ja": "島崎藤村" }, "reading": "しまざきとうそん", "country": "JP", "died": 1943 },
+    "izumi-kyoka": { "name": { "ja": "泉鏡花" }, "reading": "いずみきょうか", "country": "JP", "died": 1939 },
+    "ozaki-hosai": { "name": { "ja": "尾崎放哉" }, "reading": "おざきほうさい", "country": "JP", "died": 1926 },
+    "nakahara-chuya": { "name": { "ja": "中原中也" }, "reading": "なかはらちゅうや", "country": "JP", "died": 1937 },
+    "tayama-katai": { "name": { "ja": "田山花袋" }, "reading": "たやまかたい", "country": "JP", "died": 1930 },
+    "kikuchi-kan": { "name": { "ja": "菊池寛" }, "reading": "きくちかん", "country": "JP", "died": 1948 },
+    "arishima-takeo": { "name": { "ja": "有島武郎" }, "reading": "ありしまたけお", "country": "JP", "died": 1923 },
+    "futabatei-shimei": { "name": { "ja": "二葉亭四迷" }, "reading": "ふたばていしめい", "country": "JP", "died": 1909 },
+    "kunikida-doppo": { "name": { "ja": "国木田独歩" }, "reading": "くにきだどっぽ", "country": "JP", "died": 1908 },
+    "yokomitsu-riichi": { "name": { "ja": "横光利一" }, "reading": "よこみつりいち", "country": "JP", "died": 1947 },
+    "yagi-jukichi": { "name": { "ja": "八木重吉" }, "reading": "やぎじゅうきち", "country": "JP", "died": 1927 },
+    "ito-sachio": { "name": { "ja": "伊藤左千夫" }, "reading": "いとうさちお", "country": "JP", "died": 1913 },
     "lu-xun": { "name": { "zh-Hant": "魯迅", "zh-Hans": "鲁迅" }, "reading": "luxun", "country": "CN", "died": 1936 },
     "zhu-ziqing": { "name": { "zh-Hant": "朱自清", "zh-Hans": "朱自清" }, "reading": "zhuziqing", "country": "CN", "died": 1948 },
     "lai-he": { "name": { "zh-Hant": "賴和", "zh-Hans": "赖和" }, "reading": "laihe", "country": "TW", "died": 1943 },
@@ -258,6 +280,509 @@
       "published": 1896,
       "categories": ["novels"],
       "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000064/files/56041_54765.html"] }
+    },
+    {
+      "id": "kusamakura",
+      "title": { "ja": "草枕" },
+      "reading": "くさまくら",
+      "author": "natsume-soseki",
+      "published": 1906,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/776_14941.html"] }
+    },
+    {
+      "id": "sanshiro",
+      "title": { "ja": "三四郎" },
+      "reading": "さんしろう",
+      "author": "natsume-soseki",
+      "published": 1908,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/794_14946.html"] }
+    },
+    {
+      "id": "sorekara",
+      "title": { "ja": "それから" },
+      "reading": "それから",
+      "author": "natsume-soseki",
+      "published": 1909,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/56143_50921.html"] }
+    },
+    {
+      "id": "gubijinso",
+      "title": { "ja": "虞美人草" },
+      "reading": "ぐびじんそう",
+      "author": "natsume-soseki",
+      "published": 1907,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/761_14485.html"] }
+    },
+    {
+      "id": "kanikosen",
+      "title": { "ja": "蟹工船" },
+      "reading": "かにこうせん",
+      "author": "kobayashi-takiji",
+      "published": 1929,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000156/files/1465_16805.html"] }
+    },
+    {
+      "id": "hakai",
+      "title": { "ja": "破戒" },
+      "reading": "はかい",
+      "author": "shimazaki-toson",
+      "published": 1906,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000158/files/1502_24633.html"] }
+    },
+    {
+      "id": "yoake-mae",
+      "title": { "ja": "夜明け前" },
+      "reading": "よあけまえ",
+      "author": "shimazaki-toson",
+      "published": 1929,
+      "categories": ["novels"],
+      "source": {
+        "type": "aozora",
+        "files": [
+          "https://www.aozora.gr.jp/cards/000158/files/1504_14585.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1505_14586.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1506_14587.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1507_14593.html"
+        ]
+      }
+    },
+    {
+      "id": "konjiki-yasha",
+      "title": { "ja": "金色夜叉" },
+      "reading": "こんじきやしゃ",
+      "author": "ozaki-koyo",
+      "published": 1897,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000091/files/522_77785.html"] }
+    },
+    {
+      "id": "futon",
+      "title": { "ja": "蒲団" },
+      "reading": "ふとん",
+      "author": "tayama-katai",
+      "published": 1907,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000214/files/1669_8259.html"] }
+    },
+    {
+      "id": "ukigumo",
+      "title": { "ja": "浮雲" },
+      "reading": "うきぐも",
+      "author": "futabatei-shimei",
+      "published": 1887,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000006/files/1869_33656.html"] }
+    },
+    {
+      "id": "nogiku-no-haka",
+      "title": { "ja": "野菊の墓" },
+      "reading": "のぎくのはか",
+      "author": "ito-sachio",
+      "published": 1906,
+      "categories": ["novels"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000058/files/647_20406.html"] }
+    },
+    {
+      "id": "yamanashi",
+      "title": { "ja": "やまなし" },
+      "reading": "やまなし",
+      "author": "miyazawa-kenji",
+      "published": 1923,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/46605_31178.html"] }
+    },
+    {
+      "id": "yodaka-no-hoshi",
+      "title": { "ja": "よだかの星" },
+      "reading": "よだかのほし",
+      "author": "miyazawa-kenji",
+      "published": 1934,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/473_42318.html"] }
+    },
+    {
+      "id": "kaze-no-matasaburo",
+      "title": { "ja": "風の又三郎" },
+      "reading": "かぜのまたさぶろう",
+      "author": "miyazawa-kenji",
+      "published": 1934,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/462_15405.html"] }
+    },
+    {
+      "id": "otsuberu-to-zo",
+      "title": { "ja": "オツベルと象" },
+      "reading": "おつべるとぞう",
+      "author": "miyazawa-kenji",
+      "published": 1926,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/466_42316.html"] }
+    },
+    {
+      "id": "sero-hiki-no-goshu",
+      "title": { "ja": "セロ弾きのゴーシュ" },
+      "reading": "せろひきのごーしゅ",
+      "author": "miyazawa-kenji",
+      "published": 1934,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/470_15407.html"] }
+    },
+    {
+      "id": "gusukobudori-no-denki",
+      "title": { "ja": "グスコーブドリの伝記" },
+      "reading": "ぐすこーぶどりのでんき",
+      "author": "miyazawa-kenji",
+      "published": 1932,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/1924_14254.html"] }
+    },
+    {
+      "id": "tebukuro-wo-kaini",
+      "title": { "ja": "手袋を買いに" },
+      "reading": "てぶくろをかいに",
+      "author": "niimi-nankichi",
+      "published": 1943,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000121/files/637_13341.html"] }
+    },
+    {
+      "id": "gongitsune",
+      "title": { "ja": "ごん狐" },
+      "reading": "ごんぎつね",
+      "author": "niimi-nankichi",
+      "published": 1932,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000121/files/628_14895.html"] }
+    },
+    {
+      "id": "ojiisan-no-ranpu",
+      "title": { "ja": "おじいさんのランプ" },
+      "reading": "おじいさんのらんぷ",
+      "author": "niimi-nankichi",
+      "published": 1942,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000121/files/635_14853.html"] }
+    },
+    {
+      "id": "jigokuhen",
+      "title": { "ja": "地獄変" },
+      "reading": "じごくへん",
+      "author": "akutagawa-ryunosuke",
+      "published": 1918,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/60_15129.html"] }
+    },
+    {
+      "id": "torokko",
+      "title": { "ja": "トロッコ" },
+      "reading": "とろっこ",
+      "author": "akutagawa-ryunosuke",
+      "published": 1922,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/43016_16836.html"] }
+    },
+    {
+      "id": "kappa",
+      "title": { "ja": "河童" },
+      "reading": "かっぱ",
+      "author": "akutagawa-ryunosuke",
+      "published": 1927,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/45761_39095.html"] }
+    },
+    {
+      "id": "yabu-no-naka",
+      "title": { "ja": "藪の中" },
+      "reading": "やぶのなか",
+      "author": "akutagawa-ryunosuke",
+      "published": 1922,
+      "categories": ["short-stories", "mystery"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/24454_47036.html"] }
+    },
+    {
+      "id": "imogayu",
+      "title": { "ja": "芋粥" },
+      "reading": "いもがゆ",
+      "author": "akutagawa-ryunosuke",
+      "published": 1916,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/55_14824.html"] }
+    },
+    {
+      "id": "haguruma",
+      "title": { "ja": "歯車" },
+      "reading": "はぐるま",
+      "author": "akutagawa-ryunosuke",
+      "published": 1927,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/40_15151.html"] }
+    },
+    {
+      "id": "majutsu",
+      "title": { "ja": "魔術" },
+      "reading": "まじゅつ",
+      "author": "akutagawa-ryunosuke",
+      "published": 1920,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/95_15247.html"] }
+    },
+    {
+      "id": "maihime",
+      "title": { "ja": "舞姫" },
+      "reading": "まいひめ",
+      "author": "mori-ogai",
+      "published": 1890,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000129/files/2078_15963.html"] }
+    },
+    {
+      "id": "sakura-no-ki-no-shita-niwa",
+      "title": { "ja": "桜の樹の下には" },
+      "reading": "さくらのきのしたには",
+      "author": "kajii-motojiro",
+      "published": 1928,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000074/files/427_19793.html"] }
+    },
+    {
+      "id": "semento-daru-no-naka-no-tegami",
+      "title": { "ja": "セメント樽の中の手紙" },
+      "reading": "せめんとだるのなかのてがみ",
+      "author": "hayama-yoshiki",
+      "published": 1926,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000031/files/228_21664.html"] }
+    },
+    {
+      "id": "gekashitsu",
+      "title": { "ja": "外科室" },
+      "reading": "げかしつ",
+      "author": "izumi-kyoka",
+      "published": 1895,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000050/files/360_19397.html"] }
+    },
+    {
+      "id": "onshu-no-kanata-ni",
+      "title": { "ja": "恩讐の彼方に" },
+      "reading": "おんしゅうのかなたに",
+      "author": "kikuchi-kan",
+      "published": 1919,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000083/files/496_19866.html"] }
+    },
+    {
+      "id": "meijinden",
+      "title": { "ja": "名人伝" },
+      "reading": "めいじんでん",
+      "author": "nakajima-atsushi",
+      "published": 1942,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000119/files/621_14498.html"] }
+    },
+    {
+      "id": "hitofusa-no-budo",
+      "title": { "ja": "一房の葡萄" },
+      "reading": "ひとふさのぶどう",
+      "author": "arishima-takeo",
+      "published": 1920,
+      "categories": ["short-stories", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000025/files/211_20472.html"] }
+    },
+    {
+      "id": "mojika",
+      "title": { "ja": "文字禍" },
+      "reading": "もじか",
+      "author": "nakajima-atsushi",
+      "published": 1942,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000119/files/622_14497.html"] }
+    },
+    {
+      "id": "koya-hijiri",
+      "title": { "ja": "高野聖" },
+      "reading": "こうやひじり",
+      "author": "izumi-kyoka",
+      "published": 1900,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000050/files/521_20583.html"] }
+    },
+    {
+      "id": "hae",
+      "title": { "ja": "蠅" },
+      "reading": "はえ",
+      "author": "yokomitsu-riichi",
+      "published": 1923,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000168/files/2302_13371.html"] }
+    },
+    {
+      "id": "riryo",
+      "title": { "ja": "李陵" },
+      "reading": "りりょう",
+      "author": "nakajima-atsushi",
+      "published": 1943,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"] }
+    },
+    {
+      "id": "binzume-jigoku",
+      "title": { "ja": "瓶詰地獄" },
+      "reading": "びんづめじごく",
+      "author": "yumeno-kyusaku",
+      "published": 1928,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000096/files/2381_13352.html"] }
+    },
+    {
+      "id": "shojo-jigoku",
+      "title": { "ja": "少女地獄" },
+      "reading": "しょうじょじごく",
+      "author": "yumeno-kyusaku",
+      "published": 1936,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000096/files/935_23282.html"] }
+    },
+    {
+      "id": "renai-kyokusen",
+      "title": { "ja": "恋愛曲線" },
+      "reading": "れんあいきょくせん",
+      "author": "kosakai-fuboku",
+      "published": 1926,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000262/files/1458_14514.html"] }
+    },
+    {
+      "id": "ame-nimo-makezu",
+      "title": { "ja": "雨ニモマケズ" },
+      "reading": "あめにもまけず",
+      "author": "miyazawa-kenji",
+      "published": 1934,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/45630_23908.html"] }
+    },
+    {
+      "id": "haru-to-shura",
+      "title": { "ja": "春と修羅" },
+      "reading": "はるとしゅら",
+      "author": "miyazawa-kenji",
+      "published": 1924,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/1058_15403.html"] }
+    },
+    {
+      "id": "tsuki-ni-hoeru",
+      "title": { "ja": "月に吠える" },
+      "reading": "つきにほえる",
+      "author": "hagiwara-sakutaro",
+      "published": 1917,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000067/files/859_21656.html"] }
+    },
+    {
+      "id": "ichiaku-no-suna",
+      "title": { "ja": "一握の砂" },
+      "reading": "いちあくのすな",
+      "author": "ishikawa-takuboku",
+      "published": 1910,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000153/files/816_15786.html"] }
+    },
+    {
+      "id": "ozaki-hosai-senkushu",
+      "title": { "ja": "尾崎放哉選句集" },
+      "reading": "おざきほうさいせんくしゅう",
+      "author": "ozaki-hosai",
+      "published": 1926,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000195/files/974_318.html"] }
+    },
+    {
+      "id": "yagi-no-uta",
+      "title": { "ja": "山羊の歌" },
+      "reading": "やぎのうた",
+      "author": "nakahara-chuya",
+      "published": 1934,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000026/files/894_28272.html"] }
+    },
+    {
+      "id": "wakanashu",
+      "title": { "ja": "若菜集" },
+      "reading": "わかなしゅう",
+      "author": "shimazaki-toson",
+      "published": 1897,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000158/files/1508_18509.html"] }
+    },
+    {
+      "id": "aki-no-hitomi",
+      "title": { "ja": "秋の瞳" },
+      "reading": "あきのひとみ",
+      "author": "yagi-jukichi",
+      "published": 1925,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000013/files/11_20062.html"] }
+    },
+    {
+      "id": "aoneko",
+      "title": { "ja": "青猫" },
+      "reading": "あおねこ",
+      "author": "hagiwara-sakutaro",
+      "published": 1923,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000067/files/1768_18738.html"] }
+    },
+    {
+      "id": "gakumon-no-susume",
+      "title": { "ja": "学問のすすめ" },
+      "reading": "がくもんのすすめ",
+      "author": "fukuzawa-yukichi",
+      "published": 1872,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000296/files/47061_29420.html"] }
+    },
+    {
+      "id": "shuju-no-kotoba",
+      "title": { "ja": "侏儒の言葉" },
+      "reading": "しゅじゅのことば",
+      "author": "akutagawa-ryunosuke",
+      "published": 1927,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/158_15132.html"] }
+    },
+    {
+      "id": "musashino",
+      "title": { "ja": "武蔵野" },
+      "reading": "むさしの",
+      "author": "kunikida-doppo",
+      "published": 1898,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000038/files/329_15886.html"] }
+    },
+    {
+      "id": "hojoki",
+      "title": { "ja": "方丈記" },
+      "reading": "ほうじょうき",
+      "author": "kamo-no-chomei",
+      "published": 1212,
+      "categories": ["classics", "essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000196/files/975_15935.html"] }
+    },
+    {
+      "id": "tosa-nikki",
+      "title": { "ja": "土佐日記" },
+      "reading": "とさにっき",
+      "author": "ki-no-tsurayuki",
+      "published": 935,
+      "categories": ["classics", "essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000155/files/832_16016.html"] }
     },
     {
       "id": "beiying",
