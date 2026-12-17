@@ -90,7 +90,6 @@
     "ozaki-koyo": { "name": { "ja": "尾崎紅葉" }, "reading": "おざきこうよう", "country": "JP", "died": 1903 },
     "shimazaki-toson": { "name": { "ja": "島崎藤村" }, "reading": "しまざきとうそん", "country": "JP", "died": 1943 },
     "izumi-kyoka": { "name": { "ja": "泉鏡花" }, "reading": "いずみきょうか", "country": "JP", "died": 1939 },
-    "ozaki-hosai": { "name": { "ja": "尾崎放哉" }, "reading": "おざきほうさい", "country": "JP", "died": 1926 },
     "nakahara-chuya": { "name": { "ja": "中原中也" }, "reading": "なかはらちゅうや", "country": "JP", "died": 1937 },
     "tayama-katai": { "name": { "ja": "田山花袋" }, "reading": "たやまかたい", "country": "JP", "died": 1930 },
     "kikuchi-kan": { "name": { "ja": "菊池寛" }, "reading": "きくちかん", "country": "JP", "died": 1948 },
@@ -693,15 +692,6 @@
       "published": 1910,
       "categories": ["poetry"],
       "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000153/files/816_15786.html"] }
-    },
-    {
-      "id": "ozaki-hosai-senkushu",
-      "title": { "ja": "尾崎放哉選句集" },
-      "reading": "おざきほうさいせんくしゅう",
-      "author": "ozaki-hosai",
-      "published": 1926,
-      "categories": ["poetry"],
-      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000195/files/974_318.html"] }
     },
     {
       "id": "yagi-no-uta",
