@@ -369,7 +369,7 @@
       "published": 1926,
       "starter": true,
       "categories": ["short-stories"],
-      "source": { "type": "wikisource", "pages": [{ "title": "一桿稱仔", "revision": 11117070 }] }
+      "source": { "type": "wikisource", "pages": [{ "title": "一桿稱仔", "revision": 11117070, "cut": ["(ㄉㄧˊ)"] }] }
     },
     {
       "id": "laihe-xiaoshuoji",
@@ -381,14 +381,19 @@
       "source": {
         "type": "wikisource",
         "pages": [
-          { "title": "鬥鬧熱" },
-          { "title": "一桿稱仔" },
-          { "title": "補大人 (小說)", "name": "補大人" },
-          { "title": "不如意的過年" },
-          { "title": "前進" },
-          { "title": "蛇先生" },
-          { "title": "惹事" },
-          { "title": "善訟的人的故事" }
+          { "title": "鬥鬧熱", "revision": 2551436, "cut": ["（頭老，地方領導人。舍，對搢紳子弟或有錢人的尊稱。）"] },
+          { "title": "一桿稱仔", "revision": 11117070, "cut": ["(ㄉㄧˊ)"] },
+          {
+            "title": "補大人 (小說)",
+            "name": "補大人",
+            "revision": 2403943,
+            "cut": ["(林瑞明註：指補大人的妻子。)", "(林瑞明註：誤字，應為「罵」。)", "(林瑞明註：不行)"]
+          },
+          { "title": "不如意的過年", "revision": 2390939 },
+          { "title": "前進", "revision": 1751836 },
+          { "title": "蛇先生", "revision": 2515361, "cut": ["（疑為法律二字）"] },
+          { "title": "惹事", "revision": 1752285, "cut": ["（日語，小姐）"] },
+          { "title": "善訟的人的故事", "revision": 1752286, "cutFootnotes": true }
         ]
       }
     },
@@ -408,7 +413,7 @@
       "author": "yang-hua",
       "published": 1935,
       "categories": ["short-stories"],
-      "source": { "type": "wikisource", "pages": [{ "title": "薄命", "revision": 427213 }] }
+      "source": { "type": "wikisource", "pages": [{ "title": "薄命", "revision": 427213, "cut": ["(「鋼琴」的翻譯詞)"] }] }
     },
     {
       "id": "heichaoji",
@@ -417,7 +422,17 @@
       "author": "yang-hua",
       "published": 1937,
       "categories": ["poetry"],
-      "source": { "type": "wikisource", "pages": [{ "title": "黑潮集", "revision": 421710 }] }
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          {
+            "title": "黑潮集",
+            "revision": 421710,
+            "cut": ["(按：原文應該是「抹著嘴」)", " (按：另一說是黑潮集38的內容)", "(按：正確應該是「哪能」)"],
+            "cutSections": ["時人在《臺灣新文學》的註記", "編輯者註記"]
+          }
+        ]
+      }
     },
     {
       "id": "chenguangji",
