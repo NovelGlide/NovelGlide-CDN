@@ -113,6 +113,12 @@ describe('OPDS feeds', () => {
         assert.match(index, /<dc:language>ja<\/dc:language><dc:issued>1915<\/dc:issued>/);
     });
 
+    it('names each work and author by an id that is the same in every language', () => {
+        const index = feeds().files.get('opds/ja/index.xml');
+        assert.match(index, /<dc:identifier>urn:novelglide:work:rashomon<\/dc:identifier>/);
+        assert.match(index, /<author><name>芥川龍之介<\/name><uri>urn:novelglide:author:a<\/uri><\/author>/);
+    });
+
     it('has a facet per used category and author, the shown one active', () => {
         const { files } = feeds();
         const category = files.get('opds/ja/category/short-stories.xml');

@@ -65,8 +65,10 @@ export class OpdsWriter {
             '<entry>',
             `<title>${xhtmlWriter.escapeText(edition.title)}</title>`,
             `<id>urn:novelglide:library:${language}:${book.id}</id>`,
+            // The same in every language, so an app can group one work's editions.
+            `<dc:identifier>urn:novelglide:work:${book.id}</dc:identifier>`,
             `<updated>${updated}</updated>`,
-            `<author><name>${xhtmlWriter.escapeText(edition.author.displayName)}</name></author>`,
+            `<author><name>${xhtmlWriter.escapeText(edition.author.displayName)}</name><uri>urn:novelglide:author:${edition.author.id}</uri></author>`,
             `<dc:language>${language}</dc:language>`,
             `<dc:issued>${book.published}</dc:issued>`,
             ...categories,
