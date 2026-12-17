@@ -1,0 +1,58 @@
+name: Purge the library cache
+
+# Purges the library Worker's cached responses from Cloudflare's cache, in
+# every data center, without publishing anything. publish-library.yml already
+# purges what each publish changes; run this when that purge failed or a
+# cached copy has to go now.
+#
+# With no paths, everything cached for the library host is purged. With
+# paths, only those: bucket keys such as `opds/ja/index.xml`,
+# `books/ja/kokoro.epub` or `search/ja.json` (every cached search of that
+# language), separated by spaces or new lines.
+
+on:
+  workflow_dispatch:
+    inputs:
+      paths:
+        description: "Bucket keys to purge (space separated); empty purges the whole library host"
+        type: string
+        default: ""
+      dry_run:
+        description: "Show what would be purged, but do not purge"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: purge-library-cache
+  cancel-in-progress: false
+
+jobs:
+  purge:
+    # The purge token lives in the `cdn-publish` environment, limited to main.
+    environment: cdn-publish
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+        with:
+          sparse-checkout: tool/library/purge-cache.sh
+          sparse-checkout-cone-mode: false
+
+      - name: Purge
+        env:
+          LIBRARY_HOST: ${{ secrets.LIBRARY_HOST }}
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+          CF_PURGE_TOKEN: ${{ secrets.CF_PURGE_TOKEN }}
+          PATHS: ${{ inputs.paths }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          flags=()
+          if [ "$DRY_RUN" = "true" ]; then flags+=(--dry-run); fi
+          if [ -z "${PATHS//[[:space:]]/}" ]; then
+            tool/library/purge-cache.sh "${flags[@]}" --all
+          else
+            tr -s '[:space:]' '\n' <<<"$PATHS" | sed 's|^/||' \
+              | tool/library/purge-cache.sh "${flags[@]}"
+          fi
