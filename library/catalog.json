@@ -114,7 +114,49 @@
     "mary-shelley": { "name": { "en": "Mary Shelley" }, "country": "GB", "died": 1851 },
     "bram-stoker": { "name": { "en": "Bram Stoker" }, "country": "IE", "died": 1912 },
     "herman-melville": { "name": { "en": "Herman Melville" }, "country": "US", "died": 1891 },
-    "f-scott-fitzgerald": { "name": { "en": "F. Scott Fitzgerald" }, "country": "US", "died": 1940 }
+    "f-scott-fitzgerald": { "name": { "en": "F. Scott Fitzgerald" }, "country": "US", "died": 1940 },
+    "charlotte-bronte": { "name": { "en": "Charlotte Brontë" }, "country": "GB", "died": 1855 },
+    "emily-bronte": { "name": { "en": "Emily Brontë" }, "country": "GB", "died": 1848 },
+    "anne-bronte": { "name": { "en": "Anne Brontë" }, "country": "GB", "died": 1849 },
+    "charles-dickens": { "name": { "en": "Charles Dickens" }, "country": "GB", "died": 1870 },
+    "mark-twain": { "name": { "en": "Mark Twain" }, "country": "US", "died": 1910 },
+    "oscar-wilde": { "name": { "en": "Oscar Wilde" }, "country": "IE", "died": 1900 },
+    "robert-louis-stevenson": { "name": { "en": "Robert Louis Stevenson" }, "country": "GB", "died": 1894 },
+    "h-g-wells": { "name": { "en": "H. G. Wells" }, "country": "GB", "died": 1946 },
+    "jack-london": { "name": { "en": "Jack London" }, "country": "US", "died": 1916 },
+    "louisa-may-alcott": { "name": { "en": "Louisa May Alcott" }, "country": "US", "died": 1888 },
+    "nathaniel-hawthorne": { "name": { "en": "Nathaniel Hawthorne" }, "country": "US", "died": 1864 },
+    "thomas-hardy": { "name": { "en": "Thomas Hardy" }, "country": "GB", "died": 1928 },
+    "george-eliot": { "name": { "en": "George Eliot" }, "country": "GB", "died": 1880 },
+    "virginia-woolf": { "name": { "en": "Virginia Woolf" }, "country": "GB", "died": 1941 },
+    "edith-wharton": { "name": { "en": "Edith Wharton" }, "country": "US", "died": 1937 },
+    "kate-chopin": { "name": { "en": "Kate Chopin" }, "country": "US", "died": 1904 },
+    "james-joyce": { "name": { "en": "James Joyce" }, "country": "IE", "died": 1941 },
+    "jonathan-swift": { "name": { "en": "Jonathan Swift" }, "country": "IE", "died": 1745 },
+    "daniel-defoe": { "name": { "en": "Daniel Defoe" }, "country": "GB", "died": 1731 },
+    "edgar-rice-burroughs": { "name": { "en": "Edgar Rice Burroughs" }, "country": "US", "died": 1950 },
+    "henry-james": { "name": { "en": "Henry James" }, "country": "US", "died": 1916 },
+    "g-k-chesterton": { "name": { "en": "G. K. Chesterton" }, "country": "GB", "died": 1936 },
+    "wilkie-collins": { "name": { "en": "Wilkie Collins" }, "country": "GB", "died": 1889 },
+    "john-buchan": { "name": { "en": "John Buchan" }, "country": "GB", "died": 1940 },
+    "l-m-montgomery": { "name": { "en": "L. M. Montgomery" }, "country": "CA", "died": 1942 },
+    "frances-hodgson-burnett": { "name": { "en": "Frances Hodgson Burnett" }, "country": "US", "died": 1924 },
+    "j-m-barrie": { "name": { "en": "J. M. Barrie" }, "country": "GB", "died": 1937 },
+    "kenneth-grahame": { "name": { "en": "Kenneth Grahame" }, "country": "GB", "died": 1932 },
+    "l-frank-baum": { "name": { "en": "L. Frank Baum" }, "country": "US", "died": 1919 },
+    "rudyard-kipling": { "name": { "en": "Rudyard Kipling" }, "country": "GB", "died": 1936 },
+    "anna-sewell": { "name": { "en": "Anna Sewell" }, "country": "GB", "died": 1878 },
+    "e-nesbit": { "name": { "en": "E. Nesbit" }, "country": "GB", "died": 1924 },
+    "beatrix-potter": { "name": { "en": "Beatrix Potter" }, "country": "GB", "died": 1943 },
+    "edgar-allan-poe": { "name": { "en": "Edgar Allan Poe" }, "country": "US", "died": 1849 },
+    "joseph-conrad": { "name": { "en": "Joseph Conrad" }, "country": "GB", "died": 1924 },
+    "saki": { "name": { "en": "Saki" }, "country": "GB", "died": 1916 },
+    "washington-irving": { "name": { "en": "Washington Irving" }, "country": "US", "died": 1859 },
+    "william-shakespeare": { "name": { "en": "William Shakespeare" }, "country": "GB", "died": 1616 },
+    "john-keats": { "name": { "en": "John Keats" }, "country": "GB", "died": 1821 },
+    "walt-whitman": { "name": { "en": "Walt Whitman" }, "country": "US", "died": 1892 },
+    "henry-david-thoreau": { "name": { "en": "Henry David Thoreau" }, "country": "US", "died": 1862 },
+    "ralph-waldo-emerson": { "name": { "en": "Ralph Waldo Emerson" }, "country": "US", "died": 1882 }
   },
   "books": [
     {
@@ -1060,6 +1102,606 @@
       "published": 1925,
       "categories": ["novels"],
       "source": { "type": "standard-ebooks", "repository": "f-scott-fitzgerald_the-great-gatsby", "commit": "e20e2dea21971a51c56f64fb2614941e90c695a2" }
+    },
+    {
+      "id": "emma",
+      "title": { "en": "Emma" },
+      "author": "jane-austen",
+      "published": 1815,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jane-austen_emma", "commit": "68be953da29805a3f0474027f65727c917064c03" }
+    },
+    {
+      "id": "sense-and-sensibility",
+      "title": { "en": "Sense and Sensibility" },
+      "author": "jane-austen",
+      "published": 1811,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jane-austen_sense-and-sensibility", "commit": "e6aa99ad084e9c04464657f289be38852d9641b9" }
+    },
+    {
+      "id": "persuasion",
+      "title": { "en": "Persuasion" },
+      "author": "jane-austen",
+      "published": 1817,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jane-austen_persuasion", "commit": "bfb6a80fb30d5f5925fcaffc451bb80ac18a9e07" }
+    },
+    {
+      "id": "northanger-abbey",
+      "title": { "en": "Northanger Abbey" },
+      "author": "jane-austen",
+      "published": 1817,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jane-austen_northanger-abbey", "commit": "04dd8991635862573deae71bd05f6e8c0a06a720" }
+    },
+    {
+      "id": "jane-eyre",
+      "title": { "en": "Jane Eyre" },
+      "author": "charlotte-bronte",
+      "published": 1847,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charlotte-bronte_jane-eyre", "commit": "6a2cb554ef80e6fd0882dcecab4fc06ce2298526" }
+    },
+    {
+      "id": "wuthering-heights",
+      "title": { "en": "Wuthering Heights" },
+      "author": "emily-bronte",
+      "published": 1847,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "emily-bronte_wuthering-heights", "commit": "69a0452a15a67f9c0f3119efe53115adb269d738" }
+    },
+    {
+      "id": "the-tenant-of-wildfell-hall",
+      "title": { "en": "The Tenant of Wildfell Hall" },
+      "author": "anne-bronte",
+      "published": 1848,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "anne-bronte_the-tenant-of-wildfell-hall", "commit": "a771a1e502fff3e006b804734f6b09bc457ef702" }
+    },
+    {
+      "id": "great-expectations",
+      "title": { "en": "Great Expectations" },
+      "author": "charles-dickens",
+      "published": 1861,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charles-dickens_great-expectations", "commit": "deff5fe62fd63779be728da541874268a0ba6458" }
+    },
+    {
+      "id": "a-tale-of-two-cities",
+      "title": { "en": "A Tale of Two Cities" },
+      "author": "charles-dickens",
+      "published": 1859,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charles-dickens_a-tale-of-two-cities", "commit": "2591bde1e3645c89e0687cea9bc30b23f491b063" }
+    },
+    {
+      "id": "oliver-twist",
+      "title": { "en": "Oliver Twist" },
+      "author": "charles-dickens",
+      "published": 1838,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charles-dickens_oliver-twist", "commit": "67f11fe3c47929935889ceccd635438abf6cb9b7" }
+    },
+    {
+      "id": "david-copperfield",
+      "title": { "en": "David Copperfield" },
+      "author": "charles-dickens",
+      "published": 1850,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charles-dickens_david-copperfield", "commit": "b0ee4276f9d8e9b736c2cc9d12d41c1abcd0796c" }
+    },
+    {
+      "id": "a-christmas-carol",
+      "title": { "en": "A Christmas Carol" },
+      "author": "charles-dickens",
+      "published": 1843,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "charles-dickens_a-christmas-carol", "commit": "c869b75c7c9c89bb5dcc26cfea1f819dd57709f2" }
+    },
+    {
+      "id": "the-adventures-of-tom-sawyer",
+      "title": { "en": "The Adventures of Tom Sawyer" },
+      "author": "mark-twain",
+      "published": 1876,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "mark-twain_the-adventures-of-tom-sawyer", "commit": "ec755afdc6639a0141da9418a1b9574b73487752" }
+    },
+    {
+      "id": "the-adventures-of-huckleberry-finn",
+      "title": { "en": "The Adventures of Huckleberry Finn" },
+      "author": "mark-twain",
+      "published": 1884,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "mark-twain_the-adventures-of-huckleberry-finn", "commit": "bc5d473a5c0b7191279372c6ea87ed1a4501389c" }
+    },
+    {
+      "id": "the-picture-of-dorian-gray",
+      "title": { "en": "The Picture of Dorian Gray" },
+      "author": "oscar-wilde",
+      "published": 1890,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "oscar-wilde_the-picture-of-dorian-gray", "commit": "fddca514b83fea1926433e29546e1f814f7d1068" }
+    },
+    {
+      "id": "treasure-island",
+      "title": { "en": "Treasure Island" },
+      "author": "robert-louis-stevenson",
+      "published": 1883,
+      "categories": ["novels", "childrens"],
+      "source": { "type": "standard-ebooks", "repository": "robert-louis-stevenson_treasure-island", "commit": "5fcd77dc7a3814c11d258ad2364b9303c387b687" }
+    },
+    {
+      "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "title": { "en": "The Strange Case of Dr. Jekyll and Mr. Hyde" },
+      "author": "robert-louis-stevenson",
+      "published": 1886,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "robert-louis-stevenson_the-strange-case-of-dr-jekyll-and-mr-hyde", "commit": "f20c867f2cd7cb5fc772a2760ab442d9de6e9817" }
+    },
+    {
+      "id": "the-time-machine",
+      "title": { "en": "The Time Machine" },
+      "author": "h-g-wells",
+      "published": 1895,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "h-g-wells_the-time-machine", "commit": "fbd98543d4195ffdd8dbb90facb4309223bcb147" }
+    },
+    {
+      "id": "the-war-of-the-worlds",
+      "title": { "en": "The War of the Worlds" },
+      "author": "h-g-wells",
+      "published": 1898,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "h-g-wells_the-war-of-the-worlds", "commit": "56688235f2d25f7380e745262eac558976940da8" }
+    },
+    {
+      "id": "the-invisible-man",
+      "title": { "en": "The Invisible Man" },
+      "author": "h-g-wells",
+      "published": 1897,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "h-g-wells_the-invisible-man", "commit": "58775131dd1a3a1f55f871d9f4a01c18b5f0b482" }
+    },
+    {
+      "id": "the-call-of-the-wild",
+      "title": { "en": "The Call of the Wild" },
+      "author": "jack-london",
+      "published": 1903,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jack-london_the-call-of-the-wild", "commit": "72ac0731dd311963f207a576fa28580e8f26640d" }
+    },
+    {
+      "id": "white-fang",
+      "title": { "en": "White Fang" },
+      "author": "jack-london",
+      "published": 1906,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jack-london_white-fang", "commit": "6a17d530b78c1813aa37b4931c25eec9ac0cf69c" }
+    },
+    {
+      "id": "little-women",
+      "title": { "en": "Little Women" },
+      "author": "louisa-may-alcott",
+      "published": 1868,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "louisa-may-alcott_little-women", "commit": "279cdbb9a6885afd1b1321d8c1b687d6448199cf" }
+    },
+    {
+      "id": "the-scarlet-letter",
+      "title": { "en": "The Scarlet Letter" },
+      "author": "nathaniel-hawthorne",
+      "published": 1850,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "nathaniel-hawthorne_the-scarlet-letter", "commit": "21475b7268ee95147bd3e42f8d10abfd287fbd9c" }
+    },
+    {
+      "id": "tess-of-the-durbervilles",
+      "title": { "en": "Tess of the d’Urbervilles" },
+      "author": "thomas-hardy",
+      "published": 1891,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "thomas-hardy_tess-of-the-durbervilles", "commit": "e18ca22e77232796dc7c693fb629dfd6d66311eb" }
+    },
+    {
+      "id": "middlemarch",
+      "title": { "en": "Middlemarch" },
+      "author": "george-eliot",
+      "published": 1871,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "george-eliot_middlemarch", "commit": "2e392f168d49b54abfca7c2731a52847c5e96863" }
+    },
+    {
+      "id": "mrs-dalloway",
+      "title": { "en": "Mrs. Dalloway" },
+      "author": "virginia-woolf",
+      "published": 1925,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "virginia-woolf_mrs-dalloway", "commit": "0bf67e500f4b8c878ef62395f303991b0af4cb2a" }
+    },
+    {
+      "id": "to-the-lighthouse",
+      "title": { "en": "To the Lighthouse" },
+      "author": "virginia-woolf",
+      "published": 1927,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "virginia-woolf_to-the-lighthouse", "commit": "cdd07910623bed8db6ae399ad8694cedf3b74b31" }
+    },
+    {
+      "id": "the-age-of-innocence",
+      "title": { "en": "The Age of Innocence" },
+      "author": "edith-wharton",
+      "published": 1920,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "edith-wharton_the-age-of-innocence", "commit": "33e101692c62d5da15dcc7bd77b2d7b54ad6d946" }
+    },
+    {
+      "id": "the-awakening",
+      "title": { "en": "The Awakening" },
+      "author": "kate-chopin",
+      "published": 1899,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "kate-chopin_the-awakening", "commit": "53452594eafd5e1766bc1323cd34a3ced0beeb28" }
+    },
+    {
+      "id": "this-side-of-paradise",
+      "title": { "en": "This Side of Paradise" },
+      "author": "f-scott-fitzgerald",
+      "published": 1920,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "f-scott-fitzgerald_this-side-of-paradise", "commit": "64a54db9580a2b4587fad0f35229f209a611c373" }
+    },
+    {
+      "id": "a-portrait-of-the-artist-as-a-young-man",
+      "title": { "en": "A Portrait of the Artist as a Young Man" },
+      "author": "james-joyce",
+      "published": 1916,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "james-joyce_a-portrait-of-the-artist-as-a-young-man", "commit": "4dd8152df59c37950e8c08bd816b72de13f2fc6c" }
+    },
+    {
+      "id": "gullivers-travels",
+      "title": { "en": "Gulliver’s Travels" },
+      "author": "jonathan-swift",
+      "published": 1726,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "jonathan-swift_gullivers-travels", "commit": "be4a1b631da29fda52c10348361f8916cf623d32" }
+    },
+    {
+      "id": "the-life-and-adventures-of-robinson-crusoe",
+      "title": { "en": "The Life and Adventures of Robinson Crusoe" },
+      "author": "daniel-defoe",
+      "published": 1719,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "daniel-defoe_the-life-and-adventures-of-robinson-crusoe", "commit": "0e163b0669fae119cf7450aa3cfc847a978966b1" }
+    },
+    {
+      "id": "tarzan-of-the-apes",
+      "title": { "en": "Tarzan of the Apes" },
+      "author": "edgar-rice-burroughs",
+      "published": 1912,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-rice-burroughs_tarzan-of-the-apes", "commit": "47b5ec3d598f58a07c0061437ac2ebfcc5899184" }
+    },
+    {
+      "id": "a-princess-of-mars",
+      "title": { "en": "A Princess of Mars" },
+      "author": "edgar-rice-burroughs",
+      "published": 1912,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-rice-burroughs_a-princess-of-mars", "commit": "926737a211e632a9597bf6b874e1df34a326725c" }
+    },
+    {
+      "id": "the-turn-of-the-screw",
+      "title": { "en": "The Turn of the Screw" },
+      "author": "henry-james",
+      "published": 1898,
+      "categories": ["novels"],
+      "source": { "type": "standard-ebooks", "repository": "henry-james_the-turn-of-the-screw", "commit": "881a0bf3da13af3044fbb07252cdf080a1ee2d84" }
+    },
+    {
+      "id": "the-hound-of-the-baskervilles",
+      "title": { "en": "The Hound of the Baskervilles" },
+      "author": "arthur-conan-doyle",
+      "published": 1902,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "arthur-conan-doyle_the-hound-of-the-baskervilles", "commit": "fee16ecc2adbcbcfcb877ce61002c9cf7d21b45b" }
+    },
+    {
+      "id": "a-study-in-scarlet",
+      "title": { "en": "A Study in Scarlet" },
+      "author": "arthur-conan-doyle",
+      "published": 1887,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "arthur-conan-doyle_a-study-in-scarlet", "commit": "0b147365ae9151d5c75d9bdce96b005ec8e98edc" }
+    },
+    {
+      "id": "the-sign-of-the-four",
+      "title": { "en": "The Sign of the Four" },
+      "author": "arthur-conan-doyle",
+      "published": 1890,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "arthur-conan-doyle_the-sign-of-the-four", "commit": "97386e1f494bed3c34278c7b43ce2c57d5ff3962" }
+    },
+    {
+      "id": "the-memoirs-of-sherlock-holmes",
+      "title": { "en": "The Memoirs of Sherlock Holmes" },
+      "author": "arthur-conan-doyle",
+      "published": 1893,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "arthur-conan-doyle_the-memoirs-of-sherlock-holmes", "commit": "c71ca13457d31f6c0615421f9031932d43af5e28" }
+    },
+    {
+      "id": "the-innocence-of-father-brown",
+      "title": { "en": "The Innocence of Father Brown" },
+      "author": "g-k-chesterton",
+      "published": 1911,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "g-k-chesterton_the-innocence-of-father-brown", "commit": "ba851874b9747da9e49af40c29d9cf733d06e17a" }
+    },
+    {
+      "id": "the-man-who-was-thursday",
+      "title": { "en": "The Man Who Was Thursday" },
+      "author": "g-k-chesterton",
+      "published": 1908,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "g-k-chesterton_the-man-who-was-thursday", "commit": "99b22a63aca699752b6b44cba92a0fbaf63d9de4" }
+    },
+    {
+      "id": "the-moonstone",
+      "title": { "en": "The Moonstone" },
+      "author": "wilkie-collins",
+      "published": 1868,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "wilkie-collins_the-moonstone", "commit": "f5d95ead09e1be3bbfdbd1de783dc5058846732a" }
+    },
+    {
+      "id": "the-woman-in-white",
+      "title": { "en": "The Woman in White" },
+      "author": "wilkie-collins",
+      "published": 1859,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "wilkie-collins_the-woman-in-white", "commit": "c310078fda7656e47f7e97e46836f43ba6552e9b" }
+    },
+    {
+      "id": "the-thirty-nine-steps",
+      "title": { "en": "The Thirty-Nine Steps" },
+      "author": "john-buchan",
+      "published": 1915,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "john-buchan_the-thirty-nine-steps", "commit": "257057d40635aae67b59142b90abf27a2d4e6a53" }
+    },
+    {
+      "id": "through-the-looking-glass",
+      "title": { "en": "Through the Looking-Glass" },
+      "author": "lewis-carroll",
+      "published": 1871,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "lewis-carroll_through-the-looking-glass", "commit": "9a3cdfa780f3fb806df38414a2691f1ee8ba2458" }
+    },
+    {
+      "id": "anne-of-green-gables",
+      "title": { "en": "Anne of Green Gables" },
+      "author": "l-m-montgomery",
+      "published": 1908,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "l-m-montgomery_anne-of-green-gables", "commit": "ad1a2d7555fe1399a6ed380f7c3b4b8847b55cfc" }
+    },
+    {
+      "id": "the-secret-garden",
+      "title": { "en": "The Secret Garden" },
+      "author": "frances-hodgson-burnett",
+      "published": 1911,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "frances-hodgson-burnett_the-secret-garden", "commit": "092c49544e2120ebbd6f5f3a270bacb919285015" }
+    },
+    {
+      "id": "a-little-princess",
+      "title": { "en": "A Little Princess" },
+      "author": "frances-hodgson-burnett",
+      "published": 1905,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "frances-hodgson-burnett_a-little-princess", "commit": "abc4991b27ab7410904e528705ebf39bd73a1e54" }
+    },
+    {
+      "id": "peter-and-wendy",
+      "title": { "en": "Peter and Wendy" },
+      "author": "j-m-barrie",
+      "published": 1911,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "j-m-barrie_peter-and-wendy", "commit": "fb6c76ae5fac83160f018f50074ce57acdd555af" }
+    },
+    {
+      "id": "the-wind-in-the-willows",
+      "title": { "en": "The Wind in the Willows" },
+      "author": "kenneth-grahame",
+      "published": 1908,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "kenneth-grahame_the-wind-in-the-willows", "commit": "719d61fdd8bc496b1ffb886f1fb759555e5e8375" }
+    },
+    {
+      "id": "the-wonderful-wizard-of-oz",
+      "title": { "en": "The Wonderful Wizard of Oz" },
+      "author": "l-frank-baum",
+      "published": 1900,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "l-frank-baum_the-wonderful-wizard-of-oz", "commit": "d302aeba0373fcef5224c12e36728c477f22fbb8" }
+    },
+    {
+      "id": "the-jungle-book",
+      "title": { "en": "The Jungle Book" },
+      "author": "rudyard-kipling",
+      "published": 1894,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "rudyard-kipling_the-jungle-book", "commit": "0665450b449e4853e80f283c6d35775d4f8046e3" }
+    },
+    {
+      "id": "just-so-stories",
+      "title": { "en": "Just So Stories" },
+      "author": "rudyard-kipling",
+      "published": 1902,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "rudyard-kipling_just-so-stories", "commit": "0fdd38912c3260cdb46d098fcafab3c8f6eb594a" }
+    },
+    {
+      "id": "black-beauty",
+      "title": { "en": "Black Beauty" },
+      "author": "anna-sewell",
+      "published": 1877,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "anna-sewell_black-beauty", "commit": "4464ece37a31f6a72bab07c2ca55a1bbd38c3ad4" }
+    },
+    {
+      "id": "the-railway-children",
+      "title": { "en": "The Railway Children" },
+      "author": "e-nesbit",
+      "published": 1906,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "e-nesbit_the-railway-children", "commit": "46d51142c180605d6e1f4d921305f7582a783184" }
+    },
+    {
+      "id": "five-children-and-it",
+      "title": { "en": "Five Children and It" },
+      "author": "e-nesbit",
+      "published": 1902,
+      "categories": ["childrens", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "e-nesbit_five-children-and-it", "commit": "9e851845448f87b1308a752aa709d6f2c3506fcf" }
+    },
+    {
+      "id": "beatrix-potter-short-fiction",
+      "title": { "en": "Short Fiction" },
+      "author": "beatrix-potter",
+      "published": 1902,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "beatrix-potter_short-fiction", "commit": "258d566b36292f6894d5b876790ca14743e7a44f" }
+    },
+    {
+      "id": "edgar-allan-poe-short-fiction",
+      "title": { "en": "Short Fiction" },
+      "author": "edgar-allan-poe",
+      "published": 1832,
+      "categories": ["short-stories", "mystery"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-allan-poe_short-fiction", "commit": "e6c92d42e9835729b12ab9ad5a822abb38c91f02" }
+    },
+    {
+      "id": "joseph-conrad-short-fiction",
+      "title": { "en": "Short Fiction" },
+      "author": "joseph-conrad",
+      "published": 1896,
+      "categories": ["short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "joseph-conrad_short-fiction", "commit": "1c2d6ef9259beceebf91123b92a01ddc134e85fd" }
+    },
+    {
+      "id": "saki-short-fiction",
+      "title": { "en": "Short Fiction" },
+      "author": "saki",
+      "published": 1904,
+      "categories": ["short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "saki_short-fiction", "commit": "e5cc22ba01a9e6601a80fc3f543c9047d200b6cf" }
+    },
+    {
+      "id": "herman-melville-short-fiction",
+      "title": { "en": "Short Fiction" },
+      "author": "herman-melville",
+      "published": 1853,
+      "categories": ["short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "herman-melville_short-fiction", "commit": "0b189a04150ba3973bf985c2f4b9827dda28fd58" }
+    },
+    {
+      "id": "dubliners",
+      "title": { "en": "Dubliners" },
+      "author": "james-joyce",
+      "published": 1914,
+      "categories": ["short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "james-joyce_dubliners", "commit": "cc85bb3d5856d30fbac8899e2f22e83c02f41f6b" }
+    },
+    {
+      "id": "the-sketch-book-of-geoffrey-crayon-gent",
+      "title": { "en": "The Sketchbook of Geoffrey Crayon, Gent." },
+      "author": "washington-irving",
+      "published": 1819,
+      "categories": ["short-stories", "essays"],
+      "source": { "type": "standard-ebooks", "repository": "washington-irving_the-sketch-book-of-geoffrey-crayon-gent", "commit": "460b98b672a87dcb6bb40cffe802e83662b8b349" }
+    },
+    {
+      "id": "edgar-allan-poe-poetry",
+      "title": { "en": "Poetry" },
+      "author": "edgar-allan-poe",
+      "published": 1827,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-allan-poe_poetry", "commit": "7c0374f7e0d89844d4f56646a277c422579669eb" }
+    },
+    {
+      "id": "william-shakespeare-poetry",
+      "title": { "en": "Poetry" },
+      "author": "william-shakespeare",
+      "published": 1593,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_poetry", "commit": "0f50face8b99754e9cf6301dfb11747da14dac75" }
+    },
+    {
+      "id": "john-keats-poetry",
+      "title": { "en": "Poetry" },
+      "author": "john-keats",
+      "published": 1817,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "john-keats_poetry", "commit": "13e8f8e1c570f4b0aee54cf256e2ef1363ab82d7" }
+    },
+    {
+      "id": "leaves-of-grass",
+      "title": { "en": "Leaves of Grass" },
+      "author": "walt-whitman",
+      "published": 1855,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "walt-whitman_leaves-of-grass", "commit": "9e140d7e4d25bbcfefb285dcff4cdf24b9a49aa6" }
+    },
+    {
+      "id": "walden",
+      "title": { "en": "Walden" },
+      "author": "henry-david-thoreau",
+      "published": 1854,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "henry-david-thoreau_walden", "commit": "73623f64b08fbb42c5c5fee2a057f3e5e8b69dfa" }
+    },
+    {
+      "id": "ralph-waldo-emerson-essays",
+      "title": { "en": "Essays" },
+      "author": "ralph-waldo-emerson",
+      "published": 1841,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "ralph-waldo-emerson_essays", "commit": "f548b7063f2efaabd86b9f809d22f893e561aa10" }
+    },
+    {
+      "id": "romeo-and-juliet",
+      "title": { "en": "Romeo and Juliet" },
+      "author": "william-shakespeare",
+      "published": 1597,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_romeo-and-juliet", "commit": "b1b434c9160339efce959f048ff0685bbd0979ca" }
+    },
+    {
+      "id": "hamlet",
+      "title": { "en": "Hamlet" },
+      "author": "william-shakespeare",
+      "published": 1603,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_hamlet", "commit": "00fae65b041f0498aff089018c43471c56151509" }
+    },
+    {
+      "id": "macbeth",
+      "title": { "en": "Macbeth" },
+      "author": "william-shakespeare",
+      "published": 1623,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_macbeth", "commit": "7d62326f0b38887ac1b3267046b99170c391c61c" }
+    },
+    {
+      "id": "the-importance-of-being-earnest",
+      "title": { "en": "The Importance of Being Earnest" },
+      "author": "oscar-wilde",
+      "published": 1895,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "oscar-wilde_the-importance-of-being-earnest", "commit": "4be5d9a1ff2fb28166a2e48fa06e06f855f91cd2" }
     }
   ]
 }
