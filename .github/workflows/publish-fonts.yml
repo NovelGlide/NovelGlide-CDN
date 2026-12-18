@@ -3,8 +3,8 @@ name: Publish brand fonts
 # Manual, deliberate publish of the brand UI fonts to their own PRIVATE R2
 # bucket, which only the fonts Worker (worker/fonts/, deploy-fonts-worker.yml)
 # can read. The app downloads
-#   https://<worker>.workers.dev/fonts/manifest.json
-#   https://<worker>.workers.dev/fonts/<id>.<sha>.ttf
+#   https://<worker>.workers.dev/manifest.json
+#   https://<worker>.workers.dev/<id>.<sha>.ttf
 # (the Worker answers on its workers.dev address; the bucket holds the
 # files at its root, next to the OFL licences <family>-OFL.txt), and takes
 # that address from Remote Config. The Worker checks App Check but only logs
