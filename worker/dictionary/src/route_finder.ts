@@ -4,13 +4,16 @@
 //
 //   /manifest.json        the packs on offer, rewritten on each publish
 //   /<pair>.<sha256>.db   a pack, named after its content, never changed
+//   /<pair>.<shard>.<sha256>.db
+//                         one shard of a pack cut by headword (the English
+//                         packs); a shard is one to five of a–z and _
 //
 // A pair is two language tags, such as zh-Hant-en or ja-en.
 import { DictionaryRoute } from './dictionary_route.ts';
 import { RouteKind } from './route_kind.ts';
 
 const LANGUAGE = '[a-z]{2,3}(?:-[A-Z][a-z]{3})?';
-const PACK = new RegExp(`^${LANGUAGE}-${LANGUAGE}\\.[0-9a-f]{64}\\.db$`);
+const PACK = new RegExp(`^${LANGUAGE}-${LANGUAGE}(?:\\.[a-z_]{1,5})?\\.[0-9a-f]{64}\\.db$`);
 const MANIFEST = 'manifest.json';
 
 // The manifest is short-lived so a new publish reaches the app within a
