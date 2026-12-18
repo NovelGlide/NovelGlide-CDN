@@ -24,7 +24,7 @@ describe('DictionaryHandler', () => {
 
     function handler(result = AppCheckResult.Valid) { return new DictionaryHandler(bucket, new AnsweringVerifier(result), { log: (record) => logs.push(record) }); }
 
-    function get(path: string, method = 'GET') { return new Request(`https://dictionary.example.workers.dev/dictionaries/${path}`, { method }); }
+    function get(path: string, method = 'GET') { return new Request(`https://dictionary.example.workers.dev/${path}`, { method }); }
 
     beforeEach(() => {
         bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES' });
@@ -69,13 +69,6 @@ describe('DictionaryHandler', () => {
         assert.deepEqual(bucket.reads, []);
     });
 
-    it('404s a file outside the /dictionaries/ route', async () => {
-        for (const url of ['https://dictionary.example.workers.dev/manifest.json', `https://dictionary.example.workers.dev/${PACK}`, 'https://dictionary.example.workers.dev/dictionariesmanifest.json']) {
-            assert.equal((await handler().handleAsync(new Request(url))).status, 404, url);
-        }
-        assert.deepEqual(bucket.reads, []);
-    });
-
     it('404s a pack the bucket does not hold', async () => {
         assert.equal((await handler().handleAsync(get(`ja-en.${SHA}.db`))).status, 404);
     });
@@ -91,7 +84,7 @@ describe('DictionaryHandler', () => {
     });
 
     it('logs the route, the App Check result and the status, nothing else', async () => {
-        await handler(AppCheckResult.Missing).handleAsync(new Request(`https://dictionary.example.workers.dev/dictionaries/${PACK}`, { headers: { 'X-Firebase-AppCheck': 'secret' } }));
+        await handler(AppCheckResult.Missing).handleAsync(new Request(`https://dictionary.example.workers.dev/${PACK}`, { headers: { 'X-Firebase-AppCheck': 'secret' } }));
         assert.deepEqual(logs, [{ event: 'dictionary_request', route: 'pack', appCheck: 'missing', status: 401 }]);
     });
 });
