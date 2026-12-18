@@ -18,7 +18,7 @@ dictionary packs.
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
 | `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
-| `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket; both check Firebase App Check with the code in `shared/`. |
+| `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket on the `/dictionaries/*` route of an existing host; both check Firebase App Check with the code in `shared/`. |
 | `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`), `deploy-library-worker.yml` and `deploy-dictionary-worker.yml`. |
 
 The font manifest is signed with a key delegated by an offline root and

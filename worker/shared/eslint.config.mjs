@@ -6,5 +6,6 @@ export default eslintConfigBuilder.build(import.meta.dirname, [
     'r2_buckets',
     'bucket_name',
     'custom_domain',
+    'zone_name',
     'FIREBASE_PROJECT_NUMBER',
 ]);

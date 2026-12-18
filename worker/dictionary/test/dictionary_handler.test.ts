@@ -24,7 +24,7 @@ describe('DictionaryHandler', () => {
 
     function handler(result = AppCheckResult.Valid) { return new DictionaryHandler(bucket, new AnsweringVerifier(result), { log: (record) => logs.push(record) }); }
 
-    function get(path: string, method = 'GET') { return new Request(`https://dictionary.example/${path}`, { method }); }
+    function get(path: string, method = 'GET') { return new Request(`https://library.example/dictionaries/${path}`, { method }); }
 
     beforeEach(() => {
         bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES' });
@@ -63,8 +63,15 @@ describe('DictionaryHandler', () => {
     });
 
     it('404s paths outside the layout without reading the bucket', async () => {
-        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`]) {
+        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', '%2Fmanifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`]) {
             assert.equal((await handler().handleAsync(get(path))).status, 404, path);
+        }
+        assert.deepEqual(bucket.reads, []);
+    });
+
+    it('404s a file outside the /dictionaries/ route', async () => {
+        for (const url of ['https://library.example/manifest.json', `https://library.example/${PACK}`, 'https://library.example/dictionariesmanifest.json']) {
+            assert.equal((await handler().handleAsync(new Request(url))).status, 404, url);
         }
         assert.deepEqual(bucket.reads, []);
     });
@@ -84,7 +91,7 @@ describe('DictionaryHandler', () => {
     });
 
     it('logs the route, the App Check result and the status, nothing else', async () => {
-        await handler(AppCheckResult.Missing).handleAsync(new Request(`https://dictionary.example/${PACK}`, { headers: { 'X-Firebase-AppCheck': 'secret' } }));
+        await handler(AppCheckResult.Missing).handleAsync(new Request(`https://library.example/dictionaries/${PACK}`, { headers: { 'X-Firebase-AppCheck': 'secret' } }));
         assert.deepEqual(logs, [{ event: 'dictionary_request', route: 'pack', appCheck: 'missing', status: 401 }]);
     });
 });

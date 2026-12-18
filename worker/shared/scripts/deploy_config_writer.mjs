@@ -4,7 +4,11 @@
 //
 //   <bucket variable>         the private R2 bucket the Worker reads, bound
 //                             under the same name
-//   <host variable>           the custom domain the Worker answers on
+//   <host variable>           the host the Worker answers on: its own custom
+//                             domain, or, given a path prefix, a route for
+//                             https://<host>/<prefix>/* on a host another
+//                             Worker owns (a route there takes precedence
+//                             over that Worker's custom domain)
 //   FIREBASE_PROJECT_NUMBER   the audience App Check tokens are issued for
 //
 // Each Worker's scripts/write_deploy_config.mjs names its two variables.
@@ -14,9 +18,10 @@ import { join } from 'node:path';
 import { DeployConfigError } from './deploy_config_error.mjs';
 
 export class DeployConfigWriter {
-    constructor(bucketVariable, hostVariable) {
+    constructor(bucketVariable, hostVariable, pathPrefix = null) {
         this._bucketVariable = bucketVariable;
         this._hostVariable = hostVariable;
+        this._pathPrefix = pathPrefix;
     }
 
     // wrangler.jsonc allows comments; strip whole-line ones before parsing.
@@ -49,9 +54,17 @@ export class DeployConfigWriter {
             ...base,
             $schema: undefined,
             r2_buckets: [{ binding: this._bucketVariable, bucket_name: bucket }],
-            routes: [{ pattern: host, custom_domain: true }],
+            routes: [this.buildRoute(host)],
             vars: { ...base.vars, FIREBASE_PROJECT_NUMBER: env.FIREBASE_PROJECT_NUMBER },
         };
+    }
+
+    // A route's zone is the host's registrable domain (its last two labels).
+    buildRoute(host) {
+        if (this._pathPrefix === null) {
+            return { pattern: host, custom_domain: true };
+        }
+        return { pattern: `${host}/${this._pathPrefix}/*`, zone_name: host.split('.').slice(-2).join('.') };
     }
 
     // Reads <workerDir>/wrangler.jsonc and writes the deploy config to `out`.

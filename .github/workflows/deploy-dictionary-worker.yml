@@ -10,9 +10,10 @@ name: Deploy the dictionary Worker
 # Secrets are read only by the job bound to the `cdn-publish` environment.
 # DICTIONARY_CF_WORKER_TOKEN is an account-owned token scoped to this one Worker
 # (Specified Workers, Editor role). Editor can't create a Worker, so the
-# first deploy, which creates it with its bucket binding and custom domain,
-# is run by hand with an account login. A change of the custom domain is
-# deployed by hand the same way.
+# first deploy, which creates it with its bucket binding and its route
+# (/dictionaries/* on a host another Worker already serves, so no new host), is
+# run by hand with an account login. A change of the route is deployed by hand
+# the same way.
 
 on:
   push:
@@ -81,9 +82,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: 'false'
         # Upload a version, then send all traffic to it. Unlike `wrangler
-        # deploy`, this leaves the Worker's triggers alone: the custom domain
-        # lives on a zone the Worker-scoped token can't see, so it was set by
-        # the first, manual deploy and CI never touches it.
+        # deploy`, this leaves the Worker's triggers alone: the route lives on
+        # a zone the Worker-scoped token can't see, so it was set by the
+        # first, manual deploy and CI never touches it.
         run: |
           tag="${GITHUB_SHA::12}"
           npx wrangler versions upload --config wrangler.deploy.json --tag "$tag" --message "CI deploy of $tag"

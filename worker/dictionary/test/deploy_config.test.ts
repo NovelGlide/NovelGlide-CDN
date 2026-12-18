@@ -5,7 +5,7 @@ import { describe, it } from 'node:test';
 import { deployConfigWriter } from '../scripts/write_deploy_config.mjs';
 
 const base = deployConfigWriter.readJsonc(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
-const env = { DICTIONARY_BUCKET: 'my-dictionaries', DICTIONARY_HOST: 'dictionary.example.com', FIREBASE_PROJECT_NUMBER: '123' };
+const env = { DICTIONARY_BUCKET: 'my-dictionaries', DICTIONARY_HOST: 'library.example.com', FIREBASE_PROJECT_NUMBER: '123' };
 
 describe('deploy config', () => {
     it('keeps the committed config free of a bucket, host or project', () => {
@@ -19,7 +19,7 @@ describe('deploy config', () => {
     it('adds them from the environment', () => {
         const config = deployConfigWriter.buildDeployConfig(base, env);
         assert.deepEqual(config.r2_buckets, [{ binding: 'DICTIONARY_BUCKET', bucket_name: 'my-dictionaries' }]);
-        assert.deepEqual(config.routes, [{ pattern: 'dictionary.example.com', custom_domain: true }]);
+        assert.deepEqual(config.routes, [{ pattern: 'library.example.com/dictionaries/*', zone_name: 'example.com' }]);
         assert.deepEqual(config.vars, { FIREBASE_PROJECT_NUMBER: '123' });
     });
 

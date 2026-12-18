@@ -1,4 +1,4 @@
-// Entry point of the dictionary Worker. The bucket binding, the custom domain
+// Entry point of the dictionary Worker. The bucket binding, the route
 // and FIREBASE_PROJECT_NUMBER are set when it is deployed
 // (scripts/write_deploy_config.mjs), so this repository names none of them.
 import { WorkerEntrypoint } from 'cloudflare:workers';
