@@ -1,16 +1,16 @@
 // Answers one request to the library: checks the route, checks App Check
 // (logged only, until APP_CHECK_MODE is "enforce"), then serves the file from
-// the private bucket or a search, through Cloudflare's cache so a popular file
-// is read from R2 once per edge per max-age.
+// the private bucket or a search.
 //
-// The cache key is the path alone (plus the query for a search), so adding a
-// random query string to dodge the cache gets the cached copy anyway.
+// Nothing is kept in Cloudflare's cache: the Worker answers on its workers.dev
+// address, where the Cache API does nothing, so every request reads R2 (or the
+// search index the isolate keeps).
 import { APP_CHECK_HEADER, type AppCheckVerifier } from '../../shared/src/app_check.ts';
 import type { FileRoute } from './file_route.ts';
 import type { Language } from './language.ts';
 import { RouteKind } from './route_kind.ts';
 import { BASE_PLACEHOLDER, routeFinder, SEARCH_MAX_AGE, SEARCH_TYPE } from './routes.ts';
-import { librarySearch, MAX_QUERY_LENGTH } from './search.ts';
+import { librarySearch } from './search.ts';
 import { SearchIndex } from './search_index.ts';
 import { SearchRoute } from './search_route.ts';
 
@@ -30,17 +30,8 @@ export interface LibraryBucket {
     get(key: string): Promise<LibraryObject | null>;
 }
 
-export interface LibraryCache {
-    match(request: Request): Promise<Response | undefined>;
-    put(request: Request, response: Response): Promise<void>;
-}
-
 export interface LibraryLogger {
     log(record: Record<string, string | number>): void;
-}
-
-export interface WaitUntil {
-    waitUntil(promise: Promise<unknown>): void;
 }
 
 // A search index read from the bucket is kept this long in the isolate.
@@ -51,14 +42,13 @@ export class LibraryHandler {
 
     constructor(
         private readonly _bucket: LibraryBucket,
-        private readonly _cache: LibraryCache,
         private readonly _appCheckVerifier: AppCheckVerifier,
         private readonly _appCheckMode: AppCheckMode,
         private readonly _logger: LibraryLogger,
         private readonly _now: () => number = Date.now,
     ) {}
 
-    async handleAsync(request: Request, context: WaitUntil): Promise<Response> {
+    async handleAsync(request: Request): Promise<Response> {
         if (request.method !== 'GET' && request.method !== 'HEAD') {
             return this.answer(405, 'Method not allowed', { allow: 'GET, HEAD' });
         }
@@ -69,28 +59,17 @@ export class LibraryHandler {
         }
         const appCheck = await this._appCheckVerifier.verifyAsync(request.headers.get(APP_CHECK_HEADER));
         const refused = this._appCheckMode === AppCheckMode.Enforce && !this._appCheckVerifier.isAccepted(appCheck);
-        const response = refused ? this.answer(401, 'Unauthorized') : await this.serveAsync(route, url, context);
+        const response = refused ? this.answer(401, 'Unauthorized') : await this.serveAsync(route, url);
         // Never the query, the token or the address: the route kind, the
         // outcome and the status are enough to see how many requests fail.
         this._logger.log({ event: 'library_request', route: route.kind, appCheck, status: response.status });
         return request.method === 'HEAD' ? new Response(null, response) : response;
     }
 
-    private async serveAsync(route: FileRoute | SearchRoute, url: URL, context: WaitUntil): Promise<Response> {
-        const cacheKey = new Request(
-            route instanceof SearchRoute
-                ? `${url.origin}${url.pathname}?q=${encodeURIComponent((url.searchParams.get('q') ?? '').slice(0, MAX_QUERY_LENGTH))}`
-                : `${url.origin}${url.pathname}`,
-        );
-        const cached = await this._cache.match(cacheKey);
-        if (cached) {
-            return this.toPrivate(cached);
-        }
-        const fresh = route instanceof SearchRoute ? await this.searchAsync(route, url) : await this.readFileAsync(route, url.origin);
-        if (fresh.status === 200) {
-            context.waitUntil(this._cache.put(cacheKey, fresh.clone()));
-        }
-        return this.toPrivate(fresh);
+    // The answers are `private`: shared caches must not keep what App Check
+    // gated, while the app may keep its own copy for max-age.
+    private serveAsync(route: FileRoute | SearchRoute, url: URL): Promise<Response> {
+        return route instanceof SearchRoute ? this.searchAsync(route, url) : this.readFileAsync(route, url.origin);
     }
 
     private async readFileAsync(route: FileRoute, origin: string): Promise<Response> {
@@ -100,7 +79,7 @@ export class LibraryHandler {
         }
         const headers = {
             'content-type': route.contentType,
-            'cache-control': `public, max-age=${route.maxAgeSeconds}`,
+            'cache-control': `private, max-age=${route.maxAgeSeconds}`,
             etag: object.httpEtag,
         };
         if (route.kind === RouteKind.Feed) {
@@ -117,7 +96,7 @@ export class LibraryHandler {
         const query = url.searchParams.get('q') ?? '';
         const feed = librarySearch.writeResultsFeed(index, query, librarySearch.findBooks(index, query)).replaceAll(BASE_PLACEHOLDER, url.origin);
         return new Response(feed, {
-            headers: { 'content-type': SEARCH_TYPE, 'cache-control': `public, max-age=${SEARCH_MAX_AGE}` },
+            headers: { 'content-type': SEARCH_TYPE, 'cache-control': `private, max-age=${SEARCH_MAX_AGE}` },
         });
     }
 
@@ -137,16 +116,5 @@ export class LibraryHandler {
 
     private answer(status: number, text: string, headers: Record<string, string> = {}): Response {
         return new Response(text, { status, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store', ...headers } });
-    }
-
-    // Shared caches outside Cloudflare must not keep what App Check gated;
-    // the app may keep its own copy for the same time.
-    private toPrivate(response: Response): Response {
-        const copy = new Response(response.body, response);
-        const cacheControl = copy.headers.get('cache-control') ?? '';
-        if (cacheControl.startsWith('public')) {
-            copy.headers.set('cache-control', cacheControl.replace('public', 'private'));
-        }
-        return copy;
     }
 }
