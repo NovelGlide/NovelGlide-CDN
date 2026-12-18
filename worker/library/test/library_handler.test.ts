@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { beforeEach, describe, it } from 'node:test';
 
-import { AppCheckResult, AppCheckVerifier } from '../src/app_check.ts';
+import { AppCheckResult, AppCheckVerifier } from '../../shared/src/app_check.ts';
 import { AppCheckMode, LibraryHandler } from '../src/library_handler.ts';
 import { FakeBucket } from './support/fake_bucket.ts';
 

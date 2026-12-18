@@ -46,10 +46,14 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    `.build/dictionary/dist`), and the reading map with
    `node tool/dictionary/reading-map/build_taiwan_reading_map.mjs --out <dir>`.
    Both must finish. Run `npm test` in `tool/dictionary/`.
-5. Compare readings with what is live. Read the manifest at
-   `https://novelglide-cdn.kai-wu.net/dictionaries/manifest.json`, download the
-   `zh-Hant-zh-Hant` pack named there
-   (`https://novelglide-cdn.kai-wu.net/dictionaries/zh-Hant-zh-Hant.<sha>.db`), then:
+5. Compare readings with what is live. Get the `zh-Hant-zh-Hant` pack the
+   live manifest names. The packs are published to the dictionary bucket,
+   whose Worker answers only the app (App Check), so read them from the bucket
+   itself (`manifest.json` and `zh-Hant-zh-Hant.<sha>.db` at its root, with
+   `aws s3 cp` and an R2 token for that bucket). Until the first publish there,
+   the live pack is the frozen one on the CDN:
+   `https://novelglide-cdn.kai-wu.net/dictionaries/manifest.json` and
+   `https://novelglide-cdn.kai-wu.net/dictionaries/zh-Hant-zh-Hant.<sha>.db`. Then:
    `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-zh-Hant.*.db --limit 100000`.
    This is the one pack that covers every reading: `zh-Hant-en` has no 成語典
    surfaces (about 11k fewer), so comparing it would leave the idioms

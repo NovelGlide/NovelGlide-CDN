@@ -2,9 +2,9 @@
 #
 # Prune orphaned content-addressed blobs from an R2 asset folder.
 #
-# The signed-asset folders (fonts/, dictionaries/) are ADD-ONLY: a rebuilt asset
+# The asset folders (the fonts and dictionary buckets' roots) are ADD-ONLY: a rebuilt asset
 # gets a new sha => a new filename, and the publish workflows never overwrite or
-# delete a blob (only the fixed-key manifest.json + .sig are overwritten). That
+# delete a blob (only the fixed-key manifest.json, and fonts' .sig, are overwritten). That
 # invariant keeps hot-update safe, but it also means every republish leaves the
 # previous generation's blobs behind as dead weight — unbounded R2 growth. This
 # script removes those ORPHANS: content-addressed blobs no longer referenced by
@@ -49,10 +49,16 @@ NAMESPACE="${1:-}"; shift || true
 # filter), and a jq expression turning a manifest into its referenced basenames.
 case "$NAMESPACE" in
   fonts)
-    PREFIX="fonts"; SUFFIX=".ttf"
+    # The fonts bucket (FONTS_BUCKET, publish-fonts.yml) holds the fonts at
+    # its root. The frozen fonts under fonts/ on the CDN bucket are never
+    # pruned.
+    PREFIX=""; SUFFIX=".ttf"
     KEYEXPR='.items[] | "\(.id).\(.sha256).ttf"' ;;      # file = <id>.<sha>.ttf
   dictionary)
-    PREFIX="dictionaries"; SUFFIX=".db"
+    # The dictionary bucket (DICTIONARY_BUCKET, publish-dictionary.yml) holds
+    # the packs at its root. The frozen packs under dictionaries/ on the CDN
+    # bucket are never pruned.
+    PREFIX=""; SUFFIX=".db"
     KEYEXPR='.items[] | (.id | sub("^dictionary/"; ""))' ;;  # id = dictionary/<pair>.<sha>.db -> basename
   *)
     die "unknown namespace '$NAMESPACE' (expected: fonts | dictionary)" ;;
@@ -71,6 +77,8 @@ done
 
 command -v jq  >/dev/null 2>&1 || die "jq not found"
 command -v aws >/dev/null 2>&1 || die "aws not found"
+# The folder's key prefix: "" for a bucket's root.
+FOLDER="${PREFIX:+$PREFIX/}"
 : "${R2_BUCKET:?R2_BUCKET not set}"
 : "${R2_ENDPOINT:?R2_ENDPOINT not set}"
 
@@ -79,12 +87,12 @@ trap 'rm -rf "$TMP"' EXIT
 
 # No --keep given -> keep whatever is live on the CDN now (standalone cleanup).
 if [ "${#KEEP_MANIFESTS[@]}" -eq 0 ]; then
-  echo "prune: no --keep given; keeping the currently-published $PREFIX/manifest.json"
-  if aws s3 cp "s3://$R2_BUCKET/$PREFIX/manifest.json" "$TMP/live.json" \
+  echo "prune: no --keep given; keeping the currently-published ${FOLDER}manifest.json"
+  if aws s3 cp "s3://$R2_BUCKET/${FOLDER}manifest.json" "$TMP/live.json" \
        --endpoint-url "$R2_ENDPOINT" --no-progress 2>/dev/null; then
     KEEP_MANIFESTS+=("$TMP/live.json")
   else
-    die "no live manifest at s3://$R2_BUCKET/$PREFIX/manifest.json — not pruning (empty keep set)"
+    die "no live manifest at s3://$R2_BUCKET/${FOLDER}manifest.json — not pruning (empty keep set)"
   fi
 fi
 
@@ -107,13 +115,15 @@ echo "prune: $KEEP_COUNT blob(s) referenced across ${#KEEP_MANIFESTS[@]} keep ma
 
 # List the content-addressed blobs currently in the folder (limited by suffix, so the
 # manifest / .sig / licenses are never candidates).
-KEYS="$(aws s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix "$PREFIX/" \
+KEYS="$(aws s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix "$FOLDER" \
           --endpoint-url "$R2_ENDPOINT" --query 'Contents[].Key' --output text 2>/dev/null)"
 [ "$KEYS" != "None" ] || KEYS=""
 
 orphans=0; kept=0
 for key in $KEYS; do
   case "$key" in *"$SUFFIX") ;; *) continue ;; esac   # only content-addressed blobs
+  # At a bucket's root, only the root is the folder: never a key in a subfolder.
+  if [ -z "$FOLDER" ]; then case "$key" in */*) continue ;; esac; fi
   base="${key##*/}"
   if grep -Fxq "$base" "$KEEP_LIST"; then
     kept=$((kept + 1)); continue

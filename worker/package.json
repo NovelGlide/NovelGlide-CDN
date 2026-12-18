@@ -1,0 +1,16 @@
+{
+  "name": "novelglide-workers",
+  "private": true,
+  "description": "The Cloudflare Workers: the library, the dictionary packs, the brand fonts, and what they share.",
+  "workspaces": [
+    "shared",
+    "library",
+    "dictionary",
+    "fonts"
+  ],
+  "scripts": {
+    "lint": "npm run lint --workspaces",
+    "test": "npm test --workspaces",
+    "typecheck": "npm run typecheck --workspaces"
+  }
+}

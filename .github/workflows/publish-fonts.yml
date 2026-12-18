@@ -1,30 +1,41 @@
-name: Publish brand fonts to R2
+name: Publish brand fonts
 
-# Manual, deliberate publish of the brand fonts to Cloudflare R2.
-# Consumers download them at runtime from
-#   https://novelglide-cdn.kai-wu.net/fonts/manifest.json
-#   https://novelglide-cdn.kai-wu.net/fonts/<id>.<sha>.ttf
+# Manual, deliberate publish of the brand UI fonts to their own PRIVATE R2
+# bucket, which only the fonts Worker (worker/fonts/, deploy-fonts-worker.yml)
+# can read. The app downloads
+#   https://<worker>.workers.dev/manifest.json
+#   https://<worker>.workers.dev/<id>.<sha>.ttf
+# (the Worker answers on its workers.dev address; the bucket holds the
+# files at its root, next to the OFL licences <family>-OFL.txt), and takes
+# that address from Remote Config. The Worker checks App Check but only logs
+# the result: the fonts are OFL, and a refused font would only mean the system
+# font. The manifest is not signed: HTTPS and the private bucket stand behind
+# it, and each font's sha256 in the manifest catches a broken download.
 #
-# Content-addressed + immutable: a changed subset => new sha => new filename, so
-# we never overwrite a font blob, only add. The manifest is uploaded LAST and
-# with a short TTL so a client never sees a manifest that points at a font that
-# is not present yet. A final prune step then removes blobs no longer referenced
-# by the new OR previous manifest (tool/cdn/prune-orphans.sh), so R2 stays
-# bounded to ~2 generations instead of growing on every republish.
+# The fonts on the public CDN under fonts/ (and their signed manifest) are
+# frozen for app versions that read them there; this workflow never touches
+# that bucket.
 #
-# The manifest is also SIGNED (manifest.json.sig, by the delegated fonts key)
-# and self-verified against the anchor -> delegation -> manifest chain before
-# upload, so a client can verify it against the pinned anchor. The .sig is
-# uploaded just before the manifest.
+# Content-addressed and immutable: a changed subset has a new sha, so a new
+# file name, and a font is never overwritten, only added. The manifest is
+# uploaded LAST, so it never points at a font not yet in the bucket. A prune
+# step then removes the fonts neither the new nor the previous manifest names
+# (tool/cdn/prune-orphans.sh), so the bucket keeps about two generations.
 #
-# Secrets are read only by the job bound to the `cdn-publish` environment, and
-# each step lists only the secrets it needs.
+# The Worker keeps nothing in Cloudflare's cache, so nothing is purged.
+#
+# Two jobs. `build` runs third-party code (downloaded font sources, HarfBuzz),
+# so it binds no environment and reads no secret; it hands the fonts over as an
+# artifact. `publish` is bound to the `cdn-publish` environment, checks out
+# only the prune script, and uploads. The fonts have their own R2 token,
+# scoped to the fonts bucket alone, and each step lists only the secrets it
+# needs.
 
 on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Build + show what would upload, but do not upload"
+        description: "Build and show what would upload, but do not upload"
         type: boolean
         default: false
 
@@ -36,53 +47,20 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # MUST match the CDN root consumers read from (fonts/ under it).
-  PUBLIC_BASE: https://novelglide-cdn.kai-wu.net
   DIST: tool/fonts/dist
-  # R2 is S3-compatible. Secrets live in the `cdn-publish` environment.
+  # R2 is S3-compatible.
   AWS_DEFAULT_REGION: auto
-  # R2 + aws-cli v2: only attach integrity checksums when the API requires
-  # them (avoids the SDK adding headers R2 rejects on simple PUTs).
+  # R2 + aws-cli v2: only attach integrity checksums when the API requires them.
   AWS_REQUEST_CHECKSUM_CALCULATION: when_required
-  # Asset signing: the built manifest is signed so a client can verify it
-  # against the pinned anchor.
-  # FONTS_SIGNING_SEED is the delegated fonts key (rotatable by re-issuing
-  # trust/delegation.json — never the root). ANCHOR_PUBLIC_KEY is the offline
-  # root's public half: safe to commit, pinned into the verifier, used here
-  # only for the pre-upload verify.
-  FONTS_KEY_ID: fonts-1
-  ANCHOR_PUBLIC_KEY: TBps7Y0K17I8Ioa7uoX6ANrZjkM7EMGzJ+Q9q0s0koM=
-  ANCHOR_KEY_ID: anchor-1
-  # Cache purge — same separate cache-purge-only token as publish-content.yml.
-  # The mutable manifest + .sig must be purged after upload, or the edge serves
-  # a stale cached 404 / old manifest (the content-addressed .ttf are immutable).
 
 jobs:
-  publish:
-    # Secrets live in the `cdn-publish` environment, limited to main.
-    environment: cdn-publish
-    # ubuntu-slim (cheapest hosted runner): build_fonts.sh needs HarfBuzz hb-subset
-    # + hb-shape (apt `libharfbuzz-bin`); the image already has awscli, curl and
-    # jq. The job is capped at 15 minutes.
+  build:
+    # ubuntu-slim (cheapest hosted runner): build_fonts.sh needs HarfBuzz
+    # hb-subset + hb-shape (apt `libharfbuzz-bin`); the image already has curl
+    # and jq. The job is capped at 15 minutes.
     runs-on: ubuntu-slim
     steps:
-      # SHA-pinned (not mutable tags) — this workflow holds the fonts signing
-      # seed, so a hijacked action tag is a real exfiltration path. Trailing
-      # comment tracks the human-readable version.
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
-
-      # Pinned to the Dart SDK that Flutter 3.47.2 ships.
-      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
-        with:
-          sdk: '3.13.2'
-
-      - name: Resolve packages + generate code (for the signing CLI)
-        # sign.dart imports the asset_signing module, whose DTOs are freezed /
-        # json_serializable generated (gitignored) — regenerate them so the CLI
-        # compiles. Same steps as the other publish workflows.
-        run: |
-          dart pub get
-          dart run build_runner build --delete-conflicting-outputs
 
       - name: Install toolchain (harfbuzz)
         run: |
@@ -95,164 +73,94 @@ jobs:
         # them. No pre-staged sources — a clean runner rebuilds deterministically.
         run: bash tool/fonts/build_fonts.sh
 
-      - name: Sign the manifest + preflight-verify the chain
-        # Sign the freshly-built (content-addressed) manifest + prove the whole
-        # anchor -> delegation -> manifest chain verifies BEFORE upload
-        # — a misconfigured key never reaches the CDN. Shared script; seed via
-        # stdin (never argv). Safe in dry-run (validation, not an upload). The
-        # post-publish preflight below re-checks the LIVE chain.
-        env:
-          FONTS_SIGNING_SEED: ${{ secrets.FONTS_SIGNING_SEED }}
-        run: |
-          printf %s "$FONTS_SIGNING_SEED" | tool/asset_signing/sign-and-verify.sh \
-            fonts "$FONTS_KEY_ID" "$DIST/manifest.json"
-
       - name: Show manifest + dist contents
         run: |
           cat "$DIST/manifest.json"; echo
           ls -la "$DIST"
 
-      # Capture the currently-published manifest BEFORE we overwrite it, so the
-      # prune step can retain the previous generation's blobs (one generation of
-      # grace for a client still holding the old manifest). Absent on first publish.
-      - name: Capture the live manifest (prune grace)
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          aws s3 cp "s3://$R2_BUCKET/fonts/manifest.json" fonts-old-manifest.json \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            || echo "no prior fonts manifest (first publish) — nothing to retain for grace"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: fonts
+          path: ${{ env.DIST }}
+          if-no-files-found: error
+          retention-days: 1
 
-      # Upload order matters: fonts (+ licenses) FIRST, manifest LAST, so the
-      # manifest never points at a font that is not yet present. `sync
-      # --size-only` skips already-uploaded (immutable, content-addressed) keys.
-      - name: Upload fonts (immutable)
+  publish:
+    needs: build
+    # Secrets live in the `cdn-publish` environment, limited to main.
+    environment: cdn-publish
+    # aws-cli v2 is preinstalled on the ubuntu-slim image.
+    runs-on: ubuntu-slim
+    steps:
+      # SHA-pinned (not a mutable tag): this job holds the bucket's write token.
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+        with:
+          sparse-checkout: tool/cdn/prune-orphans.sh
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: fonts
+          path: ${{ env.DIST }}
+
+      # Keep the published manifest from before this run, so the prune step
+      # keeps the previous generation's fonts for a client still holding it.
+      # Absent on the first publish.
+      - name: Capture the live manifest
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.FONTS_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.FONTS_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.FONTS_BUCKET }}
+        run: |
+          aws s3 cp "s3://$R2_BUCKET/manifest.json" fonts-old-manifest.json \
+            --endpoint-url "$R2_ENDPOINT" --no-progress \
+            || echo "No published manifest yet (first publish): nothing to keep."
+
+      # Fonts and licences FIRST, manifest LAST. `sync --size-only` skips files
+      # already in the bucket (same name, same bytes) and never deletes. The
+      # Worker sets each response's type and cache lifetime from the path, so
+      # the objects need no metadata.
+      - name: Upload fonts and licences
         if: ${{ !inputs.dry_run }}
         env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.FONTS_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.FONTS_R2_SECRET_ACCESS_KEY }}
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_BUCKET: ${{ secrets.FONTS_BUCKET }}
         run: |
-          aws s3 sync "$DIST/" "s3://$R2_BUCKET/fonts/" \
+          aws s3 sync "$DIST/" "s3://$R2_BUCKET/" \
             --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
-            --exclude "*" --include "*.ttf" \
-            --content-type "font/ttf" \
-            --cache-control "public, max-age=31536000, immutable"
+            --exclude "*" --include "*.ttf" --include "*-OFL.txt"
 
-      - name: Upload licenses (immutable)
+      - name: Upload manifest (last)
         if: ${{ !inputs.dry_run }}
         env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.FONTS_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.FONTS_R2_SECRET_ACCESS_KEY }}
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_BUCKET: ${{ secrets.FONTS_BUCKET }}
         run: |
-          aws s3 sync "$DIST/" "s3://$R2_BUCKET/fonts/" \
-            --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
-            --exclude "*" --include "*-OFL.txt" \
-            --content-type "text/plain; charset=utf-8" \
-            --cache-control "public, max-age=31536000, immutable"
+          aws s3 cp "$DIST/manifest.json" "s3://$R2_BUCKET/manifest.json" \
+            --endpoint-url "$R2_ENDPOINT" --no-progress
 
-      - name: Upload manifest signature (short TTL) — before the manifest
-        if: ${{ !inputs.dry_run }}
-        # The .sig must be present BEFORE the manifest it signs, so a client
-        # never fetches a manifest whose signature is not yet on the CDN. Same
-        # short TTL as the manifest (they change as a pair).
+      # A prune failure leaves orphans for the next run and never fails a good
+      # publish. In a dry run it only lists what it would delete.
+      - name: Prune fonts no manifest names (keep current + previous generation)
         env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.FONTS_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.FONTS_R2_SECRET_ACCESS_KEY }}
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          aws s3 cp "$DIST/manifest.json.sig" "s3://$R2_BUCKET/fonts/manifest.json.sig" \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            --content-type "application/json" \
-            --cache-control "public, max-age=60"
-
-      - name: Upload manifest (short TTL) — last
-        if: ${{ !inputs.dry_run }}
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
-        run: |
-          aws s3 cp "$DIST/manifest.json" "s3://$R2_BUCKET/fonts/manifest.json" \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            --content-type "application/json" \
-            --cache-control "public, max-age=60"
-
-      # Purge the edge for the mutable fonts URLs (manifest + .sig) so a new
-      # publish is visible immediately and a stale cached 404 on the .sig can't
-      # linger (the content-addressed .ttf/.txt are immutable — never purged).
-      # NON-FATAL: the short max-age=60 TTL refreshes the edge anyway.
-      - name: Purge CDN cache for the fonts manifest + signature
-        if: ${{ !inputs.dry_run }}
-        env:
-          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
-          CF_PURGE_TOKEN: ${{ secrets.CF_PURGE_TOKEN }}
-        run: |
-          payload=$(printf '%s\n' \
-            "$PUBLIC_BASE/fonts/manifest.json" \
-            "$PUBLIC_BASE/fonts/manifest.json.sig" | jq -R . | jq -s '{files: .}')
-          echo "Purging:"; echo "$payload"
-          if curl -fsS -X POST \
-               "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
-               -H "Authorization: Bearer $CF_PURGE_TOKEN" \
-               -H "Content-Type: application/json" \
-               --data "$payload"; then
-            echo; echo "Purge OK"
-          else
-            echo "::warning::cache-purge failed — the max-age=60 TTL refreshes"
-            echo "the edge shortly; the manifest + .sig are already on R2."
-          fi
-
-      # Post-publish preflight: verify the chain the CDN now SERVES (live,
-      # cache-busted bytes) against the keyring pinned in the verifier — the post-publish
-      # counterpart to the pre-upload verify above (committed bytes, explicit
-      # anchor). Supersedes a bare 200-probe: it fetches AND verifies the full
-      # anchor → delegation → manifest chain. Only a conclusive bad verdict
-      # (exit 1) fails the publish (fail-closed on a real trust break); exit 2
-      # (CDN unreachable from the runner) is a warning, not a block.
-      - name: Preflight — verify the live published fonts chain
-        if: ${{ !inputs.dry_run }}
-        run: |
-          tool/asset_signing/preflight.sh fonts || {
-            code=$?
-            if [ "$code" -eq 2 ]; then
-              echo "::warning::Preflight inconclusive (CDN unreachable from runner);"
-              echo "verify from a real client: CDN_ROOT=$PUBLIC_BASE tool/asset_signing/preflight.sh fonts"
-            else
-              exit "$code"
-            fi
-          }
-
-      # Prune orphaned content-addressed fonts so R2 does not grow unbounded
-      # (add-only publish). Retains the new + previous generation; only .ttf blobs
-      # referenced by neither manifest are removed (manifest/.sig/*-OFL.txt are
-      # structurally excluded). NON-FATAL: a prune failure leaves orphans for the
-      # next run, never blocks a good publish. In dry_run it only previews.
-      - name: Prune orphaned fonts (retain current + previous generation)
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_BUCKET: ${{ secrets.FONTS_BUCKET }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           flags=(fonts --keep "$DIST/manifest.json" --keep fonts-old-manifest.json)
           [ "$DRY_RUN" = "true" ] || flags+=(--commit)
           tool/cdn/prune-orphans.sh "${flags[@]}" \
-            || echo "::warning::fonts prune failed — orphans remain, retried next publish"
+            || echo "::warning::fonts prune failed: orphans remain until the next publish"
 
       - name: Dry-run summary
         if: ${{ inputs.dry_run }}
-        env:
-          R2_BUCKET: ${{ secrets.R2_BUCKET }}
         run: |
-          echo "DRY RUN — would upload these to s3://$R2_BUCKET/fonts/:"
+          echo "DRY RUN: would upload these to the fonts bucket:"
           ls -1 "$DIST"

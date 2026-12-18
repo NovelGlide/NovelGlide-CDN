@@ -1,0 +1,15 @@
+// The dictionary Worker's committed configuration. The R2 bucket binding and
+// FIREBASE_PROJECT_NUMBER are added at deploy time by
+// scripts/write_deploy_config.mjs from the repository's secrets, so this
+// public repository names no bucket or project.
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "novelglide-dictionary",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // It answers on its workers.dev address only: no host of its own.
+  // Version preview addresses would be a second way in.
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+}

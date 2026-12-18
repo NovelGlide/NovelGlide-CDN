@@ -19,6 +19,9 @@ on:
     branches: [main]
     paths:
       - 'worker/library/**'
+      - 'worker/shared/**'
+      - 'worker/package.json'
+      - 'worker/package-lock.json'
       - '.github/workflows/deploy-library-worker.yml'
   workflow_dispatch:
     inputs:
@@ -48,12 +51,17 @@ jobs:
         with:
           node-version: '24'
 
+      # worker/ is one npm workspace (the Workers and their shared code), so
+      # it installs once at worker/.
       - name: Install, test and type-check
         run: |
-          npm ci
+          npm ci --prefix ..
           npm run lint
           npm test
           npm run typecheck
+          npm run --prefix ../shared lint
+          npm run --prefix ../shared test
+          npm run --prefix ../shared typecheck
 
       - name: Write the deploy config
         env:

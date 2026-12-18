@@ -3,7 +3,7 @@
 // scripts/write_deploy_config.mjs from the repository's secrets, so this
 // public repository names no bucket or project.
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "novelglide-library",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
