@@ -4,7 +4,6 @@ import { beforeEach, describe, it } from 'node:test';
 import { AppCheckResult, AppCheckVerifier } from '../src/app_check.ts';
 import { AppCheckMode, LibraryHandler } from '../src/library_handler.ts';
 import { FakeBucket } from './support/fake_bucket.ts';
-import { FakeCache } from './support/fake_cache.ts';
 
 class AnsweringVerifier extends AppCheckVerifier {
     constructor(private readonly _result: AppCheckResult) {
@@ -32,70 +31,63 @@ const FILES = {
 
 describe('LibraryHandler', () => {
     let bucket: FakeBucket;
-    let cache: FakeCache;
     let logs: Record<string, string | number>[];
-    let pending: Promise<unknown>[];
-    const context = { waitUntil: (promise: Promise<unknown>) => pending.push(promise) };
 
-    function handler(result = AppCheckResult.Valid, mode = AppCheckMode.Log) { return new LibraryHandler(bucket, cache, verifierAnswering(result), mode, { log: (record) => logs.push(record) }); }
+    function handler(result = AppCheckResult.Valid, mode = AppCheckMode.Log) { return new LibraryHandler(bucket, verifierAnswering(result), mode, { log: (record) => logs.push(record) }); }
 
     beforeEach(() => {
         bucket = new FakeBucket(FILES);
-        cache = new FakeCache();
         logs = [];
-        pending = [];
     });
 
     it('serves a feed with the request origin in its links', async () => {
-        const response = await handler().handleAsync(new Request('https://library.example/opds/ja/index.xml'), context);
+        const response = await handler().handleAsync(new Request('https://library.example/opds/ja/index.xml'));
         assert.equal(response.status, 200);
         assert.match(response.headers.get('content-type')!, /^application\/atom\+xml/);
         assert.equal(await response.text(), '<feed><link href="https://library.example/books/ja/rashomon.epub"/></feed>');
         assert.match(response.headers.get('cache-control')!, /^private/);
     });
 
-    it('serves a book and caches it under its path alone', async () => {
-        const first = await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub?x=1'), context);
+    it('serves a book, read from the bucket on every request', async () => {
+        const first = await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub'));
         assert.equal(await first.text(), 'EPUB BYTES');
         assert.equal(first.headers.get('content-type'), 'application/epub+zip');
-        await Promise.all(pending);
-        assert.ok(cache.entries.has('https://library.example/books/ja/rashomon.epub'));
-        const second = await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub?y=2'), context);
-        assert.equal(await second.text(), 'EPUB BYTES');
-        assert.deepEqual(bucket.reads, ['books/ja/rashomon.epub']);
+        assert.equal(first.headers.get('cache-control'), 'private, max-age=86400');
+        await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub'));
+        assert.deepEqual(bucket.reads, ['books/ja/rashomon.epub', 'books/ja/rashomon.epub']);
     });
 
     it('answers a search with matching entries', async () => {
-        const response = await handler().handleAsync(new Request('https://library.example/opds/ja/search?q=%E8%8A%A5%E5%B7%9D'), context);
+        const response = await handler().handleAsync(new Request('https://library.example/opds/ja/search?q=%E8%8A%A5%E5%B7%9D'));
         const feed = await response.text();
         assert.equal(response.status, 200);
         assert.match(feed, /urn:x:rashomon/);
         assert.match(feed, /https:\/\/library\.example\/books\/ja\/rashomon\.epub/);
-        const none = await (await handler().handleAsync(new Request('https://library.example/opds/ja/search?q=zzz'), context)).text();
+        const none = await (await handler().handleAsync(new Request('https://library.example/opds/ja/search?q=zzz'))).text();
         assert.doesNotMatch(none, /urn:x:rashomon/);
     });
 
     it('404s unknown paths and missing files, 405s other methods', async () => {
-        assert.equal((await handler().handleAsync(new Request('https://library.example/search/ja.json'), context)).status, 404);
-        assert.equal((await handler().handleAsync(new Request('https://library.example/books/ja/nothing.epub'), context)).status, 404);
-        assert.equal((await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub', { method: 'POST' }), context)).status, 405);
+        assert.equal((await handler().handleAsync(new Request('https://library.example/search/ja.json'))).status, 404);
+        assert.equal((await handler().handleAsync(new Request('https://library.example/books/ja/nothing.epub'))).status, 404);
+        assert.equal((await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub', { method: 'POST' }))).status, 405);
     });
 
     it('answers HEAD without a body', async () => {
-        const response = await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub', { method: 'HEAD' }), context);
+        const response = await handler().handleAsync(new Request('https://library.example/books/ja/rashomon.epub', { method: 'HEAD' }));
         assert.equal(response.status, 200);
         assert.equal(await response.text(), '');
     });
 
     it('logs App Check failures but serves them in log mode', async () => {
-        const response = await handler(AppCheckResult.Missing).handleAsync(new Request('https://library.example/opds/ja/index.xml'), context);
+        const response = await handler(AppCheckResult.Missing).handleAsync(new Request('https://library.example/opds/ja/index.xml'));
         assert.equal(response.status, 200);
         assert.deepEqual(logs, [{ event: 'library_request', route: 'feed', appCheck: 'missing', status: 200 }]);
     });
 
     it('refuses a bad token in enforce mode, but not when the keys could not be fetched', async () => {
-        assert.equal((await handler(AppCheckResult.Invalid, AppCheckMode.Enforce).handleAsync(new Request('https://library.example/opds/ja/index.xml'), context)).status, 401);
-        assert.equal((await handler(AppCheckResult.Unverifiable, AppCheckMode.Enforce).handleAsync(new Request('https://library.example/opds/ja/index.xml'), context)).status, 200);
+        assert.equal((await handler(AppCheckResult.Invalid, AppCheckMode.Enforce).handleAsync(new Request('https://library.example/opds/ja/index.xml'))).status, 401);
+        assert.equal((await handler(AppCheckResult.Unverifiable, AppCheckMode.Enforce).handleAsync(new Request('https://library.example/opds/ja/index.xml'))).status, 200);
         assert.deepEqual(bucket.reads, ['opds/ja/index.xml']);
     });
 });

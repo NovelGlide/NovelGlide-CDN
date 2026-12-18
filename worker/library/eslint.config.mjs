@@ -9,13 +9,11 @@ const sharedNamingOptions = kaiTw.configs.api
 const foreignPropertyNames = [
     // Worker bindings and variables (wrangler.jsonc, the deploy workflow)
     'LIBRARY_BUCKET',
-    'LIBRARY_HOST',
     'FIREBASE_PROJECT_NUMBER',
     'APP_CHECK_MODE',
     // wrangler configuration keys
     'r2_buckets',
     'bucket_name',
-    'custom_domain',
 ];
 
 export default [

@@ -4,8 +4,10 @@
 // workflow sets from repository variables and secrets:
 //
 //   LIBRARY_BUCKET            the private R2 bucket the library is uploaded to
-//   LIBRARY_HOST              the custom domain the Worker answers on
 //   FIREBASE_PROJECT_NUMBER   the audience App Check tokens are issued for
+//
+// The Worker answers on its workers.dev address (wrangler.jsonc), so the
+// config names no host or route.
 //
 //   node scripts/write_deploy_config.mjs [--out wrangler.deploy.json]
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -29,15 +31,12 @@ export class DeployConfigWriter {
     }
 
     buildDeployConfig(base, env) {
-        const missing = ['LIBRARY_BUCKET', 'LIBRARY_HOST', 'FIREBASE_PROJECT_NUMBER'].filter((name) => !env[name]);
+        const missing = ['LIBRARY_BUCKET', 'FIREBASE_PROJECT_NUMBER'].filter((name) => !env[name]);
         if (missing.length > 0) {
             throw new DeployConfigError(`missing ${missing.join(', ')}`);
         }
         if (!/^[a-z0-9][a-z0-9-]{1,61}[a-z0-9]$/.test(env.LIBRARY_BUCKET)) {
             throw new DeployConfigError('LIBRARY_BUCKET is not an R2 bucket name');
-        }
-        if (!/^(?=.{1,253}$)([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/.test(env.LIBRARY_HOST)) {
-            throw new DeployConfigError('LIBRARY_HOST must be a bare host name');
         }
         if (!/^\d+$/.test(env.FIREBASE_PROJECT_NUMBER)) {
             throw new DeployConfigError('FIREBASE_PROJECT_NUMBER must be the numeric project number');
@@ -46,7 +45,6 @@ export class DeployConfigWriter {
             ...base,
             $schema: undefined,
             r2_buckets: [{ binding: 'LIBRARY_BUCKET', bucket_name: env.LIBRARY_BUCKET }],
-            routes: [{ pattern: env.LIBRARY_HOST, custom_domain: true }],
             vars: { ...base.vars, FIREBASE_PROJECT_NUMBER: env.FIREBASE_PROJECT_NUMBER },
         };
     }

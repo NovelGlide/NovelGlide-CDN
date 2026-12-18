@@ -1,15 +1,15 @@
-// The library Worker's committed configuration. The R2 bucket binding, the
-// custom domain and FIREBASE_PROJECT_NUMBER are added at deploy time by
-// scripts/write_deploy_config.mjs from the repository's variables and secrets,
-// so this public repository names no bucket, host or project.
+// The library Worker's committed configuration. The R2 bucket binding and
+// FIREBASE_PROJECT_NUMBER are added at deploy time by
+// scripts/write_deploy_config.mjs from the repository's secrets, so this
+// public repository names no bucket or project.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "novelglide-library",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
-  // Only the custom domain serves the library; a workers.dev address would
-  // be a second way in.
-  "workers_dev": false,
+  // It answers on its workers.dev address only: no host of its own.
+  // Version preview addresses would be a second way in.
+  "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true },
   "vars": {

@@ -64,6 +64,12 @@ dist/library.json                    build report (not uploaded)
 Links in the feeds are written against `{{LIBRARY_BASE}}`, which the Worker
 replaces with the origin of each request, so no file names a host.
 
+The Worker answers on its workers.dev address only, with no domain of its
+own. The app reads that address from Remote Config (`explore_catalogs`,
+`explore_banners`), so this repository never names it. The Cache API does
+nothing on workers.dev, so the Worker keeps nothing in Cloudflare's cache and
+a publish needs no purge.
+
 ## Publishing
 
 `publish-library.yml` builds (through `library-build.yml`, which also checks
@@ -76,7 +82,6 @@ environment:
 |---|---|
 | `LIBRARY_BUCKET` | The library's R2 bucket. Private: no public domain, no `r2.dev` address. |
 | `LIBRARY_R2_ACCESS_KEY_ID`, `LIBRARY_R2_SECRET_ACCESS_KEY` | An R2 token with Object Read & Write on that bucket only. |
-| `LIBRARY_HOST` | The custom domain the Worker answers on. |
 | `FIREBASE_PROJECT_NUMBER` | The audience App Check tokens are issued for. |
-| `LIBRARY_CF_WORKER_TOKEN` | An account-owned Cloudflare API token scoped to the `novelglide-library` Worker only (Specified Workers, Editor). Editor can't create a Worker, so deploy it once by hand (`wrangler deploy` with an account login) before CI can update it. CI only uploads and deploys new versions; changing the custom domain also needs a manual `wrangler deploy`. |
+| `LIBRARY_CF_WORKER_TOKEN` | An account-owned Cloudflare API token scoped to the `novelglide-library` Worker only (Specified Workers, Editor). Editor can't create a Worker, so deploy it once by hand (`wrangler deploy` with an account login) before CI can update it. CI only uploads and deploys new versions; turning the workers.dev address on or off also needs a manual `wrangler deploy`. |
 | `R2_ACCOUNT_ID` | Shared with the other publish workflows. |
