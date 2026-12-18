@@ -65,8 +65,8 @@ jobs:
           npm run lint
           node --test 'test/*.test.mjs'
 
-      # worker/ is one npm workspace: the library and dictionary Workers and
-      # the code they share. Each script runs in every workspace.
+      # worker/ is one npm workspace: the library, dictionary and fonts Workers
+      # and the code they share. Each script runs in every workspace.
       - name: Workers lint, tests and type check
         working-directory: worker
         run: |

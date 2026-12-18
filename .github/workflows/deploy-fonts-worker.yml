@@ -1,0 +1,91 @@
+name: Deploy the fonts Worker
+
+# Deploys worker/fonts/ (the Cloudflare Worker that serves the brand UI fonts
+# from their private R2 bucket and logs App Check).
+#
+# The committed wrangler.jsonc names no bucket, host or project; the deploy
+# adds them from secrets (scripts/write_deploy_config.mjs), so they stay out
+# of this public repository and are masked in its public logs.
+#
+# Secrets are read only by the job bound to the `cdn-publish` environment.
+# FONTS_CF_WORKER_TOKEN is an account-owned token scoped to this one Worker
+# (Specified Workers, Editor role). Editor can't create a Worker, so the
+# first deploy, which creates it with its bucket binding and its route
+# (/fonts/* on a host another Worker already serves, so no new host), is
+# run by hand with an account login. A change of the route is deployed by hand
+# the same way.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'worker/fonts/**'
+      - 'worker/shared/**'
+      - 'worker/package.json'
+      - 'worker/package-lock.json'
+      - '.github/workflows/deploy-fonts-worker.yml'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test and bundle, but do not deploy"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-fonts-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment: cdn-publish
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: worker/fonts
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      # worker/ is one npm workspace (the Workers and their shared code), so
+      # it installs once at worker/.
+      - name: Install, test and type-check
+        run: |
+          npm ci --prefix ..
+          npm run lint
+          npm test
+          npm run typecheck
+          npm run --prefix ../shared lint
+          npm run --prefix ../shared test
+          npm run --prefix ../shared typecheck
+
+      - name: Write the deploy config
+        env:
+          FONTS_BUCKET: ${{ secrets.FONTS_BUCKET }}
+          FONTS_HOST: ${{ secrets.FONTS_HOST }}
+          FIREBASE_PROJECT_NUMBER: ${{ secrets.FIREBASE_PROJECT_NUMBER }}
+        run: npm run deploy-config
+
+      - name: Bundle (dry run)
+        if: ${{ inputs.dry_run }}
+        run: npx wrangler deploy --config wrangler.deploy.json --dry-run --outdir "$RUNNER_TEMP/worker"
+
+      - name: Deploy
+        if: ${{ !inputs.dry_run }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.FONTS_CF_WORKER_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        # Upload a version, then send all traffic to it. Unlike `wrangler
+        # deploy`, this leaves the Worker's triggers alone: the route lives on
+        # a zone the Worker-scoped token can't see, so it was set by the
+        # first, manual deploy and CI never touches it.
+        run: |
+          tag="${GITHUB_SHA::12}"
+          npx wrangler versions upload --config wrangler.deploy.json --tag "$tag" --message "CI deploy of $tag"
+          npx wrangler versions deploy --config wrangler.deploy.json --version-tag "$tag@100" --yes

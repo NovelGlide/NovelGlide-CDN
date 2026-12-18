@@ -16,6 +16,7 @@ const List<String> _publishFiles = <String>[
   'publish-library.yml',
   'deploy-library-worker.yml',
   'deploy-dictionary-worker.yml',
+  'deploy-fonts-worker.yml',
 ];
 const String _environmentName = 'cdn-publish';
 const List<String> _secretNames = <String>[
@@ -25,12 +26,16 @@ const List<String> _secretNames = <String>[
   'R2_BUCKET',
   'CF_ZONE_ID',
   'CF_PURGE_TOKEN',
-  'FONTS_SIGNING_SEED',
   'DICTIONARY_BUCKET',
   'DICTIONARY_HOST',
   'DICTIONARY_R2_ACCESS_KEY_ID',
   'DICTIONARY_R2_SECRET_ACCESS_KEY',
   'DICTIONARY_CF_WORKER_TOKEN',
+  'FONTS_BUCKET',
+  'FONTS_HOST',
+  'FONTS_R2_ACCESS_KEY_ID',
+  'FONTS_R2_SECRET_ACCESS_KEY',
+  'FONTS_CF_WORKER_TOKEN',
 ];
 
 final RegExp _uploadCommand = RegExp(r'aws\s+s3\s+(cp|sync|mv)\b');

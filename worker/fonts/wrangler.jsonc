@@ -1,0 +1,22 @@
+// The fonts Worker's committed configuration. The R2 bucket binding, the
+// route (/fonts/* on an existing host) and FIREBASE_PROJECT_NUMBER are added
+// at deploy time by scripts/write_deploy_config.mjs from the repository's
+// secrets, so this public repository names no bucket, host or project.
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "novelglide-fonts",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Only the route serves the fonts; a workers.dev address would be a second
+  // way in.
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "vars": {
+    // "log": record App Check results and serve everyone. The fonts are OFL
+    // and a refused font only means the system font, so this is where it
+    // stays until the logs show every real request carries a token.
+    // "enforce": refuse a request without a valid token.
+    "APP_CHECK_MODE": "log"
+  }
+}

@@ -2,7 +2,7 @@
 #
 # Prune orphaned content-addressed blobs from an R2 asset folder.
 #
-# The asset folders (fonts/ on the CDN, the dictionary bucket's root) are ADD-ONLY: a rebuilt asset
+# The asset folders (the fonts and dictionary buckets' roots) are ADD-ONLY: a rebuilt asset
 # gets a new sha => a new filename, and the publish workflows never overwrite or
 # delete a blob (only the fixed-key manifest.json, and fonts' .sig, are overwritten). That
 # invariant keeps hot-update safe, but it also means every republish leaves the
@@ -49,7 +49,10 @@ NAMESPACE="${1:-}"; shift || true
 # filter), and a jq expression turning a manifest into its referenced basenames.
 case "$NAMESPACE" in
   fonts)
-    PREFIX="fonts"; SUFFIX=".ttf"
+    # The fonts bucket (FONTS_BUCKET, publish-fonts.yml) holds the fonts at
+    # its root. The frozen fonts under fonts/ on the CDN bucket are never
+    # pruned.
+    PREFIX=""; SUFFIX=".ttf"
     KEYEXPR='.items[] | "\(.id).\(.sha256).ttf"' ;;      # file = <id>.<sha>.ttf
   dictionary)
     # The dictionary bucket (DICTIONARY_BUCKET, publish-dictionary.yml) holds
@@ -74,7 +77,7 @@ done
 
 command -v jq  >/dev/null 2>&1 || die "jq not found"
 command -v aws >/dev/null 2>&1 || die "aws not found"
-# The folder's key prefix: "fonts/", or "" for a bucket's root.
+# The folder's key prefix: "" for a bucket's root.
 FOLDER="${PREFIX:+$PREFIX/}"
 : "${R2_BUCKET:?R2_BUCKET not set}"
 : "${R2_ENDPOINT:?R2_ENDPOINT not set}"
