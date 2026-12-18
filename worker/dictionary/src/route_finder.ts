@@ -1,6 +1,5 @@
-// Which request paths the dictionary Worker serves. It answers on a route,
-// /dictionaries/*, of a host another Worker serves, and the bucket holds the
-// files at its root. Anything else is a 404, so the Worker can never be asked
+// Which request paths the dictionary Worker serves. The paths start with
+// /dictionaries/, and the bucket holds the files at its root. Anything else is a 404, so the Worker can never be asked
 // for a key outside the bucket's layout:
 //
 //   /dictionaries/manifest.json        the packs on offer, rewritten on each publish

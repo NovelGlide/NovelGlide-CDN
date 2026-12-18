@@ -3,17 +3,16 @@ name: Deploy the fonts Worker
 # Deploys worker/fonts/ (the Cloudflare Worker that serves the brand UI fonts
 # from their private R2 bucket and logs App Check).
 #
-# The committed wrangler.jsonc names no bucket, host or project; the deploy
+# The committed wrangler.jsonc names no bucket or project; the deploy
 # adds them from secrets (scripts/write_deploy_config.mjs), so they stay out
 # of this public repository and are masked in its public logs.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment.
 # FONTS_CF_WORKER_TOKEN is an account-owned token scoped to this one Worker
 # (Specified Workers, Editor role). Editor can't create a Worker, so the
-# first deploy, which creates it with its bucket binding and its route
-# (/fonts/* on a host another Worker already serves, so no new host), is
-# run by hand with an account login. A change of the route is deployed by hand
-# the same way.
+# first deploy, which creates it with its bucket binding and turns on its
+# workers.dev address (the only address it answers on), is run by hand with an
+# account login.
 
 on:
   push:
@@ -67,7 +66,6 @@ jobs:
       - name: Write the deploy config
         env:
           FONTS_BUCKET: ${{ secrets.FONTS_BUCKET }}
-          FONTS_HOST: ${{ secrets.FONTS_HOST }}
           FIREBASE_PROJECT_NUMBER: ${{ secrets.FIREBASE_PROJECT_NUMBER }}
         run: npm run deploy-config
 

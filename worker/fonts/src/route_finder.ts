@@ -1,6 +1,5 @@
-// Which request paths the fonts Worker serves. It answers on a route,
-// /fonts/*, of a host another Worker serves, and the bucket holds the files
-// at its root. Anything else is a 404, so the Worker can never be asked for a
+// Which request paths the fonts Worker serves. The paths start with /fonts/,
+// and the bucket holds the files at its root. Anything else is a 404, so the Worker can never be asked for a
 // key outside the bucket's layout:
 //
 //   /fonts/manifest.json       the fonts on offer, rewritten on each publish

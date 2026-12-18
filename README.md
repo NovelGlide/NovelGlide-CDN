@@ -18,7 +18,7 @@ packs and the brand fonts.
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
 | `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
-| `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket on the `/dictionaries/*` route of an existing host; `fonts/` serves the brand fonts from theirs on the `/fonts/*` route, logging App Check without refusing; all three check Firebase App Check with the code in `shared/`. |
+| `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket on its `workers.dev` address; `fonts/` serves the brand fonts from theirs on its `workers.dev` address, logging App Check without refusing; all three check Firebase App Check with the code in `shared/`. |
 | `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`), `deploy-library-worker.yml`, `deploy-dictionary-worker.yml` and `deploy-fonts-worker.yml`. |
 
 Publishing the hand-authored content first checks the trust delegation. Everything is uploaded

@@ -1,8 +1,6 @@
 #!/usr/bin/env node
 // Writes wrangler.deploy.json: the committed wrangler.jsonc plus the bucket
-// (FONTS_BUCKET), the route https://<FONTS_HOST>/fonts/* on a host another
-// Worker already serves (no host of its own), and FIREBASE_PROJECT_NUMBER,
-// read from the environment the deploy workflow sets
+// (FONTS_BUCKET) and FIREBASE_PROJECT_NUMBER, read from the environment the deploy workflow sets
 // (../shared/scripts/deploy_config_writer.mjs).
 //
 //   node scripts/write_deploy_config.mjs [--out wrangler.deploy.json]
@@ -14,7 +12,7 @@ import { DeployConfigWriter } from '../../shared/scripts/deploy_config_writer.mj
 
 const HERE = dirname(dirname(fileURLToPath(import.meta.url)));
 
-export const deployConfigWriter = new DeployConfigWriter('FONTS_BUCKET', 'FONTS_HOST', 'fonts');
+export const deployConfigWriter = new DeployConfigWriter('FONTS_BUCKET');
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isMain) {

@@ -1,6 +1,6 @@
-// Entry point of the dictionary Worker. The bucket binding, the route
-// and FIREBASE_PROJECT_NUMBER are set when it is deployed
-// (scripts/write_deploy_config.mjs), so this repository names none of them.
+// Entry point of the dictionary Worker, on its workers.dev address. The bucket
+// binding and FIREBASE_PROJECT_NUMBER are set when it is deployed
+// (scripts/write_deploy_config.mjs), so this repository names neither.
 import { WorkerEntrypoint } from 'cloudflare:workers';
 
 import { AppCheckVerifier } from '../../shared/src/app_check.ts';
