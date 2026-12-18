@@ -26,7 +26,7 @@ describe('FontsHandler', () => {
 
     function handler(result = AppCheckResult.Valid, mode = AppCheckMode.Log) { return new FontsHandler(bucket, new AnsweringVerifier(result), mode, { log: (record) => logs.push(record) }); }
 
-    function get(path: string, method = 'GET') { return new Request(`https://library.example/fonts/${path}`, { method }); }
+    function get(path: string, method = 'GET') { return new Request(`https://fonts.example/${path}`, { method }); }
 
     beforeEach(() => {
         bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [FONT]: 'TTF BYTES', [LICENSE]: 'OFL' });
@@ -85,14 +85,14 @@ describe('FontsHandler', () => {
     });
 
     it('404s paths outside the layout without reading the bucket', async () => {
-        for (const path of ['', 'manifest.json.sig', 'fonts/manifest.json', '%2Fmanifest.json', `${FONT}.tmp`, `..%2F${FONT}`, `a/${FONT}`, 'zen-maru-400.abc.ttf', `Zen-maru-400.${SHA}.ttf`, `zen-maru-400.${SHA}.otf`, 'OFL.txt', 'zen-maru-OFL.md']) {
+        for (const path of ['', 'manifest.json.sig', 'fonts/manifest.json', '/manifest.json', '%2Fmanifest.json', `${FONT}.tmp`, `..%2F${FONT}`, `a/${FONT}`, 'zen-maru-400.abc.ttf', `Zen-maru-400.${SHA}.ttf`, `zen-maru-400.${SHA}.otf`, 'OFL.txt', 'zen-maru-OFL.md']) {
             assert.equal((await handler().handleAsync(get(path))).status, 404, path);
         }
         assert.deepEqual(bucket.reads, []);
     });
 
-    it('404s a file outside the /fonts/ route', async () => {
-        for (const url of ['https://library.example/manifest.json', `https://library.example/${FONT}`, 'https://library.example/fontsmanifest.json']) {
+    it('404s a file under a folder, such as the old /fonts/ prefix', async () => {
+        for (const url of ['https://fonts.example/fonts/manifest.json', `https://fonts.example/fonts/${FONT}`, 'https://fonts.example/fonts/zen-maru-OFL.txt']) {
             assert.equal((await handler().handleAsync(new Request(url))).status, 404, url);
         }
         assert.deepEqual(bucket.reads, []);
