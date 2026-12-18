@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 // Writes wrangler.deploy.json: the committed wrangler.jsonc plus the bucket
-// (DICTIONARY_BUCKET), the route https://<DICTIONARY_HOST>/dictionaries/* on a
-// host another Worker already serves (no host of its own), and
+// (DICTIONARY_BUCKET) and
 // FIREBASE_PROJECT_NUMBER, read from the environment the deploy workflow sets
 // (../shared/scripts/deploy_config_writer.mjs).
 //
@@ -14,7 +13,7 @@ import { DeployConfigWriter } from '../../shared/scripts/deploy_config_writer.mj
 
 const HERE = dirname(dirname(fileURLToPath(import.meta.url)));
 
-export const deployConfigWriter = new DeployConfigWriter('DICTIONARY_BUCKET', 'DICTIONARY_HOST', 'dictionaries');
+export const deployConfigWriter = new DeployConfigWriter('DICTIONARY_BUCKET');
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isMain) {
