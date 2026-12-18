@@ -31,6 +31,11 @@ generator reads g0v's xz JSON.
 Not pinned (known gap): CC-CEDICT and JMdict have no versioned URLs. They are
 fetched live on every `build_packs.mjs` run and are not covered by this skill.
 
+The Chinese Wiktionary dump (kaikki.org) has no versioned URL either. It is not
+fetched by the build: `update_hans_glosses.mjs` turns it into the committed
+`tool/dictionary/data/zh_wiktionary_hans.tsv`, whose header records the dump's
+date and sha256.
+
 ## Steps
 
 1. Branch from `origin/main`. Run `npm ci` in `tool/dictionary/` if needed.
@@ -42,6 +47,10 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    downloads each outdated source into memory, checks the archive
    type, computes SHA-256 and rewrites the filename / commit and hash constants.
    Check `git diff`: only those constants and nothing else may change.
+   Then regenerate the 简→简 definitions, which are filtered against this MOE
+   text: `node tool/dictionary/update_hans_glosses.mjs` (rewrites the committed
+   `tool/dictionary/data/zh_wiktionary_hans.tsv`; it reuses the cached
+   Wiktionary dump unless given `--refresh`). Commit that file with the pins.
 4. Rebuild everything: `node tool/dictionary/build_packs.mjs` (packs in
    `.build/dictionary/dist`), and the reading map with
    `node tool/dictionary/reading-map/build_taiwan_reading_map.mjs --out <dir>`.
@@ -57,8 +66,7 @@ fetched live on every `build_packs.mjs` run and are not covered by this skill.
    `node tool/dictionary/diff_pack_readings.mjs <live.db> .build/dictionary/dist/zh-Hant-zh-Hant.*.db --limit 100000`.
    This is the one pack that covers every reading: `zh-Hant-en` has no 成語典
    surfaces (about 11k fewer), so comparing it would leave the idioms
-   unreviewed. `zh-Hant-zh-Hans` carries the same readings as `zh-Hant-zh-Hant`
-   (both gave identical output when last compared); the large `--limit` lists every changed surface,
+   unreviewed. The large `--limit` lists every changed surface,
    idioms included. The output lists added, removed and changed surfaces. A person reviews it, in particular
    removed common words, changed readings and any changed idiom.
 6. Open a PR holding the new pins and a summary of the step 5 output (counts and

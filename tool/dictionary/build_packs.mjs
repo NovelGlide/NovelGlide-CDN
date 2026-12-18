@@ -10,18 +10,21 @@
 //
 // PACKS (source → gloss; English is the floor — unsupported pairs fall back to
 // the source's en pack at runtime, so every source ships an en pack):
-//   繁→繁 · 繁→简 · 繁→英      (教育部 簡編本 + 成語典: reading + 釋義/內容; 简 = opencc t2s)
-//   简→繁 · 简→简 · 简→英      (CC-CEDICT simp/大陸拼音/英 bridge → 教育部 釋義/成語內容)
-//   日→英                      (JMdict)
+//   繁→繁 · 繁→英      (教育部 簡編本 + 成語典: reading + 釋義/內容; 英 = CC-CEDICT)
+//   简→简 · 简→英      (Chinese Wiktionary / CC-CEDICT; reading = CC-CEDICT 大陸拼音)
+//   日→英              (JMdict)
 //
 // A consumer keeps its own list of the pairs; it does not read this file.
 //
 // SOURCING:
-//   • ALL Chinese readings + definitions are 教育部 (繁, authoritative). 简 glosses
-//     are opencc t2s of the 教育部 釋義 (= 萌典 approach; the SAFE 繁→简 direction,
-//     applied ONLY to gloss text — surfaces come native: 繁 from 教育部, 简 from
-//     CC-CEDICT, so the dangerous s2t direction is never used).
-//   • 繁 universe = 教育部 簡編本; 简 universe = CC-CEDICT simp; ja = JMdict.
+//   • 繁 readings + definitions are 教育部 (authoritative), verbatim. They are
+//     CC BY-ND, so they are never converted into Simplified: there is no 繁→简
+//     pack, and no 简→繁 pack built by bridging a 简 word to 教育部 text.
+//   • 简→简 definitions come from the Chinese Wiktionary (CC BY-SA), minus what
+//     was copied from 教育部, read from the committed
+//     tool/dictionary/data/zh_wiktionary_hans.tsv (update_hans_glosses.mjs).
+//   • 繁 universe = 教育部 簡編本 ∪ 成語典; 简→英 universe = CC-CEDICT simp;
+//     简→简 universe = the Wiktionary file; ja = JMdict.
 //   • 繁 reading = 教育部 注音 + 漢語拼音 (verbatim). 简 reading = CC-CEDICT 大陸
 //     拼音 (numbered, verbatim — accented formatting is a deferred ticket).
 //
@@ -38,7 +41,7 @@ import {
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { assertOpenccAvailable, t2sBatch } from './lib/opencc.mjs';
+import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { countEntries, createPackDb, DICT_GS, encodeRecord } from './lib/schema.mjs';
 import {
     loadCedict, loadIdioms, loadJmdict, loadMoedict,
@@ -52,17 +55,17 @@ const OUT_DIR = resolve(WORK_DIR, 'dist');
 const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // Floor row counts — a pack far below signals a parse/join regression (empty or
 // half-built pack) and fails the build closed rather than shipping a stub.
-// Floors are set just under the measured counts. 繁→繁 / 繁→簡 draw only from the
-// two SHA-pinned 教育部 sources (簡編本 ∪ 成語典), so their counts are deterministic
+// Floors are set just under the measured counts. 繁→繁 draws only from the
+// two SHA-pinned 教育部 sources (簡編本 ∪ 成語典), so its count is deterministic
 // → a tight floor pins the idiom UNION (a dropped-idiom regression falls to ~45k).
-// The CC-CEDICT-bound packs (繁→英, 简→*, ja) get looser floors that tolerate an
-// upstream refresh while still catching an empty / half-built pack.
+// 简→简 reads the committed Wiktionary file, so its count only moves when that
+// file is regenerated. The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
+// floors that tolerate an upstream refresh while still catching an empty /
+// half-built pack.
 const MIN_ROWS = {
     'zh-Hant-zh-Hant': 48000,
-    'zh-Hant-zh-Hans': 48000,
     'zh-Hant-en': 30000,
-    'zh-Hans-zh-Hant': 35000,
-    'zh-Hans-zh-Hans': 35000,
+    'zh-Hans-zh-Hans': 45000,
     'zh-Hans-en': 80000,
     'ja-en': 100000,
 };
@@ -94,19 +97,50 @@ const mergeGlosses = (glossStrings) => {
 
 // ── pack assembly ─────────────────────────────────────────────────────────────
 
-// The 繁 gloss cell for one idiom, per gloss script. 繁: its labeled segments
-// joined verbatim by DICT_GS. 简: each segment t2s'd INDIVIDUALLY then joined —
-// the 0x1D DICT_GS control char is never fed to opencc (mirrors the 简-bridge's
-// per-gloss t2s). Every segment is in the shared glossT2s map (main folds them in).
-const idiomGlossHant = (idiom) => idiom.glossSegments.join(DICT_GS);
-const idiomGlossHans = (idiom, glossT2s) => idiom.glossSegments
-    .map((seg) => glossT2s.get(seg) ?? seg)
-    .join(DICT_GS);
+// The 繁 gloss cell for one idiom: its labeled segments joined verbatim.
+const idiomGloss = (idiom) => idiom.glossSegments.join(DICT_GS);
 
-// Build all 7 packs' record arrays from the parsed sources + the 教育部 gloss→简
-// t2s map. Returns Map<packKey, { sourceLang, glossLang, records }> where each
-// record is the encodeRecord shape { surface, readingZhuyin, readingPinyin, glosses }.
-const assemblePacks = (moedict, idioms, cedict, jmdict, glossT2s) => {
+// The 简→简 rows: one per Simplified surface and reading, every Wiktionary
+// definition of that surface in the gloss cell. The reading is CC-CEDICT's for
+// the lines pairing this surface with one of the sense's Traditional forms (any
+// line of the surface when none pairs); a surface CC-CEDICT lacks gets none.
+const assembleHansGlossRecords = (hansGlosses, cedict) => {
+    const bySurface = new Map();
+    for (const { simp, trad, hans } of hansGlosses) {
+        for (const surface of simp) {
+            const entry = bySurface.get(surface) ?? { glosses: [], trad: new Set() };
+            if (!entry.glosses.includes(hans)) {
+                entry.glosses.push(hans);
+            }
+            for (const t of trad) {
+                entry.trad.add(t);
+            }
+            bySurface.set(surface, entry);
+        }
+    }
+    const cedictBySimp = new Map();
+    for (const line of cedict) {
+        const list = cedictBySimp.get(line.simp) ?? [];
+        list.push(line);
+        cedictBySimp.set(line.simp, list);
+    }
+
+    const records = [];
+    for (const [surface, { glosses, trad }] of bySurface) {
+        const lines = cedictBySimp.get(surface) ?? [];
+        const paired = lines.filter((l) => trad.has(l.trad));
+        const readings = [...new Set((paired.length > 0 ? paired : lines).map((l) => l.pinyin))];
+        for (const pinyin of readings.length > 0 ? readings : ['']) {
+            records.push({ surface, readingZhuyin: '', readingPinyin: pinyin, glosses: glosses.join(DICT_GS) });
+        }
+    }
+    return records;
+};
+
+// Build all 5 packs' record arrays from the parsed sources. Returns
+// Map<packKey, { sourceLang, glossLang, records }> where each record is the
+// encodeRecord shape { surface, readingZhuyin, readingPinyin, glosses }.
+const assemblePacks = (moedict, idioms, cedict, jmdict, hansGlosses) => {
     const packs = new Map();
     const add = (sourceLang, glossLang, record) => {
         const key = packKey(sourceLang, glossLang);
@@ -124,7 +158,7 @@ const assemblePacks = (moedict, idioms, cedict, jmdict, glossT2s) => {
     }
 
     // 繁-source packs — universe = 教育部 簡編本 ∪《成語典》(idioms win a surface
-    // collision); reading from 教育部, gloss in each script.
+    // collision); reading from 教育部.
     const tradSurfaces = new Set([...moedict.bySurface.keys(), ...idioms.keys()]);
     for (const surface of tradSurfaces) {
         const enGloss = mergeGlosses((cedictByTrad.get(surface) ?? []).map((e) => e.glosses));
@@ -132,8 +166,7 @@ const assemblePacks = (moedict, idioms, cedict, jmdict, glossT2s) => {
 
         // 成語典 wins: one row/pack — its 本調 reading + labeled content blob.
         if (idiom !== undefined) {
-            add('zh-Hant', 'zh-Hant', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: idiomGlossHant(idiom) });
-            add('zh-Hant', 'zh-Hans', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: idiomGlossHans(idiom, glossT2s) });
+            add('zh-Hant', 'zh-Hant', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: idiomGloss(idiom) });
             if (enGloss !== '') {
                 add('zh-Hant', 'en', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: enGloss });
             }
@@ -144,7 +177,6 @@ const assemblePacks = (moedict, idioms, cedict, jmdict, glossT2s) => {
         // the union but not an idiom, so it came from 簡編本).
         for (const { zhuyin, pinyin, gloss } of moedict.bySurface.get(surface)) {
             add('zh-Hant', 'zh-Hant', { surface, readingZhuyin: zhuyin, readingPinyin: pinyin, glosses: gloss });
-            add('zh-Hant', 'zh-Hans', { surface, readingZhuyin: zhuyin, readingPinyin: pinyin, glosses: glossT2s.get(gloss) ?? '' });
 
             // 繁→英: 教育部 reading + CC-CEDICT English; skip when no English exists.
             if (enGloss !== '') {
@@ -153,28 +185,14 @@ const assemblePacks = (moedict, idioms, cedict, jmdict, glossT2s) => {
         }
     }
 
-    // 简-source packs — universe = CC-CEDICT simp; reading = 大陸拼音 (CC-CEDICT).
-    // 简→繁 / 简→简 bridge to 教育部 by the entry's OWN 繁 head (authoritative
-    // per-entry 繁/简 pairing, never blind s2t); the 繁 head may be a 簡編本 word or
-    // a《成語典》idiom (idioms win); no 教育部 head → floor to 简→英.
-    for (const { trad, simp, pinyin, glosses } of cedict) {
+    // 简→英 — universe = CC-CEDICT simp; reading = 大陸拼音 (CC-CEDICT).
+    for (const { simp, pinyin, glosses } of cedict) {
         add('zh-Hans', 'en', { surface: simp, readingZhuyin: '', readingPinyin: pinyin, glosses });
+    }
 
-        const idiom = idioms.get(trad);
-        const moe = moedict.bySurface.get(trad);
-        if (idiom === undefined && moe === undefined) {
-            // No 教育部 head (簡編本 or 成語典) for this 繁 form: 简→繁/简→简 fall back
-            // to the en floor.
-            continue;
-        }
-        const tradGlossHant = idiom !== undefined
-            ? idiomGlossHant(idiom)
-            : mergeGlosses(moe.map((e) => e.gloss));
-        const tradGlossHans = idiom !== undefined
-            ? idiomGlossHans(idiom, glossT2s)
-            : mergeGlosses(moe.map((e) => glossT2s.get(e.gloss) ?? ''));
-        add('zh-Hans', 'zh-Hant', { surface: simp, readingZhuyin: '', readingPinyin: pinyin, glosses: tradGlossHant });
-        add('zh-Hans', 'zh-Hans', { surface: simp, readingZhuyin: '', readingPinyin: pinyin, glosses: tradGlossHans });
+    // 简→简 — the Chinese Wiktionary definitions.
+    for (const record of assembleHansGlossRecords(hansGlosses, cedict)) {
+        add('zh-Hans', 'zh-Hans', record);
     }
 
     // ja-source pack — JMdict surfaces; reading = かな ('|'-joined) in the pinyin slot.
@@ -191,7 +209,6 @@ const sha256File = (path) => createHash('sha256').update(readFileSync(path)).dig
 
 const main = async () => {
     log('=== Building Dictionary v2 packs ===');
-    assertOpenccAvailable();
 
     // Load sources (cached downloads).
     log('--- 教育部 簡編本');
@@ -214,21 +231,12 @@ const main = async () => {
     const jmdict = loadJmdict();
     log(`    ${jmdict.length} surface rows`);
 
-    // One opencc t2s pass over every distinct 繁 gloss → 简 (shared by 繁→简 and
-    // 简→简): 簡編本 釋義 + every《成語典》content segment (labeled — each
-    // segment t2s'd individually so DICT_GS never reaches opencc).
-    log('--- opencc t2s (教育部 釋義 + 成語典 內容 → 简)');
-    const idiomSegments = [...idioms.values()].flatMap((e) => e.glossSegments);
-    const uniqueGlosses = [...new Set([
-        ...[...moedict.bySurface.values()].flat().map((e) => e.gloss),
-        ...idiomSegments,
-    ])];
-    const converted = t2sBatch(uniqueGlosses);
-    const glossT2s = new Map(uniqueGlosses.map((g, i) => [g, converted[i]]));
-    log(`    ${uniqueGlosses.length} glosses converted`);
+    log('--- Chinese Wiktionary (简→简, committed file)');
+    const hansGlosses = readHansGlosses();
+    log(`    ${hansGlosses.length} senses`);
 
     // Assemble + write each pack; collect manifest rows.
-    const packs = assemblePacks(moedict, idioms, cedict, jmdict, glossT2s);
+    const packs = assemblePacks(moedict, idioms, cedict, jmdict, hansGlosses);
     rmSync(OUT_DIR, { recursive: true, force: true });
     mkdirSync(OUT_DIR, { recursive: true });
 

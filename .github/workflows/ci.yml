@@ -52,9 +52,9 @@ jobs:
 
       # A directory argument does not work with `node --test` on Node 24, so the
       # test files are named by glob (same glob as the package's `test` script).
-      - name: Reading-map generator tests
+      - name: Dictionary tool tests
         working-directory: tool/dictionary
-        run: node --test 'reading-map/test/*.test.mjs'
+        run: node --test 'reading-map/test/*.test.mjs' 'test/*.test.mjs'
 
       # The library build's unit tests (the full build, which downloads every
       # source, runs in library-build.yml on pull requests that touch it).

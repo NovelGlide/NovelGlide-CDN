@@ -9,12 +9,20 @@ Third-party data
 ----------------
 
 The build tools in this repository download the following data at build time.
-None of it is committed to this repository; each keeps its own licence, and
-the AGPL does not apply to it.
+Apart from the file named under the Chinese Wiktionary below, none of it is
+committed to this repository; each keeps its own licence, and the AGPL does
+not apply to it.
 
 * CC-CEDICT (https://cc-cedict.org) -- Chinese-English dictionary, licensed
   CC BY-SA 4.0. The dictionary packs and the zhuyin reading map built from it
   are derived works and carry the same share-alike obligation.
+
+* Chinese Wiktionary (https://zh.wiktionary.org/), by its contributors, as
+  extracted by wiktextract (https://kaikki.org/) -- licensed CC BY-SA 4.0.
+  tool/dictionary/data/zh_wiktionary_hans.tsv holds definitions taken from it
+  (converted to Simplified Chinese, those copied from the Ministry of
+  Education dictionaries removed); that file and the Simplified Chinese
+  dictionary pack built from it carry the same licence.
 
 * JMdict (https://www.edrdg.org/jmdict/j_jmdict.html, Electronic Dictionary
   Research and Development Group) -- Japanese-English dictionary, licensed
@@ -53,7 +61,8 @@ the AGPL does not apply to it.
     removed, as its licence requires for a changed text.
 
 * OpenCC (https://github.com/BYVoid/OpenCC) -- Apache License 2.0. Used at
-  build time only, to convert the Chinese books' script.
+  build time only, to convert the Chinese books' script and the Chinese
+  Wiktionary definitions to Simplified Chinese.
 
 * Playwright (https://playwright.dev/) -- Apache License 2.0, and Noto Serif
   fonts from Google Fonts (SIL Open Font License 1.1). Used at build time only,
