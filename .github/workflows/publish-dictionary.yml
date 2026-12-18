@@ -88,7 +88,9 @@ jobs:
           name: dictionary
           path: ${{ env.DIST }}
           if-no-files-found: error
-          retention-days: 7
+          # Artifacts of a public repository can be downloaded by anyone signed
+          # in to GitHub; keep the packs there no longer than the publish needs.
+          retention-days: 1
 
   publish:
     needs: build
