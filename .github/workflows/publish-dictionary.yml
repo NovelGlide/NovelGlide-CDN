@@ -3,9 +3,9 @@ name: Publish dictionary packs
 # Manual, deliberate publish of the downloadable dictionary packs to their own
 # PRIVATE R2 bucket, which only the dictionary Worker (worker/dictionary/,
 # deploy-dictionary-worker.yml) can read. The app downloads
-#   https://<the Worker's workers.dev address>/dictionaries/manifest.json
-#   https://<the Worker's workers.dev address>/dictionaries/<pair>.<sha>.db
-# (the bucket holds the files at its root)
+#   https://<the Worker's workers.dev address>/manifest.json
+#   https://<the Worker's workers.dev address>/<pair>.<sha>.db
+# (the same keys as in the bucket)
 # and the Worker answers only a request that passes Firebase App Check. The
 # manifest is not signed: App Check, HTTPS and the private bucket decide who
 # gets the packs, and each pack's sha256 in the manifest catches a broken

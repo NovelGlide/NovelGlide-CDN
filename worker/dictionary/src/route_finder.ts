@@ -1,9 +1,9 @@
-// Which request paths the dictionary Worker serves. The paths start with
-// /dictionaries/, and the bucket holds the files at its root. Anything else is a 404, so the Worker can never be asked
+// Which request paths the dictionary Worker serves, on its own workers.dev
+// address: the paths are the bucket's keys. Anything else is a 404, so the Worker can never be asked
 // for a key outside the bucket's layout:
 //
-//   /dictionaries/manifest.json        the packs on offer, rewritten on each publish
-//   /dictionaries/<pair>.<sha256>.db   a pack, named after its content, never changed
+//   /manifest.json        the packs on offer, rewritten on each publish
+//   /<pair>.<sha256>.db   a pack, named after its content, never changed
 //
 // A pair is two language tags, such as zh-Hant-en or ja-en.
 import { DictionaryRoute } from './dictionary_route.ts';
@@ -12,7 +12,6 @@ import { RouteKind } from './route_kind.ts';
 const LANGUAGE = '[a-z]{2,3}(?:-[A-Z][a-z]{3})?';
 const PACK = new RegExp(`^${LANGUAGE}-${LANGUAGE}\\.[0-9a-f]{64}\\.db$`);
 const MANIFEST = 'manifest.json';
-const PATH_PREFIX = '/dictionaries/';
 
 // The manifest is short-lived so a new publish reaches the app within a
 // minute; a pack's name changes with its bytes, so it can be kept for good.
@@ -21,10 +20,7 @@ const PACK_CACHE_CONTROL = 'private, max-age=31536000, immutable';
 
 export class RouteFinder {
     findRoute(pathname: string): DictionaryRoute | null {
-        if (!pathname.startsWith(PATH_PREFIX)) {
-            return null;
-        }
-        const path = pathname.slice(PATH_PREFIX.length);
+        const path = pathname.replace(/^\//, '');
         if (path === MANIFEST) {
             return new DictionaryRoute(RouteKind.Manifest, path, 'application/json', MANIFEST_CACHE_CONTROL);
         }
