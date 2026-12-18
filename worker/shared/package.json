@@ -1,0 +1,25 @@
+{
+  "name": "novelglide-worker-shared",
+  "private": true,
+  "type": "module",
+  "description": "What the Workers here share: the Firebase App Check check, the deploy config writer and the ESLint config.",
+  "engines": {
+    "node": ">=22.7.0"
+  },
+  "scripts": {
+    "lint": "eslint --max-warnings 0 .",
+    "test": "node --experimental-transform-types --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "jose": "6.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261211.1",
+    "@kai-tw/eslint-config": "github:kai-tw/eslint-config#v0.7.0",
+    "@types/node": "22.20.8",
+    "eslint": "9.39.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

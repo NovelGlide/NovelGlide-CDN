@@ -1,0 +1,10 @@
+import { eslintConfigBuilder } from './eslint_config_builder.mjs';
+
+// Names an outside API fixes, kept as that API spells them.
+export default eslintConfigBuilder.build(import.meta.dirname, [
+    // wrangler configuration keys
+    'r2_buckets',
+    'bucket_name',
+    'custom_domain',
+    'FIREBASE_PROJECT_NUMBER',
+]);

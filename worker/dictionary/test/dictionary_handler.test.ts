@@ -1,0 +1,90 @@
+import assert from 'node:assert/strict';
+import { beforeEach, describe, it } from 'node:test';
+
+import { AppCheckResult, AppCheckVerifier } from '../../shared/src/app_check.ts';
+import { DictionaryHandler } from '../src/dictionary_handler.ts';
+import { FakeBucket } from './support/fake_bucket.ts';
+
+const SHA = 'a'.repeat(64);
+const PACK = `zh-Hant-en.${SHA}.db`;
+
+class AnsweringVerifier extends AppCheckVerifier {
+    constructor(private readonly _result: AppCheckResult) {
+        super(undefined);
+    }
+
+    override verifyAsync(): Promise<AppCheckResult> {
+        return Promise.resolve(this._result);
+    }
+}
+
+describe('DictionaryHandler', () => {
+    let bucket: FakeBucket;
+    let logs: Record<string, string | number>[];
+
+    function handler(result = AppCheckResult.Valid) { return new DictionaryHandler(bucket, new AnsweringVerifier(result), { log: (record) => logs.push(record) }); }
+
+    function get(path: string, method = 'GET') { return new Request(`https://dictionary.example/${path}`, { method }); }
+
+    beforeEach(() => {
+        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES' });
+        logs = [];
+    });
+
+    it('serves the manifest with a short lifetime', async () => {
+        const response = await handler().handleAsync(get('manifest.json'));
+        assert.equal(response.status, 200);
+        assert.equal(await response.text(), '{"version":1}');
+        assert.equal(response.headers.get('content-type'), 'application/json');
+        assert.equal(response.headers.get('cache-control'), 'private, max-age=60');
+    });
+
+    it('serves a pack as immutable, with its length and etag', async () => {
+        const response = await handler().handleAsync(get(PACK));
+        assert.equal(response.status, 200);
+        assert.equal(await response.text(), 'SQLITE BYTES');
+        assert.equal(response.headers.get('content-type'), 'application/octet-stream');
+        assert.equal(response.headers.get('content-length'), '12');
+        assert.equal(response.headers.get('etag'), '"etag"');
+        assert.equal(response.headers.get('cache-control'), 'private, max-age=31536000, immutable');
+    });
+
+    it('refuses a request without a valid App Check token, before reading the bucket', async () => {
+        for (const result of [AppCheckResult.Missing, AppCheckResult.Invalid, AppCheckResult.Unconfigured]) {
+            const response = await handler(result).handleAsync(get(PACK));
+            assert.equal(response.status, 401);
+            assert.equal(response.headers.get('cache-control'), 'no-store');
+        }
+        assert.deepEqual(bucket.reads, []);
+    });
+
+    it('serves when the App Check keys cannot be fetched', async () => {
+        assert.equal((await handler(AppCheckResult.Unverifiable).handleAsync(get('manifest.json'))).status, 200);
+    });
+
+    it('404s paths outside the layout without reading the bucket', async () => {
+        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`]) {
+            assert.equal((await handler().handleAsync(get(path))).status, 404, path);
+        }
+        assert.deepEqual(bucket.reads, []);
+    });
+
+    it('404s a pack the bucket does not hold', async () => {
+        assert.equal((await handler().handleAsync(get(`ja-en.${SHA}.db`))).status, 404);
+    });
+
+    it('answers HEAD without a body and 405s other methods', async () => {
+        const head = await handler().handleAsync(get(PACK, 'HEAD'));
+        assert.equal(head.status, 200);
+        assert.equal(head.headers.get('content-length'), '12');
+        assert.equal(await head.text(), '');
+        const post = await handler().handleAsync(get(PACK, 'POST'));
+        assert.equal(post.status, 405);
+        assert.equal(post.headers.get('allow'), 'GET, HEAD');
+    });
+
+    it('logs the route, the App Check result and the status, nothing else', async () => {
+        await handler(AppCheckResult.Missing).handleAsync(new Request(`https://dictionary.example/${PACK}`, { headers: { 'X-Firebase-AppCheck': 'secret' } }));
+        assert.deepEqual(logs, [{ event: 'dictionary_request', route: 'pack', appCheck: 'missing', status: 401 }]);
+    });
+});

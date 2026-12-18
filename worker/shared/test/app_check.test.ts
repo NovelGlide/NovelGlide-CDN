@@ -61,4 +61,13 @@ describe('AppCheckVerifier', () => {
         }
         assert.equal(await new AppCheckVerifier(PROJECT, failingAsync).verifyAsync(await sign({})), AppCheckResult.Unverifiable);
     });
+
+    it('accepts a valid token, and a request it could not check for lack of keys', () => {
+        const verifier = new AppCheckVerifier(PROJECT, fixture.keys);
+        assert.equal(verifier.isAccepted(AppCheckResult.Valid), true);
+        assert.equal(verifier.isAccepted(AppCheckResult.Unverifiable), true);
+        assert.equal(verifier.isAccepted(AppCheckResult.Missing), false);
+        assert.equal(verifier.isAccepted(AppCheckResult.Invalid), false);
+        assert.equal(verifier.isAccepted(AppCheckResult.Unconfigured), false);
+    });
 });
