@@ -22,8 +22,9 @@ name: Publish dictionary packs
 # The Worker keeps nothing in Cloudflare's cache, so nothing is purged.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment, and
-# each step lists only the secrets it needs. The dictionary has its own R2
-# token, scoped to the dictionary bucket alone.
+# each step lists only the secrets it needs: the build runs third-party code
+# (packages, downloaded sources) and never sees the bucket's write token. The
+# dictionary has its own R2 token, scoped to the dictionary bucket alone.
 
 on:
   workflow_dispatch:
@@ -55,11 +56,6 @@ jobs:
     # 10 minutes before the pack build even started, so ubuntu-slim's
     # 15-minute cap is too tight.
     runs-on: ubuntu-latest
-    env:
-      AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
-      R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
-      R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
     steps:
       # SHA-pinned (not a mutable tag): this job holds the bucket's write token.
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
@@ -92,6 +88,11 @@ jobs:
       # keeps the previous generation's packs for a client still holding it.
       # Absent on the first publish.
       - name: Capture the live manifest
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
         run: |
           aws s3 cp "s3://$R2_BUCKET/manifest.json" dict-old-manifest.json \
             --endpoint-url "$R2_ENDPOINT" --no-progress \
@@ -103,6 +104,11 @@ jobs:
       # need no metadata.
       - name: Upload packs
         if: ${{ !inputs.dry_run }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
         run: |
           aws s3 sync "$DIST/" "s3://$R2_BUCKET/" \
             --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
@@ -110,6 +116,11 @@ jobs:
 
       - name: Upload manifest (last)
         if: ${{ !inputs.dry_run }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
         run: |
           aws s3 cp "$DIST/manifest.json" "s3://$R2_BUCKET/manifest.json" \
             --endpoint-url "$R2_ENDPOINT" --no-progress
@@ -118,6 +129,10 @@ jobs:
       # publish. In a dry run it only lists what it would delete.
       - name: Prune packs no manifest names (keep current + previous generation)
         env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           flags=(dictionary --keep "$DIST/manifest.json" --keep dict-old-manifest.json)

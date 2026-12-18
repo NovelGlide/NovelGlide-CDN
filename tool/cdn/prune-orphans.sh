@@ -119,6 +119,8 @@ KEYS="$(aws s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix "$FOLDER" \
 orphans=0; kept=0
 for key in $KEYS; do
   case "$key" in *"$SUFFIX") ;; *) continue ;; esac   # only content-addressed blobs
+  # At a bucket's root, only the root is the folder: never a key in a subfolder.
+  if [ -z "$FOLDER" ]; then case "$key" in */*) continue ;; esac; fi
   base="${key##*/}"
   if grep -Fxq "$base" "$KEEP_LIST"; then
     kept=$((kept + 1)); continue
