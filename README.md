@@ -31,6 +31,12 @@ bucket that only the dictionary Worker reads, and it serves them only to app
 builds that pass App Check. The signed dictionary packs already on the CDN stay
 there, unchanged, for the app versions that read them.
 
+The English pack is cut into shards of at most 3 MB by the first letters of
+the headword, so the app downloads only the shards a lookup needs. Each shard
+is one manifest item with a `shard` field naming its key prefix; the rule is in
+`tool/dictionary/lib/shard_key.mjs`, and `tool/dictionary/data/shard_key_corpus.json`
+holds the cases the app checks its own copy of the rule against.
+
 The brand fonts are not signed any more either: they are published to their own
 private bucket that only the fonts Worker reads. The fonts are OFL and a missing
 font only means the system font, so that Worker logs App Check and serves

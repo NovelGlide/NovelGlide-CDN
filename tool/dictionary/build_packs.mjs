@@ -13,6 +13,9 @@
 //   繁→繁 · 繁→英      (教育部 簡編本 + 成語典: reading + 釋義/內容; 英 = CC-CEDICT)
 //   简→简 · 简→英      (Chinese Wiktionary / CC-CEDICT; reading = CC-CEDICT 大陸拼音)
 //   日→英              (JMdict)
+//   英→英              (English Wiktionary via kaikki.org; cut into shards of at
+//                       most 3 MB, one manifest item per shard with a `shard`
+//                       field: lib/english_packs.mjs, lib/shard_key.mjs)
 //
 // A consumer keeps its own list of the pairs; it does not read this file.
 //
@@ -41,6 +44,7 @@ import {
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { buildEnglishPacksAsync } from './lib/english_packs.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { countEntries, createPackDb, DICT_GS, encodeRecord } from './lib/schema.mjs';
 import {
@@ -277,6 +281,8 @@ const main = async () => {
     // shape a consumer parses. `generation` is the monotonic publish
     // counter the signing/publish step bumps + signs; emitted as 1
     // for the first publish.
+    manifest.push(...await buildEnglishPacksAsync({ workDir: WORK_DIR, outDir: OUT_DIR }));
+
     const catalog = { version: 1, generation: 1, items: manifest };
     writeFileSync(resolve(OUT_DIR, 'manifest.json'), `${JSON.stringify(catalog, null, 2)}\n`);
     log(`=== Done: ${manifest.length} packs → ${OUT_DIR}`);

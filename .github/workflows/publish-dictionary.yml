@@ -79,6 +79,9 @@ jobs:
         # build_packs.mjs fetches every source (教育部 簡編本, CC-CEDICT, JMdict),
         # reads the committed Wiktionary file, assembles the packs, and names
         # each after its sha256.
+        # The English dump is parsed in memory (about 2.5 GB at most).
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
         run: node tool/dictionary/build_packs.mjs
 
       - name: Show manifest + dist contents

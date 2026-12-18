@@ -1,0 +1,176 @@
+// =============================================================================
+// tool/dictionary/lib/english_packs.mjs
+//
+// Builds the English → English pack from kaikki.org's English Wiktionary dump,
+// cut into shards of at most MAX_SHARD_BYTES (see shard_key.mjs for the rule
+// and english_schema.mjs for the file). Each shard is one manifest item with a
+// `shard` field; the app downloads only the shards a lookup needs.
+//
+// kaikki.org replaces the dump every week under the same address and keeps no
+// old ones, so the build uses the dump of the day and writes its
+// Last-Modified date and sha256 into every shard's meta table.
+//
+// What goes into which shard:
+//   • a word, its IPA and senses → the shard of its headword;
+//   • a form row (`went` → `go`) → the shard of the form;
+//   • a phrase row (`up` → `give up`) → the shard of the word.
+// So one lookup reads the shard of the tapped word first, and the shard of
+// the lemma or the phrase after it when that is another one.
+// =============================================================================
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import {
+    createReadStream, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync,
+} from 'node:fs';
+import { resolve } from 'node:path';
+import { createInterface } from 'node:readline';
+import { createGunzip } from 'node:zlib';
+
+import { countEnglishRows, createEnglishPackDb, ENGLISH_PACK_FORMAT } from './english_schema.mjs';
+import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
+import { planShards, toShardKey } from './shard_key.mjs';
+
+const DUMP_URL = 'https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz';
+const MAX_DUMP_GZ_BYTES = 2 * 1024 * 1024 * 1024;
+
+export const MAX_SHARD_BYTES = 3 * 1024 * 1024;
+
+// Floors for the whole pair: a parse that silently loses most of the dump
+// fails the build. Measured 2026-12: 618k words, 811k senses.
+export const ENGLISH_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
+
+// The planner's first guess of how large a shard's rows make its file, then
+// shrunk until every built shard fits.
+const FIRST_BUDGET_RATIO = 1.3;
+const BUDGET_SHRINK = 0.85;
+const MAX_ATTEMPTS = 6;
+
+const log = (msg) => console.error(msg);
+const bytes = (text) => Buffer.byteLength(text, 'utf8');
+
+export const fetchEnglishDump = (workDir) => {
+    const dir = resolve(workDir, 'kaikki_en');
+    const gz = resolve(dir, 'kaikki.org-dictionary-English.jsonl.gz');
+    const dateFile = resolve(dir, 'last-modified');
+    if (existsSync(gz) && existsSync(dateFile)) {
+        log('    cached dump');
+    } else {
+        mkdirSync(dir, { recursive: true });
+        const headers = execFileSync('curl', ['-fsSIL', '--retry', '3', DUMP_URL]).toString();
+        const modified = [...headers.matchAll(/^last-modified:\s*(.+)$/gim)].at(-1)?.[1]?.trim();
+        log(`    fetching ${DUMP_URL}`);
+        const part = `${gz}.part`;
+        execFileSync('curl', ['-fsSL', '--retry', '3', '-o', part, DUMP_URL]);
+        if (statSync(part).size > MAX_DUMP_GZ_BYTES) {
+            throw new Error(`English dump is ${statSync(part).size} bytes, over the ${MAX_DUMP_GZ_BYTES} cap`);
+        }
+        renameSync(part, gz);
+        writeFileSync(dateFile, `${modified ?? ''}\n`);
+    }
+    const lastModified = readFileSync(dateFile, 'utf8').trim();
+    const sha256 = createHash('sha256').update(readFileSync(gz)).digest('hex');
+    return { path: gz, lastModified, sha256 };
+};
+
+const readDumpAsync = async (path) => {
+    const stats = createEnglishParseStats();
+    const collector = createEnglishCollector();
+    const lines = createInterface({ input: createReadStream(path).pipe(createGunzip()), crlfDelay: Infinity });
+    for await (const line of lines) {
+        if (line !== '') {
+            collector.add(parseEnglishRecord(JSON.parse(line), stats));
+        }
+    }
+    return { stats, ...collector.finish() };
+};
+
+// Every row as a plan item: its shard key and an estimate of its bytes.
+const toPlanItems = ({ words, forms, phrases }) => [
+    ...words.map((word) => ({
+        kind: 'word',
+        key: toShardKey(word.headword),
+        row: word,
+        size: 24 + bytes(word.headword) * 2 + bytes(word.ipaUs) + bytes(word.ipaUk) + bytes(word.ipaOther)
+            + word.senses.reduce((sum, s) => sum + 16 + bytes(s.pos) + bytes(s.definition) + s.examples.reduce((n, e) => n + bytes(e), 0), 0),
+    })),
+    ...forms.map((row) => ({ kind: 'form', key: toShardKey(row.form), row, size: 12 + (bytes(row.form) + bytes(row.lemma)) * 2 })),
+    ...phrases.map((row) => ({ kind: 'phrase', key: toShardKey(row.word), row, size: 12 + (bytes(row.word) + bytes(row.phrase)) * 2 })),
+];
+
+const toShardRows = (items) => ({
+    words: items.filter((i) => i.kind === 'word').map((i) => i.row),
+    forms: items.filter((i) => i.kind === 'form').map((i) => i.row),
+    phrases: items.filter((i) => i.kind === 'phrase').map((i) => i.row),
+});
+
+const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
+
+// Builds every shard of `plan` into `dir`; returns each shard's path and size.
+const buildShards = (plan, dir, meta) => {
+    rmSync(dir, { recursive: true, force: true });
+    mkdirSync(dir, { recursive: true });
+    const built = [];
+    for (const [shard, items] of plan) {
+        const dbPath = resolve(dir, `${shard}.db`);
+        createEnglishPackDb(dbPath, { meta: { ...meta, shard }, ...toShardRows(items) });
+        built.push({ shard, dbPath, sizeBytes: statSync(dbPath).size });
+    }
+    return built;
+};
+
+// Builds the en-en shards into `outDir` and returns their manifest items.
+export const buildEnglishPacksAsync = async ({ workDir, outDir }) => {
+    log('--- English Wiktionary (kaikki.org)');
+    const dump = fetchEnglishDump(workDir);
+    log(`    dump ${dump.lastModified}, sha256 ${dump.sha256}`);
+    const parsed = await readDumpAsync(dump.path);
+    log(`    ${parsed.words.length} words, ${parsed.forms.length} forms (${parsed.formsWithoutLemma} without a kept lemma), ${parsed.phrases.length} phrase rows`);
+    log(`    ${JSON.stringify(parsed.stats)}`);
+
+    const items = toPlanItems(parsed);
+    const meta = {
+        format: ENGLISH_PACK_FORMAT,
+        pair: 'en-en',
+        source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
+        dump_last_modified: dump.lastModified,
+        dump_sha256: dump.sha256,
+    };
+    const workShards = resolve(outDir, '.en-en');
+    let budget = MAX_SHARD_BYTES * FIRST_BUDGET_RATIO;
+    let built = null;
+    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
+        const plan = planShards(items, (item) => item.size, budget);
+        built = buildShards(plan, workShards, meta);
+        const largest = Math.max(...built.map((b) => b.sizeBytes));
+        log(`    attempt ${attempt}: ${built.length} shards, largest ${(largest / 1024 / 1024).toFixed(2)} MB`);
+        if (largest <= MAX_SHARD_BYTES) {
+            break;
+        }
+        if (attempt === MAX_ATTEMPTS) {
+            throw new Error(`en-en: a shard is still ${largest} bytes after ${MAX_ATTEMPTS} attempts (cap ${MAX_SHARD_BYTES})`);
+        }
+        budget *= BUDGET_SHRINK;
+    }
+
+    const totals = { words: 0, senses: 0, forms: 0, phrases: 0 };
+    const manifest = [];
+    for (const { shard, dbPath, sizeBytes } of built) {
+        const rows = countEnglishRows(dbPath);
+        for (const key of Object.keys(totals)) {
+            totals[key] += rows[key];
+        }
+        const sha = sha256File(dbPath);
+        const name = `en-en.${shard}.${sha}.db`;
+        renameSync(dbPath, resolve(outDir, name));
+        manifest.push({ id: `dictionary/${name}`, sha256: sha, sizeBytes, sourceLang: 'en', glossLang: 'en', shard });
+    }
+    rmSync(workShards, { recursive: true, force: true });
+    for (const [key, floor] of Object.entries(ENGLISH_MIN_ROWS)) {
+        if (totals[key] < floor) {
+            throw new Error(`en-en: ${totals[key]} ${key} < floor ${floor} (parse regression)`);
+        }
+    }
+    const totalBytes = manifest.reduce((sum, m) => sum + m.sizeBytes, 0);
+    log(`    en-en: ${manifest.length} shards, ${JSON.stringify(totals)}, ${(totalBytes / 1024 / 1024).toFixed(1)} MB`);
+    return manifest;
+};

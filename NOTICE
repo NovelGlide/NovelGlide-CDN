@@ -24,6 +24,11 @@ not apply to it.
   Education dictionaries removed); that file and the Simplified Chinese
   dictionary pack built from it carry the same licence.
 
+* English Wiktionary (https://en.wiktionary.org/), by its contributors, as
+  extracted by wiktextract (https://kaikki.org/) -- licensed CC BY-SA 4.0.
+  The English dictionary pack is built from it at publish time and carries
+  the same licence.
+
 * JMdict (https://www.edrdg.org/jmdict/j_jmdict.html, Electronic Dictionary
   Research and Development Group) -- Japanese-English dictionary, licensed
   CC BY-SA 4.0. The dictionary packs built from it carry the same
