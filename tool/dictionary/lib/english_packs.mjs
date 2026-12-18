@@ -28,6 +28,7 @@ import { createGunzip } from 'node:zlib';
 
 import { countEnglishRows, createEnglishPackDb, ENGLISH_PACK_FORMAT } from './english_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
+import { findPackSources } from './pack_sources.mjs';
 import { planShards, toShardKey } from './shard_key.mjs';
 
 const DUMP_URL = 'https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz';
@@ -162,7 +163,7 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir }) => {
         const sha = sha256File(dbPath);
         const name = `en-en.${shard}.${sha}.db`;
         renameSync(dbPath, resolve(outDir, name));
-        manifest.push({ id: `dictionary/${name}`, sha256: sha, sizeBytes, sourceLang: 'en', glossLang: 'en', shard });
+        manifest.push({ id: `dictionary/${name}`, sha256: sha, sizeBytes, sourceLang: 'en', glossLang: 'en', shard, sources: findPackSources('en-en') });
     }
     rmSync(workShards, { recursive: true, force: true });
     for (const [key, floor] of Object.entries(ENGLISH_MIN_ROWS)) {
