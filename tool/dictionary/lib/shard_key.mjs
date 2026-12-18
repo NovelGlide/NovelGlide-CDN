@@ -1,0 +1,103 @@
+// =============================================================================
+// tool/dictionary/lib/shard_key.mjs
+//
+// How an English pack is cut into shards, and how a word finds its shard.
+// The app runs the same rule, so the two must agree; the shared cases are in
+// tool/dictionary/data/shard_key_corpus.json, which the app's tests read too.
+//
+// The key of a word: Unicode NFKD, combining marks dropped, lower-cased, every
+// character that is not a–z replaced by `_`, then padded with `_` to
+// KEY_LENGTH characters (cut there if longer).
+//
+//   Éclair  → eclai          s       → s____
+//   don't   → don_t          12th    → __th_
+//
+// A shard is named by a key prefix. A word belongs to the shard whose name is
+// the longest prefix of its key; the shards of one pack cover every key, so
+// there is always one. `_` as a name's last character stands for "end of word
+// or not a letter", so `s_` holds `s` itself and `s-curve`.
+// =============================================================================
+
+export const KEY_LENGTH = 5;
+export const KEY_ALPHABET = '_abcdefghijklmnopqrstuvwxyz';
+
+export const toShardKey = (word) => {
+    const folded = word
+        .normalize('NFKD')
+        .replace(/\p{M}+/gu, '')
+        .toLowerCase();
+    let key = '';
+    for (const ch of folded) {
+        key += ch >= 'a' && ch <= 'z' ? ch : '_';
+        if (key.length === KEY_LENGTH) {
+            break;
+        }
+    }
+    return key.padEnd(KEY_LENGTH, '_');
+};
+
+// The name of the shard `key` belongs to: the longest name that prefixes it.
+export const findShard = (key, names) => {
+    let best = null;
+    for (const name of names) {
+        if (key.startsWith(name) && (best === null || name.length > best.length)) {
+            best = name;
+        }
+    }
+    if (best === null) {
+        throw new Error(`no shard covers the key ${key}`);
+    }
+    return best;
+};
+
+// Cuts items into shards no larger than `budget`, measured by `sizeOf`. Each
+// item has a `key`. There is one shard per first character. A shard that is
+// too large hands its largest next-character groups to shards of their own
+// (cut the same way) until what is left fits; what is left stays under the
+// shorter name, which catches every key no longer name matches (a longer
+// name left empty is dropped). A name
+// KEY_LENGTH long is never cut, and the caller's size check decides. Returns a
+// Map of name → items, sorted by name.
+export const planShards = (items, sizeOf, budget) => {
+    const shards = new Map();
+    const total = (group) => group.reduce((sum, item) => sum + sizeOf(item), 0);
+    const cut = (name, group) => {
+        let rest = total(group);
+        if (rest <= budget || name.length === KEY_LENGTH) {
+            shards.set(name, group);
+            return;
+        }
+        const children = new Map();
+        for (const item of group) {
+            const childName = item.key.slice(0, name.length + 1);
+            const childGroup = children.get(childName) ?? [];
+            childGroup.push(item);
+            children.set(childName, childGroup);
+        }
+        const bySize = [...children].map(([childName, childGroup]) => ({ childName, childGroup, size: total(childGroup) }))
+            .sort((a, b) => b.size - a.size || a.childName.localeCompare(b.childName));
+        const kept = new Set();
+        for (const { childName, childGroup, size } of bySize) {
+            if (rest <= budget) {
+                break;
+            }
+            cut(childName, childGroup);
+            kept.add(childName);
+            rest -= size;
+        }
+        const left = group.filter((item) => !kept.has(item.key.slice(0, name.length + 1)));
+        // A first character always keeps its shard, so every key has one; a
+        // longer name with nothing left is not needed.
+        if (left.length > 0 || name.length === 1) {
+            shards.set(name, left);
+        }
+    };
+    const first = new Map([...KEY_ALPHABET].map((ch) => [ch, []]));
+    for (const item of items) {
+        first.get(item.key[0]).push(item);
+    }
+    for (const [name, group] of first) {
+        cut(name, group);
+    }
+    return new Map([...shards].sort((a, b) => a[0].localeCompare(b[0])));
+};

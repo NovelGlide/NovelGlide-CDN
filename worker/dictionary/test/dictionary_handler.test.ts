@@ -7,6 +7,7 @@ import { FakeBucket } from './support/fake_bucket.ts';
 
 const SHA = 'a'.repeat(64);
 const PACK = `zh-Hant-en.${SHA}.db`;
+const SHARD = `en-en.sa.${SHA}.db`;
 
 class AnsweringVerifier extends AppCheckVerifier {
     constructor(private readonly _result: AppCheckResult) {
@@ -27,7 +28,7 @@ describe('DictionaryHandler', () => {
     function get(path: string, method = 'GET') { return new Request(`https://dictionary.example.workers.dev/${path}`, { method }); }
 
     beforeEach(() => {
-        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES' });
+        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES', [SHARD]: 'SHARD BYTES' });
         logs = [];
     });
 
@@ -49,6 +50,13 @@ describe('DictionaryHandler', () => {
         assert.equal(response.headers.get('cache-control'), 'private, max-age=31536000, immutable');
     });
 
+    it('serves a shard of a pack cut by headword, as immutable', async () => {
+        const response = await handler().handleAsync(get(SHARD));
+        assert.equal(response.status, 200);
+        assert.equal(await response.text(), 'SHARD BYTES');
+        assert.equal(response.headers.get('cache-control'), 'private, max-age=31536000, immutable');
+    });
+
     it('refuses a request without a valid App Check token, before reading the bucket', async () => {
         for (const result of [AppCheckResult.Missing, AppCheckResult.Invalid, AppCheckResult.Unconfigured]) {
             const response = await handler(result).handleAsync(get(PACK));
@@ -63,7 +71,7 @@ describe('DictionaryHandler', () => {
     });
 
     it('404s paths outside the layout without reading the bucket', async () => {
-        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', '%2Fmanifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`]) {
+        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', '%2Fmanifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`, `en-en.SA.${SHA}.db`, `en-en.abcdef.${SHA}.db`, `en-en..${SHA}.db`, `en-en.s-a.${SHA}.db`]) {
             assert.equal((await handler().handleAsync(get(path))).status, 404, path);
         }
         assert.deepEqual(bucket.reads, []);

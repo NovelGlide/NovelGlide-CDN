@@ -1,0 +1,126 @@
+{
+  "about": "Shared cases for the English shard key (tool/dictionary/lib/shard_key.mjs). The app tests its own copy of the rule against this file.",
+  "keyLength": 5,
+  "cases": [
+    {
+      "word": "go",
+      "key": "go___"
+    },
+    {
+      "word": "Go",
+      "key": "go___"
+    },
+    {
+      "word": "went",
+      "key": "went_"
+    },
+    {
+      "word": "s",
+      "key": "s____"
+    },
+    {
+      "word": "s-curve",
+      "key": "s_cur"
+    },
+    {
+      "word": "Éclair",
+      "key": "eclai"
+    },
+    {
+      "word": "naïve",
+      "key": "naive"
+    },
+    {
+      "word": "café",
+      "key": "cafe_"
+    },
+    {
+      "word": "don't",
+      "key": "don_t"
+    },
+    {
+      "word": "12th",
+      "key": "__th_"
+    },
+    {
+      "word": "ﬁnance",
+      "key": "finan"
+    },
+    {
+      "word": "Æsir",
+      "key": "_sir_"
+    },
+    {
+      "word": "straße",
+      "key": "stra_"
+    },
+    {
+      "word": "über",
+      "key": "uber_"
+    },
+    {
+      "word": "Ångström",
+      "key": "angst"
+    },
+    {
+      "word": "co-operate",
+      "key": "co_op"
+    },
+    {
+      "word": "x",
+      "key": "x____"
+    },
+    {
+      "word": "zzz",
+      "key": "zzz__"
+    },
+    {
+      "word": "a priori",
+      "key": "a_pri"
+    },
+    {
+      "word": "give up",
+      "key": "give_"
+    },
+    {
+      "word": "東京",
+      "key": "_____"
+    },
+    {
+      "word": "Œuvre",
+      "key": "_uvre"
+    },
+    {
+      "word": "résumé",
+      "key": "resum"
+    },
+    {
+      "word": "e-mail",
+      "key": "e_mai"
+    },
+    {
+      "word": "'tis",
+      "key": "_tis_"
+    },
+    {
+      "word": "O'Neill",
+      "key": "o_nei"
+    },
+    {
+      "word": "supercalifragilistic",
+      "key": "super"
+    },
+    {
+      "word": "İstanbul",
+      "key": "istan"
+    },
+    {
+      "word": "ǅemal",
+      "key": "dzema"
+    },
+    {
+      "word": "",
+      "key": "_____"
+    }
+  ]
+}

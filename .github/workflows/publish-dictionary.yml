@@ -60,13 +60,14 @@ jobs:
     steps:
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
 
-      - name: Install toolchain (opencc + sqlite3 + bsdtar)
-        # opencc powers the 教育部 釋義 -> 简 t2s pass; schema.mjs shells out to
-        # the sqlite3 CLI; build_taiwan_reading_map.mjs calls bsdtar (apt
-        # `libarchive-tools`).
+      - name: Install toolchain (sqlite3 + bsdtar)
+        # schema.mjs shells out to the sqlite3 CLI; build_taiwan_reading_map.mjs
+        # calls bsdtar (apt `libarchive-tools`). The build converts no script:
+        # the 简→简 definitions come from the committed
+        # tool/dictionary/data/zh_wiktionary_hans.tsv.
         run: |
           sudo apt-get update
-          sudo apt-get install -y opencc sqlite3 libarchive-tools
+          sudo apt-get install -y sqlite3 libarchive-tools
 
       - name: Install node deps
         # build_packs.mjs reads the 教育部 簡編本 xlsx through read-excel-file,
@@ -76,7 +77,11 @@ jobs:
 
       - name: Build content-addressed dictionary packs (+ manifest)
         # build_packs.mjs fetches every source (教育部 簡編本, CC-CEDICT, JMdict),
-        # assembles the packs, and names each after its sha256.
+        # reads the committed Wiktionary file, assembles the packs, and names
+        # each after its sha256.
+        # The English dump is parsed in memory (about 2.5 GB at most).
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
         run: node tool/dictionary/build_packs.mjs
 
       - name: Show manifest + dist contents

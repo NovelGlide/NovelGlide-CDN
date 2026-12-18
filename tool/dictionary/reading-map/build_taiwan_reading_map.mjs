@@ -530,7 +530,9 @@ export const readIdiomsRows = async () => {
     return Array.isArray(wb[0]) ? wb : wb[0].data;
 };
 
-const readRevisedJson = () => {
+// Exported so the 简→简 gloss generator (tool/dictionary/update_hans_glosses.mjs)
+// compares Wiktionary against the same SHA-pinned 重編本 snapshot.
+export const readRevisedJson = () => {
     ensureRevisedJson();
     return JSON.parse(readFileSync(REVISED_JSON, 'utf8'));
 };

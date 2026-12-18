@@ -2,11 +2,12 @@
 // tool/dictionary/lib/opencc.mjs
 //
 // Build-time 繁→简 (Traditional → Simplified) glyph conversion via the opencc
-// CLI (a single binary: `brew install opencc`). Used ONLY here at build time to
-// derive the 简 packs' surfaces + glosses from the 教育部 (繁) source — the
-// SAFE conversion direction (繁→简 is many-to-one / deterministic). It is NEVER
-// shipped, never run at runtime, and the DANGEROUS s2t direction is never used
-// (简→繁 keying goes through CC-CEDICT's per-entry 繁/简 pairing instead).
+// CLI (a single binary: `brew install opencc`). update_hans_glosses.mjs uses it
+// to write the Chinese Wiktionary's definitions in Simplified (the wiki mixes
+// both scripts) and to compare them with the 教育部 text. 教育部 text itself is
+// never converted into a pack: it is CC BY-ND. It is NEVER shipped, never run
+// at runtime, and the DANGEROUS s2t direction is never used (a Simplified
+// headword gets its Traditional form from the wiki page or CC-CEDICT instead).
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
