@@ -3,7 +3,7 @@
 // (scripts/write_deploy_config.mjs), so this repository names none of them.
 import { WorkerEntrypoint } from 'cloudflare:workers';
 
-import { AppCheckVerifier } from './app_check.ts';
+import { AppCheckVerifier } from '../../shared/src/app_check.ts';
 import { AppCheckMode, type LibraryBucket, LibraryHandler } from './library_handler.ts';
 
 interface Env {

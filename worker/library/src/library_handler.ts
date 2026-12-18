@@ -5,7 +5,7 @@
 //
 // The cache key is the path alone (plus the query for a search), so adding a
 // random query string to dodge the cache gets the cached copy anyway.
-import { APP_CHECK_HEADER, AppCheckResult, type AppCheckVerifier } from './app_check.ts';
+import { APP_CHECK_HEADER, type AppCheckVerifier } from '../../shared/src/app_check.ts';
 import type { FileRoute } from './file_route.ts';
 import type { Language } from './language.ts';
 import { RouteKind } from './route_kind.ts';
@@ -68,7 +68,7 @@ export class LibraryHandler {
             return this.answer(404, 'Not found');
         }
         const appCheck = await this._appCheckVerifier.verifyAsync(request.headers.get(APP_CHECK_HEADER));
-        const refused = this._appCheckMode === AppCheckMode.Enforce && appCheck !== AppCheckResult.Valid && appCheck !== AppCheckResult.Unverifiable;
+        const refused = this._appCheckMode === AppCheckMode.Enforce && !this._appCheckVerifier.isAccepted(appCheck);
         const response = refused ? this.answer(401, 'Unauthorized') : await this.serveAsync(route, url, context);
         // Never the query, the token or the address: the route kind, the
         // outcome and the status are enough to see how many requests fail.

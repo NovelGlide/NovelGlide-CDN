@@ -55,6 +55,12 @@ export class AppCheckVerifier {
         }
     }
 
+    // A request passes App Check with a valid token, or when the keys could
+    // not be fetched: an outage on Firebase's side is not the client's fault.
+    isAccepted(result: AppCheckResult): boolean {
+        return result === AppCheckResult.Valid || result === AppCheckResult.Unverifiable;
+    }
+
     private isKeySetFailure(error: unknown): boolean {
         const code = (error as { code?: string } | null)?.code;
         return code === 'ERR_JWKS_TIMEOUT' || code === 'ERR_JOSE_GENERIC' || error instanceof TypeError;

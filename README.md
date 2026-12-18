@@ -3,7 +3,8 @@
 The publishing pipeline for the static content that NovelGlide serves from its
 CDN: legal documents, the source catalog, the signed trust delegation, the brand
 fonts and the downloadable dictionary packs. It also builds NovelGlide's own
-public-domain library and the Worker that serves it.
+public-domain library, and the Workers that serve the library and the
+dictionary packs.
 
 ## What is here
 
@@ -17,15 +18,20 @@ public-domain library and the Worker that serves it.
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
 | `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
-| `worker/library/` | The Cloudflare Worker that serves the library from a private R2 bucket, checks App Check and answers OPDS searches. |
-| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`) and `deploy-library-worker.yml`. |
+| `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket on its `workers.dev` address; both check Firebase App Check with the code in `shared/`. |
+| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`), `deploy-library-worker.yml` and `deploy-dictionary-worker.yml`. |
 
-The font and dictionary manifests are signed with keys delegated by an offline
-root and verified locally before anything is uploaded; publishing the
+The font manifest is signed with a key delegated by an offline root and
+verified locally before anything is uploaded; publishing the
 hand-authored content first checks the trust delegation. Everything is uploaded
 to Cloudflare R2, and signed chains are checked again against the live CDN after
 publishing. Private keys never live in this repository; the signing seeds are
 supplied to the workflows as secrets.
+
+The dictionary packs are not signed any more: they are published to a private
+bucket that only the dictionary Worker reads, and it serves them only to app
+builds that pass App Check. The signed dictionary packs already on the CDN stay
+there, unchanged, for the app versions that read them.
 
 ## Signing tool
 

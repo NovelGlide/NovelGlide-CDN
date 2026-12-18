@@ -21,7 +21,7 @@ tool/asset_signing/keys/
 # Node
 node_modules/
 
-# Library build output and the deploy-time Worker config (names the bucket and host).
+# Library build output and the Workers' deploy-time config (names the bucket and host).
 tool/library/dist/
-worker/library/wrangler.deploy.json
-worker/library/.wrangler/
+worker/*/wrangler.deploy.json
+worker/*/.wrangler/

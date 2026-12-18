@@ -1,0 +1,27 @@
+{
+  "name": "novelglide-dictionary-worker",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that serves the dictionary packs from a private R2 bucket to app builds that pass App Check.",
+  "engines": {
+    "node": ">=22.7.0"
+  },
+  "scripts": {
+    "lint": "eslint --max-warnings 0 .",
+    "test": "node --experimental-transform-types --test 'test/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "deploy-config": "node scripts/write_deploy_config.mjs"
+  },
+  "dependencies": {
+    "jose": "6.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261211.1",
+    "@kai-tw/eslint-config": "github:kai-tw/eslint-config#v0.7.0",
+    "@types/node": "22.20.8",
+    "eslint": "9.39.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "wrangler": "4.173.1"
+  }
+}

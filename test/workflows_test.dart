@@ -15,6 +15,7 @@ const List<String> _publishFiles = <String>[
   'publish-dictionary.yml',
   'publish-library.yml',
   'deploy-library-worker.yml',
+  'deploy-dictionary-worker.yml',
 ];
 const String _environmentName = 'cdn-publish';
 const List<String> _secretNames = <String>[
@@ -25,7 +26,10 @@ const List<String> _secretNames = <String>[
   'CF_ZONE_ID',
   'CF_PURGE_TOKEN',
   'FONTS_SIGNING_SEED',
-  'DICTIONARY_SIGNING_SEED',
+  'DICTIONARY_BUCKET',
+  'DICTIONARY_R2_ACCESS_KEY_ID',
+  'DICTIONARY_R2_SECRET_ACCESS_KEY',
+  'DICTIONARY_CF_WORKER_TOKEN',
 ];
 
 final RegExp _uploadCommand = RegExp(r'aws\s+s3\s+(cp|sync|mv)\b');
@@ -212,7 +216,7 @@ void main() {
       });
     }
 
-    test('the eight secrets are all read, by name, in the publish '
+    test('every listed secret is read, by name, in the publish '
         'workflows together', () {
       final String all = _publishFiles
           .map((String f) => File('$_workflowDir/$f').readAsStringSync())
