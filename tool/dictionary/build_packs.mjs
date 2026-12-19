@@ -50,6 +50,7 @@ import { countEntries, createPackDb, DICT_GS, encodeRecord } from './lib/schema.
 import {
     loadCedict, loadIdioms, loadJmdict, loadMoedict,
 } from './lib/sources.mjs';
+import { findPackSources } from './lib/pack_sources.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
@@ -273,6 +274,7 @@ const main = async () => {
             sizeBytes,
             sourceLang,
             glossLang,
+            sources: findPackSources(key),
         });
         log(`    ${key}: ${rows} rows, ${(sizeBytes / 1024 / 1024).toFixed(1)} MB`);
     }

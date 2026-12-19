@@ -37,6 +37,11 @@ is one manifest item with a `shard` field naming its key prefix; the rule is in
 `tool/dictionary/lib/shard_key.mjs`, and `tool/dictionary/data/shard_key_corpus.json`
 holds the cases the app checks its own copy of the rule against.
 
+Every manifest item also carries `sources`: the name, licence and licence
+page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`).
+The app shows them with the dictionary, so a pack's attribution travels with
+the pack.
+
 The brand fonts are not signed any more either: they are published to their own
 private bucket that only the fonts Worker reads. The fonts are OFL and a missing
 font only means the system font, so that Worker logs App Check and serves
