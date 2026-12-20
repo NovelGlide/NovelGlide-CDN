@@ -1,0 +1,238 @@
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
+import {
+    buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, fromCustomId, isReferenceMatch,
+    pickBlindTestItems, readAnswer, readEquivalents, toCustomId, toTranslationLine,
+} from '../lib/translation_batch.mjs';
+import {
+    createRunState, finishStage, planStage, readCheckContext, Stage, summarizeBlindTest, summarizeWrite,
+    toBatchParams,
+} from '../lib/translation_run.mjs';
+
+const CONTEXT = readCheckContext({
+    hantOnly: ['貓', '軟'],
+    hansOnly: ['猫', '软'],
+    taiwanTerms: [{ mainland: '质量', taiwan: '品質', exceptions: [] }],
+    moeWords: ['貓', '貓咪', '品質'],
+});
+
+const item = (id, extra = {}) => ({
+    id, headword: `word${id}`, pos: 'noun', key: id.padStart(12, '0'), definition: `sense ${id}`, examples: [], hints: [],
+    ...extra,
+});
+
+// The answers of planned batches, built from id → entry per batch.
+const answersOf = (planned, entries) => planned.map((batch, i) => {
+    const ids = batch.chunks.flat().map((it) => it.id);
+    const found = entries[i] ?? {};
+    return { ids, get: (id) => found[id] };
+});
+
+describe('translation_batch', () => {
+    it('chunks items in order', () => {
+        assert.deepEqual(chunkItems([1, 2, 3, 4, 5], 2), [[1, 2], [3, 4], [5]]);
+        assert.deepEqual(chunkItems([], 2), []);
+    });
+
+    it('builds a write request with the schema, the rules and a rejected answer', () => {
+        const params = buildWriteParams('en-zh-Hant', 'claude-sonnet-5-5', [
+            item('1', { hints: ['貓'], rejected: { equivalents: ['猫'], problem: 'Simplified' } }),
+        ]);
+        assert.equal(params.model, 'claude-sonnet-5-5');
+        assert.equal(params.output_config.format.type, 'json_schema');
+        assert.match(params.system, /Taiwan/);
+        const sent = JSON.parse(params.messages[0].content.slice(params.messages[0].content.indexOf('[')));
+        assert.deepEqual(sent[0].rejected, { equivalents: ['猫'], problem: 'Simplified' });
+        assert.deepEqual(sent[0].hints, ['貓']);
+        assert.equal(sent[0].key, undefined, 'the model is not told the key');
+    });
+
+    it('builds review and judge requests', () => {
+        const review = buildReviewParams('en-ja', 'claude-opus-5-5', [{ ...item('1'), equivalents: ['猫'] }]);
+        assert.match(review.messages[0].content, /"equivalents"/);
+        const judge = buildJudgeParams('en-ja', [{ ...item('1'), reference: ['猫'], equivalents: ['ネコ'] }]);
+        assert.equal(judge.model, 'claude-opus-5-5');
+        assert.match(judge.messages[0].content, /"reference"/);
+        assert.match(judge.messages[0].content, /"candidates"/);
+    });
+
+    it('round-trips custom ids', () => {
+        assert.equal(toCustomId('write', 12), 'write-12');
+        assert.equal(fromCustomId('write-12'), 12);
+    });
+
+    it('reads only the chunk\'s ids from an answer, the first of each', () => {
+        const answer = readAnswer(JSON.stringify({ items: [
+            { id: '1', equivalents: ['a'] }, { id: '1', equivalents: ['b'] }, { id: '9', equivalents: ['c'] },
+        ] }), [item('1'), item('2')]);
+        assert.deepEqual([...answer.keys()], ['1']);
+        assert.deepEqual(answer.get('1').equivalents, ['a']);
+        assert.throws(() => readAnswer('{}', []));
+        assert.throws(() => readAnswer('not json', []));
+    });
+
+    it('cleans equivalents', () => {
+        assert.deepEqual(readEquivalents({ equivalents: [' 貓 ', '', '貓', 'a、b', 'x  y', 'c', 'd'] }), ['貓', 'x y', 'c']);
+        assert.deepEqual(readEquivalents(undefined), []);
+    });
+
+    it('matches the reference without spaces', () => {
+        assert.equal(isReferenceMatch(['ネ コ'], ['ネコ']), true);
+        assert.equal(isReferenceMatch(['犬'], ['ネコ']), false);
+    });
+
+    it('picks blind-test items by key', () => {
+        const picked = pickBlindTestItems([{ key: 'c' }, { key: 'a' }, { key: 'b' }], 2);
+        assert.deepEqual(picked.map((p) => p.key), ['a', 'b']);
+    });
+
+    it('writes a data-file line', () => {
+        assert.equal(
+            toTranslationLine(item('1'), ['貓', '貓咪'], 'claude-sonnet-5-5'),
+            'word1\tnoun\t000000000001\t貓、貓咪\tmodel:claude-sonnet-5-5\tdraft',
+        );
+    });
+});
+
+describe('translation_run, write mode', () => {
+    const start = (items) => createRunState({
+        pair: 'en-zh-Hant', mode: 'write', items, writeModels: ['claude-sonnet-5-5'], reviewModel: 'claude-opus-5-5',
+    });
+
+    it('writes, checks, reviews, rewrites and reviews again', () => {
+        // 1 passes everything; 2 fails the checks, then passes; 3 is rejected
+        // by the review twice; 4 gets no answer twice; 5 is rejected once,
+        // then accepted; 6 fails the checks twice.
+        const state = start(['1', '2', '3', '4', '5', '6'].map((id) => item(id)));
+        assert.equal(state.stage, Stage.Write1);
+
+        let planned = planStage(state);
+        assert.equal(planned.length, 1);
+        assert.equal(planned[0].kind, 'write');
+        assert.equal(planned[0].model, 'claude-sonnet-5-5');
+        finishStage(state, planned, answersOf(planned, [{
+            1: { equivalents: ['貓'] },
+            2: { equivalents: ['猫'] },
+            3: { equivalents: ['品質'] },
+            5: { equivalents: ['貓咪'] },
+            6: { equivalents: ['质量'] },
+        }]), CONTEXT);
+        assert.equal(state.stage, Stage.Review1);
+        assert.equal(state.results['2'].outcome, 'rejected');
+        assert.match(state.results['2'].problem, /Simplified-only/);
+        assert.equal(state.results['4'].problem, 'no answer');
+
+        planned = planStage(state);
+        assert.equal(planned[0].kind, 'review');
+        assert.equal(planned[0].model, 'claude-opus-5-5');
+        assert.deepEqual(planned[0].chunks.flat().map((it) => it.id), ['1', '3', '5']);
+        finishStage(state, planned, answersOf(planned, [{
+            1: { ok: true, problem: '' },
+            3: { ok: false, problem: 'wrong sense' },
+            5: { ok: false, problem: '' },
+        }]), CONTEXT);
+        assert.equal(state.stage, Stage.Write2);
+
+        planned = planStage(state);
+        const rewrite = planned[0].chunks.flat();
+        assert.deepEqual(rewrite.map((it) => it.id), ['2', '3', '4', '5', '6']);
+        assert.deepEqual(rewrite.find((it) => it.id === '3').rejected, { equivalents: ['品質'], problem: 'wrong sense' });
+        assert.equal(rewrite.find((it) => it.id === '5').rejected.problem, 'rejected by the review');
+        finishStage(state, planned, answersOf(planned, [{
+            2: { equivalents: ['貓'] },
+            3: { equivalents: ['品質'] },
+            5: { equivalents: ['貓咪'] },
+            6: { equivalents: ['軟质'] },
+        }]), CONTEXT);
+        assert.equal(state.stage, Stage.Review2);
+        assert.equal(state.results['6'].outcome, 'unwritten');
+        assert.equal(state.results['4'].outcome, 'unwritten');
+
+        planned = planStage(state);
+        assert.deepEqual(planned[0].chunks.flat().map((it) => it.id), ['2', '3', '5']);
+        finishStage(state, planned, answersOf(planned, [{
+            2: { ok: true, problem: '' },
+            3: { ok: false, problem: 'still wrong' },
+            5: { ok: true, problem: '' },
+        }]), CONTEXT);
+        assert.equal(state.stage, Stage.Done);
+        assert.deepEqual(planStage(state), []);
+
+        const summary = summarizeWrite(state);
+        assert.deepEqual(summary.lines.map((l) => l.split('\t')[0]), ['word1', 'word2', 'word5']);
+        assert.deepEqual(summary.accepted.map((r) => r.definition), ['sense 1', 'sense 2', 'sense 5']);
+        assert.deepEqual(summary.forKai.map((r) => [r.headword, r.problem]), [['word3', 'still wrong']]);
+        assert.deepEqual(summary.unwritten.map((r) => r.headword), ['word4', 'word6']);
+    });
+
+    it('counts an item the review leaves out as rejected', () => {
+        const state = start([item('1')]);
+        let planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{ 1: { equivalents: ['貓'] } }]), CONTEXT);
+        planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{}]), CONTEXT);
+        assert.equal(state.results['1'].outcome, 'rejected');
+        assert.equal(state.results['1'].problem, 'no answer');
+    });
+
+    it('has nothing to plan for a stage with no item', () => {
+        const state = start([item('1')]);
+        let planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{ 1: { equivalents: ['貓'] } }]), CONTEXT);
+        planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{ 1: { ok: true } }]), CONTEXT);
+        assert.equal(state.stage, Stage.Write2);
+        assert.deepEqual(planStage(state), []);
+    });
+
+    it('builds the params of a planned batch', () => {
+        const state = start([item('1'), item('2')]);
+        const [planned] = planStage(state);
+        const params = toBatchParams(state, planned);
+        assert.equal(params.length, 1);
+        assert.match(params[0].messages[0].content, /word2/);
+    });
+});
+
+describe('translation_run, blind test', () => {
+    it('scores each model by match, judge and checks', () => {
+        const models = ['claude-sonnet-5-5', 'claude-opus-5-5'];
+        const items = ['1', '2', '3', '4'].map((id) => item(id, { reference: ['貓'] }));
+        const state = createRunState({ pair: 'en-zh-Hant', mode: 'blindtest', items, writeModels: models });
+        assert.equal(state.stage, Stage.Write);
+
+        let planned = planStage(state);
+        assert.deepEqual(planned.map((b) => b.model), models);
+        finishStage(state, planned, answersOf(planned, [
+            { 1: { equivalents: ['貓'] }, 2: { equivalents: ['貓咪'] }, 3: { equivalents: ['猫'] } },
+            { 1: { equivalents: ['貓'] }, 2: { equivalents: ['貓'] }, 3: { equivalents: ['貓'] }, 4: { equivalents: ['貓'] } },
+        ]), CONTEXT);
+        assert.equal(state.stage, Stage.Judge);
+
+        planned = planStage(state);
+        assert.equal(planned.length, 1, 'the second model needs no judge');
+        assert.equal(planned[0].kind, 'judge');
+        assert.deepEqual(planned[0].chunks.flat().map((it) => [it.id, it.equivalents]), [['2', ['貓咪']]]);
+        finishStage(state, planned, answersOf(planned, [{ 2: { acceptable: true } }]), CONTEXT);
+        assert.equal(state.stage, Stage.Done);
+
+        const report = summarizeBlindTest(state);
+        assert.deepEqual(report['claude-sonnet-5-5'], {
+            match: 1, acceptable: 1, wrong: 0, failedChecks: 1, noAnswer: 1, judge: 0, total: 4, rate: 0.5, passed: false,
+        });
+        assert.equal(report['claude-opus-5-5'].rate, 1);
+        assert.equal(report['claude-opus-5-5'].passed, true);
+    });
+
+    it('counts a judge that gives no answer as wrong', () => {
+        const state = createRunState({
+            pair: 'en-ja', mode: 'blindtest', items: [item('1', { reference: ['猫'] })], writeModels: ['claude-sonnet-5-5'],
+        });
+        let planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{ 1: { equivalents: ['ネコ'] } }]), CONTEXT);
+        planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{}]), CONTEXT);
+        assert.equal(summarizeBlindTest(state)['claude-sonnet-5-5'].wrong, 1);
+    });
+});

@@ -26,3 +26,12 @@ test('each call hands back its own copies', () => {
     first[0].name = 'changed';
     assert.notEqual(findPackSources('zh-Hant-en')[0].name, 'changed');
 });
+
+test('an English → 日 / 繁 / 简 pack lists Wiktionary and CMUdict, then where its equivalents came from, once each', () => {
+    const names = (sources) => sources.map((s) => s.name);
+    assert.deepEqual(names(findPackSources('en-ja', [])), ['Wiktionary（英文版）', 'CMUdict']);
+    assert.deepEqual(names(findPackSources('en-ja', new Set(['wiktionary', 'jmdict', 'model:claude-opus-5-5', 'novelglide']))),
+        ['Wiktionary（英文版）', 'CMUdict', 'JMdict', 'NovelGlide']);
+    assert.deepEqual(names(findPackSources('en-zh-Hans', ['cc-cedict', 'ejdict'])), ['Wiktionary（英文版）', 'CMUdict', 'CC-CEDICT', 'EJDict-hand']);
+    assert.throws(() => findPackSources('en-zh-Hant', ['somewhere']), /somewhere/);
+});

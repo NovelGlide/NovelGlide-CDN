@@ -16,6 +16,10 @@
 //   英→英              (English Wiktionary via kaikki.org; cut into shards of at
 //                       most 3 MB, one manifest item per shard with a `shard`
 //                       field: lib/english_packs.mjs, lib/shard_key.mjs)
+//   英→日 · 英→繁 · 英→简 (the same, with an equivalent per sense from our own
+//                       data/translations/ files and Wiktionary's translation
+//                       tables: lib/english_translations.mjs; checked by
+//                       lib/english_translation_checks.mjs)
 //
 // A consumer keeps its own list of the pairs; it does not read this file.
 //
@@ -45,6 +49,8 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { buildEnglishPacksAsync } from './lib/english_packs.mjs';
+import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_checks.mjs';
+import { readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { countEntries, createPackDb, DICT_GS, encodeRecord } from './lib/schema.mjs';
 import {
@@ -283,7 +289,17 @@ const main = async () => {
     // shape a consumer parses. `generation` is the monotonic publish
     // counter the signing/publish step bumps + signs; emitted as 1
     // for the first publish.
-    manifest.push(...await buildEnglishPacksAsync({ workDir: WORK_DIR, outDir: OUT_DIR }));
+    // The 教育部 words a 繁 equivalent of the English packs must be one of:
+    // 簡編本, 成語典 and the 重編本 (g0v snapshot) headwords.
+    const moeWords = new Set([...moedict.bySurface.keys(), ...idioms.keys()]);
+    for (const entry of readRevisedJson()) {
+        if (typeof entry?.title === 'string' && entry.title !== '') {
+            moeWords.add(entry.title);
+        }
+    }
+    log(`    ${moeWords.size} 教育部 words for the English → 繁 check`);
+    const checkContext = { charSets: buildScriptCharSets(cedict), taiwanTerms: readTaiwanTerms(), moeWords };
+    manifest.push(...await buildEnglishPacksAsync({ workDir: WORK_DIR, outDir: OUT_DIR, checkContext }));
 
     const catalog = { version: 1, generation: 1, items: manifest };
     writeFileSync(resolve(OUT_DIR, 'manifest.json'), `${JSON.stringify(catalog, null, 2)}\n`);

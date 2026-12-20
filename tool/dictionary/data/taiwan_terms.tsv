@@ -1,0 +1,49 @@
+# Mainland terms a 繁 equivalent of the English → 繁 pack must not use, with
+# the word Taiwan uses. Columns: mainland, taiwan, exceptions (words that
+# contain the mainland term and are fine, joined by 、). Read by
+# lib/english_translation_checks.mjs. Only terms that are wrong in Taiwan in
+# every sense go here: one that is fine in some senses (程序, 質量, 空調)
+# would block a right equivalent, so those are left to review.
+軟件	軟體
+硬件	硬體
+視頻	影片
+網絡	網路
+信息	資訊
+激光	雷射
+鼠標	滑鼠
+打印	列印
+屏幕	螢幕
+服務器	伺服器
+數據庫	資料庫
+短信	簡訊
+菠蘿	鳳梨
+方便麵	泡麵
+酸奶	優格
+冰激凌	冰淇淋
+博客	部落格
+互聯網	網際網路
+硬盤	硬碟
+光盤	光碟
+U盤	隨身碟
+內存	記憶體	內存在
+默認	預設
+緩存	快取
+字符串	字串
+源代碼	原始碼
+晶體管	電晶體
+集成電路	積體電路
+導彈	飛彈
+航天	航太
+公交車	公車
+獼猴桃	奇異果
+西紅柿	番茄
+幼兒園	幼稚園
+筆記本電腦	筆記型電腦
+鏈接	連結
+文件夾	資料夾
+移動電話	行動電話
+打印機	印表機
+掃描儀	掃描器
+盒飯	便當
+快餐	速食
+出租車	計程車

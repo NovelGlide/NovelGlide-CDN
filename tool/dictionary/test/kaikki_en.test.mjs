@@ -4,6 +4,7 @@ import { test } from 'node:test';
 import {
     createEnglishCollector, createEnglishParseStats, listPhraseWords, MAX_EXAMPLE_CHARS, parseEnglishRecord, readIpa,
 } from '../lib/kaikki_en.mjs';
+import { toSenseKey } from '../lib/english_translations.mjs';
 
 const parse = (record) => parseEnglishRecord({ lang_code: 'en', ...record }, createEnglishParseStats());
 
@@ -55,8 +56,22 @@ test('senses: raw gloss with its labels, dropped tags, usage examples only', () 
             { tags: ['no-gloss'] },
         ],
     });
-    assert.deepEqual(go.senses, [{ pos: 'verb', definition: '(intransitive) To walk.', examples: ['Go home.', 'Go now.'] }]);
+    assert.deepEqual(go.senses, [{
+        pos: 'verb', definition: '(intransitive) To walk.', examples: ['Go home.', 'Go now.'], key: toSenseKey('go', 'verb', '(intransitive) To walk.'),
+    }]);
     assert.deepEqual(go.forms, [{ form: 'goes', lemma: 'go' }, { form: 'went', lemma: 'go' }]);
+});
+
+test('a sense keeps the equivalents its Wiktionary translation table gives, and none when it has none', () => {
+    const up = parse({
+        word: 'give up', pos: 'verb',
+        senses: [
+            { glosses: ['To surrender.'], translations: [{ lang_code: 'ja', word: '降参する' }, { lang_code: 'cmn', word: '投降' }] },
+            { glosses: ['To stop.'], translations: [{ lang_code: 'fr', word: 'arrêter' }] },
+        ],
+    });
+    assert.deepEqual(up.senses[0].wiktionary, { ja: ['降参する'], zhHant: ['投降'], zhHans: ['投降'], zhTaiwan: [] });
+    assert.equal(up.senses[1].wiktionary, undefined);
 });
 
 test('phrase words: lower-cased, punctuation trimmed, articles and placeholders left out', () => {
