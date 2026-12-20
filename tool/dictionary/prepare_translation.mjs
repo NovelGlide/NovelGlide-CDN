@@ -51,7 +51,7 @@ const readArg = (name, fallback) => {
 // The 教育部 words a 繁 equivalent must be one of, as build_packs.mjs reads them.
 const loadMoeWordsAsync = async () => {
     const moedict = await loadMoedict();
-    const idioms = await loadIdioms();
+    const { idioms } = await loadIdioms();
     const words = new Set([...moedict.bySurface.keys(), ...idioms.keys()]);
     for (const entry of readRevisedJson()) {
         if (typeof entry?.title === 'string' && entry.title !== '') {
