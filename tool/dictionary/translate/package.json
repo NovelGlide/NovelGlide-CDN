@@ -1,0 +1,12 @@
+{
+  "name": "novelglide-cdn-dictionary-translate",
+  "private": true,
+  "type": "module",
+  "description": "The one dependency of the job that holds the Anthropic API key: the SDK that sends the translation batches.",
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.23.0"
+  }
+}

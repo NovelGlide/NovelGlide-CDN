@@ -1,0 +1,130 @@
+name: Translate English (collect)
+
+# Takes the answers of a run "Translate English (start)" sent (spec 字典.md
+# 「模型怎麼寫」), sends the next stages and waits for them, for up to about
+# five and a half hours. Give it the id of the start run, or of an earlier
+# collect run that ran out of time: it goes on from that run's state.
+#
+# When the run is done:
+#   • write mode pushes the accepted rows (status draft) on a branch
+#     translate/<pair>-<run id> and writes the pull request body to the job
+#     summary; the PR is opened from that branch by a person, so CI runs on it
+#     (a PR opened with this workflow's token would start no workflow);
+#   • blind-test mode writes the scores to the job summary.
+#
+# Three jobs. `advance` is bound to the `translate` environment
+# (ANTHROPIC_API_KEY) and runs only this repo's code and the Anthropic SDK.
+# `apply` holds no API key; it may push a branch.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pair:
+        description: "Language pair (the same as the start run's)"
+        type: choice
+        options: [en-ja, en-zh-Hant, en-zh-Hans]
+      run_id:
+        description: "Id of the start run, or of the collect run to go on from"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: translate-english-${{ inputs.pair }}
+  cancel-in-progress: false
+
+env:
+  RUN_DIR: .build/dictionary/translate/${{ inputs.pair }}
+
+jobs:
+  advance:
+    environment: translate
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      stage: ${{ steps.advance.outputs.stage }}
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: translate-state
+          path: ${{ env.RUN_DIR }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Install the Anthropic SDK
+        working-directory: tool/dictionary/translate
+        run: npm ci --ignore-scripts
+
+      - name: Wait for the batches and send the next stages
+        id: advance
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          stage=$(node tool/dictionary/translate/run_translation.mjs advance --dir "$RUN_DIR" --wait-minutes 330)
+          echo "stage=$stage" >> "$GITHUB_OUTPUT"
+
+      # Saved whatever the stage, so a run that ran out of time can go on.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ always() }}
+        with:
+          name: translate-state
+          path: ${{ env.RUN_DIR }}
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Not done yet
+        if: ${{ steps.advance.outputs.stage != 'done' }}
+        run: |
+          echo "Stage \`${{ steps.advance.outputs.stage }}\` is still running. Run **Translate English (collect)** again with run id \`${{ github.run_id }}\`." >> "$GITHUB_STEP_SUMMARY"
+
+  apply:
+    needs: advance
+    if: ${{ needs.advance.outputs.stage == 'done' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: translate-state
+          path: ${{ env.RUN_DIR }}
+
+      - name: Add the rows / write the report
+        run: |
+          node tool/dictionary/apply_translation.mjs --result "$RUN_DIR/result.json" --body pr-body.md
+          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Push the branch (write mode; a blind test changes no file)
+        env:
+          PAIR: ${{ inputs.pair }}
+        run: |
+          if git diff --quiet -- tool/dictionary/data/translations; then
+            echo "No rows to push."
+            exit 0
+          fi
+          branch="translate/$PAIR-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -- "tool/dictionary/data/translations/$PAIR.tsv"
+          git commit -m "Add model-written $PAIR equivalents (draft)"
+          git push origin "$branch"
+          {
+            echo
+            echo "Branch \`$branch\` pushed: open a pull request from it with the body above."
+          } >> "$GITHUB_STEP_SUMMARY"

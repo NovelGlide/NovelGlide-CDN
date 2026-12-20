@@ -14,12 +14,12 @@ packs and the brand fonts.
 | `lib/core/asset_signing/` | The manifest and delegation verifier the signing tool checks every chain with. |
 | `tool/asset_signing/` | The signing CLI, fixtures, the live-CDN preflight and the key-custody guard. |
 | `tool/fonts/` | Builds the content-addressed brand fonts and their manifest. `tool/fonts/ui-charset/` holds one committed character list per UI language; the subsets are cut from them. |
-| `tool/dictionary/` | Builds the dictionary packs and the reading maps (own `package.json`; run `npm ci` there first). Each reading-map generator takes `--out <dir>`. `update_hans_glosses.mjs` regenerates `data/zh_wiktionary_hans.tsv`, the 简→简 definitions, by hand. Its tests: `npm test`. |
+| `tool/dictionary/` | Builds the dictionary packs and the reading maps (own `package.json`; run `npm ci` there first). Each reading-map generator takes `--out <dir>`. `update_hans_glosses.mjs` regenerates `data/zh_wiktionary_hans.tsv`, the 简→简 definitions, by hand. `prepare_translation.mjs`, `translate/run_translation.mjs` and `apply_translation.mjs` are the model-written equivalents (below). Its tests: `npm test`. |
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
 | `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
 | `worker/` | The Cloudflare Workers, one npm workspace (run `npm ci` there): `library/` serves the library from a private R2 bucket and answers OPDS searches; `dictionary/` serves the dictionary packs from their own private R2 bucket on its `workers.dev` address; `fonts/` serves the brand fonts from theirs on its `workers.dev` address, logging App Check without refusing; all three check Firebase App Check with the code in `shared/`. |
-| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`), `deploy-library-worker.yml`, `deploy-dictionary-worker.yml` and `deploy-fonts-worker.yml`. |
+| `.github/workflows/` | `publish-content.yml`, `publish-fonts.yml`, `publish-dictionary.yml`, `publish-library.yml` (with `library-build.yml`), `deploy-library-worker.yml`, `deploy-dictionary-worker.yml`, `deploy-fonts-worker.yml`, and `translate-english-start.yml` with `translate-english-collect.yml`. |
 
 Publishing the hand-authored content first checks the trust delegation. Everything is uploaded
 to Cloudflare R2, and signed chains are checked again against the live CDN after
@@ -47,6 +47,32 @@ private bucket that only the fonts Worker reads. The fonts are OFL and a missing
 font only means the system font, so that Worker logs App Check and serves
 everyone. The signed fonts already on the CDN stay there, unchanged, for the app
 versions that read them.
+
+## Model-written equivalents
+
+The English → 日 / 繁 / 简 packs take a sense's equivalents from our own rows in
+`tool/dictionary/data/translations/<pair>.tsv`, else from Wiktionary. Where
+neither has one, a Claude model writes it, through the Anthropic Message
+Batches API, by hand-started workflows:
+
+1. **Translate English (start)** picks the senses (`prepare_translation.mjs`,
+   no secret) and sends the first batch (`translate/run_translation.mjs`, in
+   the `translate` environment, which holds `ANTHROPIC_API_KEY` and installs
+   only the Anthropic SDK).
+2. **Translate English (collect)**, given the start run's id, takes the
+   answers and runs the next stages: the automatic checks
+   (`lib/english_translation_checks.mjs`), a review by a second request that
+   does not see the writer's reasons, one rewrite of what failed either with
+   the reasons, and a second review. It pushes the accepted rows, status
+   `draft` and source `model:<model id>`, on a branch, and writes the pull
+   request body with a sample for a person to review and what was rejected.
+   If the batches take longer than the job may run, run it again with its own
+   run id.
+
+Mode `blindtest` scores the candidate models on senses whose equivalents
+Wiktionary already gives, before a language is written: a model is used for a
+language only at 95% correct. A row becomes `reviewed` only after a person
+has checked it.
 
 ## Signing tool
 
