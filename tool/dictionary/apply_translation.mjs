@@ -117,6 +117,17 @@ const reportBlindTest = (result) => [
         ['No answer', (r) => r.noAnswer + r.judge],
         ['Passed', (r) => (r.passed ? 'yes' : 'no')],
     ]),
+    ...Object.entries(result.models).flatMap(([model, r]) => [
+        `<details><summary>${model}: the ${r.judged.length} answers that differ from Wiktionary's</summary>`,
+        '',
+        toTable(r.judged, [
+            ['Headword', (x) => x.headword], ['POS', (x) => x.pos], ['Definition', (x) => x.definition],
+            ['Wiktionary', (x) => x.reference.join('、')], ['Model', (x) => x.equivalents.join('、')],
+            ['Verdict', (x) => x.verdict],
+        ]),
+        '</details>',
+        '',
+    ]),
     '### Tokens',
     formatUsage(result.usage),
     '',

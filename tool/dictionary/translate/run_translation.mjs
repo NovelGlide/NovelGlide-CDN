@@ -35,7 +35,7 @@ import {
     addUsage, createRunState, finishStage, planStage, readCheckContext, Stage, summarizeBlindTest,
     summarizeWrite, toBatchParams,
 } from '../lib/translation_run.mjs';
-import { readAnswer, toCustomId, WRITE_MODELS } from '../lib/translation_batch.mjs';
+import { JUDGE_MODEL, readAnswer, toCustomId, WRITE_MODELS } from '../lib/translation_batch.mjs';
 import { TRANSLATION_PAIRS } from '../lib/english_translations.mjs';
 
 const POLL_MS = 60_000;
@@ -88,7 +88,8 @@ const collectBatchAsync = async (client, state, batch) => {
             continue;
         }
         const { message } = entry.result;
-        addUsage(state, batch.model, message.usage);
+        // A judge request runs on the judge model, whatever candidate it scores.
+        addUsage(state, batch.kind === 'judge' ? JUDGE_MODEL : batch.model, message.usage);
         const text = message.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
         if (message.stop_reason !== 'end_turn' || text === '') {
             failed += 1;
