@@ -16,7 +16,10 @@ test('a shard holds its words with senses, forms and phrases, and each table has
             meta: { format: '1', shard: 'g' },
             words: [{
                 headword: 'go', ipaUs: '/ɡoʊ/', ipaUk: '/ɡəʊ/', ipaOther: '',
-                senses: [{ pos: 'verb', definition: 'To move.', examples: ['Go home.', 'Go now.'] }, { pos: 'noun', definition: 'A turn.', examples: [] }],
+                senses: [
+                    { pos: 'verb', definition: 'To move.', examples: ['Go home.', 'Go now.'], key: 'aaaaaaaaaaaa', translation: ['行く', '去る'] },
+                    { pos: 'noun', definition: 'A turn.', examples: [], key: 'bbbbbbbbbbbb' },
+                ],
             }],
             forms: [{ form: 'goes', lemma: 'go' }],
             phrases: [{ word: 'go', phrase: 'go on' }],
@@ -25,6 +28,8 @@ test('a shard holds its words with senses, forms and phrases, and each table has
         const query = (sql) => execFileSync(SQLITE3, [db, sql]).toString().trim();
         assert.equal(query("SELECT s.ord || ':' || s.pos || ':' || s.examples FROM words w JOIN senses s ON s.word_id = w.id WHERE w.headword = 'go' ORDER BY s.ord;"),
             '0:verb:Go home.\x1dGo now.\n1:noun:');
+        assert.equal(query("SELECT s.sense_key || ':' || s.translation FROM senses s ORDER BY s.ord;"),
+            'aaaaaaaaaaaa:行く\x1d去る\nbbbbbbbbbbbb:');
         assert.equal(query("SELECT value FROM meta WHERE key = 'shard';"), 'g');
         assert.equal(query("SELECT group_concat(name, ' ') FROM (SELECT name FROM sqlite_master WHERE type = 'index' AND name LIKE 'idx_%' ORDER BY name);"),
             'idx_forms_form idx_phrases_word idx_senses_word idx_words_headword');

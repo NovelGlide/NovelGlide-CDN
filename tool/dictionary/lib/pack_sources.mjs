@@ -23,6 +23,18 @@ const ZH_WIKTIONARY = { name: 'Wiktionary（中文版）', ...CC_BY_SA_4 };
 const EN_WIKTIONARY = { name: 'Wiktionary（英文版）', ...CC_BY_SA_4 };
 const JMDICT = { name: 'JMdict', license: '© EDRDG · CC BY-SA 4.0', url: CC_BY_SA_4.url };
 
+// The equivalents of the English → 日 / 繁 / 简 packs, by the source id their
+// rows name (english_translations.mjs). Our own and a model's drafts are
+// released as part of the pack, under its licence.
+const NOVELGLIDE = { name: 'NovelGlide', ...CC_BY_SA_4 };
+const EQUIVALENT_SOURCES = new Map([
+    ['wiktionary', EN_WIKTIONARY],
+    ['jmdict', JMDICT],
+    ['cc-cedict', CC_CEDICT],
+    ['ejdict', { name: 'EJDict-hand', license: 'CC0 1.0', url: 'https://creativecommons.org/publicdomain/zero/1.0/' }],
+    ['novelglide', NOVELGLIDE],
+]);
+
 const SOURCES = new Map([
     ['zh-Hant-zh-Hant', [MOE]],
     ['zh-Hant-en', [MOE, CC_CEDICT]],
@@ -32,9 +44,25 @@ const SOURCES = new Map([
     ['en-en', [EN_WIKTIONARY]],
 ]);
 
-// The sources of the pack `key` (`<sourceLang>-<glossLang>`). Throws for a
-// pack with none listed, so a new pack cannot ship without its attribution.
-export const findPackSources = (key) => {
+// The sources of the pack `key` (`<sourceLang>-<glossLang>`). An English →
+// 日 / 繁 / 简 pack lists the English Wiktionary and then the source of each
+// id in `equivalentSources`, the ids its equivalents came from; a model's
+// draft (`model:…`) is listed as ours. Throws for a pack or an id with none
+// listed, so a new pack or source cannot ship without its attribution.
+export const findPackSources = (key, equivalentSources = []) => {
+    if (key.startsWith('en-') && key !== 'en-en') {
+        const listed = [EN_WIKTIONARY];
+        for (const id of equivalentSources) {
+            const source = EQUIVALENT_SOURCES.get(id.startsWith('model:') ? 'novelglide' : id);
+            if (source === undefined) {
+                throw new Error(`pack ${key}: no source listed for equivalents from "${id}"`);
+            }
+            if (!listed.includes(source)) {
+                listed.push(source);
+            }
+        }
+        return listed.map((source) => ({ ...source }));
+    }
     const sources = SOURCES.get(key);
     if (sources === undefined) {
         throw new Error(`pack ${key}: no sources listed in pack_sources.mjs`);

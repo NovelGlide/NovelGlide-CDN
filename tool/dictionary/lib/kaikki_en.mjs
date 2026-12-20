@@ -18,9 +18,15 @@
 // is not kept as a sense: it becomes a form row (went → go), which is how the
 // lookup gets from a form to its headword.
 //
+// Each kept sense carries its key (toSenseKey), which the data files of the
+// English → 日 / 繁 / 简 packs match on, and the equivalents its Wiktionary
+// translation table gives (english_translations.mjs), when it has any.
+//
 // The parse is pure (records in, rows out); download and pack writing stay
 // with the caller.
 // =============================================================================
+import { readWiktionaryEquivalents, toSenseKey } from './english_translations.mjs';
+
 
 const DROP_SENSE_TAGS = new Set(['obsolete', 'archaic', 'rare', 'dialectal']);
 const FORM_SKIP_TAGS = new Set(['table-tags', 'inflection-template', 'class', 'romanization', 'canonical']);
@@ -125,7 +131,12 @@ export const parseEnglishRecord = (record, stats) => {
             continue;
         }
         stats.sensesKept += 1;
-        senses.push({ pos, definition, examples: readExamples(sense) });
+        const kept = { pos, definition, examples: readExamples(sense), key: toSenseKey(headword, pos, definition) };
+        const wiktionary = readWiktionaryEquivalents(sense);
+        if (wiktionary.ja.length + wiktionary.zhHant.length + wiktionary.zhHans.length > 0) {
+            kept.wiktionary = wiktionary;
+        }
+        senses.push(kept);
     }
     return { headword, ipa: readIpa(record), senses, forms };
 };
