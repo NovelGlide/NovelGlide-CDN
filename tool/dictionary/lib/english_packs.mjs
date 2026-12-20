@@ -84,7 +84,7 @@ export const fetchEnglishDump = (workDir) => {
     return { path: gz, lastModified, sha256 };
 };
 
-const readDumpAsync = async (path) => {
+export const readDumpAsync = async (path) => {
     const stats = createEnglishParseStats();
     const collector = createEnglishCollector();
     const lines = createInterface({ input: createReadStream(path).pipe(createGunzip()), crlfDelay: Infinity });
