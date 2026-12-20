@@ -34,6 +34,7 @@ import { resolve } from 'node:path';
 import { createInterface } from 'node:readline';
 import { createGunzip } from 'node:zlib';
 
+import { fillUsIpa, loadCmudict } from './cmudict.mjs';
 import { countEnglishRows, createEnglishPackDb, ENGLISH_PACK_FORMAT } from './english_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
 import { checkEquivalent, checkTranslationRows } from './english_translation_checks.mjs';
@@ -224,6 +225,7 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) 
     const parsed = await readDumpAsync(dump.path);
     log(`    ${parsed.words.length} words, ${parsed.forms.length} forms (${parsed.formsWithoutLemma} without a kept lemma), ${parsed.phrases.length} phrase rows`);
     log(`    ${JSON.stringify(parsed.stats)}`);
+    log(`    US IPA from CMUdict for ${fillUsIpa(parsed.words, loadCmudict(workDir))} words Wiktionary gives none`);
 
     const meta = {
         format: ENGLISH_PACK_FORMAT,
