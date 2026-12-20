@@ -12,7 +12,7 @@ name: Translate English (start)
 #
 # Two jobs. `prepare` downloads and reads the sources (third-party code and
 # data), so it binds no environment and reads no secret. `start` is bound to
-# the `translate` environment, which holds ANTHROPIC_API_KEY; it installs only
+# the `translation` environment, which holds ANTHROPIC_API_KEY; it installs only
 # the Anthropic SDK (tool/dictionary/translate, its own lockfile) and runs only
 # this repo's code.
 
@@ -79,7 +79,7 @@ jobs:
 
   start:
     needs: prepare
-    environment: translate
+    environment: translation
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5

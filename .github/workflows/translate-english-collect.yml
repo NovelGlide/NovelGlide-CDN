@@ -12,7 +12,7 @@ name: Translate English (collect)
 #     (a PR opened with this workflow's token would start no workflow);
 #   • blind-test mode writes the scores to the job summary.
 #
-# Three jobs. `advance` is bound to the `translate` environment
+# Three jobs. `advance` is bound to the `translation` environment
 # (ANTHROPIC_API_KEY) and runs only this repo's code and the Anthropic SDK.
 # `apply` holds no API key; it may push a branch.
 
@@ -41,7 +41,7 @@ env:
 
 jobs:
   advance:
-    environment: translate
+    environment: translation
     runs-on: ubuntu-latest
     timeout-minutes: 350
     outputs:

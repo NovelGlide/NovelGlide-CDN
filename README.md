@@ -57,7 +57,7 @@ Batches API, by hand-started workflows:
 
 1. **Translate English (start)** picks the senses (`prepare_translation.mjs`,
    no secret) and sends the first batch (`translate/run_translation.mjs`, in
-   the `translate` environment, which holds `ANTHROPIC_API_KEY` and installs
+   the `translation` environment, which holds `ANTHROPIC_API_KEY` and installs
    only the Anthropic SDK).
 2. **Translate English (collect)**, given the start run's id, takes the
    answers and runs the next stages: the automatic checks
