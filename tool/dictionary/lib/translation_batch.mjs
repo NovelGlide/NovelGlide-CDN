@@ -79,7 +79,7 @@ const LANGUAGE_NAMES = {
 // What the model does with one 教育部 sense, besides the common rules.
 const MOE_RULES = [
     'Each item is one sense of a word in 教育部《國語辭典簡編本》, the Taiwan Ministry of Education dictionary: the headword, its 注音 and 拼音, the Chinese definition and its examples.',
-    'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely, in one or two sentences.',
+    'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely: every part of it, however long.',
     `The translated definition has at most ${MAX_DEFINITION_CHARS} characters; keep any (1) (2) parts it has.`,
     'A definition that only points to another word ("→行行") is translated as "See 行行." with the equivalents of the headword in that sense.',
     `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). When the item gives one, return it unchanged.`,
