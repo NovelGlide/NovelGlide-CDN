@@ -1,0 +1,989 @@
+headword	reading	pos	key	translation	definition	source	status
+代理	ㄉㄞˋ ㄌㄧˇ	動	00023803ac18	to act for、to act on behalf of、to serve as proxy	To temporarily take over another person's duties, or to handle affairs on someone else's behalf.	model:claude-sonnet-5-5	draft
+屆	ㄐㄧㄝˋ	量	0003e4f59f7f	session、term	Measure word: (1) for regularly held meetings or events; (2) for a period during which one holds a certain status or office.	model:claude-sonnet-5-5	draft
+送行	ㄙㄨㄥˋ ㄒㄧㄥˊ	動	000509f0beee	to see someone off、to give a send-off	To see off a person who is setting out on a long journey.	model:claude-sonnet-5-5	draft
+出師	ㄔㄨ ㄕ	動	000571b5485c	to complete an apprenticeship、to finish one's training	To finish an apprenticeship: when an apprentice has studied under a master for the full period and mastered the craft, he is said to have "chushi".	model:claude-sonnet-5-5	draft
+舞團	ㄨˇ ㄊㄨㄢˊ	名	0005c69f8d64	dance company、dance troupe	An organized group of dancers with a formal structure. There are two types: those focused on entertainment performances and those focused on artistic creation.	model:claude-sonnet-5-5	draft
+抵賴	ㄉㄧˇ ㄌㄞˋ	動	0005fce2a5d5	to deny、to refuse to admit	To refuse to acknowledge or admit something.	model:claude-sonnet-5-5	draft
+診	ㄓㄣˇ	動	0006693c7c08	to examine a patient、to diagnose	For a doctor to examine and check a patient's condition.	model:claude-sonnet-5-5	draft
+石榴	ㄕˊ ㄌㄧㄡˊ	名	00066e5f5b79	pomegranate	A plant of the pomegranate family and genus, a deciduous shrub or small tree native to the Mediterranean coast. It grows two to three meters tall, with oblong or obovate leaves and red flowers in May. Its fruit, also called "shiliu", is round and deep yellow.	model:claude-sonnet-5-5	draft
+蹺	ㄑㄧㄠ	名	00092911314f	stilts	A wooden prop tied to the feet of performers in traditional theater and dance.	model:claude-sonnet-5-5	draft
+模特兒	ㄇㄛˊ ㄊㄜˋ ㄦˊ	名	0009cacf64cd	model	A person who poses for artists or photographers, or wears new fashions or uses new products to promote sales. (From English "model".)	model:claude-sonnet-5-5	draft
+闊氣	ㄎㄨㄛˋ ㄑㄧˋ	形	000c5fb34e08	lavish、extravagant、ostentatious	Luxurious and extravagant.	model:claude-sonnet-5-5	draft
+怔	ㄓㄥ	形	000c8035034d	startled、stunned	See 怔忪.	model:claude-sonnet-5-5	draft
+鄉誼	ㄒㄧㄤ ㄧˋ	名	000d04bb12ec	bond between fellow townspeople、hometown ties	The friendship and affection between people from the same hometown.	model:claude-sonnet-5-5	draft
+放學	ㄈㄤˋ ㄒㄩㄝˊ	動	000e760a4142	to finish school for the day、to dismiss class	For a school to let students go home after the day's classes have ended.	model:claude-sonnet-5-5	draft
+如痴如醉	ㄖㄨˊ ㄔ ㄖㄨˊ ㄗㄨㄟˋ	形	000f30823e6a	utterly enraptured、as if intoxicated	Describes a person in a trance-like state, completely absorbed in something they are infatuated with.	model:claude-sonnet-5-5	draft
+比鄰而居	ㄅㄧˋ ㄌㄧㄣˊ ㄦˊ ㄐㄩ	動	000fad2fc4a0	to live next door、to be close neighbors	To live next door; also used to describe living very close to one another.	model:claude-sonnet-5-5	draft
+公撮	ㄍㄨㄥ ㄘㄨㄛˋ	量	000fcfcd749a	milliliter	Measure word, a unit of capacity. In the metric system, one milliliter equals one thousandth of a liter.	model:claude-sonnet-5-5	draft
+球童	ㄑㄧㄡˊ ㄊㄨㄥˊ	名	000fe9a13b7e	caddie	In golf, a person who carries and looks after a player's clubs, or assists players as the rules allow.	model:claude-sonnet-5-5	draft
+僇人	ㄌㄨˋ ㄖㄣˊ	名	0010b5954520	disgraced criminal、convict	A person who has been convicted of a crime and humiliated.	model:claude-sonnet-5-5	draft
+踏腳	ㄊㄚˋ ㄐㄧㄠˇ	動	0013894b5ec5	to stamp one's feet	To stamp the ground when emotionally agitated, angry or anxious.	model:claude-sonnet-5-5	draft
+危難	ㄨㄟˊ ㄋㄢˋ	名	0017784a4114	peril、danger and disaster	Danger and calamity.	model:claude-sonnet-5-5	draft
+洪	ㄏㄨㄥˊ	名	001809f4db6e	flood、floodwater	A large volume of water.	model:claude-sonnet-5-5	draft
+火力	ㄏㄨㄛˇ ㄌㄧˋ	名	001ae61c4b41	firepower	The strength of the destructive power of gunfire and artillery.	model:claude-sonnet-5-5	draft
+心得	ㄒㄧㄣ ㄉㄜˊ	名	001bbe7df8a1	what one has learned、insight、takeaways	The principles, knowledge and understanding one has grasped in one's mind.	model:claude-sonnet-5-5	draft
+脫俗	ㄊㄨㄛ ㄙㄨˊ	形	001ca732b739	refined、free of vulgarity	Elegant and untainted by vulgarity.	model:claude-sonnet-5-5	draft
+分神	ㄈㄣ ㄕㄣˊ	動	001e40581037	to take the trouble、to spare some attention	To take trouble or put in effort; used politely to ask someone to attend to something.	model:claude-sonnet-5-5	draft
+心路歷程	ㄒㄧㄣ ㄌㄨˋ ㄌㄧˋ ㄔㄥˊ	名	001eacd54802	mental journey、thought process	The course of thinking and reflection that one goes through in one's mind.	model:claude-sonnet-5-5	draft
+壽桃	ㄕㄡˋ ㄊㄠˊ	名	0020d43f04a7	longevity peach、birthday peach	Fresh peaches, or peach-shaped foods made of flour, used in celebrating a birthday, especially of an elder.	model:claude-sonnet-5-5	draft
+起	ㄑㄧˇ	動	0021c81d3003	to take out、to retrieve	To take out or extract, such as goods or seized stolen items.	model:claude-sonnet-5-5	draft
+重劃	ㄔㄨㄥˊ ㄏㄨㄚˋ	動	0021eda9841c	to replan、to rezone	To plan or divide up again, as with land.	model:claude-sonnet-5-5	draft
+蹧蹋	ㄗㄠ ㄊㄚˋ	動	00228eb9e455	to waste、to treat with disrespect	To fail to cherish something, or to look down on it.	model:claude-sonnet-5-5	draft
+螢光	ㄧㄥˊ ㄍㄨㄤ	名	0024663acfc0	fluorescence	In the broad sense, the process and phenomenon in which an object irradiated by electromagnetic waves or charged particles absorbs energy and emits electromagnetic radiation. Generally, a substance absorbs high-energy radiation and, after losing some energy, emits light of lower energy.	model:claude-sonnet-5-5	draft
+雜居	ㄗㄚˊ ㄐㄩ	動	00246bb35b4f	to live together、to live intermingled	For people of different races or social classes to live together in one place.	model:claude-sonnet-5-5	draft
+龍馬	ㄌㄨㄥˊ ㄇㄚˇ	名	0024c270f341	dragon horse、fine steed	A legendary divine horse seen by Fuxi; later also a term for a fine, swift horse.	model:claude-sonnet-5-5	draft
+發現	ㄈㄚ ㄒㄧㄢˋ	動	002593f53b6b	to discover、to find	To find a thing, place or principle that no one has seen before.	model:claude-sonnet-5-5	draft
+錯過	ㄘㄨㄛˋ ㄍㄨㄛˋ	動	00273ab14bea	to miss、to let slip	To pass each other without meeting; figuratively, to lose an opportunity.	model:claude-sonnet-5-5	draft
+隆	ㄌㄨㄥˊ	形	00286e8ce099	grand、magnificent	Grand and imposing in scale.	model:claude-sonnet-5-5	draft
+別緻	ㄅㄧㄝˊ ㄓˋ	形	002b0afcdcf1	unique、novel	New and unusual; different from others.	model:claude-sonnet-5-5	draft
+懇求	ㄎㄣˇ ㄑㄧㄡˊ	動	002b1113f44d	to beg、to entreat	To make a sincere and earnest request.	model:claude-sonnet-5-5	draft
+星座	ㄒㄧㄥ ㄗㄨㄛˋ	名	002bafb0890f	constellation	In Western astronomy, one of the regions into which the sky is divided to mark the positions of stars, named after the figures their stars suggest, such as Ursa Major, Orion and Andromeda.	model:claude-sonnet-5-5	draft
+當選	ㄉㄤ ㄒㄩㄢˇ	動	002bc3e0e6a9	to be elected、to win an election	To be chosen in an election by winning the legally required majority of votes.	model:claude-sonnet-5-5	draft
+口吻	ㄎㄡˇ ㄨㄣˇ	名	002c48e9bb6b	tone of voice、manner of speaking	The tone and choice of words in speech.	model:claude-sonnet-5-5	draft
+敗北	ㄅㄞˋ ㄅㄟˇ	動	002d487c0266	to be defeated、to lose	To fail or be defeated.	model:claude-sonnet-5-5	draft
+莫怪	ㄇㄛˋ ㄍㄨㄞˋ	動	002d5542ecd4	to not blame、to not hold it against	Do not blame.	model:claude-sonnet-5-5	draft
+罰款	ㄈㄚˊ ㄎㄨㄢˇ	動	002da1779df1	to fine、to impose a fine	To compel a lawbreaker to pay a set sum of money as punishment.	model:claude-sonnet-5-5	draft
+組	ㄗㄨˇ	動	002e9ee2eab6	to form、to organize	To constitute or organize.	model:claude-sonnet-5-5	draft
+歐	ㄡ	名	003022d098a8	Europe、European	Short for Europe.	model:claude-sonnet-5-5	draft
+功績	ㄍㄨㄥ ㄐㄧ	名	003050e200f9	meritorious service、achievement	Merit and accomplishment.	model:claude-sonnet-5-5	draft
+蔻	ㄎㄡˋ	名	0030510a53d5	cardamom	See 荳蔻.	model:claude-sonnet-5-5	draft
+與人為善	ㄩˇ ㄖㄣˊ ㄨㄟˊ ㄕㄢˋ	動	003059efff41	to help others do good、to be kind to others	To help others do good deeds.	model:claude-sonnet-5-5	draft
+曆法	ㄌㄧˋ ㄈㄚˇ	名	00319c8897e3	calendar system、calendrical science	The method of calculating the movements of the sun, moon and stars in order to determine years, seasons and solar terms. One based on the sun is called the solar calendar; one based on the moon is called the lunar calendar.	model:claude-sonnet-5-5	draft
+袖扣	ㄒㄧㄡˋ ㄎㄡˋ	名	00320637c03d	cuff link、cufflink	A kind of button used specifically to fasten the cuffs of a shirt.	model:claude-sonnet-5-5	draft
+圈選	ㄑㄩㄢ ㄒㄩㄢˇ	動	003238dabdbd	to circle one's choice、to mark a ballot	To select the person one favors from a list of candidates by circling the name with a pen or stamping a circle.	model:claude-sonnet-5-5	draft
+指望	ㄓˇ ㄨㄤˋ	名	003306f62821	hope、prospect	Hope or expectation held in one's heart.	model:claude-sonnet-5-5	draft
+修改	ㄒㄧㄡ ㄍㄞˇ	動	003371b82cf2	to modify、to alter、to revise	To correct and change.	model:claude-sonnet-5-5	draft
+親嘴	ㄑㄧㄣ ㄗㄨㄟˇ	動	0033eea75887	to kiss	To kiss.	model:claude-sonnet-5-5	draft
+天	ㄊㄧㄢ	名	0035aefb6a8e	Heaven、nature、fate	Figuratively, the master of all things in the universe; it sometimes refers to nature, sometimes to fate, and sometimes to the gods.	model:claude-sonnet-5-5	draft
+貿	ㄇㄠˋ	動	00374f444116	to trade、to buy and sell	To buy and sell.	model:claude-sonnet-5-5	draft
+歃	ㄕㄚˋ	動	00391eb25d4f	to sip、to drink by sucking	To drink by sucking with the mouth.	model:claude-sonnet-5-5	draft
+物種	ㄨˋ ㄓㄨㄥˇ	名	003a17c47294	species	The basic unit of biological classification.	model:claude-sonnet-5-5	draft
+美名	ㄇㄟˇ ㄇㄧㄥˊ	名	003ca582c1a1	good reputation、good name	A good reputation.	model:claude-sonnet-5-5	draft
+朝夕	ㄓㄠ ㄒㄧˋ	名	00410a32f2dd	morning and evening、day and night	Originally, morning and evening. Later also figuratively, from morning till night, at every moment.	model:claude-sonnet-5-5	draft
+抗拒	ㄎㄤˋ ㄐㄩˋ	動	004190c01857	to resist、to defy	To resist and refuse.	model:claude-sonnet-5-5	draft
+留存	ㄌㄧㄡˊ ㄘㄨㄣˊ	動	00439735715c	to keep、to preserve	To preserve; to retain.	model:claude-sonnet-5-5	draft
+巍	ㄨㄟˊ	形	004450d42b93	lofty、towering	Tall and big.	model:claude-sonnet-5-5	draft
+引退	ㄧㄣˇ ㄊㄨㄟˋ	動	00450a0696f8	to withdraw、to retreat	To withdraw; to retreat.	model:claude-sonnet-5-5	draft
+洗劫	ㄒㄧˇ ㄐㄧㄝˊ	動	00475366852a	to loot、to ransack	To rob someone of all their property, leaving nothing behind.	model:claude-sonnet-5-5	draft
+絕命	ㄐㄩㄝˊ ㄇㄧㄥˋ	動	004839c8871f	to die	To die.	model:claude-sonnet-5-5	draft
+倒吊	ㄉㄠˋ ㄉㄧㄠˋ	動	004882ed92af	to hang upside down	To hang something upside down.	model:claude-sonnet-5-5	draft
+退後	ㄊㄨㄟˋ ㄏㄡˋ	動	0049431cb61b	to step back、to move back	To move backward.	model:claude-sonnet-5-5	draft
+電子計算機	ㄉㄧㄢˋ ㄗˇ ㄐㄧˋ ㄙㄨㄢˋ ㄐㄧ	名	0049ea7da29a	electronic computer、computer	A fast, accurate data processing system that automatically accepts, stores and processes input, then produces output by following stored instructions step by step. It consists of input devices, a CPU, main memory, an arithmetic and logic unit and output devices.	model:claude-sonnet-5-5	draft
+佐	ㄗㄨㄛˇ	動	004b56f44f9a	to assist、to aid	To assist.	model:claude-sonnet-5-5	draft
+中途	ㄓㄨㄥ ㄊㄨˊ	名	004c8a260eb2	midway、halfway	Halfway along the road or journey.	model:claude-sonnet-5-5	draft
+聯席會議	ㄌㄧㄢˊ ㄒㄧˊ ㄏㄨㄟˋ ㄧˋ	名	004ced26819e	joint meeting、joint conference	A meeting held by two or more independent bodies to discuss a common issue.	model:claude-sonnet-5-5	draft
+戰	ㄓㄢˋ	動	004e538c2fe0	to tremble、to shiver	To be afraid and shake; used interchangeably with 顫.	model:claude-sonnet-5-5	draft
+金	ㄐㄧㄣ	名	004eb0209ca3	Jin、Kim	A surname.	model:claude-sonnet-5-5	draft
+拾	ㄕㄜˋ	動	004f6321994c	to ascend step by step、to climb	To walk upward step by step.	model:claude-sonnet-5-5	draft
+前夕	ㄑㄧㄢˊ ㄒㄧˋ	名	0050aeab95fc	eve、time just before	The period of time shortly before a movement or event takes place.	model:claude-sonnet-5-5	draft
+刀	ㄉㄠ	名	005139954a8f	knife、sword、blade	A weapon that can be used for chopping and killing.	model:claude-sonnet-5-5	draft
+面積	ㄇㄧㄢˋ ㄐㄧ	名	0052060f2332	area、surface area	The size of a piece of ground, the surface of an object, or a plane figure.	model:claude-sonnet-5-5	draft
+偷	ㄊㄡ	動	0052778b0639	to steal、to pilfer	To take something secretly and unlawfully.	model:claude-sonnet-5-5	draft
+遁形	ㄉㄨㄣˋ ㄒㄧㄥˊ	動	005336799297	to hide、to vanish without a trace	To conceal one's traces.	model:claude-sonnet-5-5	draft
+馬車	ㄇㄚˇ ㄔㄜ	名	005342c30e79	horse-drawn carriage、carriage	A vehicle pulled by horses.	model:claude-sonnet-5-5	draft
+吝嗇	ㄌㄧㄣˋ ㄙㄜˋ	形	0054b00e5318	stingy、miserly	Unwilling to spend or give when one should.	model:claude-sonnet-5-5	draft
+摩崖石刻	ㄇㄛˊ ㄧㄞˊ ㄕˊ ㄎㄜˋ	名	0055e80eb034	cliff inscription、cliffside carving	Text or images carved on mountain rock faces. Ancients often carved scriptures or records of achievements on cliffs at scenic spots for posterity; later admired for beautiful calligraphy, they became works of art, such as the Diamond Sutra on Mount Tai.	model:claude-sonnet-5-5	draft
+專情	ㄓㄨㄢ ㄑㄧㄥˊ	形	00561ad3c7fe	devoted、faithful in love	Completely single-minded in one's affection toward a particular person.	model:claude-sonnet-5-5	draft
+蒐羅	ㄙㄡ ㄌㄨㄛˊ	動	0056cca8999a	to collect、to gather	To search for and gather together.	model:claude-sonnet-5-5	draft
+金權政治	ㄐㄧㄣ ㄑㄩㄢˊ ㄓㄥˋ ㄓˋ	名	0057021e79a8	plutocracy、money politics	A political aberration in which business groups or interest groups use financial power to collude with legislators or officials, influencing government policy to gain greater profits.	model:claude-sonnet-5-5	draft
+顛沛	ㄉㄧㄢ ㄆㄟˋ	形	00591872ec4e	in desperate straits、destitute	Poor and down-and-out, suffering setbacks.	model:claude-sonnet-5-5	draft
+戚	ㄑㄧ	名	0059614d8b9f	Qi、Chi	A surname.	model:claude-sonnet-5-5	draft
+短視近利	ㄉㄨㄢˇ ㄕˋ ㄐㄧㄣˋ ㄌㄧˋ	形	0059a20e9ce1	short-sighted、focused on short-term gain	Lacking foresight and caring only about immediate benefits.	model:claude-sonnet-5-5	draft
+推	ㄊㄨㄟ	動	0059b97f0779	to esteem、to praise	To hold in high regard and commend.	model:claude-sonnet-5-5	draft
+租約	ㄗㄨ ㄩㄝ	名	005b1cdda116	lease、tenancy agreement	A leasing contract; legally, a contract establishing a lease relationship, under which the lessee pays rent to use the lessor's property or items for a fixed period.	model:claude-sonnet-5-5	draft
+揪	ㄐㄧㄡ	動	005bbf832872	to grab and twist、to clutch	To twist and grip tightly.	model:claude-sonnet-5-5	draft
+蕩	ㄉㄤˋ	動	005c736300f1	to sway、to swing、to shake	To swing or move back and forth.	model:claude-sonnet-5-5	draft
+稱	ㄔㄥ	動	005f607483c9	to raise、to lift	To raise or lift.	model:claude-sonnet-5-5	draft
+燒酒	ㄕㄠ ㄐㄧㄡˇ	名	006009dd587e	distilled liquor、hard liquor、spirits	A general term for distilled liquor with a high alcohol content, strong and fragrant, mostly made from rice, wheat, sorghum and similar grains.	model:claude-sonnet-5-5	draft
+菜色	ㄘㄞˋ ㄙㄜˋ	名	0066b558c031	dishes、menu offerings、type of dish	The variety or kinds of dishes prepared.	model:claude-sonnet-5-5	draft
+燈火管制	ㄉㄥ ㄏㄨㄛˇ ㄍㄨㄢˇ ㄓˋ	名	006a4210273b	blackout、air-raid blackout	An air defense measure. During an air raid, all sources of light must be turned off or concealed so that enemy aircraft cannot find targets to bomb.	model:claude-sonnet-5-5	draft
+躲避球	ㄉㄨㄛˇ ㄅㄧˋ ㄑㄧㄡˊ	名	006b38b794d0	dodgeball	A ball game played by two teams of about twenty-five players on a court 11 meters wide and 22 meters long. Players hit opponents with the ball, and anyone hit moves out of the court; the side with more players left wins.	model:claude-sonnet-5-5	draft
+解惑	ㄐㄧㄝˇ ㄏㄨㄛˋ	動	006b3d78096d	to dispel doubts、to resolve confusion	To explain and clear up questions or doubts in one's mind.	model:claude-sonnet-5-5	draft
+費	ㄈㄟˋ	名	006c0c300744	expenses、fee、funds	Money or funds used for spending.	model:claude-sonnet-5-5	draft
+終端機	ㄓㄨㄥ ㄉㄨㄢ ㄐㄧ	名	006c4716ab5c	terminal、computer terminal	A computer peripheral device connected to the central processing system of a computer and a communication network, used to receive and output data.	model:claude-sonnet-5-5	draft
+嶗	ㄌㄠˊ	名	006d53825c95	Mount Lao	A mountain in the Laoshan area northeast of present-day Qingdao, Shandong Province.	model:claude-sonnet-5-5	draft
+奔馳	ㄅㄣ ㄔˊ	動	006f77e52f13	to gallop、to run fast、to speed	To run at high speed.	model:claude-sonnet-5-5	draft
+歡喜冤家	ㄏㄨㄢ ㄒㄧˇ ㄩㄢ ㄐㄧㄚ	名	00709a15742a	quarrelsome lovers、bickering couple	Lovers or spouses who seem to resent each other but actually love each other.	model:claude-sonnet-5-5	draft
+聖	ㄕㄥˋ	名	007106662369	sage、saint	A person of lofty moral character and broad understanding of principles.	model:claude-sonnet-5-5	draft
+採信	ㄘㄞˇ ㄒㄧㄣˋ	動	00716ad0706b	to accept as true、to credit	To adopt and believe something.	model:claude-sonnet-5-5	draft
+事	ㄕˋ	動	0073e84e87b7	to do、to engage in、to practice	To do; to put into practice.	model:claude-sonnet-5-5	draft
+紅	ㄏㄨㄥˊ	名	00744044d2ee	profit、bonus、dividend	Profit.	model:claude-sonnet-5-5	draft
+抽菸	ㄔㄡ ㄧㄢ	動	0074a7a5a6c6	to smoke、to smoke a cigarette	To inhale tobacco smoke.	model:claude-sonnet-5-5	draft
+聲息	ㄕㄥ ㄒㄧˊ	名	00759a2b2827	news、word、tidings	News; information.	model:claude-sonnet-5-5	draft
+寢	ㄑㄧㄣˇ	名	00764ac48c37	imperial tomb、royal mausoleum	The tomb of an emperor or king in ancient times.	model:claude-sonnet-5-5	draft
+証	ㄓㄥˋ	動	00779caab32c	to admonish、to remonstrate	To admonish and correct someone.	model:claude-sonnet-5-5	draft
+士	ㄕˋ	名	0079e1a86d0c	person of merit、honorable person	An honorific for a person of good character, wisdom or special skill.	model:claude-sonnet-5-5	draft
+交界	ㄐㄧㄠ ㄐㄧㄝˋ	名	007a48994191	border、boundary	The place where two areas meet.	model:claude-sonnet-5-5	draft
+含淚	ㄏㄢˊ ㄌㄟˋ	動	007a934f0a70	to have tears in one's eyes、to be tearful	To have tears welling up in one's eyes.	model:claude-sonnet-5-5	draft
+分曉	ㄈㄣ ㄒㄧㄠˇ	動	007b9f0e9155	to understand、to be clear	To understand; to be clear about something.	model:claude-sonnet-5-5	draft
+高就	ㄍㄠ ㄐㄧㄡˋ	動	007be162330c	to take a higher position、to find a better job	To take up a higher post.	model:claude-sonnet-5-5	draft
+曲	ㄑㄩ	名	007df4863780	inner feelings、private feelings	The private feelings hidden in one's heart.	model:claude-sonnet-5-5	draft
+巨型	ㄐㄩˋ ㄒㄧㄥˊ	形	007e0a5eae62	giant、huge、enormous	Extremely large.	model:claude-sonnet-5-5	draft
+一意孤行	ㄧ ㄧˋ ㄍㄨ ㄒㄧㄥˊ	動	008158289a77	to act willfully、to insist on having one's own way	Originally, to decline all requests and handle official business independently according to one's own judgment. Later, to refuse advice and stubbornly stick to one's own views and act on one's own. From the Records of the Grand Historian.	model:claude-sonnet-5-5	draft
+後繼	ㄏㄡˋ ㄐㄧˋ	形	0081c36d00cf	succeeding、following	Coming after and carrying on from what came before.	model:claude-sonnet-5-5	draft
+崗位	ㄍㄤˇ ㄨㄟˋ	名	0082f4a5a462	post、duty	One's responsibility or assigned role; the post one is expected to hold.	model:claude-sonnet-5-5	draft
+現象	ㄒㄧㄢˋ ㄒㄧㄤˋ	名	00840023ece3	phenomenon	A general term for the state or form that things display in the course of their development and change.	model:claude-sonnet-5-5	draft
+軌道	ㄍㄨㄟˇ ㄉㄠˋ	名	00844d027653	orbit、trajectory	The path followed by an object in motion, such as celestial bodies, artificial satellites and spacecraft.	model:claude-sonnet-5-5	draft
+壅	ㄩㄥ	動	008bb181a679	to block、to clog	To stop up or obstruct so that nothing can pass.	model:claude-sonnet-5-5	draft
+過	ㄍㄨㄛˋ	名	008d9ef434ef	fault、mistake	An error or wrongdoing.	model:claude-sonnet-5-5	draft
+伸出援手	ㄕㄣ ㄔㄨ ㄩㄢˊ ㄕㄡˇ	動	008dd80ff2b0	to lend a helping hand、to offer help	To help and rescue others.	model:claude-sonnet-5-5	draft
+上口	ㄕㄤˋ ㄎㄡˇ	形	0092a8e9018e	fluent when read aloud、easy to recite	Rolling off the tongue; describes reading a text aloud smoothly and fluently.	model:claude-sonnet-5-5	draft
+自勵	ㄗˋ ㄌㄧˋ	動	00941cf95f55	to motivate oneself、to spur oneself on	To encourage and inspire oneself.	model:claude-sonnet-5-5	draft
+下水道	ㄒㄧㄚˋ ㄕㄨㄟˇ ㄉㄠˋ	名	00957690e27a	sewer、drain	A pipe or channel that carries away rainwater, dirty water and the like.	model:claude-sonnet-5-5	draft
+累	ㄌㄟˋ	動	0097ca4ebaa4	to involve、to implicate	To drag into or implicate; to get tangled up in something.	model:claude-sonnet-5-5	draft
+縫隙	ㄈㄥˋ ㄒㄧˋ	名	009938e3a08f	crack、gap	A gap or opening.	model:claude-sonnet-5-5	draft
+裱背	ㄅㄧㄠˇ ㄅㄟˋ	動	0099a6eb584b	to mount、to mount a scroll	To back a book page, painting or calligraphy with paper, cloth or silk, paste it flat, and finish and decorate it.	model:claude-sonnet-5-5	draft
+毫不在意	ㄏㄠˊ ㄅㄨˋ ㄗㄞˋ ㄧˋ	動	009f152938ae	to not care at all、to be indifferent	To not take something to heart in the slightest.	model:claude-sonnet-5-5	draft
+不住	ㄅㄨˋ ㄓㄨˋ	助	009f204646cf	unable to hold、unable to keep	A suffix after a verb, indicating one cannot keep supporting or maintaining the action.	model:claude-sonnet-5-5	draft
+貶值	ㄅㄧㄢˇ ㄓˊ	動	00a5aa4c03a4	to devalue、to depreciate	For a country's currency to fall in value relative to foreign currencies.	model:claude-sonnet-5-5	draft
+公職人員	ㄍㄨㄥ ㄓˊ ㄖㄣˊ ㄩㄢˊ	名	00a664fc6f99	public official、civil servant	A person who, through a national examination or special appointment, serves in a government agency, school or public enterprise, holds an official title and grade, and carries out public duties according to law.	model:claude-sonnet-5-5	draft
+荒廢	ㄏㄨㄤ ㄈㄟˋ	動	00a71b8202a1	to lie waste、to be abandoned	To become overgrown with weeds and be abandoned.	model:claude-sonnet-5-5	draft
+學習	ㄒㄩㄝˊ ㄒㄧˊ	動	00a9cfdb7056	to learn、to study	To study and practice.	model:claude-sonnet-5-5	draft
+遇上	ㄩˋ ㄕㄤˋ	動	00aac803cc79	to run into、to come across	To meet or encounter by chance.	model:claude-sonnet-5-5	draft
+釋	ㄕˋ	動	00ac83eb91c7	to dispel、to let go of	To remove or resolve, as in a worry or a grievance.	model:claude-sonnet-5-5	draft
+起床	ㄑㄧˇ ㄔㄨㄤˊ	動	00adf2d9858e	to get up、to get out of bed	To leave one's bed; generally, to get out of bed after waking up.	model:claude-sonnet-5-5	draft
+交鋒	ㄐㄧㄠ ㄈㄥ	動	00adfb629284	to cross swords、to clash	Literally, for blades to meet; refers to fighting in battle or competing in a contest.	model:claude-sonnet-5-5	draft
+單方面	ㄉㄢ ㄈㄤ ㄇㄧㄢˋ	形	00b1fc2dbaf2	unilateral、one-sided	Involving only one side, as opposed to being comprehensive.	model:claude-sonnet-5-5	draft
+評傳	ㄆㄧㄥˊ ㄓㄨㄢˋ	名	00b203b7f056	critical biography、biographical critique	A biography that evaluates and comments on the life, works and achievements of a person, past or present.	model:claude-sonnet-5-5	draft
+實例	ㄕˊ ㄌㄧˋ	名	00b7fc2a5ee6	actual example、real case	An example or case that actually exists or has really happened.	model:claude-sonnet-5-5	draft
+當	ㄉㄤˋ	動	00baae87caf2	to crash、to freeze	To crash or hang, as of a computer; short for 當機.	model:claude-sonnet-5-5	draft
+漫無止境	ㄇㄢˋ ㄨˊ ㄓˇ ㄐㄧㄥˋ	形	00baaec035d1	endless、interminable	Having no time of stopping; going on forever.	model:claude-sonnet-5-5	draft
+貿易順差	ㄇㄠˋ ㄧˋ ㄕㄨㄣˋ ㄔㄚ	名	00bc011902da	trade surplus、favorable balance of trade	A situation in which, over a given period (usually a year), a country's total exports exceed its total imports.	model:claude-sonnet-5-5	draft
+結社	ㄐㄧㄝˊ ㄕㄜˋ	名	00c1bce9a1fe	association、society	A social organization formed by many people to achieve a specific purpose according to set rules and structure. It is generally divided into three kinds: political, public affairs and secret associations.	model:claude-sonnet-5-5	draft
+引述	ㄧㄣˇ ㄕㄨˋ	動	00c1fb46b661	to quote、to cite	To cite and relate what someone else has said or written.	model:claude-sonnet-5-5	draft
+管	ㄍㄨㄢˇ	動	00c3df74d7b1	to manage、to be in charge of	To take charge of and run something.	model:claude-sonnet-5-5	draft
+巴不得	ㄅㄚ ㄅㄨˋ ˙ㄉㄜ	動	00c54d6aa821	to be eager to、to long to	To hope for something eagerly and urgently.	model:claude-sonnet-5-5	draft
+書畫	ㄕㄨ ㄏㄨㄚˋ	名	00c69c30848a	calligraphy and painting、paintings and calligraphy	Works of art such as calligraphy and painting.	model:claude-sonnet-5-5	draft
+教	ㄐㄧㄠˋ	動	00c7e2fdc757	to teach、to instruct	To teach and guide, leading people toward what is right.	model:claude-sonnet-5-5	draft
+察納	ㄔㄚˊ ㄋㄚˋ	動	00cc46d6907e	to consider and accept、to accept after careful consideration	To observe carefully and accept prudently.	model:claude-sonnet-5-5	draft
+力	ㄌㄧˋ	副	00cc574e392c	strenuously、with all one's might	Doing one's utmost; to the best of one's ability.	model:claude-sonnet-5-5	draft
+一樣	ㄧ ㄧㄤˋ	形	00d047f5c46f	the same、alike	Identical or similar.	model:claude-sonnet-5-5	draft
+河谷	ㄏㄜˊ ㄍㄨˇ	名	00d0e4af242b	river valley、valley	A long, narrow depression through which a river flows, shaped by geological structure, the river and weathering.	model:claude-sonnet-5-5	draft
+大舌頭	ㄉㄚˋ ㄕㄜˊ ˙ㄊㄡ	名	00d11333fb33	stutter、stammer	Stuttering; speech that is halting and not fluent.	model:claude-sonnet-5-5	draft
+乾柴烈火	ㄍㄢ ㄔㄞˊ ㄌㄧㄝˋ ㄏㄨㄛˇ	名	00d17c9a697c	blaze of passion、explosive mutual passion	Dry firewood meeting a fierce flame, so the fire burns fiercely. Often used figuratively for intense, burning desire.	model:claude-sonnet-5-5	draft
+淋漓	ㄌㄧㄣˊ ㄌㄧˊ	形	00d22ddd1600	dripping wet、soaked	Thoroughly wet.	model:claude-sonnet-5-5	draft
+法統	ㄈㄚˇ ㄊㄨㄥˇ	名	00d48c31b5b2	legal authority、legitimacy	A legitimate lineage in legal relations; that is, having lawful standing under the law.	model:claude-sonnet-5-5	draft
+通膨	ㄊㄨㄥ ㄆㄥˊ	名	00d59b0a933e	inflation	Short for 通貨膨脹: a phenomenon in which a large increase in the money supply makes prices rise quickly and the currency lose value.	model:claude-sonnet-5-5	draft
+居家	ㄐㄩ ㄐㄧㄚ	動	00d66c9e0367	to stay at home、to live at home	To stay in one's home.	model:claude-sonnet-5-5	draft
+匭	ㄍㄨㄟˇ	名	00da32095264	small box、small case	A small box or case.	model:claude-sonnet-5-5	draft
+無為	ㄨˊ ㄨㄟˊ	名	00dad4cef37f	non-action、doctrine of non-interference	The Daoist doctrine that all should be tranquil and empty, following its natural course without human interference.	model:claude-sonnet-5-5	draft
+付清	ㄈㄨˋ ㄑㄧㄥ	動	00db25c9b60d	to pay in full、to pay off	To pay up completely; to settle an amount in full.	model:claude-sonnet-5-5	draft
+佔	ㄓㄢˋ	動	00dcac956ae9	to occupy、to possess	To own or hold. Same as 占.	model:claude-sonnet-5-5	draft
+約定	ㄩㄝ ㄉㄧㄥˋ	名	00dcd327e32a	agreement、stipulation	The content of what has been agreed upon.	model:claude-sonnet-5-5	draft
+年輕氣盛	ㄋㄧㄢˊ ㄑㄧㄥ ㄑㄧˋ ㄕㄥˋ	形	00de07945723	young and full of vigor、young and hot-blooded	Young in age and full of energy and strong spirit.	model:claude-sonnet-5-5	draft
+掛鉤	ㄍㄨㄚˋ ㄍㄡ	名	00df55c8a71a	hook、hanger	A nail or hook on which things are hung.	model:claude-sonnet-5-5	draft
+氣勢洶洶	ㄑㄧˋ ㄕˋ ㄒㄩㄥ ㄒㄩㄥ	形	00dfb670b49b	fierce and threatening、truculent	Describes the appearance of someone in a towering rage.	model:claude-sonnet-5-5	draft
+鐵票	ㄊㄧㄝˇ ㄆㄧㄠˋ	名	00dfbb55599f	guaranteed vote、safe vote	In political elections, a vote of support that a party or candidate can count on with certainty.	model:claude-sonnet-5-5	draft
+審計	ㄕㄣˇ ㄐㄧˋ	動	00dfc628b315	to audit	To examine and check the accounts and records of government agencies using scientific, objective methods, in order to confirm their accuracy and legality.	model:claude-sonnet-5-5	draft
+破戒	ㄆㄛˋ ㄐㄧㄝˋ	動	00e29e4f03a5	to relapse、to fall back into a habit	To return to a habit after having given it up.	model:claude-sonnet-5-5	draft
+尺幅	ㄔˇ ㄈㄨˊ	名	00e2edf29934	small painting or calligraphy、small scroll	A small-format piece of calligraphy or painting.	model:claude-sonnet-5-5	draft
+現金	ㄒㄧㄢˋ ㄐㄧㄣ	名	00e31e58a7df	cash、ready money	Money that one has at the moment or that can be paid immediately.	model:claude-sonnet-5-5	draft
+市容	ㄕˋ ㄖㄨㄥˊ	名	00e36c21a994	city appearance、cityscape	The scenery and look that a city presents.	model:claude-sonnet-5-5	draft
+書呆子	ㄕㄨ ㄉㄞ ˙ㄗ	名	00e40256c607	bookworm、pedant	A person who is absorbed in rigid book knowledge and does not know how to apply it flexibly.	model:claude-sonnet-5-5	draft
+調味乳	ㄊㄧㄠˊ ㄨㄟˋ ㄖㄨˇ	名	00ee1bb56a07	flavored milk	Dairy drinks with various flavors added, such as apple flavored milk and chocolate flavored milk.	model:claude-sonnet-5-5	draft
+當令	ㄉㄤ ㄌㄧㄥˋ	形	00ee314c2ccf	in season、seasonal	Suited to the season.	model:claude-sonnet-5-5	draft
+釋懷	ㄕˋ ㄏㄨㄞˊ	動	00eefbd6573f	to let go、to get over something	To open one's heart and no longer keep something firmly in mind.	model:claude-sonnet-5-5	draft
+單行道	ㄉㄢ ㄒㄧㄥˊ ㄉㄠˋ	名	00f2ae56c299	one-way street	A road on which vehicles may travel in one direction only.	model:claude-sonnet-5-5	draft
+重	ㄔㄨㄥˊ	形	00f38301b94e	layered、multiple、successive	Piled up layer upon layer.	model:claude-sonnet-5-5	draft
+窺測	ㄎㄨㄟ ㄘㄜˋ	動	00f59eea1d49	to fathom、to surmise	To probe and speculate.	model:claude-sonnet-5-5	draft
+甩脫	ㄕㄨㄞˇ ㄊㄨㄛ	動	00f60ed0b74e	to shake off、to get rid of	To fling off; to free oneself from.	model:claude-sonnet-5-5	draft
+魚肉	ㄩˊ ㄖㄡˋ	名	00f701615510	fish and meat、helpless victim	Fish and meat at the mercy of the knife; figuratively, those who are unable to resist and are left to be slaughtered at will.	model:claude-sonnet-5-5	draft
+衣缽	ㄧ ㄅㄛ	名	00f72e753335	mantle、legacy	Yi is the robe (kasaya) and bo is the alms bowl. Originally the ritual objects passed from Buddhist master to disciple as proof of the transmission of the Dharma; later broadly, the learning and skills handed down by a teacher.	model:claude-sonnet-5-5	draft
+感慨	ㄍㄢˇ ㄎㄞˇ	動	00f756f662e5	to sigh with feeling、to lament	To heave a sigh because one is moved by something.	model:claude-sonnet-5-5	draft
+翟	ㄉㄧˊ	名	00f889aec27d	pheasant feather、dance plume	Pheasant feathers used in ancient music and dance.	model:claude-sonnet-5-5	draft
+唑	ㄗㄨㄛˋ	名	00f9e5ff4cc6	azole	A character used in transliteration, as in drug names such as albendazole, mebendazole and the antibiotic metronidazole.	model:claude-sonnet-5-5	draft
+虺	ㄏㄨㄟˇ	名	00fa3c96e450	mythical venomous snake	A venomous snake in legend.	model:claude-sonnet-5-5	draft
+赫	ㄏㄜˋ	名	00fabd87c574	hertz、Hz	A unit of frequency, short for hertz; one vibration per second is one hertz.	model:claude-sonnet-5-5	draft
+鞠	ㄐㄩˊ	名	00fb9c3a11db	leather ball、ancient kickball	A ball made of sewn leather and stuffed with soft material such as feathers.	model:claude-sonnet-5-5	draft
+迴光返照	ㄏㄨㄟˊ ㄍㄨㄤ ㄈㄢˇ ㄓㄠˋ	名	00fe157d0c41	afterglow、last flash of sunlight	The brief brightening of the sky at sunset caused by the reflection of light.	model:claude-sonnet-5-5	draft
+迷魂	ㄇㄧˊ ㄏㄨㄣˊ	形	00fed89802aa	enchanting、bewitching	Describes something that leaves people utterly entranced.	model:claude-sonnet-5-5	draft
+高壓	ㄍㄠ ㄧㄚ	形	00ff56478ac9	high-handed、oppressive	Using power to force and oppress the people into submission.	model:claude-sonnet-5-5	draft
+星際	ㄒㄧㄥ ㄐㄧˋ	形	0101ab83c4cc	interstellar	Between stars or celestial bodies in outer space.	model:claude-sonnet-5-5	draft
+以寡擊眾	ㄧˇ ㄍㄨㄚˇ ㄐㄧˊ ㄓㄨㄥˋ	動	0102317aaf18	to attack the many with the few、to fight against the odds	To attack a numerous and powerful opponent with a small, weak force.	model:claude-sonnet-5-5	draft
+斷	ㄉㄨㄢˋ	動	01028577a28f	to cut in two、to break	To cut or sever a long, thin object into sections in the middle.	model:claude-sonnet-5-5	draft
+惱火	ㄋㄠˇ ㄏㄨㄛˇ	動	010348c2899f	to get angry、to be annoyed	To become angry and lose one's temper.	model:claude-sonnet-5-5	draft
+疏鬆	ㄕㄨ ㄙㄨㄥ	形	01038ce0e823	loose、sparse	Loose and not compact.	model:claude-sonnet-5-5	draft
+鬧劇	ㄋㄠˋ ㄐㄩˋ	名	0103dd686b9c	farce	Figuratively, a ridiculous and exaggerated affair.	model:claude-sonnet-5-5	draft
+麵食	ㄇㄧㄢˋ ㄕˊ	名	0106098f2728	wheat-flour foods、flour-based foods	Various foods made from wheat flour, such as steamed stuffed buns, steamed bread, noodle soup and boiled dumplings.	model:claude-sonnet-5-5	draft
+生長	ㄕㄥ ㄓㄤˇ	動	0106cda06014	to grow	To develop and grow.	model:claude-sonnet-5-5	draft
+編撰	ㄅㄧㄢ ㄓㄨㄢˋ	動	0106d0fc1a13	to compile、to write up	To compile and write.	model:claude-sonnet-5-5	draft
+斜視	ㄒㄧㄝˊ ㄕˋ	動	01078e14bc83	to look sideways、to squint	To look at something out of the corner of one's eye.	model:claude-sonnet-5-5	draft
+娶妻	ㄑㄩˇ ㄑㄧ	動	0108014f34a8	to take a wife、to marry a woman	For a man to marry a woman as his wife.	model:claude-sonnet-5-5	draft
+另立門戶	ㄌㄧㄥˋ ㄌㄧˋ ㄇㄣˊ ㄏㄨˋ	動	010839b3dd63	to set up on one's own、to go independent	To leave the original organization or group and start something new.	model:claude-sonnet-5-5	draft
+種	ㄓㄨㄥˇ	名	01085489c7aa	kind、type	A category of things.	model:claude-sonnet-5-5	draft
+雒	ㄌㄨㄛˋ	名	0109080689ed	place-name character	A character used in place names, often written as 洛 in ancient texts, as in 雒河, 伊雒 and 雒陽.	model:claude-sonnet-5-5	draft
+精	ㄐㄧㄥ	名	010978a3b56c	spirit、goblin	A ghost, demon or supernatural spirit.	model:claude-sonnet-5-5	draft
+前景	ㄑㄧㄢˊ ㄐㄧㄥˇ	名	0109aafc7996	foreground	The scenery before the eyes or closest to the viewer.	model:claude-sonnet-5-5	draft
+萬靈丹	ㄨㄢˋ ㄌㄧㄥˊ ㄉㄢ	名	010a86eff72b	panacea、cure-all	Figuratively, a very effective medicine or method.	model:claude-sonnet-5-5	draft
+摻合	ㄔㄢ ㄏㄜˊ	動	011175b9ee48	to mix、to blend	To mix together.	model:claude-sonnet-5-5	draft
+恥辱	ㄔˇ ㄖㄨˋ	名	011307c7527a	disgrace、humiliation、shame	Shame and humiliation.	model:claude-sonnet-5-5	draft
+五育	ㄨˇ ㄩˋ	名	0113dc9e74cc	five domains of education	Collective term for the five kinds of education: moral, intellectual, physical, social and aesthetic.	model:claude-sonnet-5-5	draft
+百步穿楊	ㄅㄞˇ ㄅㄨˋ ㄔㄨㄢ ㄧㄤˊ	名	0115d31f3bc6	superb marksmanship、shooting with great precision	Originally referred to Yang Youji of the State of Chu in the Spring and Autumn period, who could hit a willow leaf from a hundred paces. Later used figuratively for extremely accurate archery or shooting.	model:claude-sonnet-5-5	draft
+餘	ㄩˊ	形	0117928dd8eb	remaining、residual、left over	Left over; about to run out.	model:claude-sonnet-5-5	draft
+興起	ㄒㄧㄥˋ ㄑㄧˇ	動	0117c293ce7e	to take an interest、to be seized by a whim	To develop an interest in something.	model:claude-sonnet-5-5	draft
+否	ㄆㄧˇ	名	0117ef6a319b	adversity、misfortune	Badness or evil; adversity.	model:claude-sonnet-5-5	draft
+雨傘	ㄩˇ ㄙㄢˇ	名	011918f95e92	umbrella	An umbrella used to keep off the rain, mostly made of oiled paper, oilcloth or plastic sheeting.	model:claude-sonnet-5-5	draft
+神色	ㄕㄣˊ ㄙㄜˋ	名	01198e7abc95	expression、look、countenance	A person's bearing and facial expression.	model:claude-sonnet-5-5	draft
+小看	ㄒㄧㄠˇ ㄎㄢˋ	動	011a0adf313a	to look down on、to underestimate	To despise or hold in low regard.	model:claude-sonnet-5-5	draft
+店小二	ㄉㄧㄢˋ ㄒㄧㄠˇ ㄦˋ	名	011bea8066af	inn waiter、tavern waiter	An old term for a waiter or attendant in an inn or tavern.	model:claude-sonnet-5-5	draft
+清淡	ㄑㄧㄥ ㄉㄢˋ	形	011c2a4604ee	light、bland	Of food, containing only a small amount of oil, fat and salt.	model:claude-sonnet-5-5	draft
+苔	ㄊㄞ	名	011c669e68b0	coating on the tongue	See 舌苔.	model:claude-sonnet-5-5	draft
+使徒	ㄕˇ ㄊㄨˊ	名	011cc1302019	apostle	In Christianity, the twelve disciples of Jesus, such as John and Peter; later, more broadly, anyone sent by Jesus or commissioned by God to preach and save people.	model:claude-sonnet-5-5	draft
+缺口	ㄑㄩㄝ ㄎㄡˇ	名	011d79f15708	chip、nick、gap	A broken or missing part of a utensil or object.	model:claude-sonnet-5-5	draft
+故步自封	ㄍㄨˋ ㄅㄨˋ ㄗˋ ㄈㄥ	動	011da20e1372	to stick to old ways、to stand still	Figuratively, to cling to established rules and fail to adapt.	model:claude-sonnet-5-5	draft
+鍊子	ㄌㄧㄢˋ ˙ㄗ	名	011deda6f967	chain	A rope-like object made of linked metal, pearls or jade, used for decoration, fastening and so on.	model:claude-sonnet-5-5	draft
+老臣	ㄌㄠˇ ㄔㄣˊ	名	011e99470ed1	veteran official、senior minister	An official who has long served at court.	model:claude-sonnet-5-5	draft
+一掃而光	ㄧ ㄙㄠˇ ㄦˊ ㄍㄨㄤ	動	011fac35ae83	to sweep clean、to wipe out completely	To clear away everything completely.	model:claude-sonnet-5-5	draft
+勞作	ㄌㄠˊ ㄗㄨㄛˋ	名	0122f2ad6875	handicraft class、manual arts	A subject in elementary and junior high schools that teaches students to make objects from everyday materials, to cultivate design and creative skills and the virtues of diligence and thrift.	model:claude-sonnet-5-5	draft
+剌	ㄌㄚˋ	擬	01237c78172d	whoosh	Onomatopoeia for the sound of a rushing wind.	model:claude-sonnet-5-5	draft
+售票	ㄕㄡˋ ㄆㄧㄠˋ	動	01254433960c	to sell tickets	To sell tickets.	model:claude-sonnet-5-5	draft
+蜂窩	ㄈㄥ ㄨㄛ	名	0125533ba307	beehive、bees' nest	The nest of honeybees.	model:claude-sonnet-5-5	draft
+升旗	ㄕㄥ ㄑㄧˊ	動	01262aa2b21d	to raise a flag、to hoist a flag	To hoist a national or other flag to the top of the flagpole, usually as a solemn ceremony.	model:claude-sonnet-5-5	draft
+通靈	ㄊㄨㄥ ㄌㄧㄥˊ	動	01274ea11f1f	to communicate with spirits、to be psychic	To be able to make contact and communicate with gods, ghosts or spirits.	model:claude-sonnet-5-5	draft
+刨冰	ㄅㄠˋ ㄅㄧㄥ	名	0129fafaa443	shaved ice	A summer treat of shaved ice topped with various ingredients and drizzled with syrup or fruit juice.	model:claude-sonnet-5-5	draft
+無煙煤	ㄨˊ ㄧㄢ ㄇㄟˊ	名	012ac4bc2ee4	anthracite	The most highly carbonized coal, in iron-black or jet-black lumps with a strong submetallic luster; dense and fine-grained, over 86% carbon. It burns with great heat and little smoke or odor, is the best solid fuel, and is widely used in metallurgy and the chemical industry.	model:claude-sonnet-5-5	draft
+德	ㄉㄜˊ	名	012bade0ef92	virtue、morality	The norms that all people commonly follow.	model:claude-sonnet-5-5	draft
+棉紡	ㄇㄧㄢˊ ㄈㄤˇ	名	012be7bfc121	cotton spinning	The process of turning raw cotton into yarn by machine. It is divided into three kinds: carded cotton spinning, combed cotton spinning, and waste spinning.	model:claude-sonnet-5-5	draft
+居留權	ㄐㄩ ㄌㄧㄡˊ ㄑㄩㄢˊ	名	012c792b7aeb	right of residence、residency right	The right that a government, under its national law, grants to foreign nationals to reside within its territory.	model:claude-sonnet-5-5	draft
+臥床	ㄨㄛˋ ㄔㄨㄤˊ	名	012d09fdfdd5	bed	A bed.	model:claude-sonnet-5-5	draft
+周	ㄓㄡ	量	012d0d3f8532	lap、circuit	Measure word: a unit for counting the number of times one goes around.	model:claude-sonnet-5-5	draft
+自慰	ㄗˋ ㄨㄟˋ	名	012d44c76eff	masturbation	The act of stimulating one's own genitals in order to release sexual desire.	model:claude-sonnet-5-5	draft
+乾兒子	ㄍㄢ ㄦˊ ˙ㄗ	名	012e69faf243	adopted son、godson	A term of address or reference for a son one has taken in informally.	model:claude-sonnet-5-5	draft
+大廳	ㄉㄚˋ ㄊㄧㄥ	名	012e9ab4c53b	hall、lobby	A large reception room, used mostly for receiving guests or for gatherings.	model:claude-sonnet-5-5	draft
+篠	ㄒㄧㄠˇ	名	012eb55da524	bamboo utensil、bamboo basket	A utensil made of bamboo.	model:claude-sonnet-5-5	draft
+不能	ㄅㄨˋ ㄋㄥˊ	助	012f23f5aa7a	cannot、unable to	To have no way of doing something; not able to.	model:claude-sonnet-5-5	draft
+情景	ㄑㄧㄥˊ ㄐㄧㄥˇ	名	0132cebb38a5	feeling and scene、mood and setting	One's inner feelings together with the outward scenery.	model:claude-sonnet-5-5	draft
+擺渡	ㄅㄞˇ ㄉㄨˋ	動	0133f3771491	to ferry across、to cross by ferry	To cross from one bank to the opposite bank by boat.	model:claude-sonnet-5-5	draft
+和諧	ㄏㄜˊ ㄒㄧㄝˊ	形	013403b64e69	harmonious	Living together in peace and concord.	model:claude-sonnet-5-5	draft
+法院	ㄈㄚˇ ㄩㄢˋ	名	013802fd6955	court、court of law	An institution that hears civil and criminal cases, divided into three levels: the Supreme Court, high courts, and district courts.	model:claude-sonnet-5-5	draft
+調升	ㄊㄧㄠˊ ㄕㄥ	動	0138861601eb	to promote、to raise	To adjust upward; to move up to a higher level.	model:claude-sonnet-5-5	draft
+抵消	ㄉㄧˇ ㄒㄧㄠ	動	0138c12b1858	to offset、to cancel out	To reduce and eliminate by setting one thing against another.	model:claude-sonnet-5-5	draft
+寂靜	ㄐㄧˊ ㄐㄧㄥˋ	形	013936d490ad	quiet、silent	Calm and without sound.	model:claude-sonnet-5-5	draft
+勝負	ㄕㄥˋ ㄈㄨˋ	名	013946411c2f	victory or defeat、outcome	Winning or losing; the result of a contest.	model:claude-sonnet-5-5	draft
+海防	ㄏㄞˇ ㄈㄤˊ	名	013977fb935f	coastal defense	The defense of seaports and important coastal areas.	model:claude-sonnet-5-5	draft
+挈	ㄑㄧㄝˋ	動	013a19d0bf82	to lead、to take along	To lead or bring along.	model:claude-sonnet-5-5	draft
+映像	ㄧㄥˋ ㄒㄧㄤˋ	名	013a3df856d6	reflection、reflected image	An image formed by the bending and reflection of light.	model:claude-sonnet-5-5	draft
+無非	ㄨˊ ㄈㄟ	副	013a4cf68d06	nothing but、simply	Nothing more than; no other than.	model:claude-sonnet-5-5	draft
+間諜	ㄐㄧㄢˋ ㄉㄧㄝˊ	名	013bb37f3db1	spy	A person sent or bribed by an enemy or foreign country to gather intelligence, carry out subversion and similar activities.	model:claude-sonnet-5-5	draft
+自信	ㄗˋ ㄒㄧㄣˋ	名	013bbc962456	self-confidence	Confidence in oneself.	model:claude-sonnet-5-5	draft
+世	ㄕˋ	形	013d2c93e8fd	hereditary、of many generations	Passed down through successive generations.	model:claude-sonnet-5-5	draft
+輝煌	ㄏㄨㄟ ㄏㄨㄤˊ	形	013edb81e99d	splendid、brilliant、glorious	Dazzlingly bright and magnificent; brilliant and eye-catching.	model:claude-sonnet-5-5	draft
+大客車	ㄉㄚˋ ㄎㄜˋ ㄔㄜ	名	0140f0773490	coach、large passenger bus	Any passenger bus with seating for ten or more people, or a bus dedicated to young children with seating for twenty-five or more.	model:claude-sonnet-5-5	draft
+咳聲嘆息	ㄏㄞ ㄕㄥ ㄊㄢˋ ㄒㄧˊ	動	014238bad85e	to sigh with worry、to groan and sigh	To sigh because of anxiety or distress.	model:claude-sonnet-5-5	draft
+掉	ㄉㄧㄠˋ	動	01429e2c3b03	to exchange、to swap、to replace	To exchange or replace one thing for another.	model:claude-sonnet-5-5	draft
+上去	ㄕㄤˋ ㄑㄩˋ	助	014374a1537b	up、on	Placed after a verb to indicate the direction of an action.	model:claude-sonnet-5-5	draft
+曾祖	ㄗㄥ ㄗㄨˇ	名	014387792312	great-grandfather、paternal great-grandfather	A kinship term for one's grandfather's father.	model:claude-sonnet-5-5	draft
+優劣	ㄧㄡ ㄌㄧㄝˋ	名	0143bf1d3074	merits and demerits、good and bad、relative quality	Good and bad; superiority and inferiority.	model:claude-sonnet-5-5	draft
+花	ㄏㄨㄚ	形	01450ee452aa	blurred、dim	Blurred and unclear.	model:claude-sonnet-5-5	draft
+舊貨	ㄐㄧㄡˋ ㄏㄨㄛˋ	名	0145d8b22742	second-hand goods、used goods	Out-of-date or used articles.	model:claude-sonnet-5-5	draft
+周至	ㄓㄡ ㄓˋ	形	01465f5e59b5	thorough、attentive、considerate	Thoughtful and thorough; attentive to every detail.	model:claude-sonnet-5-5	draft
+敲	ㄑㄧㄠ	動	0146a01cfc1f	to knock、to strike、to tap	To knock or hit.	model:claude-sonnet-5-5	draft
+新花樣	ㄒㄧㄣ ㄏㄨㄚ ㄧㄤˋ	名	014c4d9366b1	new trick、new tricks	A new trick or new way of doing things.	model:claude-sonnet-5-5	draft
+先進	ㄒㄧㄢ ㄐㄧㄣˋ	名	014d3538b2c7	predecessor、senior、elder colleague	Those who came before; seniors in one's field.	model:claude-sonnet-5-5	draft
+得	ㄉㄜˊ	動	014d79b11914	can、may、to be allowed to	To be permitted or able to; can.	model:claude-sonnet-5-5	draft
+奔忙	ㄅㄣ ㄇㄤˊ	動	014ec1672404	to rush about busily、to bustle about	To run around busily; to be occupied with many tasks.	model:claude-sonnet-5-5	draft
+收	ㄕㄡ	動	0151fe77bef6	to put away、to gather up、to collect	To gather together or draw in something spread out or scattered.	model:claude-sonnet-5-5	draft
+存根	ㄘㄨㄣˊ ㄍㄣ	名	0152287247bf	stub、counterfoil	A copy or draft kept from a document, identical in content, retained for later reference.	model:claude-sonnet-5-5	draft
+熱鬧	ㄖㄜˋ ㄋㄠˋ	動	0156c688ad72	to celebrate、to liven things up	To celebrate so as to make the atmosphere lively and cheerful.	model:claude-sonnet-5-5	draft
+兵家	ㄅㄧㄥ ㄐㄧㄚ	名	0157164aee62	military strategist、strategist	In ancient times, a military thinker well versed in the art of war.	model:claude-sonnet-5-5	draft
+怡然自得	ㄧˊ ㄖㄢˊ ㄗˋ ㄉㄜˊ	形	01588438ed08	happy and content、blissfully at ease	Joyful and feeling satisfied and content.	model:claude-sonnet-5-5	draft
+殄	ㄊㄧㄢˇ	動	015a6d97757e	to exterminate、to wipe out	To eliminate completely; to wipe out.	model:claude-sonnet-5-5	draft
+爍	ㄕㄨㄛˋ	動	015aaa91ece4	to melt、to fuse	To melt or fuse. Interchangeable with 鑠.	model:claude-sonnet-5-5	draft
+猥瑣	ㄨㄟˇ ㄙㄨㄛˇ	形	015bddb6983f	vulgar、shabby、wretched	Vulgar and mean in appearance or behavior.	model:claude-sonnet-5-5	draft
+迴蕩	ㄏㄨㄟˊ ㄉㄤˋ	動	015c52ec0528	to reverberate、to echo、to linger in the air	To circle and drift about; to echo.	model:claude-sonnet-5-5	draft
+顏面	ㄧㄢˊ ㄇㄧㄢˋ	名	015c5a23d027	face、honor、reputation	One's face or reputation; social standing.	model:claude-sonnet-5-5	draft
+窮於應付	ㄑㄩㄥˊ ㄩˊ ㄧㄥˋ ㄈㄨˋ	動	015e03432173	to be unable to cope、to be overwhelmed	To feel unable to cope because affairs are troublesome and numerous.	model:claude-sonnet-5-5	draft
+嫋嫋	ㄋㄧㄠˇ ㄋㄧㄠˇ	形	015fcff7cc23	lingering、melodious	Of a tune or sound, melodious and lingering without end.	model:claude-sonnet-5-5	draft
+研擬	ㄧㄢˊ ㄋㄧˇ	動	015ffafc1cf8	to study and draft、to work out a plan	To study a matter and draw up a plan or proposal.	model:claude-sonnet-5-5	draft
+長	ㄓㄤˇ	名	016198e6c315	elder、senior	A person who is older or of a higher generation.	model:claude-sonnet-5-5	draft
+華氏	ㄏㄨㄚˊ ㄕˋ	名	0161d2055b02	Fahrenheit、Fahrenheit scale	A temperature scale invented by the German physicist Fahrenheit, with 32 degrees as the freezing point and 212 degrees as the boiling point.	model:claude-sonnet-5-5	draft
+彫	ㄉㄧㄠ	動	016360c7149b	to carve、to engrave	To carve or engrave.	model:claude-sonnet-5-5	draft
+一定	ㄧ ㄉㄧㄥˋ	副	016862f1eb3d	definitely、certainly、surely	Certainly; without fail.	model:claude-sonnet-5-5	draft
+臨時抱佛腳	ㄌㄧㄣˊ ㄕˊ ㄅㄠˋ ㄈㄛˊ ㄐㄧㄠˇ	動	016ac1a4ef5d	to cram at the last minute、to make a last-minute effort	(Proverb) Figuratively, to make no preparation in ordinary times and only scramble for a remedy when trouble arrives.	model:claude-sonnet-5-5	draft
+超額	ㄔㄠ ㄜˊ	動	016b2656b422	to exceed the quota、to exceed the set amount	To exceed a preset number or sum of money.	model:claude-sonnet-5-5	draft
+登錄	ㄉㄥ ㄌㄨˋ	動	016d8c13b6a5	to register、to record、to log	To register or enter in a record.	model:claude-sonnet-5-5	draft
+寧	ㄋㄧㄥˊ	名	01712a0edca5	Ning	Short name for Nanjing, because in the Qing dynasty Nanjing was the seat of Jiangning Prefecture.	model:claude-sonnet-5-5	draft
+戶	ㄏㄨˋ	量	0171cb689bdc	household	Measure word for counting households.	model:claude-sonnet-5-5	draft
+矜	ㄍㄨㄢ	動	01723a4f1a40	to be ill、to suffer illness	To be sick or afflicted with illness; interchangeable with 瘝.	model:claude-sonnet-5-5	draft
+竣	ㄐㄩㄣˋ	動	017651351155	to complete、to finish	To finish or be completed.	model:claude-sonnet-5-5	draft
+花木	ㄏㄨㄚ ㄇㄨˋ	名	0177858abd54	flowers and trees、plants	Flowers, grasses and trees in general.	model:claude-sonnet-5-5	draft
+紅綠燈	ㄏㄨㄥˊ ㄌㄩˋ ㄉㄥ	名	01789228f938	traffic light、traffic signal	Traffic signal lights set up at intersections. People and vehicles stop at red and go at green, to manage traffic and keep people safe.	model:claude-sonnet-5-5	draft
+倚仗	ㄧˇ ㄓㄤˋ	動	017907b466a2	to rely on、to depend on	To rely or depend on.	model:claude-sonnet-5-5	draft
+晚娘面孔	ㄨㄢˇ ㄋㄧㄤˊ ㄇㄧㄢˋ ㄎㄨㄥˇ	名	01795a5714f7	cold, harsh expression、stepmother's face	A cold, harsh look. A 晚娘 is a stepmother, who in historical stories is often thought to treat stepchildren coldly or harshly.	model:claude-sonnet-5-5	draft
+漫	ㄇㄢˋ	形	017a1c7aa732	pervasive、all over	Spread everywhere; filling all over.	model:claude-sonnet-5-5	draft
+眼皮	ㄧㄢˇ ㄆㄧˊ	名	017b07047277	eyelid	The eyelid, the soft movable skin on the outside of the eye that opens and closes and protects the eyeball.	model:claude-sonnet-5-5	draft
+分寸	ㄈㄣ ㄘㄨㄣˋ	名	017b32974b09	propriety、sense of proportion、appropriate limits	The appropriate degree in handling matters or speaking.	model:claude-sonnet-5-5	draft
+擾	ㄖㄠˇ	動	017b547913ef	to disturb、to stir up	To stir up; to throw into disorder or confusion.	model:claude-sonnet-5-5	draft
+又	ㄧㄡˋ	副	017ba0d3c366	even more、still more	More; to a greater degree.	model:claude-sonnet-5-5	draft
+風速	ㄈㄥ ㄙㄨˋ	名	017d1cff911c	wind speed	The speed at which wind blows, usually measured in meters per second or kilometers per hour.	model:claude-sonnet-5-5	draft
+武	ㄨˇ	名	017dde12b46a	martial affairs、military matters、force	Matters relating to fighting, the military, or violence.	model:claude-sonnet-5-5	draft
+婦產科	ㄈㄨˋ ㄔㄢˇ ㄎㄜ	名	017e67d7433c	obstetrics and gynecology department、gynecology and obstetrics	The medical department that diagnoses diseases of the female reproductive system and handles pregnancy and childbirth.	model:claude-sonnet-5-5	draft
+隘	ㄞˋ	形	017ee7150c4a	narrow、cramped	Small and narrow.	model:claude-sonnet-5-5	draft
+院子	ㄩㄢˋ ˙ㄗ	名	01800f97e980	courtyard、yard	A courtyard; an enclosed open area attached to a house.	model:claude-sonnet-5-5	draft
+靳	ㄐㄧㄣˋ	動	01819d6b9d11	to mock、to ridicule	To mock or ridicule.	model:claude-sonnet-5-5	draft
+沖	ㄔㄨㄥ	動	01820cfd6aa4	to offset、to cancel out、to write off	To offset or cancel out, especially in accounts.	model:claude-sonnet-5-5	draft
+解	ㄒㄧㄝˋ	名	018325d708a2	Xie	A surname.	model:claude-sonnet-5-5	draft
+紀	ㄐㄧˋ	動	0183d62e3716	to manage、to administer	To govern or manage overall.	model:claude-sonnet-5-5	draft
+員	ㄩㄢˊ	量	018624106007	person	A measure word used to count people, especially generals or officers.	model:claude-sonnet-5-5	draft
+死板	ㄙˇ ㄅㄢˇ	形	0186b7f859ad	rigid、inflexible、stiff	Dull and stagnant; not flexible.	model:claude-sonnet-5-5	draft
+詁	ㄍㄨˇ	動	0186d4065558	to explain ancient words、to gloss	To explain ancient words or dialect using modern language.	model:claude-sonnet-5-5	draft
+校稿	ㄐㄧㄠˋ ㄍㄠˇ	動	0186eb6900aa	to proofread、to correct a manuscript	To correct errors in wording or content in a manuscript or publication.	model:claude-sonnet-5-5	draft
+羞	ㄒㄧㄡ	動	0187d580f8a9	to humiliate、to shame	To insult someone or make them feel embarrassed.	model:claude-sonnet-5-5	draft
+脊柱	ㄐㄧˇ ㄓㄨˋ	名	0188280fd78a	spinal column、backbone	The flexible column of linked vertebrae along the back of a vertebrate. Its main functions are to protect the spinal cord inside and to support the trunk.	model:claude-sonnet-5-5	draft
+稻穗	ㄉㄠˋ ㄙㄨㄟˋ	名	0188b345eb82	ear of rice、rice panicle	A cluster of rice grains growing in a bunch.	model:claude-sonnet-5-5	draft
+若有所失	ㄖㄨㄛˋ ㄧㄡˇ ㄙㄨㄛˇ ㄕ	形	018a8208bf63	as if having lost something、feeling lost	As if something has been lost; describes a melancholy, bewildered, listless look.	model:claude-sonnet-5-5	draft
+輕俏	ㄑㄧㄥ ㄑㄧㄠˋ	形	018acf5b3cac	relaxed、light-hearted	Relaxed; at ease.	model:claude-sonnet-5-5	draft
+土葬	ㄊㄨˇ ㄗㄤˋ	名	018adea74a4a	earth burial、burial	A burial method in which a corpse is buried in the ground, directly or in a coffin.	model:claude-sonnet-5-5	draft
+嘔氣	ㄡˋ ㄑㄧˋ	動	018caf6d37b8	to sulk、to be in a huff	To sulk or be stubbornly upset out of pique.	model:claude-sonnet-5-5	draft
+無名英雄	ㄨˊ ㄇㄧㄥˊ ㄧㄥ ㄒㄩㄥˊ	名	018d3ec3d255	unsung hero	A person who quietly contributes to a great cause without being known to the public.	model:claude-sonnet-5-5	draft
+行人	ㄒㄧㄥˊ ㄖㄣˊ	名	018eef11ddf4	pedestrian、passer-by	A person walking on the road.	model:claude-sonnet-5-5	draft
+筆錄	ㄅㄧˇ ㄌㄨˋ	動	019084463f24	to write down、to take notes	To record in writing with a pen.	model:claude-sonnet-5-5	draft
+自主	ㄗˋ ㄓㄨˇ	動	0190ff255f6f	to be autonomous、to act independently	To act according to one's own will, without help or interference from others.	model:claude-sonnet-5-5	draft
+舞女	ㄨˇ ㄋㄩˇ	名	0192b57e54b9	dance hostess、taxi dancer	A woman employed at a dance hall to accompany customers in dancing.	model:claude-sonnet-5-5	draft
+粉刺	ㄈㄣˇ ㄘˋ	名	01930a3be8eb	pimple、blackhead、acne	A small pimple or blackhead on the skin, caused by overactive sebaceous glands and abnormal keratinization of hair follicles.	model:claude-sonnet-5-5	draft
+橙	ㄔㄥˊ	名	01941ce099d6	orange、orange color	A color that is yellow with a slight reddish tint.	model:claude-sonnet-5-5	draft
+邪魔外道	ㄒㄧㄝˊ ㄇㄛˊ ㄨㄞˋ ㄉㄠˋ	名	019423823fdd	heresy、heterodox teachings、evil ways	Figuratively, heretical doctrines or improper, unorthodox conduct.	model:claude-sonnet-5-5	draft
+霸業	ㄅㄚˋ ㄧㄝˋ	名	01943151c447	hegemony、supremacy	The enterprise or achievement of becoming the dominant power in the world.	model:claude-sonnet-5-5	draft
+張羅	ㄓㄤ ㄌㄨㄛˊ	動	01953f1ce8f9	to arrange、to make preparations	To arrange and prepare things.	model:claude-sonnet-5-5	draft
+懷舊	ㄏㄨㄞˊ ㄐㄧㄡˋ	動	01986028f11f	to feel nostalgic、to be sentimental about the past	To cherish old things and long for the past.	model:claude-sonnet-5-5	draft
+知難行易	ㄓ ㄋㄢˊ ㄒㄧㄥˊ ㄧˋ	名	019ba845d85b	knowing is hard but doing is easy	Understanding the principles of things is very difficult, but putting them into practice is easy.	model:claude-sonnet-5-5	draft
+會要	ㄏㄨㄟˋ ㄧㄠˋ	名	019c72fbf41b	dynastic institutional compendium、record of a dynasty's institutions	A type of book organized by category that records the institutions, regulations, cultural relics and precedents of a dynasty.	model:claude-sonnet-5-5	draft
+東南方	ㄉㄨㄥ ㄋㄢˊ ㄈㄤ	名	019cdd41a7c1	southeast	The direction between east and south.	model:claude-sonnet-5-5	draft
+攏	ㄌㄨㄥˇ	動	019d12e58306	to total up、to sum up	To add up in total.	model:claude-sonnet-5-5	draft
+弄	ㄋㄨㄥˋ	名	019dd6596e8f	lane、alley	See the second sense; this is its colloquial pronunciation.	model:claude-sonnet-5-5	draft
+夷	ㄧˊ	動	01a03d7a285b	to wipe out、to exterminate	To execute or eliminate; to destroy.	model:claude-sonnet-5-5	draft
+打鬧	ㄉㄚˇ ㄋㄠˋ	動	01a0e099558c	to quarrel、to squabble、to fight noisily	To quarrel and make a commotion.	model:claude-sonnet-5-5	draft
+瘟神	ㄨㄣ ㄕㄣˊ	名	01a39cc2d485	jinx、bringer of bad luck	A term of abuse for a person who brings disaster and misfortune.	model:claude-sonnet-5-5	draft
+隱私權	ㄧㄣˇ ㄙ ㄑㄩㄢˊ	名	01a5605ad8a2	right to privacy、privacy right	A personal right that includes the right to keep one's peace and the right not to have one's photos, career or successes publicized for profit or in ways that disturb the person.	model:claude-sonnet-5-5	draft
+彊	ㄑㄧㄤˇ	副	01aa15e7afac	with all one's strength、to the utmost	With all one's effort; to the utmost. Same as 強.	model:claude-sonnet-5-5	draft
+準	ㄓㄨㄣˇ	動	01aad60ce8d7	to plan in advance、to prepare	To plan or arrange beforehand.	model:claude-sonnet-5-5	draft
+欠佳	ㄑㄧㄢˋ ㄐㄧㄚ	形	01ace164b56a	not good、unsatisfactory、poor	Not good; not suitable.	model:claude-sonnet-5-5	draft
+聲名大噪	ㄕㄥ ㄇㄧㄥˊ ㄉㄚˋ ㄗㄠˋ	動	01ace8a08489	to rise to fame、to become famous	For one's reputation and fame to increase greatly.	model:claude-sonnet-5-5	draft
+擴展	ㄎㄨㄛˋ ㄓㄢˇ	動	01ae2d85f93a	to expand、to extend	To enlarge and develop.	model:claude-sonnet-5-5	draft
+前因後果	ㄑㄧㄢˊ ㄧㄣ ㄏㄡˋ ㄍㄨㄛˇ	名	01af0573189a	cause and effect、the whole story	The cause and result of a matter.	model:claude-sonnet-5-5	draft
+中生代	ㄓㄨㄥ ㄕㄥ ㄉㄞˋ	名	01af3ef974ac	middle generation	People who are between the older and younger generations.	model:claude-sonnet-5-5	draft
+檢字	ㄐㄧㄢˇ ㄗˋ	動	01b073d32b85	to pick type、to select type for typesetting	For a typesetter to pick the needed lead type from the type case for composing a printing plate.	model:claude-sonnet-5-5	draft
+每天	ㄇㄟˇ ㄊㄧㄢ	副	01b1c623c2c8	every day、daily	Day after day; each day.	model:claude-sonnet-5-5	draft
+下擺	ㄒㄧㄚˋ ㄅㄞˇ	名	01b1e9376163	hem、bottom edge	The bottom edge of a garment or skirt.	model:claude-sonnet-5-5	draft
+滅種	ㄇㄧㄝˋ ㄓㄨㄥˇ	動	01b262848400	to become extinct、to die out	For a species to be wiped out through human destruction or changes in the natural environment.	model:claude-sonnet-5-5	draft
+仿傚	ㄈㄤˇ ㄒㄧㄠˋ	動	01b3171c3060	to imitate、to copy、to emulate	To follow something exactly as it is done; to model oneself on it.	model:claude-sonnet-5-5	draft
+羅盤	ㄌㄨㄛˊ ㄆㄢˊ	名	01b341342800	compass	An instrument that uses a magnetic needle to determine direction, commonly used in the navigation of aircraft and ships and for finding the bearing of a target.	model:claude-sonnet-5-5	draft
+響亮	ㄒㄧㄤˇ ㄌㄧㄤˋ	形	01b3b4b93888	loud and clear、resounding、sonorous	Describes a sound that is powerful, loud, and clear and high-pitched.	model:claude-sonnet-5-5	draft
+冥紙	ㄇㄧㄥˊ ㄓˇ	名	01b400c065ee	joss paper、spirit money	Paper money burned for the dead to use in the underworld.	model:claude-sonnet-5-5	draft
+豪	ㄏㄠˊ	副	01b411a92156	forcibly、tyrannically	Overbearing and violent; in a high-handed, domineering manner.	model:claude-sonnet-5-5	draft
+惡言惡語	ㄜˋ ㄧㄢˊ ㄜˋ ㄩˇ	名	01b417b58688	harsh words、abusive language	Speech that is unpleasant to hear and unkind.	model:claude-sonnet-5-5	draft
+打通	ㄉㄚˇ ㄊㄨㄥ	動	01b6fc291ef6	to boo、to jeer	In old Beijing, when audiences booed performers on stage, it was called "dǎtōng".	model:claude-sonnet-5-5	draft
+遠古時代	ㄩㄢˇ ㄍㄨˇ ㄕˊ ㄉㄞˋ	名	01b727937d0d	remote antiquity、ancient times	Refers to ancient times, the earliest period of history.	model:claude-sonnet-5-5	draft
+賒借	ㄕㄜ ㄐㄧㄝˋ	動	01b7cfbc278a	to borrow on credit、to borrow	To borrow money or goods from others, to be repaid at a later date.	model:claude-sonnet-5-5	draft
+客	ㄎㄜˋ	動	01b7e87132b0	to reside away from home、to sojourn	To live or stay temporarily in a place away from one's home.	model:claude-sonnet-5-5	draft
+亞運	ㄧㄚˋ ㄩㄣˋ	名	01b7fe267b7b	Asian Games	The Asian Games, a sports event held every four years, whose predecessor was the Far Eastern Games. Since 1951 it has been held every four years in turn in major Asian cities.	model:claude-sonnet-5-5	draft
+紡織機	ㄈㄤˇ ㄓ ㄐㄧ	名	01b935661a65	textile machine、loom	A machine that uses yarn to weave various textiles. There are two kinds: manual and automatic.	model:claude-sonnet-5-5	draft
+曰	ㄩㄝ	動	01b95642826b	to say	To say; used in classical Chinese.	model:claude-sonnet-5-5	draft
+庭上	ㄊㄧㄥˊ ㄕㄤˋ	名	01b983cc1ffc	Your Honor、the court	A form of address for the judge or prosecutor handling a case during a court session.	model:claude-sonnet-5-5	draft
+熔岩	ㄖㄨㄥˊ ㄧㄢˊ	名	01bc6e3e5081	lava	The magma that flows out of a volcano's crater or fissures in the ground during an eruption, and the product after it cools. Cooled lava forms coarse, porous, slag-like rock; the higher its silica content, the more fragmented the rock.	model:claude-sonnet-5-5	draft
+贖刑	ㄕㄨˊ ㄒㄧㄥˊ	名	01bca621c1a5	redemption by payment、penalty commuted by fine	In ancient times, a punishment in which money or property was paid to reduce or avoid a criminal penalty.	model:claude-sonnet-5-5	draft
+陡坡	ㄉㄡˇ ㄆㄛ	名	01bdf389d19e	steep slope	A slope that forms a relatively large angle with the horizontal plane.	model:claude-sonnet-5-5	draft
+褻瀆	ㄒㄧㄝˋ ㄉㄨˊ	動	01bf1fa85485	to blaspheme、to desecrate、to profane	To offend against and show contempt for.	model:claude-sonnet-5-5	draft
+所作所為	ㄙㄨㄛˇ ㄗㄨㄛˋ ㄙㄨㄛˇ ㄨㄟˊ	名	01bf3ce862d0	one's actions、one's conduct	What one has done; one's deeds.	model:claude-sonnet-5-5	draft
+勞動	ㄌㄠˊ ㄉㄨㄥˋ	動	01bf9a8eca91	to labor、to work、to exert oneself	To expend mental or physical effort and activity.	model:claude-sonnet-5-5	draft
+齊	ㄑㄧˊ	形	01c0f6361f12	complete、all present	Complete; with nothing lacking.	model:claude-sonnet-5-5	draft
+銷毀	ㄒㄧㄠ ㄏㄨㄟˇ	動	01c174a08bdf	to destroy、to dispose of	To eliminate and discard; to destroy.	model:claude-sonnet-5-5	draft
+英鎊	ㄧㄥ ㄅㄤˋ	名	01c1a58311b6	pound sterling、British pound	See 鎊.	model:claude-sonnet-5-5	draft
+幾何	ㄐㄧˇ ㄏㄜˊ	代	01c1bcab697f	how much、how many	How much; how many.	model:claude-sonnet-5-5	draft
+勸解	ㄑㄩㄢˋ ㄐㄧㄝˇ	動	01c2fe5e5e75	to mediate、to reconcile、to pacify	To persuade people to make peace with each other.	model:claude-sonnet-5-5	draft
+世家	ㄕˋ ㄐㄧㄚ	名	01c66efb3718	family with a long tradition、established family	A family in which a certain tradition, expertise, profession or the like has been passed down through the generations.	model:claude-sonnet-5-5	draft
+湧	ㄩㄥˇ	動	01c72f7a828d	to surge、to well up、to rise	To rise up or surge upward.	model:claude-sonnet-5-5	draft
+頁	ㄧㄝˋ	名	01c746786a6e	page、sheet of paper、leaf	Paper; a sheet of paper.	model:claude-sonnet-5-5	draft
+苦心	ㄎㄨˇ ㄒㄧㄣ	副	01cac3ab55f4	painstakingly、with great effort	Devoting all one's heart and effort to something.	model:claude-sonnet-5-5	draft
+闈	ㄨㄟˊ	名	01cafff3c4c3	palace women's quarters、inner palace	The place in a palace where the empress and imperial consorts live.	model:claude-sonnet-5-5	draft
+鴇	ㄅㄠˇ	名	01cb30f5d355	bustard	A bird resembling a wild goose but slightly larger, with striped markings on its back feathers. It is a poor flier but good at wading through water.	model:claude-sonnet-5-5	draft
+巧婦難為無米之炊	ㄑㄧㄠˇ ㄈㄨˋ ㄋㄢˊ ㄨㄟˊ ㄨˊ ㄇㄧˇ ㄓ ㄔㄨㄟ	名	01cb75ebfdbf	you can't make bricks without straw	(Proverb) Even a skilled and capable woman cannot cook a meal without rice. It means that a task is hard to accomplish when necessary conditions are lacking.	model:claude-sonnet-5-5	draft
+雙向	ㄕㄨㄤ ㄒㄧㄤˋ	形	01cca112fab8	two-way、bidirectional	Both directions, coming and going.	model:claude-sonnet-5-5	draft
+行期	ㄒㄧㄥˊ ㄑㄧˊ	名	01cd9599fe7f	departure date	The date of departure.	model:claude-sonnet-5-5	draft
+高中	ㄍㄠ ㄓㄨㄥˋ	動	01cdac450d5e	to pass an exam with top marks、to pass brilliantly	To pass an examination with a high score.	model:claude-sonnet-5-5	draft
+小弟	ㄒㄧㄠˇ ㄉㄧˋ	名	01cfa1bcf47f	waiter、bellboy	Specifically a male attendant in the restaurant or hotel trade.	model:claude-sonnet-5-5	draft
+濬	ㄐㄩㄣˋ	動	01cfdc1f6521	to dredge、to deepen a waterway	To clear a waterway or dig it deeper.	model:claude-sonnet-5-5	draft
+藥	ㄧㄠˋ	名	01d14401c813	chemical agent、chemical substance	A chemical substance that produces a particular effect.	model:claude-sonnet-5-5	draft
+漫無目的	ㄇㄢˋ ㄨˊ ㄇㄨˋ ㄉㄧˋ	形	01d164fab860	aimless、aimlessly	Describes having nothing to do and no goal at all.	model:claude-sonnet-5-5	draft
+泡澡	ㄆㄠˋ ㄗㄠˇ	動	01d2c8be2b90	to take a bath、to soak in a bath	To bathe with the body soaked in water.	model:claude-sonnet-5-5	draft
+停電	ㄊㄧㄥˊ ㄉㄧㄢˋ	動	01d325338681	to have a power outage、to cut off power	To stop supplying electricity, or to lose power because of a line fault.	model:claude-sonnet-5-5	draft
+粗話	ㄘㄨ ㄏㄨㄚˋ	名	01d39df3f51b	vulgar language、dirty words	Foul or crude language.	model:claude-sonnet-5-5	draft
+小本生意	ㄒㄧㄠˇ ㄅㄣˇ ㄕㄥ ˙ㄧ	名	01d44835e39d	small business、small-scale trade	Trade with little capital and on a small scale.	model:claude-sonnet-5-5	draft
+將	ㄐㄧㄤˋ	動	01d6b6f7850e	to lead、to command	To lead or command.	model:claude-sonnet-5-5	draft
+回應	ㄏㄨㄟˊ ㄧㄥˋ	動	01d7a58cc3f9	to respond、to react	To respond to another person's words or actions.	model:claude-sonnet-5-5	draft
+欄	ㄌㄢˊ	名	01d923d26fee	column、section	A section of a page in a book, periodical or newspaper, divided according to content or nature.	model:claude-sonnet-5-5	draft
+誅	ㄓㄨ	動	01da42cbc8c7	to condemn、to denounce	To denounce or condemn.	model:claude-sonnet-5-5	draft
+躊躇	ㄔㄡˊ ㄔㄨˊ	動	01db4e3a2224	to hesitate、to waver	To be hesitant and unable to decide.	model:claude-sonnet-5-5	draft
+盒子	ㄏㄜˊ ˙ㄗ	名	01de6f47e9e0	box、case	A container for holding things, with a base and a lid that fit together.	model:claude-sonnet-5-5	draft
+遊山玩水	ㄧㄡˊ ㄕㄢ ㄨㄢˊ ㄕㄨㄟˇ	動	01debc532740	to go sightseeing、to tour scenic spots	To tour and enjoy the scenery of mountains and rivers.	model:claude-sonnet-5-5	draft
+欄杆	ㄌㄢˊ ㄍㄢ	名	01def6cf78f6	railing、banister、balustrade	A barrier made of posts or bars of wood, stone, metal or similar materials, used to block or enclose.	model:claude-sonnet-5-5	draft
+驚惶失措	ㄐㄧㄥ ㄏㄨㄤˊ ㄕ ㄘㄨㄛˋ	形	01df461d7c86	panic-stricken、frightened and flustered	Frightened and flustered, not knowing what to do.	model:claude-sonnet-5-5	draft
+散	ㄙㄢˋ	動	01e14dd78310	to dispel、to relieve、to vent	To get rid of or give vent to feelings.	model:claude-sonnet-5-5	draft
+程度	ㄔㄥˊ ㄉㄨˋ	名	01e1dab75ed9	level、degree、standard	A standard for measuring abstract things.	model:claude-sonnet-5-5	draft
+正本清源	ㄓㄥˋ ㄅㄣˇ ㄑㄧㄥ ㄩㄢˊ	動	01e1e7f0a798	to get to the root of a problem、to reform from the source	To correct and eliminate something at its root or source; refers to solving a problem thoroughly.	model:claude-sonnet-5-5	draft
+雕工	ㄉㄧㄠ ㄍㄨㄥ	名	01e1ebf936d4	carving workmanship、carving skill	The skill or craftsmanship of carving.	model:claude-sonnet-5-5	draft
+隆德	ㄌㄨㄥˊ ㄉㄜˊ	名	01e2011a291a	lofty virtue、noble character	Lofty and noble moral character.	model:claude-sonnet-5-5	draft
+德目	ㄉㄜˊ ㄇㄨˋ	名	01e2dfe5c996	key virtue、moral precept	The main items of virtuous conduct.	model:claude-sonnet-5-5	draft
+仁	ㄖㄣˊ	動	01e3b7e37c04	to love、to be benevolent toward	To be affectionate and caring toward.	model:claude-sonnet-5-5	draft
+拱門	ㄍㄨㄥˇ ㄇㄣˊ	名	01e6fead75f9	arched doorway、archway	A door with a rounded arc shape, a special architectural design.	model:claude-sonnet-5-5	draft
+手腳	ㄕㄡˇ ㄐㄧㄠˇ	名	01e73585853c	hands and feet、limbs	The hands and feet; that is, the four limbs.	model:claude-sonnet-5-5	draft
+殼	ㄎㄜˊ	名	01e780e7593f	shell、husk、casing	The hard outer covering of an object.	model:claude-sonnet-5-5	draft
+深湛	ㄕㄣ ㄓㄢˋ	形	01e95f84435d	profound、deep and incisive	Deep and penetrating; profound and insightful.	model:claude-sonnet-5-5	draft
+百讀不厭	ㄅㄞˇ ㄉㄨˊ ㄅㄨˋ ㄧㄢˋ	形	01eb8ed52a18	worth reading again and again、never tiresome to read	Describes writing so good that it is worth reading over and over and leaves much to savor. Originally from a poem by Su Shi of the Song dynasty.	model:claude-sonnet-5-5	draft
+昇華	ㄕㄥ ㄏㄨㄚˊ	動	01eb998d0f76	to sublimate、to elevate、to rise to a higher plane	Figuratively, to raise the level or realm of something.	model:claude-sonnet-5-5	draft
+直	ㄓˊ	名	01ebeabba5c2	vertical stroke	The name of a stroke in Chinese characters.	model:claude-sonnet-5-5	draft
+人質	ㄖㄣˊ ㄓˋ	名	01ebf1ea5deb	hostage	A person detained by the other side, or given as a pledge to win the other's trust.	model:claude-sonnet-5-5	draft
+段	ㄉㄨㄢˋ	量	01ec93254567	section、segment、stretch	Measure word: (1) a unit for the parts into which a long object is divided; (2) a unit for sections of continuous things.	model:claude-sonnet-5-5	draft
+銅鑼	ㄊㄨㄥˊ ㄌㄨㄛˊ	名	01ee59be9cf2	gong	A percussion instrument made of bronze with a disc-shaped face slightly raised in the center. It is struck at the center with a mallet and gives different sounds depending on the force.	model:claude-sonnet-5-5	draft
+忠厚	ㄓㄨㄥ ㄏㄡˋ	形	01ef0d794abc	honest and kind、good-natured	Loyal, sincere and generous.	model:claude-sonnet-5-5	draft
+肝火	ㄍㄢ ㄏㄨㄛˇ	名	01effa695c31	liver fire、excess liver heat	In Chinese medicine, symptoms of stagnant liver qi turning into fire and rising, such as headache, dizziness, red eyes, flushed face, bitter taste and irritability.	model:claude-sonnet-5-5	draft
+放射	ㄈㄤˋ ㄕㄜˋ	動	01f130ba40a0	to radiate、to emit、to shoot out	To shoot outward from a single point.	model:claude-sonnet-5-5	draft
+法則	ㄈㄚˇ ㄗㄜˊ	名	01f230f966f0	rule、law、principle	A method or rule that can serve as a standard.	model:claude-sonnet-5-5	draft
+扯	ㄔㄜˇ	動	01f324c8b368	to tear、to rip	To tear.	model:claude-sonnet-5-5	draft
+蓬蓽生輝	ㄆㄥˊ ㄅㄧˋ ㄕㄥ ㄏㄨㄟ	形	01f46e9f0df5	honored by a guest's visit、graced by a visitor	The first two characters mean a poor person's house, also a humble term for one's own home. The phrase describes how an honored guest's visit brings great glory to the host.	model:claude-sonnet-5-5	draft
+訣別	ㄐㄩㄝˊ ㄅㄧㄝˊ	動	01f4f5982f71	to part forever、to bid a final farewell	To part for good; a final farewell.	model:claude-sonnet-5-5	draft
+忸	ㄋㄧㄡˇ	形	01f680790f95	bashful、sheepish	See 忸怩.	model:claude-sonnet-5-5	draft
+特務	ㄊㄜˋ ㄨˋ	名	01f6de2c9c4a	special agent、secret agent、operative	Originally a special assignment; now mostly a person who has received special training and carries out special work.	model:claude-sonnet-5-5	draft
+和	ㄏㄜˊ	形	01f7f3fe5dd3	warm、mild	Warm.	model:claude-sonnet-5-5	draft
+梯形	ㄊㄧ ㄒㄧㄥˊ	名	01f9908b6eaa	trapezoid、trapezium	A quadrilateral with only one pair of parallel sides, the other two sides not being parallel.	model:claude-sonnet-5-5	draft
+慌	ㄏㄨㄤ	形	01fae5b4aea9	panicky、frightened	Afraid; fearful.	model:claude-sonnet-5-5	draft
+地皮	ㄉㄧˋ ㄆㄧˊ	名	01fe2194a49e	building lot、plot of land	Land used for constructing buildings.	model:claude-sonnet-5-5	draft
+星夜	ㄒㄧㄥ ㄧㄝˋ	名	01fe5a911d66	starlit night、night	A night with stars in the sky; also used loosely for night in general.	model:claude-sonnet-5-5	draft
+宇宙	ㄩˇ ㄓㄡˋ	名	02007aa8b202	universe、cosmos	The totality of time and space; heaven and earth.	model:claude-sonnet-5-5	draft
+一問三不知	ㄧ ㄨㄣˋ ㄙㄢ ㄅㄨˋ ㄓ	動	0200e9da390b	to feign ignorance、to claim to know nothing	To pretend not to know and deliberately refuse to answer.	model:claude-sonnet-5-5	draft
+給	ㄐㄧˇ	形	020263bb41cc	quick、nimble、clever	Quick and agile; clever.	model:claude-sonnet-5-5	draft
+姓氏	ㄒㄧㄥˋ ㄕˋ	名	0202d888300c	surname、family name	A symbol identifying a person's family line. Originally 姓 derived from the female line and 氏 from the male line; now the two are combined and refer to the male line.	model:claude-sonnet-5-5	draft
+糾纏	ㄐㄧㄡ ㄔㄢˊ	動	020319437571	to entwine、to be entangled	To twist around one another.	model:claude-sonnet-5-5	draft
+塵封	ㄔㄣˊ ㄈㄥ	形	0203a9fa325e	dust-covered、long unused	Left in place for a long time and covered with dust.	model:claude-sonnet-5-5	draft
+木本	ㄇㄨˋ ㄅㄣˇ	形	02067cf58fbc	woody、ligneous	Describing perennial plants whose roots, stems and branches are woody, divided into trees and shrubs.	model:claude-sonnet-5-5	draft
+帶狀疱疹	ㄉㄞˋ ㄓㄨㄤˋ ㄆㄠˋ ㄓㄣˇ	名	0206a6513c8e	shingles、herpes zoster	A skin disease caused by the varicella-zoster virus, with clustered blisters in a band-like pattern, often with fatigue, headache, fever, vomiting and local nerve pain. Commonly called 皮蛇 or 飛蛇.	model:claude-sonnet-5-5	draft
+妖魔鬼怪	ㄧㄠ ㄇㄛˊ ㄍㄨㄟˇ ㄍㄨㄞˋ	名	0206ca17dec7	demons and monsters、evil spirits	A general term for malevolent spirits that make mischief and harm people.	model:claude-sonnet-5-5	draft
+與	ㄩˊ	助	02079dd2d33a	sentence-final question particle	Particle placed at the end of a sentence to express a question, rhetorical question or exclamation. Same as 歟.	model:claude-sonnet-5-5	draft
+悲憫	ㄅㄟ ㄇㄧㄣˇ	動	0209305db437	to take pity on、to have compassion for	To be merciful and compassionate.	model:claude-sonnet-5-5	draft
+易守難攻	ㄧˋ ㄕㄡˇ ㄋㄢˊ ㄍㄨㄥ	形	020936f63693	easy to defend but hard to attack	Easy to defend and difficult to break through.	model:claude-sonnet-5-5	draft
+觸媒	ㄔㄨˋ ㄇㄟˊ	名	0209a996a844	catalyst	See 催化劑.	model:claude-sonnet-5-5	draft
+統理	ㄊㄨㄥˇ ㄌㄧˇ	動	020a81074707	to govern、to administer	To bring together and manage.	model:claude-sonnet-5-5	draft
+近情近理	ㄐㄧㄣˋ ㄑㄧㄥˊ ㄐㄧㄣˋ ㄌㄧˇ	形	020acf3d4a3c	reasonable、fair and sensible	Close to human feeling and common sense.	model:claude-sonnet-5-5	draft
+摒	ㄅㄧㄥˋ	動	020b115a4447	to discard、to reject、to exclude	To get rid of.	model:claude-sonnet-5-5	draft
+繁雜	ㄈㄢˊ ㄗㄚˊ	形	020b5c659514	numerous and messy、complicated	Many and disordered.	model:claude-sonnet-5-5	draft
+喝斥	ㄏㄜˋ ㄔˋ	動	020bd88ebeb9	to scold loudly、to berate、to yell at	To scold or reprimand someone in a loud voice.	model:claude-sonnet-5-5	draft
+領域	ㄌㄧㄥˇ ㄩˋ	名	020cea58f426	territory、sovereign territory	The area over which a state's sovereignty extends, including land, sea and air.	model:claude-sonnet-5-5	draft
+未及	ㄨㄟˋ ㄐㄧˊ	動	020d440faabb	to not yet reach、to fall short of	To not yet have reached a given age, amount or point; not yet full.	model:claude-sonnet-5-5	draft
+執業	ㄓˊ ㄧㄝˋ	動	021094109d71	to practice a profession、to set up practice	To open a business or practice and work in a certain trade or profession.	model:claude-sonnet-5-5	draft
+活口	ㄏㄨㄛˊ ㄎㄡˇ	名	0213072c2381	captive、prisoner of war	A person taken prisoner; a captive.	model:claude-sonnet-5-5	draft
+雇	ㄍㄨˋ	形	02157b3789ff	employed、hired	Employed or hired by someone.	model:claude-sonnet-5-5	draft
+燁燁	ㄧㄝˋ ㄧㄝˋ	形	02159bc8d6ad	bright、radiant、glowing	Bright, vivid and shining in appearance.	model:claude-sonnet-5-5	draft
+修繕	ㄒㄧㄡ ㄕㄢˋ	動	021676e0fa1a	to repair、to renovate	To repair or restore something.	model:claude-sonnet-5-5	draft
+犖	ㄌㄨㄛˋ	名	0216edb0543e	brindled ox	An ox whose coat color is not pure.	model:claude-sonnet-5-5	draft
+兩用	ㄌㄧㄤˇ ㄩㄥˋ	形	02175671f9b0	dual-purpose、dual-use	Serving two different purposes.	model:claude-sonnet-5-5	draft
+剖	ㄆㄡˇ	動	0217fd98b17f	to analyze、to clarify	To analyze and make clear.	model:claude-sonnet-5-5	draft
+週考	ㄓㄡ ㄎㄠˇ	名	0218eeee596a	weekly test、weekly quiz	A test held regularly every week.	model:claude-sonnet-5-5	draft
+短髮	ㄉㄨㄢˇ ㄈㄚˇ	名	021b9a225b98	short hair	Short hair, with a length not going beyond the shoulders.	model:claude-sonnet-5-5	draft
+大法師	ㄉㄚˋ ㄈㄚˇ ㄕ	名	021f124d5f71	great sorcerer、master priest	A priest or sorcerer who is very famous or has great magical power.	model:claude-sonnet-5-5	draft
+代金	ㄉㄞˋ ㄐㄧㄣ	名	02201d48252e	cash in lieu、cash substitute	Cash equal to the price of goods, given or paid in place of the goods that would otherwise be issued or handed over.	model:claude-sonnet-5-5	draft
+微型	ㄨㄟˊ ㄒㄧㄥˊ	名	02203393d781	miniature item、small-sized model	An article that is much smaller in size than others of the same type.	model:claude-sonnet-5-5	draft
+虛張聲勢	ㄒㄩ ㄓㄤ ㄕㄥ ㄕˋ	動	02226579b4e7	to bluff、to put on a show of strength	To exaggerate one's strength and influence in order to frighten off or deceive others.	model:claude-sonnet-5-5	draft
+弔詭	ㄉㄧㄠˋ ㄍㄨㄟˇ	形	022485329b62	strange、bizarre	Strange; odd; peculiar.	model:claude-sonnet-5-5	draft
+醜陋	ㄔㄡˇ ㄌㄡˋ	形	022557dddab8	ugly、despicable	Describing conduct, thinking and the like as bad or vile.	model:claude-sonnet-5-5	draft
+怦然心動	ㄆㄥ ㄖㄢˊ ㄒㄧㄣ ㄉㄨㄥˋ	動	0227aceb3958	to feel excited、to be stirred	Peng ran describes a heart beating; the idiom means to become interested in something.	model:claude-sonnet-5-5	draft
+顧	ㄍㄨˋ	名	0227bdb58190	Gu	A surname.	model:claude-sonnet-5-5	draft
+腳本	ㄐㄧㄠˇ ㄅㄣˇ	名	022c4726704a	script、screenplay	The draft text of a play or film.	model:claude-sonnet-5-5	draft
+端架子	ㄉㄨㄢ ㄐㄧㄚˋ ˙ㄗ	動	022df9ab2b08	to put on airs、to act high and mighty	To deliberately raise one's own status and treat others arrogantly.	model:claude-sonnet-5-5	draft
+誠如	ㄔㄥˊ ㄖㄨˊ	連	022e2b77d803	as indeed、just as	Truly just as; exactly as.	model:claude-sonnet-5-5	draft
+排行	ㄆㄞˊ ㄏㄤˊ	動	022e36844820	to rank among siblings、to be ranked by age	To be arranged in order of age among siblings.	model:claude-sonnet-5-5	draft
+引子	ㄧㄣˇ ˙ㄗ	名	022f3975f63a	lead-in、starting point、prelude	A factor that is the beginning or cause of things in general.	model:claude-sonnet-5-5	draft
+地大物博	ㄉㄧˋ ㄉㄚˋ ㄨˋ ㄅㄛˊ	形	023102617273	vast and rich in resources、vast and abundant	Describes a land that is vast in area and rich in products; the last character of the phrase's second half means plentiful or abundant.	model:claude-sonnet-5-5	draft
+耶	ㄧㄝˊ	綴	023139ec5c12	ye	A character used for transliterating sounds.	model:claude-sonnet-5-5	draft
+有眼不識泰山	ㄧㄡˇ ㄧㄢˇ ㄅㄨˋ ㄕˋ ㄊㄞˋ ㄕㄢ	動	023297d52c44	to fail to recognize an important person、to be blind to someone's greatness	Figuratively, to fail to show proper respect to, or to fail to recognize, a person of high rank or ability.	model:claude-sonnet-5-5	draft
+長	ㄓㄤˇ	名	02363f3ae50b	head、chief、leader	A person in charge or a leader.	model:claude-sonnet-5-5	draft
+懸壺濟世	ㄒㄩㄢˊ ㄏㄨˊ ㄐㄧˋ ㄕˋ	動	0236eee33ce6	to practice medicine to help the world、to practice medicine and save lives	Figuratively, to practice medicine and save people.	model:claude-sonnet-5-5	draft
+情	ㄑㄧㄥˊ	名	023709a7057e	situation、circumstances、condition	State of affairs or content.	model:claude-sonnet-5-5	draft
+全球資訊網	ㄑㄩㄢˊ ㄑㄧㄡˊ ㄗ ㄒㄩㄣˋ ㄨㄤˇ	名	0237998c1fbc	World Wide Web、the Web	A distributed hypermedia system integrating multimedia resources on the Internet. Users can go online by simple means and obtain text, sound, pictures, animation, video and other data on the network. Abbreviated WWW, 3W or W3. (From English World Wide Web)	model:claude-sonnet-5-5	draft
+度假	ㄉㄨˋ ㄐㄧㄚˋ	動	0237ff57ca3d	to go on vacation、to spend a vacation	To spend a holiday period in a relaxed and leisurely way.	model:claude-sonnet-5-5	draft
+醣	ㄊㄤˊ	名	023b7bf7587c	carbohydrate、saccharide	A carbohydrate composed of carbon, hydrogen and oxygen. It is generally divided into monosaccharides, disaccharides and polysaccharides, and is the main source of energy for the body, such as glucose, sucrose, lactose and starch.	model:claude-sonnet-5-5	draft
+騷	ㄙㄠ	形	023bcd8daed3	foul-smelling、rank	Foul-smelling, rank. Used interchangeably with 臊.	model:claude-sonnet-5-5	draft
+食堂	ㄕˊ ㄊㄤˊ	名	023bf41fbf15	dining hall、cafeteria、restaurant	A dining room or eating place.	model:claude-sonnet-5-5	draft
+惡戰	ㄜˋ ㄓㄢˋ	名	023cead9e274	fierce battle、hard fighting	A fierce and intense battle.	model:claude-sonnet-5-5	draft
+大綱	ㄉㄚˋ ㄍㄤ	名	023d63197140	outline、synopsis	The general content or situation of something.	model:claude-sonnet-5-5	draft
+歸因	ㄍㄨㄟ ㄧㄣ	動	023d6c12e7ed	to attribute、to ascribe	To trace something to its cause.	model:claude-sonnet-5-5	draft
+播出	ㄅㄛˋ ㄔㄨ	動	02408917f86c	to broadcast、to air	To transmit information or programs by means of loudspeakers, radios or televisions.	model:claude-sonnet-5-5	draft
+蒙難	ㄇㄥˊ ㄋㄢˋ	動	0242de1f4cff	to meet with disaster、to suffer calamity	To suffer danger or disaster.	model:claude-sonnet-5-5	draft
+恥	ㄔˇ	動	024427087b40	to be ashamed of、to consider shameful	To regard as a disgrace or humiliation.	model:claude-sonnet-5-5	draft
+籌	ㄔㄡˊ	名	024505e627d0	counting rod、tally、token	A tool used for counting.	model:claude-sonnet-5-5	draft
+琮	ㄘㄨㄥˊ	名	02450cbf1fa5	cong、jade tube	An ancient jade ritual object used in sacrifices, shaped as a square column with a round hole through the middle.	model:claude-sonnet-5-5	draft
+攀越	ㄆㄢ ㄩㄝˋ	動	024539ad0898	to climb over、to scale	To climb up and across.	model:claude-sonnet-5-5	draft
+輪盤	ㄌㄨㄣˊ ㄆㄢˊ	名	0245444cd9d9	ship's wheel、steering wheel	The wheel on a ship used to steer its direction.	model:claude-sonnet-5-5	draft
+讚	ㄗㄢˋ	動	024545a7b5e5	to praise、to extol	To commend and laud.	model:claude-sonnet-5-5	draft
+轉變	ㄓㄨㄢˇ ㄅㄧㄢˋ	動	02461289e78a	to change、to shift	To change.	model:claude-sonnet-5-5	draft
+複選	ㄈㄨˋ ㄒㄩㄢˇ	名	0246fb6d32dc	multiple selection、multiple response	The choosing of more than one option from among several.	model:claude-sonnet-5-5	draft
+密	ㄇㄧˋ	形	02476475d428	dense、close、thick	Having little space or gap between things; close together. Opposite of 疏 (sparse).	model:claude-sonnet-5-5	draft
+甲	ㄐㄧㄚˇ	名	024771520f79	first Heavenly Stem、first	The first of the ten Heavenly Stems.	model:claude-sonnet-5-5	draft
+不敢	ㄅㄨˋ ㄍㄢˇ	動	0247b9c39569	to not dare、to be afraid to	To lack the courage or nerve to do something.	model:claude-sonnet-5-5	draft
+如影相隨	ㄖㄨˊ ㄧㄥˇ ㄒㄧㄤ ㄙㄨㄟˊ	形	02484e5f387b	inseparable、always together	Like a shadow following the body. Figuratively, extremely close and inseparable.	model:claude-sonnet-5-5	draft
+冒號	ㄇㄠˋ ㄏㄠˋ	名	0249b1ff1a8b	colon	A punctuation mark written "：", used to introduce what follows or to give examples explaining what precedes. It is often used before a quotation in text.	model:claude-sonnet-5-5	draft
+好	ㄏㄠˇ	形	0249ca6d8b87	good、fine、intact	Beautiful, virtuous, or intact. Opposite of 壞 (bad).	model:claude-sonnet-5-5	draft
+寂寥	ㄐㄧˊ ㄌㄧㄠˊ	形	024a5db72408	lonely、desolate	Lonely and empty.	model:claude-sonnet-5-5	draft
+休兵	ㄒㄧㄡ ㄅㄧㄥ	動	024c9ae4a163	to cease fire、to stop fighting	To stop fighting.	model:claude-sonnet-5-5	draft
+訛	ㄜˊ	形	02518c04f4dd	erroneous、incorrect	Mistaken; not correct.	model:claude-sonnet-5-5	draft
+摑耳光	ㄍㄨㄛˊ ㄦˇ ㄍㄨㄤ	動	0253692321b3	to slap someone's face、to box someone's ears	To hit someone on the cheek with the palm of the hand.	model:claude-sonnet-5-5	draft
+仇恨	ㄔㄡˊ ㄏㄣˋ	名	0255eadf8357	hatred、enmity	Hatred arising from hostility.	model:claude-sonnet-5-5	draft
+僧多粥少	ㄙㄥ ㄉㄨㄛ ㄓㄡ ㄕㄠˇ	形	025791547fc1	not enough to go around、too many for too little	Figuratively, said when a large number of people share a quantity of goods or benefits that is not enough for everyone.	model:claude-sonnet-5-5	draft
+收	ㄕㄡ	動	02583c546717	to arrest、to detain、to capture	To take into custody; to seize or capture.	model:claude-sonnet-5-5	draft
+懍	ㄌㄧㄣˇ	動	0258eb426bc1	to revere、to fear	To respect and stand in awe of; to fear.	model:claude-sonnet-5-5	draft
+徒具	ㄊㄨˊ ㄐㄩˋ	動	025a1e17ad94	to have only、to have in name only	To care only about, or merely possess, a certain thing.	model:claude-sonnet-5-5	draft
+車身	ㄔㄜ ㄕㄣ	名	025c75259f13	vehicle body、car body	The middle part of a vehicle, as distinct from the rear and front. Also used broadly for the vehicle as a whole.	model:claude-sonnet-5-5	draft
+力	ㄌㄧˋ	名	025cba24ed9f	power、force、strength	The effectiveness or effect that something has.	model:claude-sonnet-5-5	draft
+聽信	ㄊㄧㄥ ㄒㄧㄣˋ	動	025d921aca49	to wait for news	To wait for word or information.	model:claude-sonnet-5-5	draft
+勁	ㄐㄧㄥˋ	形	025df5357a3d	strong、fierce、powerful	Violent; intense.	model:claude-sonnet-5-5	draft
+才	ㄘㄞˊ	副	025f215f3eff	really、indeed	Used to express emphasis.	model:claude-sonnet-5-5	draft
+師道	ㄕ ㄉㄠˋ	名	026071ae8203	the way of the teacher、respect for teachers	The principle of honoring teachers and valuing the Way; the proper way of studying under a teacher.	model:claude-sonnet-5-5	draft
+排除	ㄆㄞˊ ㄔㄨˊ	動	026080aa8b08	to remove、to eliminate、to clear away	To get rid of; to clear away.	model:claude-sonnet-5-5	draft
+畏	ㄨㄟˋ	動	02608166df6a	to fear、to be afraid of	To be frightened or afraid.	model:claude-sonnet-5-5	draft
+鶯聲燕語	ㄧㄥ ㄕㄥ ㄧㄢˋ ㄩˇ	形	0260acfb5537	sweet and lilting voices	Describes a woman's voice as sweet, melodious and fluent.	model:claude-sonnet-5-5	draft
+睪	ㄍㄠ	名	0261438d97b4	testicle	See 睪丸.	model:claude-sonnet-5-5	draft
+鐵公雞	ㄊㄧㄝˇ ㄍㄨㄥ ㄐㄧ	名	0262cb6666b7	miser、cheapskate、stingy person	A humorous nickname for a stingy person, from a saying about an iron rooster that will not give up a single feather.	model:claude-sonnet-5-5	draft
+纜車	ㄌㄢˇ ㄔㄜ	名	02647383fdf7	cable car、cableway	A means of transport powered by electricity that uses steel cables and pulleys. It comes in ground and aerial forms and carries goods or passengers.	model:claude-sonnet-5-5	draft
+查	ㄔㄚˊ	動	02650a589c67	to investigate、to examine、to check	To inspect, examine or assess.	model:claude-sonnet-5-5	draft
+相遇	ㄒㄧㄤ ㄩˋ	動	02651e2c7b41	to meet、to come across、to run into	To meet or run into someone.	model:claude-sonnet-5-5	draft
+瞭如指掌	ㄌㄧㄠˇ ㄖㄨˊ ㄓˇ ㄓㄤˇ	形	0265b7234e03	crystal clear、thoroughly familiar	Originally, the affairs of the world were as easy to understand as an object in one's palm. Later used figuratively for understanding a matter very clearly. From the Analects, "Bayi".	model:claude-sonnet-5-5	draft
+風和日麗	ㄈㄥ ㄏㄜˊ ㄖˋ ㄌㄧˋ	形	02680646a21e	sunny and mild、fine weather	Describes clear, fine weather.	model:claude-sonnet-5-5	draft
+文	ㄨㄣˊ	量	026883b0036c	coin	Measure word; in former times, the unit for counting copper coins.	model:claude-sonnet-5-5	draft
+蠱惑	ㄍㄨˇ ㄏㄨㄛˋ	動	0269dce2e854	to entice、to lead astray、to bewitch	To tempt or confuse someone.	model:claude-sonnet-5-5	draft
+果實	ㄍㄨㄛˇ ㄕˊ	名	026ab0f75167	fruit	The seed-bearing part of a plant, formed as the ovary gradually grows after the plant's flower has been fertilized.	model:claude-sonnet-5-5	draft
+城府	ㄔㄥˊ ㄈㄨˇ	名	026b0b570e88	scheming nature、guile、shrewdness	Figuratively, a person's cunning and depth of calculation.	model:claude-sonnet-5-5	draft
+窺伺	ㄎㄨㄟ ㄙˋ	動	026b2d2e60f5	to spy on、to lie in wait for	To secretly watch another's movements while waiting for a chance to strike.	model:claude-sonnet-5-5	draft
+無期徒刑	ㄨˊ ㄑㄧˊ ㄊㄨˊ ㄒㄧㄥˊ	名	026bd7b526e3	life imprisonment、life sentence	A prison sentence with no fixed term, confining a person for life. It is the most severe penalty of deprivation of liberty, though parole or commutation is possible in special cases.	model:claude-sonnet-5-5	draft
+順應潮流	ㄕㄨㄣˋ ㄧㄥˋ ㄔㄠˊ ㄌㄧㄡˊ	動	026e522e9334	to follow the trend、to go with the tide	To follow the direction in which the times or society are developing.	model:claude-sonnet-5-5	draft
+這會兒	ㄓㄜˋ ㄏㄨㄟˇㄦ	名	026e7454889f	now、at this moment	The present, or this time.	model:claude-sonnet-5-5	draft
+深	ㄕㄣ	形	026e9818f87b	deep、difficult、advanced	High in degree, as in being hard to understand.	model:claude-sonnet-5-5	draft
+療程	ㄌㄧㄠˊ ㄔㄥˊ	名	026ec200bb31	course of treatment	A medical treatment schedule set according to the needs of an illness.	model:claude-sonnet-5-5	draft
+繼	ㄐㄧˋ	形	026f2cf5e27c	step-、succeeding	Following after; subsequent.	model:claude-sonnet-5-5	draft
+天可憐見	ㄊㄧㄢ ㄎㄜˇ ㄌㄧㄢˊ ㄐㄧㄢˋ	副	02743d53de4e	thank heavens、by heaven's mercy	By the pity and protection of the gods.	model:claude-sonnet-5-5	draft
+犄	ㄐㄧ	名	0274e79e8746	horn	See 犄角.	model:claude-sonnet-5-5	draft
+二氧化硫	ㄦˋ ㄧㄤˇ ㄏㄨㄚˋ ㄌㄧㄡˊ	名	02757d0b7a24	sulfur dioxide	A colorless gas or liquid with a pungent, irritating smell. It forms sulfurous acid in water, is highly toxic, and is used as a disinfectant, preservative and bleaching agent.	model:claude-sonnet-5-5	draft
+呼號	ㄏㄨ ㄏㄠˋ	名	027581757606	call sign	A group of letters, numbers or words used to identify a communication facility, command post, agency or unit, mainly to establish and maintain communication.	model:claude-sonnet-5-5	draft
+味噌湯	ㄨㄟˋ ㄘㄥ ㄊㄤ	名	0276a7012db8	miso soup	A soup made by adding miso to water or stock, often with tofu, bonito flakes or wakame.	model:claude-sonnet-5-5	draft
+體型	ㄊㄧˇ ㄒㄧㄥˊ	名	0277bdbeeb56	build、body type	The form of a person's body.	model:claude-sonnet-5-5	draft
+功德	ㄍㄨㄥ ㄉㄜˊ	名	0277c9ecb102	merit、virtuous deeds	In Buddhism, the benefit produced by doing good.	model:claude-sonnet-5-5	draft
+港灣	ㄍㄤˇ ㄨㄢ	名	027987b43c76	harbor、bay	A general term for a port, formed naturally or by construction, where ships can anchor, mostly with protection against wind and waves.	model:claude-sonnet-5-5	draft
+星等	ㄒㄧㄥ ㄉㄥˇ	名	027af58b095f	magnitude、stellar magnitude	A grade of a star's brightness as seen from Earth; the smaller the number, the brighter the star. Apparent magnitude is judged by eye, each step differing by 2.512 times; absolute magnitude depends only on a star's own luminosity, not distance.	model:claude-sonnet-5-5	draft
+般若	ㄅㄛ ㄖㄜˇ	名	027b7e2292f2	prajna、transcendent wisdom	A Buddhist term referring to the wisdom that enables one to attain enlightenment.	model:claude-sonnet-5-5	draft
+高升	ㄍㄠ ㄕㄥ	動	027bb62b9ea2	to be promoted、to move up in rank	To rise to a higher position.	model:claude-sonnet-5-5	draft
+英雄	ㄧㄥ ㄒㄩㄥˊ	名	027bf862ecab	hero	A person of outstanding talent and ability.	model:claude-sonnet-5-5	draft
+退而求其次	ㄊㄨㄟˋ ㄦˊ ㄑㄧㄡˊ ㄑㄧˊ ㄘˋ	動	027da7774a1a	to settle for second best、to take the next best option	Unable to reach the ideal goal, to seek satisfaction with a lesser choice instead.	model:claude-sonnet-5-5	draft
+磨成	ㄇㄛˊ ㄔㄥˊ	動	0280f845ae4e	to grind into、to wear down into	To make something by grinding or rubbing.	model:claude-sonnet-5-5	draft
+聘	ㄆㄧㄥˋ	動	0281ead33bd9	to hire、to invite to a post	To invite or engage someone courteously; nowadays mostly refers to inviting a person to take up a job.	model:claude-sonnet-5-5	draft
+謙遜	ㄑㄧㄢ ㄒㄩㄣˋ	形	0282aaac56cd	modest、humble	Modest and respectful.	model:claude-sonnet-5-5	draft
+媒介	ㄇㄟˊ ㄐㄧㄝˋ	名	0283d72198e3	medium、intermediary、vector	A thing that acts as a link in the middle, causing a particular relationship to arise between two sides.	model:claude-sonnet-5-5	draft
+所長	ㄙㄨㄛˇ ㄔㄤˊ	名	028453aa73c2	strong point、forte	A particular strength or skill that someone is good at.	model:claude-sonnet-5-5	draft
+撥	ㄅㄛ	動	028613d828ac	to push aside、to brush away	To push away or clear aside sideways.	model:claude-sonnet-5-5	draft
+寸土寸金	ㄘㄨㄣˋ ㄊㄨˇ ㄘㄨㄣˋ ㄐㄧㄣ	形	0286ca3d8243	extremely expensive、very high-priced	Describes land prices as being very high.	model:claude-sonnet-5-5	draft
+殿軍	ㄉㄧㄢˋ ㄐㄩㄣ	名	0288610010ff	fourth place、fourth-place finisher	The fourth-place finisher among those ranked in a competition.	model:claude-sonnet-5-5	draft
+打電報	ㄉㄚˇ ㄉㄧㄢˋ ㄅㄠˋ	動	028904738c43	to send a telegram	To send a telegram.	model:claude-sonnet-5-5	draft
+總數	ㄗㄨㄥˇ ㄕㄨˋ	名	0289095f7198	total、sum	The number obtained by adding everything together.	model:claude-sonnet-5-5	draft
+收帳	ㄕㄡ ㄓㄤˋ	動	028b15c68f4a	to collect accounts、to collect payment	To collect money owed on accounts.	model:claude-sonnet-5-5	draft
+元月	ㄩㄢˊ ㄩㄝˋ	名	028c8bda2516	first month、January	The first month of the Gregorian calendar or of the lunar calendar.	model:claude-sonnet-5-5	draft
+已	ㄧˇ	動	028df6da1cf8	to stop、to cease	To stop; to come to an end.	model:claude-sonnet-5-5	draft
+齟齬	ㄐㄩˇ ㄩˇ	名	028e7f4ad60e	discord、disagreement	Originally, the upper and lower teeth being misaligned; mostly used figuratively for people being at odds in their opinions.	model:claude-sonnet-5-5	draft
+客戶	ㄎㄜˋ ㄏㄨˋ	名	02909812cfe3	customer、client	A customer.	model:claude-sonnet-5-5	draft
+拍攝	ㄆㄞ ㄕㄜˋ	動	029170839a9f	to film、to photograph、to shoot	To use photographic equipment to record the image of people or things on film.	model:claude-sonnet-5-5	draft
+汩沒	ㄍㄨˇ ㄇㄛˋ	動	0293cce311d8	to fall into obscurity、to be buried	To be buried or sunk into oblivion.	model:claude-sonnet-5-5	draft
+值	ㄓˊ	名	0294e45d5d43	value	The result obtained from a calculation.	model:claude-sonnet-5-5	draft
+帶菌	ㄉㄞˋ ㄐㄩㄣˋ	動	02950407980a	to carry bacteria	To carry bacteria.	model:claude-sonnet-5-5	draft
+大型企業	ㄉㄚˋ ㄒㄧㄥˊ ㄑㄧˋ ㄧㄝˋ	名	02952aab44dc	large enterprise、big business	A profit-making business with very large manpower, capital and organization.	model:claude-sonnet-5-5	draft
+繁密	ㄈㄢˊ ㄇㄧˋ	形	0295a1de75be	dense、profuse、thick	Numerous and closely packed together.	model:claude-sonnet-5-5	draft
+精簡	ㄐㄧㄥ ㄐㄧㄢˇ	形	0297f4029dbf	concise、succinct	Refined, brief, and to the point.	model:claude-sonnet-5-5	draft
+腐草	ㄈㄨˇ ㄘㄠˇ	名	029ab2d33bb6	rotting grass、decayed grass	Grass that has rotted and decayed.	model:claude-sonnet-5-5	draft
+造船	ㄗㄠˋ ㄔㄨㄢˊ	動	029aee9133aa	to build ships、to build a ship	To build ships.	model:claude-sonnet-5-5	draft
+睿	ㄖㄨㄟˋ	形	029c8b402c82	wise、astute、perspicacious	Wise, intelligent and quick of understanding.	model:claude-sonnet-5-5	draft
+冰山	ㄅㄧㄥ ㄕㄢ	名	029d6c993f13	a backer one cannot rely on、unreliable patron	Figuratively, a powerful person or force that cannot be depended on for long.	model:claude-sonnet-5-5	draft
+鏘	ㄑㄧㄤ	擬	029e340d40e1	clang、clink、ring	The sound of metal or stone striking against each other.	model:claude-sonnet-5-5	draft
+妾	ㄑㄧㄝˋ	名	029f1234b335	I、your servant	In ancient times, a humble term women used to refer to themselves.	model:claude-sonnet-5-5	draft
+蔥	ㄘㄨㄥ	名	029fc6ed0c28	scallion、green onion	A perennial herb of the genus Allium, with hollow tubular leaves, a white lower part and small white flowers in a ball at the top. Used as a vegetable and spice, and in medicine to expel phlegm, induce sweating and kill worms.	model:claude-sonnet-5-5	draft
+淨賺	ㄐㄧㄥˋ ㄓㄨㄢˋ	動	02a1fa744aa2	to net a profit、to clear a profit	To actually earn a profit after deducting costs.	model:claude-sonnet-5-5	draft
+舒爽	ㄕㄨ ㄕㄨㄤˇ	形	02a25293c274	comfortable、refreshed、pleasant	Comfortable and pleasant.	model:claude-sonnet-5-5	draft
+懸	ㄒㄩㄢˊ	動	02a35cf629b6	to hang、to suspend	To hang or suspend.	model:claude-sonnet-5-5	draft
+嚴查	ㄧㄢˊ ㄔㄚˊ	動	02a399d63c01	to investigate strictly、to scrutinize	To inspect and check rigorously and thoroughly.	model:claude-sonnet-5-5	draft
+生死輪迴	ㄕㄥ ㄙˇ ㄌㄨㄣˊ ㄏㄨㄟˊ	名	02a5fc9bf1fb	samsara、cycle of birth and death	In Buddhism, the belief that because beings have not yet realized the truth or eliminated afflictions, after this life ends they are reborn into one of the realms of gods, humans, asuras, hell, hungry ghosts, or animals, where aging, sickness, death, and suffering follow again, repeating endlessly.	model:claude-sonnet-5-5	draft
+餘音	ㄩˊ ㄧㄣ	名	02a68373c481	lingering sound、reverberation	A sound that remains in the mind.	model:claude-sonnet-5-5	draft
+搜索	ㄙㄡ ㄙㄨㄛˇ	動	02a9877cc5b5	to search、to search for	To search and seek out.	model:claude-sonnet-5-5	draft
+要領	ㄧㄠˋ ㄌㄧㄥˇ	名	02aee4cd50e3	essentials、gist、key point	The main point or outline of something.	model:claude-sonnet-5-5	draft
+扼腕	ㄜˋ ㄨㄢˋ	動	02aef03d3c64	to wring one's hands、to express regret	To grip one's wrist with the hand, expressing inner feelings of sighing, regret, disappointment, anger, or indignation.	model:claude-sonnet-5-5	draft
+餘興	ㄩˊ ㄒㄧㄥˋ	名	02af0031c381	entertainment、after-event entertainment	Entertainment activities held after the main business has been completed.	model:claude-sonnet-5-5	draft
+加足馬力	ㄐㄧㄚ ㄗㄨˊ ㄇㄚˇ ㄌㄧˋ	動	02afa1cd02f0	to go all out、to step up one's efforts	Figuratively, to do something with all one's strength.	model:claude-sonnet-5-5	draft
+患者	ㄏㄨㄢˋ ㄓㄜˇ	名	02b0f7c34f2f	patient、sufferer	A sick person.	model:claude-sonnet-5-5	draft
+架子	ㄐㄧㄚˋ ˙ㄗ	名	02b40b62e684	framework、outline、structure	Figuratively, the organizational structure of something.	model:claude-sonnet-5-5	draft
+打太極	ㄉㄚˇ ㄊㄞˋ ㄐㄧˊ	動	02b4522bfe87	to pass the buck、to shirk responsibility	Figuratively, to shift blame onto others and refuse to take responsibility.	model:claude-sonnet-5-5	draft
+實際	ㄕˊ ㄐㄧˋ	名	02b8a4a3d232	reality、actual situation	The real state of affairs.	model:claude-sonnet-5-5	draft
+牌	ㄆㄞˊ	名	02bdd106ea19	shield	A weapon in ancient times; a shield.	model:claude-sonnet-5-5	draft
+冰塊	ㄅㄧㄥ ㄎㄨㄞˋ	名	02bf78d36751	ice cube、chunk of ice	A translucent solid block formed when water freezes at or below zero degrees Celsius.	model:claude-sonnet-5-5	draft
+筆耕	ㄅㄧˇ ㄍㄥ	名	02c002b5e97f	writing、literary work	The writing of articles or literary works.	model:claude-sonnet-5-5	draft
+鋁	ㄌㄩˇ	名	02c12ab75567	aluminum、aluminium	A chemical element, symbol Al. Silvery white, lustrous, ductile, light, rust-resistant and an excellent conductor of heat and electricity. Used for wire, foil and utensils; its alloys are used in aircraft, cars and ships.	model:claude-sonnet-5-5	draft
+守節	ㄕㄡˇ ㄐㄧㄝˊ	動	02c159ee62ce	to remain true to one's principles、to keep one's integrity	To not change one's original moral integrity.	model:claude-sonnet-5-5	draft
+出神入化	ㄔㄨ ㄕㄣˊ ㄖㄨˋ ㄏㄨㄚˋ	形	02c16a9808b1	superbly skilled、consummate	Describes skill or artistry that has reached a lofty, marvelous level.	model:claude-sonnet-5-5	draft
+操	ㄘㄠ	動	02c1b2d53e70	to speak with、to speak in	To speak using a certain language or accent.	model:claude-sonnet-5-5	draft
+腳踝	ㄐㄧㄠˇ ㄏㄨㄞˊ	名	02c2948e5c69	ankle	The part between the lower leg and the foot where the bones protrude on both sides.	model:claude-sonnet-5-5	draft
+取信	ㄑㄩˇ ㄒㄧㄣˋ	動	02c413b97c65	to pick up mail、to collect letters	To collect letters or mail.	model:claude-sonnet-5-5	draft
+西	ㄒㄧ	名	02c437cbb263	the West、Western countries	A general term for the countries of Europe and America.	model:claude-sonnet-5-5	draft
+果真	ㄍㄨㄛˇ ㄓㄣ	副	02c453798dc5	sure enough、as expected、indeed	As expected; indeed it is the case.	model:claude-sonnet-5-5	draft
+欽定	ㄑㄧㄣ ㄉㄧㄥˋ	形	02c4dfc7b099	imperially commissioned、imperially authorized	In the past, said of works written by the emperor or approved by imperial decision, as in "the imperially commissioned Siku Quanshu."	model:claude-sonnet-5-5	draft
+出道	ㄔㄨ ㄉㄠˋ	動	02c5b19209b8	to complete one's apprenticeship、to finish training	Of an apprentice learning a craft from a master, to finish the term and have mastered the skill.	model:claude-sonnet-5-5	draft
+絕	ㄐㄩㄝˊ	動	02c66803250a	to stop、to run out	To stop; to be exhausted.	model:claude-sonnet-5-5	draft
+茫	ㄇㄤˊ	副	02c98ffc808a	blankly、vaguely	In a dazed manner, knowing nothing.	model:claude-sonnet-5-5	draft
+順從	ㄕㄨㄣˋ ㄘㄨㄥˊ	動	02cabd678ddd	to obey、to comply with	To submit to and follow.	model:claude-sonnet-5-5	draft
+蠻	ㄇㄢˊ	形	02cdf21a5898	uncivilized、barbarous	Not yet civilized.	model:claude-sonnet-5-5	draft
+長久	ㄔㄤˊ ㄐㄧㄡˇ	形	02ce06ee99c3	long-standing、long-lasting	Lasting for a long time.	model:claude-sonnet-5-5	draft
+駕照	ㄐㄧㄚˋ ㄓㄠˋ	名	02ce421655a1	driver's license	A permit to drive cars and motorcycles, issued after the driver applies to the highway supervisory authority and passes an examination.	model:claude-sonnet-5-5	draft
+海水浴場	ㄏㄞˇ ㄕㄨㄟˇ ㄩˋ ㄔㄤˇ	名	02cec9e203d2	bathing beach、swimming beach	A place by the sea where people swim and play in the water.	model:claude-sonnet-5-5	draft
+垂簾聽政	ㄔㄨㄟˊ ㄌㄧㄢˊ ㄊㄧㄥˋ ㄓㄥˋ	動	02d1684f8d0e	to rule from behind the curtain、to act as regent	In the age of monarchy, when the emperor was young, the empress dowager sat behind a curtain in his place to decide state affairs.	model:claude-sonnet-5-5	draft
+看戲	ㄎㄢˋ ㄒㄧˋ	動	02d19da479fa	to watch the spectacle、to gawk at someone's trouble	Figuratively, to watch others as a source of amusement or ridicule.	model:claude-sonnet-5-5	draft
+對壘	ㄉㄨㄟˋ ㄌㄟˇ	動	02d2305fd97b	to face off、to confront each other	For two sides to stand in opposition to each other.	model:claude-sonnet-5-5	draft
+半	ㄅㄢˋ	名	02d2497d68b7	middle、center	The middle between two ends; the center.	model:claude-sonnet-5-5	draft
+輝映	ㄏㄨㄟ ㄧㄥˋ	動	02d282cb7b01	to shine on each other、to set each other off	To reflect or illuminate each other.	model:claude-sonnet-5-5	draft
+溶化	ㄖㄨㄥˊ ㄏㄨㄚˋ	動	02d53493643c	to melt、to dissolve	See 融化.	model:claude-sonnet-5-5	draft
+主編	ㄓㄨˇ ㄅㄧㄢ	動	02d5ce0a4acd	to serve as editor in chief、to edit	To be in charge of planning the content, schedule and workflow of a publication.	model:claude-sonnet-5-5	draft
+夫	ㄈㄨ	名	02d7a26cebb3	worker、laborer	A person who does a certain kind of manual work.	model:claude-sonnet-5-5	draft
+單程	ㄉㄢ ㄔㄥˊ	名	02d83550bb90	one-way trip、single journey	A journey in one direction only.	model:claude-sonnet-5-5	draft
+投手犯規	ㄊㄡˊ ㄕㄡˇ ㄈㄢˋ ㄍㄨㄟ	名	02d9296b709e	balk	In baseball, an action by the pitcher that violates the rules, such as pitching without the foot on the pitcher's plate, or starting the pitching motion and then stopping without throwing.	model:claude-sonnet-5-5	draft
+盲腸	ㄇㄤˊ ㄔㄤˊ	名	02d9e99e164a	cecum、appendix	The upper part of the large intestine, on the right side of the abdominal cavity, where food passes from the small intestine into the large intestine.	model:claude-sonnet-5-5	draft
+書面	ㄕㄨ ㄇㄧㄢˋ	形	02d9f2904d91	written、in writing	Expressed in written words; the opposite of oral.	model:claude-sonnet-5-5	draft
+外省	ㄨㄞˋ ㄕㄥˇ	名	02db64bd4b05	another province、other provinces	The provinces other than one's own; used in contrast to the local province.	model:claude-sonnet-5-5	draft
+比丘	ㄅㄧˇ ㄑㄧㄡ	名	02dbf83e4b10	bhikkhu、Buddhist monk	In Buddhism, a man who has left home to practice the religious life.	model:claude-sonnet-5-5	draft
+總領事	ㄗㄨㄥˇ ㄌㄧㄥˇ ㄕˋ	名	02dc3a7c4e26	consul general	An official sent by a government to a foreign country to protect its overseas nationals, with a wider jurisdiction than an ordinary consul and authority over vice consuls.	model:claude-sonnet-5-5	draft
+氣旋	ㄑㄧˋ ㄒㄩㄢˊ	名	02dc5933ef4a	cyclone	A large air vortex in which air from all around converges toward a low-pressure center and, deflected by the Earth's rotation, flows counterclockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.	model:claude-sonnet-5-5	draft
+乳	ㄖㄨˇ	名	02dcc8067cba	milky liquid、emulsion	A liquid resembling milk.	model:claude-sonnet-5-5	draft
+產假	ㄔㄢˇ ㄐㄧㄚˋ	名	02dde26ee6c5	maternity leave	Leave from work taken by an employed woman before and after childbirth.	model:claude-sonnet-5-5	draft
+倏然	ㄕㄨˋ ㄖㄢˊ	副	02de03d0d384	suddenly、abruptly	Suddenly; immediately.	model:claude-sonnet-5-5	draft
+吵嚷	ㄔㄠˇ ㄖㄤˇ	動	02ded9416f95	to quarrel noisily、to squabble	To argue and make a noisy fuss.	model:claude-sonnet-5-5	draft
+內孫	ㄋㄟˋ ㄙㄨㄣ	名	02e2f7657d91	son's child、paternal grandchild	A term of address or reference: (1) one's son's children; (2) one's son's son.	model:claude-sonnet-5-5	draft
+鄙夷	ㄅㄧˇ ㄧˊ	動	02e583ca2753	to despise、to look down on	To hold in low regard; to look down on.	model:claude-sonnet-5-5	draft
+葉片	ㄧㄝˋ ㄆㄧㄢˋ	名	02e5a2292b90	leaf blade、leaf	The flat part of a leaf, with mesophyll and veins, which is the main part of a plant that carries out photosynthesis.	model:claude-sonnet-5-5	draft
+不過	ㄅㄨˋ ㄍㄨㄛˋ	副	02e7fdf86ac2	only、merely	Only; just.	model:claude-sonnet-5-5	draft
+指印	ㄓˇ ㄧㄣˋ	名	02e83c557eed	finger mark、fingerprint	The mark left on an object by touching it with a finger.	model:claude-sonnet-5-5	draft
+間	ㄐㄧㄢˋ	動	02e8cf50c36c	to intermingle、to be interspersed	To be mixed in.	model:claude-sonnet-5-5	draft
+封建	ㄈㄥ ㄐㄧㄢˋ	名	02e8f71e655a	feudalism、enfeoffment system	A system in ancient times in which emperors granted titles and land to people so that each could establish a state of their own.	model:claude-sonnet-5-5	draft
+千斤頂	ㄑㄧㄢ ㄐㄧㄣ ㄉㄧㄥˇ	名	02ec11076c38	jack	A lifting tool that usually uses a lever, hydraulics or a screw to raise heavy objects.	model:claude-sonnet-5-5	draft
+緝毒	ㄑㄧˋ ㄉㄨˊ	動	02ec8ffa868c	to combat drug trafficking、to enforce drug laws	To investigate and hunt down drugs and those who sell them.	model:claude-sonnet-5-5	draft
+憤	ㄈㄣˋ	動	02ee4c752f5b	to be indignant、to be angry	To become angry or furious because of discontent.	model:claude-sonnet-5-5	draft
+雪地	ㄒㄩㄝˇ ㄉㄧˋ	名	02eebdbd681b	snow-covered ground、snowfield	Ground covered with snow.	model:claude-sonnet-5-5	draft
+戒除	ㄐㄧㄝˋ ㄔㄨˊ	動	02f3db735e13	to give up、to quit、to kick	To correct one's faults, abstain from and get rid of a bad habit.	model:claude-sonnet-5-5	draft
+初選	ㄔㄨ ㄒㄩㄢˇ	名	02f4015901ef	primary election、preliminary election	the first stage of an election held in stages.	model:claude-sonnet-5-5	draft
+禁書	ㄐㄧㄣˋ ㄕㄨ	名	02f40c187d64	banned book、prohibited book	a book that the authorities forbid to be published, kept or read.	model:claude-sonnet-5-5	draft
+刀刃	ㄉㄠ ㄖㄣˋ	名	02f49c8dab5e	knife blade、cutting edge	the sharp part of a knife.	model:claude-sonnet-5-5	draft
+唱盤	ㄔㄤˋ ㄆㄢˊ	名	02f5cea612b3	turntable、platter	the rotating disc on a record player on which the record is placed. It generally has four adjustable speeds, and the quality of the sound depends on how steady the rotation speed is.	model:claude-sonnet-5-5	draft
+桃	ㄊㄠˊ	名	02f690ce407b	peach-shaped food、peach-shaped bun	a food shaped like a peach.	model:claude-sonnet-5-5	draft
+痛哭	ㄊㄨㄥˋ ㄎㄨ	動	02f6b5801d3c	to cry bitterly、to wail	to cry loudly out of extreme grief.	model:claude-sonnet-5-5	draft
+騖	ㄨˋ	動	02f8544052de	to strive for、to pursue vigorously	to pursue with great effort.	model:claude-sonnet-5-5	draft
+磋	ㄘㄨㄛ	動	02fa235394c3	to polish、to grind and cut	to cut and polish; to work a material by grinding.	model:claude-sonnet-5-5	draft
+官位	ㄍㄨㄢ ㄨㄟˋ	名	02fa4fbd7918	official rank、official post	the rank of an official.	model:claude-sonnet-5-5	draft
+安度	ㄢ ㄉㄨˋ	動	02fa907bcf0e	to spend peacefully、to live out in peace	to pass (a period of time) in peace and safety.	model:claude-sonnet-5-5	draft
+拽	ㄓㄨㄞˋ	動	02fad53d9907	to pull、to drag、to tug	to pull; to drag.	model:claude-sonnet-5-5	draft
+許	ㄒㄩˇ	副	02fb483044d8	so、such	so; in this way; to such an extent.	model:claude-sonnet-5-5	draft
+新手	ㄒㄧㄣ ㄕㄡˇ	名	02fbe94b1e8a	novice、beginner、newcomer	a person who has just started in some kind of work.	model:claude-sonnet-5-5	draft
+鴛鴦	ㄩㄢ ㄧㄤ	名	02fc71b141de	married couple、loving couple	figuratively, a husband and wife.	model:claude-sonnet-5-5	draft
+旨意	ㄓˇ ㄧˋ	名	02fe1da09bcc	purport、intent	the main point and purpose of something.	model:claude-sonnet-5-5	draft
+卡其布	ㄎㄚˇ ㄑㄧˊ ㄅㄨˋ	名	02fe5ad23ca2	khaki cloth、khaki twill	a kind of twill fabric that is sturdy and hard-wearing, mostly used to make bags, uniforms and the like. (From English khaki.)	model:claude-sonnet-5-5	draft
+鋼絲	ㄍㄤ ㄙ	名	02fe71e89cc5	steel wire	thin wire made of steel, which can be used to make springs, instrument strings, steel cables and so on.	model:claude-sonnet-5-5	draft
+走廊	ㄗㄡˇ ㄌㄤˊ	名	02fe89621d6b	corridor、hallway、veranda	a passage under the eaves of a building where people can walk back and forth.	model:claude-sonnet-5-5	draft
+匡	ㄎㄨㄤ	動	02ff6e8919cd	to rescue、to relieve	to save and help; to relieve.	model:claude-sonnet-5-5	draft
+有趣	ㄧㄡˇ ㄑㄩˋ	形	03021e97ec76	interesting、amusing	full of interest; amusing.	model:claude-sonnet-5-5	draft
+万俟	ㄇㄛˋ ㄑㄧˊ	名	0303059366ef	Moqi	A surname. Originally the name of a Xianbei tribe, adopted as a surname under the Later Wei. Examples include Moqi Pu of the Northern Qi and Moqi Yong of the Song.	model:claude-sonnet-5-5	draft
+乳癌	ㄖㄨˇ ㄞˊ	名	0307425ba2f3	breast cancer	A cancer of the breast, mostly arising from the milk ducts or glands. Symptoms include a hard lump, nipple retraction or discharge, swollen armpit lymph nodes and skin changes. Treated by surgery, radiotherapy, hormone therapy and chemotherapy.	model:claude-sonnet-5-5	draft
+連橫	ㄌㄧㄢˊ ㄏㄥˊ	名	030c0fed881b	Lian Heng	Personal name (1878-1936), courtesy name Wugong, from Tainan, Taiwan. A poet and historian who devoted his life to preserving Taiwanese documents, author of the General History of Taiwan.	model:claude-sonnet-5-5	draft
+滿頭大汗	ㄇㄢˇ ㄊㄡˊ ㄉㄚˋ ㄏㄢˋ	形	0311678914fa	drenched in sweat、sweating profusely	describes someone who is busy and working hard.	model:claude-sonnet-5-5	draft
+不良分子	ㄅㄨˋ ㄌㄧㄤˊ ㄈㄣˋ ㄗˇ	名	0312d8633ee0	troublemaker、delinquent、undesirable element	A person who does evil and violates discipline.	model:claude-sonnet-5-5	draft
+特大	ㄊㄜˋ ㄉㄚˋ	形	0312efe9c3da	extra-large、exceptionally big	Larger or more in quantity than the usual.	model:claude-sonnet-5-5	draft
+某人	ㄇㄡˇ ㄖㄣˊ	代	0313f328eb4f	someone、a certain person	A definite person whose name need not be mentioned.	model:claude-sonnet-5-5	draft
+孃	ㄋㄧㄤˊ	名	0314abb3a05e	woman、girl	A woman; a female.	model:claude-sonnet-5-5	draft
+精美	ㄐㄧㄥ ㄇㄟˇ	形	03169af35755	exquisite、fine and beautiful	Delicately made and beautiful.	model:claude-sonnet-5-5	draft
+桂	ㄍㄨㄟˋ	名	031729db9cae	osmanthus、sweet osmanthus	A shrub or small tree of the olive family, genus Osmanthus. Its leaves are elliptic or lanceolate with net veins beneath. Its small white or pale yellow flowers are fragrant and used for ornament and as a spice.	model:claude-sonnet-5-5	draft
+聲	ㄕㄥ	名	031743bc54d9	music	Music.	model:claude-sonnet-5-5	draft
+側重	ㄘㄜˋ ㄓㄨㄥˋ	動	0319b937449d	to place emphasis on、to lay particular stress on	To emphasize one particular aspect.	model:claude-sonnet-5-5	draft
+茱	ㄓㄨ	名	031a586dc91b	cornelian cherry	See 茱萸.	model:claude-sonnet-5-5	draft
+自助	ㄗˋ ㄓㄨˋ	動	031a6341ef36	to help oneself、to be self-reliant	To help oneself.	model:claude-sonnet-5-5	draft
+傳記	ㄓㄨㄢˋ ㄐㄧˋ	名	031a6e5e8a94	biography	A written work that recounts the life and deeds of an individual.	model:claude-sonnet-5-5	draft
+校規	ㄒㄧㄠˋ ㄍㄨㄟ	名	031aa0f93776	school rules、school regulations	Rules set by a school that students must follow.	model:claude-sonnet-5-5	draft
+風塵女子	ㄈㄥ ㄔㄣˊ ㄋㄩˇ ㄗˇ	名	031af12d2a67	prostitute、courtesan	A woman who makes her living in places of pleasure and entertainment.	model:claude-sonnet-5-5	draft
+溫床	ㄨㄣ ㄔㄨㄤˊ	名	031af7fd96d2	hotbed、breeding ground	Figuratively, favorable conditions or an environment that foster a certain thing.	model:claude-sonnet-5-5	draft
+自立	ㄗˋ ㄌㄧˋ	動	031cbf6745c9	to be self-reliant、to stand on one's own feet	To live independently by one's own efforts.	model:claude-sonnet-5-5	draft
+六	ㄌㄧㄡˋ	名	031e6e39735b	six	The natural number between five and seven. The formal form is 陸, and the Arabic numeral is 6.	model:claude-sonnet-5-5	draft
+嬌美	ㄐㄧㄠ ㄇㄟˇ	形	031f01043a79	delicate and beautiful、dainty	Soft, gentle and beautiful.	model:claude-sonnet-5-5	draft
+慣	ㄍㄨㄢˋ	名	0320ba291c88	habit、custom	A habit formed over a long time.	model:claude-sonnet-5-5	draft
+藺	ㄌㄧㄣˋ	名	032163cdba06	rush、soft rush	A plant of the rush family, genus Juncus, a perennial herb. It has long, narrow, hollow stems, with scale-like sheathing leaves at the base. Flowers grow on the side of the upper stem. The stems are woven into mats and the pith is used as lamp wicks.	model:claude-sonnet-5-5	draft
+電腦輔助教學	ㄉㄧㄢˋ ㄋㄠˇ ㄈㄨˇ ㄓㄨˋ ㄐㄧㄠˋ ㄒㄩㄝˊ	名	0321ba6ec215	computer-assisted instruction、computer-aided teaching	Teaching that uses a computer's vast memory and fast computing power, together with lively visuals, in simple and clear programs so that users can learn on their own by following the computer's instructions.	model:claude-sonnet-5-5	draft
+掃地	ㄙㄠˇ ㄉㄧˋ	動	0322bfcdf35a	to be ruined、to be utterly destroyed	Figuratively, to be destroyed completely.	model:claude-sonnet-5-5	draft
+勺	ㄕㄠˊ	量	03267cfa8384	centiliter、spoonful	Measure word: (1) a unit of volume, one 勺 being one hundredth of a liter. (2) a unit for the amount a spoon holds.	model:claude-sonnet-5-5	draft
+蛺蝶	ㄐㄧㄚˊ ㄉㄧㄝˊ	名	0327d9a31b7b	brush-footed butterfly、nymphalid	A general term for butterflies of the family Nymphalidae. Their forelegs are reduced and brush-like, so they walk on the middle and hind legs. Wings have white, yellow or brown markings; about four thousand species are known.	model:claude-sonnet-5-5	draft
+在逃	ㄗㄞˋ ㄊㄠˊ	動	0329a792c6f7	to be at large、to be on the run	To be in the process of escaping.	model:claude-sonnet-5-5	draft
+郊	ㄐㄧㄠ	名	032b9cfe5e37	suburb、outskirts	The area surrounding a city.	model:claude-sonnet-5-5	draft
+籀	ㄓㄡˋ	名	032c1d96633e	large seal script、zhou script	A script style said to have been made by Shi Zhou in the time of King Xuan of Zhou, with strokes more complex than small seal script. Wang Guowei held it was the script of the western regions between the Zhou and Qin periods.	model:claude-sonnet-5-5	draft
+收復	ㄕㄡ ㄈㄨˋ	動	032d199ed33d	to recover、to recapture、to retake	To take back what has been lost, especially to win back territory.	model:claude-sonnet-5-5	draft
+遭遇	ㄗㄠ ㄩˋ	名	032ea29ca0d1	experience、plight	What one has encountered or gone through, especially something unfortunate.	model:claude-sonnet-5-5	draft
+出版	ㄔㄨ ㄅㄢˇ	動	0331e7f6f16d	to publish	To compile and print manuscripts, materials and the like into books, newspapers or periodicals, for sale or distribution.	model:claude-sonnet-5-5	draft
+旰	ㄍㄢˋ	名	0331f8b3186c	sunset、evening	The time when the sun sets; evening.	model:claude-sonnet-5-5	draft
+尾鰭	ㄨㄟˇ ㄑㄧˊ	名	0332da4674a2	tail fin、caudal fin	The fin projecting from the end of a fish's spine, which provides the main propulsion for swimming.	model:claude-sonnet-5-5	draft
+議題	ㄧˋ ㄊㄧˊ	名	0332e1981736	topic of discussion、agenda item、issue	A subject discussed at a meeting.	model:claude-sonnet-5-5	draft
+病友	ㄅㄧㄥˋ ㄧㄡˇ	名	0333cbed9eb4	fellow patient、wardmate	A patient who is staying in the hospital at the same time as oneself.	model:claude-sonnet-5-5	draft
+挖土機	ㄨㄚ ㄊㄨˇ ㄐㄧ	名	0335928db059	excavator、digger	General term for machines that can dig soil or rock. They can usually also pile up material or carry it short distances.	model:claude-sonnet-5-5	draft
+雌黃	ㄘ ㄏㄨㄤˊ	名	0335d6ce0696	orpiment	A mineral composed of arsenic trisulfide, orange-yellow in color. Its crystals are mostly columnar and slightly transparent; it can be used as a dye and for removing hair.	model:claude-sonnet-5-5	draft
+遊蕩	ㄧㄡˊ ㄉㄤˋ	動	03381b265561	to wander、to roam、to loiter	To walk around aimlessly.	model:claude-sonnet-5-5	draft
+滅火器	ㄇㄧㄝˋ ㄏㄨㄛˇ ㄑㄧˋ	名	033a2d891835	fire extinguisher	A device with a metal cylinder holding substances such as acid-soda, foam, dry powder, carbon tetrachloride or carbon dioxide, which puts out fires by means of pressure.	model:claude-sonnet-5-5	draft
+氏	ㄕˋ	名	033b2da6710d	clan name、family branch	A branch of a surname. In ancient times surname and clan name were used separately: the surname indicated the lineage, the clan name a branch of descendants. From the Han on, the two were used interchangeably.	model:claude-sonnet-5-5	draft
+象	ㄒㄧㄤˋ	名	033b8bd00d5c	elephant	An animal of the order Proboscidea, class Mammalia. Strong and gentle, with thick skin, little hair, large ears and a long cylindrical trunk that can extend and curl freely, and a pair of long tusks. Found in tropical regions such as India and Africa.	model:claude-sonnet-5-5	draft
+行號	ㄏㄤˊ ㄏㄠˋ	名	033d140bcad9	business firm、company	A commercial firm or company.	model:claude-sonnet-5-5	draft
+照	ㄓㄠˋ	名	033e26216ed4	sunlight、sunshine	Light from the sun.	model:claude-sonnet-5-5	draft
+銀貨兩訖	ㄧㄣˊ ㄏㄨㄛˋ ㄌㄧㄤˇ ㄑㄧˋ	動	033e420b3c1f	payment and delivery completed、deal done	The money has been paid in full and the goods received, meaning the transaction is complete.	model:claude-sonnet-5-5	draft
+畫	ㄏㄨㄚˋ	動	033e902e2c5c	to plan、to devise	To design or plan. Used interchangeably with 劃.	model:claude-sonnet-5-5	draft
+蒻	ㄖㄨㄛˋ	名	033edfaa615d	konjac	See 蒟蒻.	model:claude-sonnet-5-5	draft
+病逝	ㄅㄧㄥˋ ㄕˋ	動	03407e5bb961	to die of illness	To pass away because of illness.	model:claude-sonnet-5-5	draft
+超拔	ㄔㄠ ㄅㄚˊ	動	0341a7328620	to deliver souls、to save the dead	In Buddhism and Taoism, to save or deliver souls from suffering.	model:claude-sonnet-5-5	draft
+結核病	ㄐㄧㄝˊ ㄏㄜˊ ㄅㄧㄥˋ	名	0341aba9e4f9	tuberculosis、TB	An infectious disease caused by tubercle bacilli, forming hard nodules in body tissues, with fatigue, poor appetite and weight loss. Preventable by BCG vaccine and treated with anti-tuberculosis drugs and surgery. Humans and livestock can be infected.	model:claude-sonnet-5-5	draft
+撲鼻	ㄆㄨ ㄅㄧˊ	動	0343ef85a749	to assail the nostrils、to waft into the nose	For a smell to drift toward and reach the nose.	model:claude-sonnet-5-5	draft
+淙	ㄘㄨㄥˊ	形	0344019d30e0	gurgling、babbling	See 淙淙.	model:claude-sonnet-5-5	draft
+部落	ㄅㄨˋ ㄌㄨㄛˋ	名	0345db26cdf2	tribe、indigenous community	A small unit formed by a group of people living together. In Taiwan, it usually refers to the settlement or community of an indigenous people.	model:claude-sonnet-5-5	draft
+膺任	ㄧㄥ ㄖㄣˋ	動	034824ed432d	to hold the post of、to serve as	To take up a position or serve in a role.	model:claude-sonnet-5-5	draft
+版面	ㄅㄢˇ ㄇㄧㄢˋ	名	03490642751e	page layout、layout	The way text and pictures are arranged on each page of a book, newspaper or magazine.	model:claude-sonnet-5-5	draft
+宿	ㄙㄨˋ	動	034970b990e9	to stay overnight、to lodge	To spend the night; to stay or reside somewhere.	model:claude-sonnet-5-5	draft
+早飯	ㄗㄠˇ ㄈㄢˋ	名	034cdfd177b3	breakfast	The meal eaten in the morning.	model:claude-sonnet-5-5	draft
+高等法院	ㄍㄠ ㄉㄥˇ ㄈㄚˇ ㄩㄢˋ	名	034d968019c1	high court	The second tier of the three-level court system. It hears appeals from district courts, and is the court of first instance for criminal cases of insurrection, treason and offenses against foreign relations. Abbreviated as 高院.	model:claude-sonnet-5-5	draft
+粉底	ㄈㄣˇ ㄉㄧˇ	名	034dc5ce73fe	foundation、makeup base	A cosmetic containing emollients and oils, used as the base layer of makeup to even out the face shape and change the skin tone.	model:claude-sonnet-5-5	draft
+高就	ㄍㄠ ㄐㄧㄡˋ	動	034f31d547c2	to work in a fine position、to be employed	A respectful way of referring to another person's good position or job.	model:claude-sonnet-5-5	draft
+織	ㄓ	動	034f646f327a	to weave、to knit	To weave or knit articles out of silk, hemp, cotton, wool and the like.	model:claude-sonnet-5-5	draft
+體統	ㄊㄧˇ ㄊㄨㄥˇ	名	034fabe85dd9	decorum、propriety	Established rules and proper conduct.	model:claude-sonnet-5-5	draft
+酣眠	ㄏㄢ ㄇㄧㄢˊ	動	0350c7b778e8	to sleep soundly	To be fast asleep.	model:claude-sonnet-5-5	draft
+捉弄	ㄓㄨㄛ ㄋㄨㄥˋ	動	0350f99be364	to tease、to play tricks on	To make fun of someone; to play jokes on a person.	model:claude-sonnet-5-5	draft
+配角	ㄆㄟˋ ㄐㄩㄝˊ	名	03512df29a7b	supporting role	A role in a play that sets off the lead role.	model:claude-sonnet-5-5	draft
+芡	ㄑㄧㄢˋ	名	0353658aa6e3	gorgon plant、fox nut	A plant of the water lily family, genus Euryale, an annual herb. It grows in water with large round prickly leaves. Purple flowers bloom at the stem tip in summer, then form a spiny ball holding dozens of round seeds called 芡實, whose kernels are edible and used in medicine.	model:claude-sonnet-5-5	draft
+栓	ㄕㄨㄢ	名	03542929209a	plug、bolt	A device on an object that works as a valve or latch which can be opened and closed.	model:claude-sonnet-5-5	draft
+醬	ㄐㄧㄤˋ	形	0354bce543b7	pickled in paste、marinated in soy paste	Pickled or preserved in a paste such as soybean paste.	model:claude-sonnet-5-5	draft
+閫	ㄎㄨㄣˇ	名	0354e190c3d9	women's inner chamber、woman	In old usage, the inner rooms where women lived; by extension, women.	model:claude-sonnet-5-5	draft
+孤傲	ㄍㄨ ㄠˋ	形	0355175cea82	proud and aloof	Aloof and arrogant.	model:claude-sonnet-5-5	draft
+殊途同歸	ㄕㄨ ㄊㄨˊ ㄊㄨㄥˊ ㄍㄨㄟ	名	0355ba56095e	different paths to the same goal、different means to the same end	Taking different roads to reach the same destination. Figuratively, the methods used differ but the results are the same. From the Book of Changes, Xici II.	model:claude-sonnet-5-5	draft
+辭世	ㄘˊ ㄕˋ	動	0356a51ef849	to pass away、to die	To depart this life; to die.	model:claude-sonnet-5-5	draft
+淨土	ㄐㄧㄥˋ ㄊㄨˇ	名	035773141027	Pure Land	The Buddha's realm, a pure place free of defilement, hence called the Pure Land.	model:claude-sonnet-5-5	draft
+一絲不苟	ㄧ ㄙ ㄅㄨˋ ㄍㄡˇ	形	035a7d55aa15	meticulous、scrupulous	Doing things conscientiously and without the slightest carelessness.	model:claude-sonnet-5-5	draft
+境況	ㄐㄧㄥˋ ㄎㄨㄤˋ	名	035aec04a072	circumstances、situation	The environment and conditions in which one finds oneself.	model:claude-sonnet-5-5	draft
+毛躁	ㄇㄠˊ ㄗㄠˋ	形	035bdc85ce25	impetuous、hot-tempered	Impatient and easily provoked to act on impulse.	model:claude-sonnet-5-5	draft
+紅人	ㄏㄨㄥˊ ㄖㄣˊ	名	035c3b3cc94f	favorite、person in favor、rising star	A person who is currently popular and enjoys favor, especially from those in power.	model:claude-sonnet-5-5	draft
+小白菜	ㄒㄧㄠˇ ㄅㄞˊ ㄘㄞˋ	名	035efdcd5798	bok choy、Chinese white cabbage	A plant of the mustard family, genus Brassica, a biennial herb. It resembles rapeseed greens, with small leaves on short stalks and white leaf stalks. It is edible and also used in medicine, with effects such as reducing heat, relieving cough and benefiting the stomach and intestines.	model:claude-sonnet-5-5	draft
+呀	ㄧㄚ	歎	035fbc7a89b1	ah、oh	An interjection expressing emotion, surprise or affirmation.	model:claude-sonnet-5-5	draft
+藏私	ㄘㄤˊ ㄙ	動	035ff4b18c67	to hold back、to withhold knowledge	To keep what one has hidden and not reveal it fully.	model:claude-sonnet-5-5	draft
+巢穴	ㄔㄠˊ ㄒㄩㄝˋ	名	03600d0d5d50	nest、den、lair	The place where insects, birds and animals live and rest.	model:claude-sonnet-5-5	draft
+聊表心意	ㄌㄧㄠˊ ㄅㄧㄠˇ ㄒㄧㄣ ㄧˋ	動	036112e9b940	to offer as a token of regard、to show one's appreciation modestly	To express one's feelings in a small way.	model:claude-sonnet-5-5	draft
+惡	ㄜˋ	名	0361389b87cc	evil、wrongdoing、sin	A wrong or bad deed.	model:claude-sonnet-5-5	draft
+更替	ㄍㄥ ㄊㄧˋ	動	036253b74c1e	to replace、to take turns、to alternate	To change over and substitute one for another.	model:claude-sonnet-5-5	draft
+介	ㄐㄧㄝˋ	量	036393a72853	measure word for people	A measure word for counting people or copper coins, equivalent to 個.	model:claude-sonnet-5-5	draft
+狙	ㄐㄩ	名	0364a7d1d5d9	macaque、monkey	A general term for animals of the macaque genus. The body is gray or brown, with a red or pink face and rump. Males have long, sharp teeth as their main weapon. They live in trees and on the ground, feeding on fruit, grain, insects and vegetables.	model:claude-sonnet-5-5	draft
+軌跡	ㄍㄨㄟˇ ㄐㄧ	名	036522a7364e	course of development、trajectory	Figuratively, the path along which something develops.	model:claude-sonnet-5-5	draft
+尚饗	ㄕㄤˋ ㄒㄧㄤˇ	動	03662f003d55	may you partake of this offering	A phrase used in sacrifices expressing the hope that the spirits will enjoy the offerings; often used to close a funeral eulogy.	model:claude-sonnet-5-5	draft
+南海	ㄋㄢˊ ㄏㄞˇ	名	03666f32ffb3	South China Sea	The South China Sea, surrounded by mainland China, Taiwan, the Philippines, the Malay Archipelago and the Indochinese Peninsula; it is part of the western Pacific.	model:claude-sonnet-5-5	draft
+例	ㄌㄧˋ	名	03679555a5a7	precedent、example、rule	A standard or matter that can be used for comparison or as a basis.	model:claude-sonnet-5-5	draft
+胚芽	ㄆㄟ ㄧㄚˊ	名	036c0356a8a3	plumule、germ、embryo bud	In botany, the young shoot that grows from a plant seed.	model:claude-sonnet-5-5	draft
+餅	ㄅㄧㄥˇ	名	036cfc81252e	cake-shaped object、disc	Something shaped like a flat round cake.	model:claude-sonnet-5-5	draft
+盡職	ㄐㄧㄣˋ ㄓˊ	動	036d36a66b4c	to do one's duty、to be conscientious	To do one's best to fulfill the tasks within one's responsibilities.	model:claude-sonnet-5-5	draft
+浴盆	ㄩˋ ㄆㄣˊ	名	036e3d24b268	bathtub、bath basin	A basin that holds water for bathing.	model:claude-sonnet-5-5	draft
+上	ㄕㄤˋ	形	036ede7a084a	upper、top、first	The opposite of 下 (down): (1) Located at a high place. (2) Coming earlier in order. (3) High in rank. (4) Good in quality. (5) To go up.	model:claude-sonnet-5-5	draft
+說得過去	ㄕㄨㄛ ˙ㄉㄜ ㄍㄨㄛˋ ㄑㄩˋ	形	0370249613ee	passable、acceptable、reasonable	Of words or explanations, being reasonable and sensible.	model:claude-sonnet-5-5	draft
+謝	ㄒㄧㄝˋ	動	03705f592c51	to take leave、to bid farewell	To take leave of; to say goodbye.	model:claude-sonnet-5-5	draft
+銀河倒瀉	ㄧㄣˊ ㄏㄜˊ ㄉㄠˋ ㄒㄧㄝˋ	形	03706e6c531b	like a torrent、cascading mightily	Describes water flowing with great force, as if the Milky Way were pouring down.	model:claude-sonnet-5-5	draft
+句	ㄍㄡˋ	名	03709ee11408	business、affair、matter	See 句當.	model:claude-sonnet-5-5	draft
+尋章摘句	ㄒㄩㄣˊ ㄓㄤ ㄓㄞ ㄐㄩˋ	動	0372183dfc6e	to pick out fine phrases、to read superficially	To copy out only beautiful phrases when reading, without studying the material in depth.	model:claude-sonnet-5-5	draft
+隆	ㄌㄨㄥˊ	擬	03736d5060d3	rumble、boom	Onomatopoeia describing the sound of thunder or explosions.	model:claude-sonnet-5-5	draft
+主任委員	ㄓㄨˇ ㄖㄣˋ ㄨㄟˇ ㄩㄢˊ	名	0374482e8ef1	committee chairperson、chairman of a commission	The person with the highest authority in an organization made up of committee members.	model:claude-sonnet-5-5	draft
+套利	ㄊㄠˋ ㄌㄧˋ	動	037471047b3d	to arbitrage、to engage in arbitrage	To buy and sell foreign currency to make a profit from differences in exchange rates and interest rates. It is generally divided into exchange rate arbitrage and interest rate arbitrage.	model:claude-sonnet-5-5	draft
+入山證	ㄖㄨˋ ㄕㄢ ㄓㄥˋ	名	0376b6259efe	mountain entry permit、mountain area entry permit	A written permit issued to Chinese or foreign nationals who apply to enter a controlled mountain area, once the police authority has confirmed they meet the regulations. It is divided into permits for regularly controlled and for specially controlled mountain areas, i.e. Class A and Class B control.	model:claude-sonnet-5-5	draft
+絕版	ㄐㄩㄝˊ ㄅㄢˇ	動	037702eb65f3	to go out of print	To no longer be printed or published, said of publications.	model:claude-sonnet-5-5	draft
+電光石火	ㄉㄧㄢˋ ㄍㄨㄤ ㄕˊ ㄏㄨㄛˇ	形	037961d66349	fleeting、momentary、lightning-quick	Figuratively, as brief as a flash of lightning or a spark struck from a stone; gone in an instant.	model:claude-sonnet-5-5	draft
+族	ㄗㄨˊ	名	037965184ac4	ethnic group、race、nationality	A category of people by race or ethnicity.	model:claude-sonnet-5-5	draft
+售貨	ㄕㄡˋ ㄏㄨㄛˋ	動	0379c0ca445c	to sell goods、to sell merchandise	To sell goods.	model:claude-sonnet-5-5	draft
+驚天動地	ㄐㄧㄥ ㄊㄧㄢ ㄉㄨㄥˋ ㄉㄧˋ	形	037a101e4545	earth-shattering、world-shaking、spectacular	Figuratively, of great and imposing momentum, shocking people.	model:claude-sonnet-5-5	draft
+刎頸	ㄨㄣˇ ㄐㄧㄥˇ	動	037a7ddc4536	to cut one's throat、to slit the neck	To cut the neck with a knife.	model:claude-sonnet-5-5	draft
+所有	ㄙㄨㄛˇ ㄧㄡˇ	形	037a82e09810	all、every	Everything; the whole of.	model:claude-sonnet-5-5	draft
+不見天日	ㄅㄨˋ ㄐㄧㄢˋ ㄊㄧㄢ ㄖˋ	形	037b93bc41d1	pitch dark、without daylight	Figuratively, dark; gloomy.	model:claude-sonnet-5-5	draft
+困	ㄎㄨㄣˋ	形	037be8147da1	tired、sleepy、weary	Tired; fatigued.	model:claude-sonnet-5-5	draft
+一團	ㄧ ㄊㄨㄢˊ	名	037dab983473	a heap、a lump	A pile; a heap.	model:claude-sonnet-5-5	draft
+爆	ㄅㄠˋ	動	037ef614386f	to quick-fry、to stir-fry over high heat	A cooking method in which food is stir-fried quickly in hot oil over a high flame, turning the ingredients often with a spatula, and removed from the wok as soon as it is just cooked. It takes less time than ordinary stir-frying.	model:claude-sonnet-5-5	draft
+連年	ㄌㄧㄢˊ ㄋㄧㄢˊ	副	037f98dfd56a	for years in a row、year after year	For several years in succession.	model:claude-sonnet-5-5	draft
+規費	ㄍㄨㄟ ㄈㄟˋ	名	038165a84543	government fee、administrative fee	Fees the government charges the public for providing special public services. There are two kinds: (1) judicial fees, such as litigation costs and various registration fees; (2) administrative fees, such as inspection fees and license fees.	model:claude-sonnet-5-5	draft
+婉辭	ㄨㄢˇ ㄘˊ	動	0381de40e9d4	to decline politely、to refuse tactfully	To refuse in a tactful way.	model:claude-sonnet-5-5	draft
+州	ㄓㄡ	名	0382a3316c2d	continent、landmass	A piece of land surrounded by water.	model:claude-sonnet-5-5	draft
+噓	ㄒㄩ	動	03844c740090	to sigh、to exhale in lament	To make a sound of sighing or lamenting.	model:claude-sonnet-5-5	draft
+乘	ㄕㄥˋ	名	0385dc08f5f8	yana、vehicle	A Buddhist term. Originally meaning a vehicle, it is used as a metaphor for the teachings, which carry practitioners to the state of liberation.	model:claude-sonnet-5-5	draft
+鄙	ㄅㄧˇ	動	0387016cce65	to despise、to look down on	To hold in contempt; to look down on.	model:claude-sonnet-5-5	draft
+襯裡	ㄔㄣˋ ㄌㄧˇ	名	038802f5a9e5	lining、interlining	Cloth added inside a garment to make it thicker, warmer and stiffer.	model:claude-sonnet-5-5	draft
+酵母菌	ㄒㄧㄠˋ ㄇㄨˇ ㄐㄩㄣˋ	名	03883ed8bb73	yeast	A microorganism, a single-celled fungus of the ascomycetes. It is oval or round, yellowish white, and reproduces by budding. Useful yeasts include brewer's yeast, used to ferment alcohol, and baker's yeast, essential for making bread. Some are harmful, such as the pathogenic Cryptococcus.	model:claude-sonnet-5-5	draft
+孵	ㄈㄨ	動	03890752cbd0	to hatch、to incubate	The process by which the eggs of insects, fish, birds and other animals develop from embryos into young.	model:claude-sonnet-5-5	draft
+嬌羞	ㄐㄧㄠ ㄒㄧㄡ	形	038aeda08360	bashful、shy、demure	Shy in an endearing, charming way.	model:claude-sonnet-5-5	draft
+寬	ㄎㄨㄢ	形	038ce836067f	well-off、affluent、comfortable	Having plenty of money; wealthy and well-to-do.	model:claude-sonnet-5-5	draft
+竹筍	ㄓㄨˊ ㄙㄨㄣˇ	名	038d8eb35630	bamboo shoot	The tender shoot that grows from the underground stem of bamboo. It is edible and also used in medicine, relieving thirst and acting as a diuretic.	model:claude-sonnet-5-5	draft
+給	ㄐㄧˇ	動	038f033317b4	to supply、to provide	To supply; to provide.	model:claude-sonnet-5-5	draft
+尾款	ㄨㄟˇ ㄎㄨㄢˇ	名	0390d8f8f9ef	final payment、balance due	The last sum of money that must be paid.	model:claude-sonnet-5-5	draft
+臆	ㄧˋ	副	03940a6b84ec	subjectively、by conjecture	Based on one's own subjective, private guesswork.	model:claude-sonnet-5-5	draft
+隱疾	ㄧㄣˇ ㄐㄧˊ	名	03941f2b5815	unmentionable illness、embarrassing ailment	An illness one does not want others to know about or finds hard to speak of.	model:claude-sonnet-5-5	draft
+由	ㄧㄡˊ	動	0395f011f0d8	to leave it to、to let	To allow; to let someone do as they please; to leave to someone's will.	model:claude-sonnet-5-5	draft
+上鉤	ㄕㄤˋ ㄍㄡ	動	03967bf75ad8	to take the bait、to get hooked	Of a fish, to eat the bait and be caught on the hook.	model:claude-sonnet-5-5	draft
+睬	ㄘㄞˇ	動	0398a74546f6	to pay attention to、to take notice of	To heed or pay attention to.	model:claude-sonnet-5-5	draft
+斗大	ㄉㄡˇ ㄉㄚˋ	形	039967261a58	huge、as big as a peck measure	Describes something as very large.	model:claude-sonnet-5-5	draft
+漁場	ㄩˊ ㄔㄤˇ	名	039bee07a4a8	fishing ground	The main area at sea for catching fish, where fish gather in dense numbers.	model:claude-sonnet-5-5	draft
+舊居	ㄐㄧㄡˋ ㄐㄩ	名	039bfa9b09c2	former residence、old home	A place where one lived in the past.	model:claude-sonnet-5-5	draft
+投合	ㄊㄡˊ ㄏㄜˊ	動	039d006734f3	to get along well、to be compatible	To get along well; to be well matched.	model:claude-sonnet-5-5	draft
+手袋	ㄕㄡˇ ㄉㄞˋ	名	039d19fca201	handbag	A bag for carrying belongings when going out, convenient to take along.	model:claude-sonnet-5-5	draft
+斑剝	ㄅㄢ ㄅㄛ	形	039e9700b77c	mottled and peeling、flaking	Marked with blotches and partly peeling off.	model:claude-sonnet-5-5	draft
+電爐	ㄉㄧㄢˋ ㄌㄨˊ	名	039f7be6544e	electric stove、hot plate	A stove that uses the heating effect of electric current to produce high heat, used for cooking or for industrial heating and smelting.	model:claude-sonnet-5-5	draft
+填	ㄊㄧㄢˊ	動	03a14e4bb687	to fill、to stuff	To stuff in; to fill up.	model:claude-sonnet-5-5	draft
+補假	ㄅㄨˇ ㄐㄧㄚˋ	動	03a156aee5b6	to apply for leave retroactively	To complete the leave request procedure after the fact, when one could not ask for leave in advance because of special circumstances.	model:claude-sonnet-5-5	draft
+變	ㄅㄧㄢˋ	形	03a1daa27e27	changing、variable	Changing; subject to variation or alteration.	model:claude-sonnet-5-5	draft
+燕好	ㄧㄢˋ ㄏㄠˇ	動	03a2b6dfe5ba	to be loving as husband and wife、to live in marital harmony	Of husband and wife, to be loving and enjoy harmony in the bedroom.	model:claude-sonnet-5-5	draft
+鷂子	ㄧㄠˋ ˙ㄗ	名	03a3415f475f	kite	Figuratively, a kite.	model:claude-sonnet-5-5	draft
+卻是	ㄑㄩㄝˋ ㄕˋ	副	03a4321a75cc	but in fact、on the contrary	On the contrary; instead it is.	model:claude-sonnet-5-5	draft
+寬恕	ㄎㄨㄢ ㄕㄨˋ	動	03a4b3bab397	to forgive、to pardon	To forgive other people's faults.	model:claude-sonnet-5-5	draft
+妙手回春	ㄇㄧㄠˋ ㄕㄡˇ ㄏㄨㄟˊ ㄔㄨㄣ	動	03a57e86163e	to effect a miracle cure、to work a miraculous recovery	"Returning spring" symbolizes new life and rebirth. The phrase praises a doctor's superb medical skill.	model:claude-sonnet-5-5	draft
+汰	ㄊㄞˋ	形	03a604d247ad	excessive、extravagant	Going too far; excessive.	model:claude-sonnet-5-5	draft
+聲色俱厲	ㄕㄥ ㄙㄜˋ ㄐㄩˋ ㄌㄧˋ	形	03a722b2924c	stern in voice and expression、severe	Having both a stern voice and a stern look when speaking.	model:claude-sonnet-5-5	draft
+地面	ㄉㄧˋ ㄇㄧㄢˋ	名	03a99b2f0b7b	ground、earth's surface	The surface of the earth.	model:claude-sonnet-5-5	draft
+獲	ㄏㄨㄛˋ	動	03aa55d9e7c7	to obtain、to get、to capture	To acquire or get something.	model:claude-sonnet-5-5	draft
+蹙	ㄘㄨˋ	動	03ab71b9dc39	to knit、to wrinkle、to contract	To wrinkle or contract.	model:claude-sonnet-5-5	draft
+鍾愛	ㄓㄨㄥ ㄞˋ	動	03abd1a580f1	to dote on、to cherish	To love especially dearly.	model:claude-sonnet-5-5	draft
+魚苗	ㄩˊ ㄇㄧㄠˊ	名	03ad314fafd1	fry、fish fry	Young fish that have just hatched from eggs.	model:claude-sonnet-5-5	draft
+自有	ㄗˋ ㄧㄡˇ	形	03b11100fab1	own、privately owned	Owned by oneself.	model:claude-sonnet-5-5	draft
+若即若離	ㄖㄨㄛˋ ㄐㄧˊ ㄖㄨㄛˋ ㄌㄧˊ	形	03b1737d7e64	blowing hot and cold、noncommittal	Seeming to approach yet also to draw away; describes an unclear, ambiguous attitude.	model:claude-sonnet-5-5	draft
+而後	ㄦˊ ㄏㄡˋ	副	03b18aae3895	after that、henceforth	Afterwards; from then on.	model:claude-sonnet-5-5	draft
+餿主意	ㄙㄡ ㄓㄨˇ ㄧˋ	名	03b1ed694024	bad idea、lousy suggestion	Figuratively, a poor or unreliable plan or scheme.	model:claude-sonnet-5-5	draft
+唏	ㄒㄧ	動	03b1f2b5def5	to sigh、to sob	To sigh in grief. Same as 欷.	model:claude-sonnet-5-5	draft
+言歸正傳	ㄧㄢˊ ㄍㄨㄟ ㄓㄥˋ ㄓㄨㄢˋ	動	03b8d9e4a2bc	to get back to the subject、to return to the main topic	To stop idle chatter and return to the main topic.	model:claude-sonnet-5-5	draft
+蟋	ㄒㄧ	名	03b9b5af3a39	cricket	See 蟋蟀.	model:claude-sonnet-5-5	draft
+強暴	ㄑㄧㄤˊ ㄅㄠˋ	名	03b9cc3b06af	violence、brutality	Violent, ruthless and cruel behavior.	model:claude-sonnet-5-5	draft
+才學	ㄘㄞˊ ㄒㄩㄝˊ	名	03ba96c948fd	talent and learning、scholarship	Ability and knowledge.	model:claude-sonnet-5-5	draft
+剝	ㄅㄛ	動	03baed399c76	to peel、to shell、to skin	To remove the outer skin or shell of an object.	model:claude-sonnet-5-5	draft
+器具	ㄑㄧˋ ㄐㄩˋ	名	03bb17afbe36	utensil、implement、equipment	Tools or implements for use.	model:claude-sonnet-5-5	draft
+檠	ㄑㄧㄥˊ	名	03be3eae4b95	bow straightener	An instrument used to straighten bows and crossbows.	model:claude-sonnet-5-5	draft
+鴞	ㄒㄧㄠ	名	03be83226471	owl	General term for birds of the order Strigiformes; nocturnal carnivorous raptors with huge round eyes and soft feathers that muffle sound, so they fly silently and hunt prey easily.	model:claude-sonnet-5-5	draft
+答數	ㄉㄚˊ ㄕㄨˋ	名	03bf99ff645b	numerical answer、answer	The number obtained from a mathematical calculation.	model:claude-sonnet-5-5	draft
+翻譯	ㄈㄢ ㄧˋ	動	03c0b7c47671	to translate、to interpret	To express in one language what is written or said in another.	model:claude-sonnet-5-5	draft
+鷹勾鼻	ㄧㄥ ㄍㄡ ㄅㄧˊ	名	03c0d343821f	hooked nose、hawk nose	A nose curved like a hawk's beak.	model:claude-sonnet-5-5	draft
+捷徑	ㄐㄧㄝˊ ㄐㄧㄥˋ	名	03c2d9d0f480	shortcut	Figuratively, a quick and convenient method.	model:claude-sonnet-5-5	draft
+頭緒	ㄊㄡˊ ㄒㄩˋ	名	03c3fb9288bf	clue、thread、lead	Order or a clue to follow.	model:claude-sonnet-5-5	draft
+流變	ㄌㄧㄡˊ ㄅㄧㄢˋ	名	03c51d42d537	evolution、development and change	Development and change over time.	model:claude-sonnet-5-5	draft
+照	ㄓㄠˋ	動	03c5603f8571	to shine on、to illuminate	(of light) to shine or be cast onto something.	model:claude-sonnet-5-5	draft
+跌落	ㄉㄧㄝˊ ㄌㄨㄛˋ	動	03c7b36cdd1b	to fall、to drop	To go down or decline.	model:claude-sonnet-5-5	draft
+牽引	ㄑㄧㄢ ㄧㄣˇ	動	03c880d15e9f	to pull、to tow、to haul	To pull or drag something.	model:claude-sonnet-5-5	draft
+復興	ㄈㄨˋ ㄒㄧㄥ	動	03c8f6b8522b	to revive、to restore、to renew	To make something flourish again after it has declined.	model:claude-sonnet-5-5	draft
+陰森森	ㄧㄣ ㄙㄣ ㄙㄣ	形	03ca834d8ed2	gloomy、eerie、dark and sinister	Dim and dark in appearance.	model:claude-sonnet-5-5	draft
+事事	ㄕˋ ㄕˋ	動	03cb1783026c	to work、to do things	To do work or attend to affairs.	model:claude-sonnet-5-5	draft
+鷺	ㄌㄨˋ	名	03cbf88249d9	heron、egret	General term for the birds of the heron family (Ardeidae), with a straight pointed bill and long neck and legs. They like to live by the water and feed mainly on aquatic animals. Examples include the egret, night heron, ibis and spoonbill.	model:claude-sonnet-5-5	draft
+吃螺絲	ㄔ ㄌㄨㄛˊ ㄙ	動	03cd218dd652	to stumble over one's words、to fluff one's lines	Colloquially, of an announcer, actor or singer, to stumble or falter when reading a script, lines or lyrics during a performance.	model:claude-sonnet-5-5	draft
+昭雪	ㄓㄠ ㄒㄩㄝˇ	動	03cfe05fd478	to exonerate、to clear one's name	To clear away a wrong or false accusation.	model:claude-sonnet-5-5	draft
+仝	ㄊㄨㄥˊ	名	03d548fea41d	Tong	A surname.	model:claude-sonnet-5-5	draft
+向	ㄒㄧㄤˋ	動	03d6171a64d0	to approach、to draw near	To be close to or approaching.	model:claude-sonnet-5-5	draft
+音訊	ㄧㄣ ㄒㄩㄣˋ	名	03d66a0d791b	news、tidings、word	News or information about someone.	model:claude-sonnet-5-5	draft
+淡泊	ㄉㄢˋ ㄅㄛˊ	形	03d8f6e42bfa	indifferent to wealth、content with simplicity	Calm and with few desires.	model:claude-sonnet-5-5	draft
+遇	ㄩˋ	動	03d945fe0546	to suffer、to meet with	To undergo or be subjected to something unfortunate.	model:claude-sonnet-5-5	draft
+抽取	ㄔㄡ ㄑㄩˇ	動	03d9590ba3f9	to extract、to draw out	To take or draw something out from within.	model:claude-sonnet-5-5	draft
+推許	ㄊㄨㄟ ㄒㄩˇ	動	03da15615832	to praise highly、to commend	To esteem and praise.	model:claude-sonnet-5-5	draft
+飭回	ㄔˋ ㄏㄨㄟˊ	動	03de88bed405	to release after questioning、to send home	In law, for a prosecutor, after questioning a party in a criminal case and finding no need for bail, release into custody or restriction of residence, to order that the person may leave on their own after the interrogation.	model:claude-sonnet-5-5	draft
+哨音	ㄕㄠˋ ㄧㄣ	名	03e05f0cbd4c	whistle sound、whistle blast	The sound made by a whistle.	model:claude-sonnet-5-5	draft
+賣國賊	ㄇㄞˋ ㄍㄨㄛˊ ㄗㄟˊ	名	03e2c201bd08	traitor、betrayer of one's country	A person who colludes with an enemy country and sells out the interests of their nation and people.	model:claude-sonnet-5-5	draft
+難解難分	ㄋㄢˊ ㄐㄧㄝˇ ㄋㄢˊ ㄈㄣ	形	03e2fd44c786	inseparable、deeply attached	Describes feelings so deep that people find it hard to part.	model:claude-sonnet-5-5	draft
+感受	ㄍㄢˇ ㄕㄡˋ	動	03e4682b3919	to catch、to contract	To be affected by or infected with something.	model:claude-sonnet-5-5	draft
+佻	ㄊㄧㄠˊ	形	03e5e3430686	frivolous、flippant	Light and unserious in manner; not dignified.	model:claude-sonnet-5-5	draft
+陰翳	ㄧㄣ ㄧˋ	形	03e910e09526	leafy、shady	Thick with branches and leaves.	model:claude-sonnet-5-5	draft
+豐	ㄈㄥ	名	03e96bbc9896	Feng	A surname.	model:claude-sonnet-5-5	draft
+親口	ㄑㄧㄣ ㄎㄡˇ	副	03eba4e85a35	in one's own words、personally	Coming from the mouth of the person concerned.	model:claude-sonnet-5-5	draft
+蟲	ㄔㄨㄥˊ	名	03ec64c3b822	insect、bug	A general term for insects.	model:claude-sonnet-5-5	draft
+剔	ㄊㄧ	動	03ecc4de858e	to weed out、to get rid of	To pick out what is unsuitable.	model:claude-sonnet-5-5	draft
+巧取豪奪	ㄑㄧㄠˇ ㄑㄩˇ ㄏㄠˊ ㄉㄨㄛˊ	動	03ee8ba20866	to seize by fraud or force	To obtain by deceit or take by force through one's power or influence; often describes seizing wealth or power by any unscrupulous means.	model:claude-sonnet-5-5	draft
+潸然淚下	ㄕㄢ ㄖㄢˊ ㄌㄟˋ ㄒㄧㄚˋ	動	03ef0fc03eb7	to shed tears of sorrow、to weep silently	To weep from sadness.	model:claude-sonnet-5-5	draft
+澤國	ㄗㄜˊ ㄍㄨㄛˊ	名	03f0d418fe03	region of lakes and rivers、flooded area	A place with many lakes and rivers, or an area under floodwater.	model:claude-sonnet-5-5	draft
+大卡	ㄉㄚˋ ㄎㄚˇ	量	03f25963a7a0	kilocalorie、large calorie	Measure word. A unit of heat energy: the amount of heat needed to raise the temperature of one liter of water by one degree Celsius.	model:claude-sonnet-5-5	draft
+能	ㄋㄥˊ	動	03f3b2e16c40	can、to be able to	To be permitted or able to do something.	model:claude-sonnet-5-5	draft
+養子	ㄧㄤˇ ㄗˇ	名	03f3e79600a9	adopted son	A term of address or reference for a boy or man who has been adopted by someone.	model:claude-sonnet-5-5	draft
+濺	ㄐㄧㄢˋ	動	03f4446c49c3	to splash、to spatter	For liquid, under force, to fly out in all directions.	model:claude-sonnet-5-5	draft
+坦承	ㄊㄢˇ ㄔㄥˊ	動	03f50b9300ad	to confess、to admit frankly	To admit something frankly and openly.	model:claude-sonnet-5-5	draft
+摔破	ㄕㄨㄞ ㄆㄛˋ	動	03f5467834c9	to drop and smash、to break by falling	To break apart by being dropped or struck.	model:claude-sonnet-5-5	draft
+加料	ㄐㄧㄚ ㄌㄧㄠˋ	動	03f67a131801	to feed in material、to load raw material	To load or fill in raw materials.	model:claude-sonnet-5-5	draft
+視如敝屣	ㄕˋ ㄖㄨˊ ㄅㄧˋ ㄒㄧˇ	動	03fa8c36ca19	to regard as worthless、to cast aside like old shoes	A worn-out shoe is a broken shoe; the idiom means to despise something and not give it a second look. From Mencius, "Jin Xin I".	model:claude-sonnet-5-5	draft
+盟主	ㄇㄥˊ ㄓㄨˇ	名	03faa26ff1d0	alliance leader、head of a league	The leader of an alliance.	model:claude-sonnet-5-5	draft
+土	ㄊㄨˇ	名	03fad8586e9b	soil、earth	A mixture of sand, mud and similar matter on the ground.	model:claude-sonnet-5-5	draft
+蠟	ㄌㄚˋ	形	03fd947844c7	wax yellow	A pale yellow color like wax.	model:claude-sonnet-5-5	draft
+擁有	ㄩㄥˇ ㄧㄡˇ	動	03fe86704b8c	to have、to possess、to own	To hold or possess.	model:claude-sonnet-5-5	draft
+大使	ㄉㄚˋ ㄕˇ	名	040182f4e898	ambassador	The highest-ranking official stationed in a country with which one has diplomatic relations, representing one's country in dealing with that country's head of state on diplomatic matters.	model:claude-sonnet-5-5	draft
+竄起	ㄘㄨㄢˋ ㄑㄧˇ	動	040342a83442	to shoot up、to rise suddenly to fame	To leap upward; describes becoming famous within a very short time.	model:claude-sonnet-5-5	draft
+霧裡看花	ㄨˋ ㄌㄧˇ ㄎㄢˋ ㄏㄨㄚ	動	04041f85faaf	to see things vaguely、to have a hazy view	Describes blurred vision in which one cannot see clearly; later used figuratively for being unable to see the truth of a matter. From Du Fu's poem "Written on a Boat on Cold Food Day".	model:claude-sonnet-5-5	draft
+敲門	ㄑㄧㄠ ㄇㄣˊ	動	040691e830f1	to knock on a door	To rap or knock on a door.	model:claude-sonnet-5-5	draft
+和數	ㄏㄜˊ ㄕㄨˋ	名	0407c27660a4	sum	The total obtained by adding two or more numbers together.	model:claude-sonnet-5-5	draft
+跫	ㄑㄩㄥˊ	擬	040896e142fd	sound of footsteps	The sound of footsteps.	model:claude-sonnet-5-5	draft
+多胞胎	ㄉㄨㄛ ㄅㄠ ㄊㄞ	名	0408b97f0530	multiple birth、multiples	Three or more fetuses born to the mother in a single pregnancy.	model:claude-sonnet-5-5	draft
+合算	ㄏㄜˊ ㄙㄨㄢˋ	形	040911dbe67f	worthwhile、economical、a good deal	Cost-effective; meaning that the manpower and material resources spent are justified by the benefit gained.	model:claude-sonnet-5-5	draft
+倚靠	ㄧˇ ㄎㄠˋ	動	040a7e1682f1	to rely on、to depend on	To depend on; to rely on something as a means of support.	model:claude-sonnet-5-5	draft
+默認	ㄇㄛˋ ㄖㄣˋ	動	040aa7b905ae	to tacitly agree、to give tacit consent	To approve inwardly without showing it.	model:claude-sonnet-5-5	draft
+匠	ㄐㄧㄤˋ	形	040d5671cebf	ingenious、skillful	Clever and ingenious.	model:claude-sonnet-5-5	draft
+動手	ㄉㄨㄥˋ ㄕㄡˇ	動	040dd8b1e819	to touch、to handle	To touch or pick up something with the hands.	model:claude-sonnet-5-5	draft
+破產	ㄆㄛˋ ㄔㄢˇ	名	040dfb9dfa15	bankruptcy	In law, a court ruling made when a debtor cannot repay debts, whereby the debtor's property is distributed among the creditors in proportion to their claims, and any shortfall is no longer to be paid.	model:claude-sonnet-5-5	draft
+榫頭	ㄙㄨㄣˇ ˙ㄊㄡ	名	0414c8b4e417	tenon	Where parts of an object are joined, they are shaped into a raised and a recessed form; the projecting part is called the tenon.	model:claude-sonnet-5-5	draft
+勵行	ㄌㄧˋ ㄒㄧㄥˋ	動	041507a41200	to cultivate good conduct、to temper one's conduct	To discipline and improve one's moral conduct.	model:claude-sonnet-5-5	draft
+仇	ㄔㄡˊ	名	04156e6c1be7	hatred、enmity、grudge	Deep resentment and hatred.	model:claude-sonnet-5-5	draft
+樂意	ㄌㄜˋ ㄧˋ	動	041883cd11f2	to be willing、to be glad to	To be willing; to be gladly ready to do something.	model:claude-sonnet-5-5	draft
+拉警報	ㄌㄚ ㄐㄧㄥˇ ㄅㄠˋ	動	0419031c4983	to be in critical condition、to sound the alarm	To be urgent or in an emergency; to be at a critical point.	model:claude-sonnet-5-5	draft
+洗燙	ㄒㄧˇ ㄊㄤˋ	動	0419321f85c9	to wash and perm hair	To wash and perm the hair.	model:claude-sonnet-5-5	draft
+不過問	ㄅㄨˋ ㄍㄨㄛˋ ㄨㄣˋ	動	041a81ff1d2c	to not get involved、to not interfere	To not interfere in or inquire about something.	model:claude-sonnet-5-5	draft
+蛇蠍	ㄕㄜˊ ㄒㄧㄝ	名	041a98cfe1ce	snakes and scorpions、vicious person	Snakes and scorpions; figuratively, an extremely vicious and fearsome person.	model:claude-sonnet-5-5	draft
+影集	ㄧㄥˇ ㄐㄧˊ	名	041d5cd0cf78	TV series、serial	A film or program shown in episodes as a unit and broadcast over a long period.	model:claude-sonnet-5-5	draft
+口渴	ㄎㄡˇ ㄎㄜˇ	形	0421020df6f9	thirsty	Having a dry mouth and wanting to drink water.	model:claude-sonnet-5-5	draft
+地方	ㄉㄧˋ ㄈㄤ	名	0425727cce7c	part、aspect、point	A certain part.	model:claude-sonnet-5-5	draft
+球場	ㄑㄧㄡˊ ㄔㄤˇ	名	042579ba1ebf	sports field、court、stadium	A place for ball sports.	model:claude-sonnet-5-5	draft
+交貨	ㄐㄧㄠ ㄏㄨㄛˋ	動	04262ac226ea	to deliver goods	To hand over goods to someone else.	model:claude-sonnet-5-5	draft
+掩蔽	ㄧㄢˇ ㄅㄧˋ	動	04271f72e919	to conceal、to shelter、to cover	To hide and shield from view.	model:claude-sonnet-5-5	draft
+針線	ㄓㄣ ㄒㄧㄢˋ	名	0427d2ea78c9	needlework、sewing	Sewing, embroidery and similar work or its products.	model:claude-sonnet-5-5	draft
+速	ㄙㄨˋ	動	042b3545e614	to invite、to summon	To invite; to bring about.	model:claude-sonnet-5-5	draft
+出主意	ㄔㄨ ㄓㄨˇ ㄧˋ	動	042d25952c67	to offer ideas、to make suggestions	To think of a way; to come up with ideas.	model:claude-sonnet-5-5	draft
+內斂	ㄋㄟˋ ㄌㄧㄢˋ	形	042d6f926d88	reserved、introverted	Of a person's temperament, calm, composed and self-disciplined.	model:claude-sonnet-5-5	draft
+隱	ㄧㄣˇ	動	042f1dfb013d	to conceal、to hide	To hide something from others or keep it secret.	model:claude-sonnet-5-5	draft
+碟煞	ㄉㄧㄝˊ ㄕㄚ	名	042fea4d9905	disc brake	A vehicle braking system made up of a brake disc, backing plate, caliper, brake pads and other parts, with better braking performance than the traditional drum brake.	model:claude-sonnet-5-5	draft
+內丹功	ㄋㄟˋ ㄉㄢ ㄍㄨㄥ	名	042ff360291f	internal alchemy、inner alchemy exercises	In Daoism, the practice of training one's own essence, qi and spirit within the body.	model:claude-sonnet-5-5	draft
+刮	ㄍㄨㄚ	動	043198c51fee	to plunder、to extort	Figuratively, to exploit or swindle others out of their money or goods.	model:claude-sonnet-5-5	draft
+愧不敢當	ㄎㄨㄟˋ ㄅㄨˋ ㄍㄢˇ ㄉㄤ	動	04323b007387	I don't deserve such praise、I am unworthy of the honor	A humble expression used to say one is ashamed and cannot accept an honor or compliment.	model:claude-sonnet-5-5	draft
+會	ㄏㄨㄟˋ	名	0432b8e2c6a3	opportunity、chance	A suitable moment or occasion.	model:claude-sonnet-5-5	draft
+片刻	ㄆㄧㄢˋ ㄎㄜˋ	名	04334610927e	a moment、a short while	A little while; describes a very short period of time.	model:claude-sonnet-5-5	draft
+銅牌	ㄊㄨㄥˊ ㄆㄞˊ	名	0433e22092e1	bronze medal、third place	Third place in a competition. A bronze commemorative plaque is usually given to the third-place winner, so third place is called the bronze medal.	model:claude-sonnet-5-5	draft
+破費	ㄆㄛˋ ㄈㄟˋ	動	04372c6fc79c	to go to expense、to spend money	A polite expression used when someone else spends money on one's behalf.	model:claude-sonnet-5-5	draft
+鴣	ㄍㄨ	名	0438248db919	partridge	See 鷓鴣.	model:claude-sonnet-5-5	draft
+套間	ㄊㄠˋ ㄐㄧㄢ	名	043a2c85eeae	inner side room、connecting room	A room connected to the side of the main room, generally small and narrow, with no door directly to the outside, so one must pass through the main room to enter or leave.	model:claude-sonnet-5-5	draft
+壽星	ㄕㄡˋ ㄒㄧㄥ	名	043ac1f68247	Longevity Star、Canopus	A fairly bright second-magnitude star in the southern sky, regarded by the ancients as a symbol of peace in the world, health and long life.	model:claude-sonnet-5-5	draft
+多國企業	ㄉㄨㄛ ㄍㄨㄛˊ ㄑㄧˋ ㄧㄝˋ	名	043b7e1d56a9	multinational corporation、multinational enterprise	A transnational enterprise aiming at internationalization with many overseas subsidiaries. To cut production costs and maximize profit, corporate groups in developed countries set up many overseas branches, whose sales make up over 25 percent of the company's total sales.	model:claude-sonnet-5-5	draft
+毒梟	ㄉㄨˊ ㄒㄧㄠ	名	043c3a8d85ff	drug lord、drug kingpin	A person who buys and sells drugs in large quantities.	model:claude-sonnet-5-5	draft
+搖身一變	ㄧㄠˊ ㄕㄣ ㄧ ㄅㄧㄢˋ	動	043d27507a93	to transform oneself suddenly、to change one's appearance overnight	To change one's appearance, status or behavior in a very short time.	model:claude-sonnet-5-5	draft
+浴池	ㄩˋ ㄔˊ	名	043f8c135369	public bath、bathing pool	A large pool of water in which many people can bathe at the same time.	model:claude-sonnet-5-5	draft
+硬生生	ㄧㄥˋ ㄕㄥ ㄕㄥ	副	043fc1b90e72	forcibly、by force	In a direct and forceful manner.	model:claude-sonnet-5-5	draft
+繼位	ㄐㄧˋ ㄨㄟˋ	動	043ff65d4a83	to succeed to the throne	To inherit the throne.	model:claude-sonnet-5-5	draft
+發青	ㄈㄚ ㄑㄧㄥ	動	044257bee7f0	to turn pale、to go pale	To change complexion because of anger, fear or physical illness.	model:claude-sonnet-5-5	draft
+筊杯	ㄐㄧㄠˇ ㄅㄟ	名	0442be5de678	moon blocks、divination blocks	A tool for divining good or ill fortune. Originally two clam shells were thrown on the ground and read by which side faced up; later crescent-shaped pieces of bamboo or wood replaced them.	model:claude-sonnet-5-5	draft
+詭	ㄍㄨㄟˇ	形	0443ac46a8a3	deceitful、crafty	Deceptive and cunning.	model:claude-sonnet-5-5	draft
+作梗	ㄗㄨㄛˋ ㄍㄥˇ	動	044571b88ea9	to obstruct、to stand in the way	To interfere from within so that something cannot proceed.	model:claude-sonnet-5-5	draft
+誥	ㄍㄠˋ	動	0445f86f2f71	to admonish、to enjoin	For a superior to instruct or admonish an inferior.	model:claude-sonnet-5-5	draft
+鐵甲	ㄊㄧㄝˇ ㄐㄧㄚˇ	名	044650c9eae2	iron armor、armor plating	A hard outer shell made of steel or iron.	model:claude-sonnet-5-5	draft
+挑燈	ㄊㄧㄠˇ ㄉㄥ	動	04476d32038d	to trim a lamp wick、to brighten a lamp	To trim the wick of a lamp or candle so that the light burns brighter.	model:claude-sonnet-5-5	draft
+生死之交	ㄕㄥ ㄙˇ ㄓ ㄐㄧㄠ	名	04482edf9ceb	bond of life and death、friendship through thick and thin	A friendship so close that the friends can share life and death and face hardships together.	model:claude-sonnet-5-5	draft
+花圃	ㄏㄨㄚ ㄆㄨˇ	名	0448fb985701	flower bed、flower garden	A garden plot where flowers and plants are grown.	model:claude-sonnet-5-5	draft
+女師	ㄋㄩˇ ㄕ	名	04496f7097a6	girls' normal school	Short for 女子師範學校, a normal school (teacher training school) for women.	model:claude-sonnet-5-5	draft
+牽亡	ㄑㄧㄢ ㄨㄤˊ	名	044a5c447eec	ritual of leading the dead、soul-guiding rite	In folk funeral custom, a ritual in which the soul of the deceased is led along.	model:claude-sonnet-5-5	draft
+童言無忌	ㄊㄨㄥˊ ㄧㄢˊ ㄨˊ ㄐㄧˋ	動	044af9a32490	children's words are not taboo、children can speak freely	Children speak without restraint, so there is no need to avoid the subject or take offense if they say something wrong.	model:claude-sonnet-5-5	draft
+綿	ㄇㄧㄢˊ	名	044b0aa1d3ff	silk floss、silk wadding	Fine silk floss.	model:claude-sonnet-5-5	draft
+柄	ㄅㄧㄥˇ	名	044b38da7edf	root、foundation	The root or foundation of something; the basis.	model:claude-sonnet-5-5	draft
+吉兆	ㄐㄧˊ ㄓㄠˋ	名	044bc5ddc8b8	good omen、lucky sign	An auspicious sign or omen.	model:claude-sonnet-5-5	draft
+畏途	ㄨㄟˋ ㄊㄨˊ	名	044cda35a9f0	something to be dreaded、daunting undertaking	Figuratively, a dangerous or difficult matter that people dare not attempt.	model:claude-sonnet-5-5	draft
+動氣	ㄉㄨㄥˋ ㄑㄧˋ	動	044eb5369fa6	to get angry、to lose one's temper	To become angry or enraged.	model:claude-sonnet-5-5	draft
+古靈精怪	ㄍㄨˇ ㄌㄧㄥˊ ㄐㄧㄥ ㄍㄨㄞˋ	形	044fbdf18f30	mischievous and clever、quirky and shrewd	Describes a person who is witty, sly and sharp.	model:claude-sonnet-5-5	draft
+玻	ㄅㄛ	名	044fc2b62dee	glass	See 玻璃.	model:claude-sonnet-5-5	draft
+美不勝收	ㄇㄟˇ ㄅㄨˋ ㄕㄥ ㄕㄡ	形	0451163fa999	too beautiful to take in、dazzlingly beautiful	Describes so many beautiful things that one cannot take them all in.	model:claude-sonnet-5-5	draft
+驚惶	ㄐㄧㄥ ㄏㄨㄤˊ	形	045354690644	panic-stricken、terrified	Frightened and alarmed.	model:claude-sonnet-5-5	draft
+生化	ㄕㄥ ㄏㄨㄚˋ	名	0453c8c44413	biochemistry	Short for biochemistry, the science that studies the substances within living organisms and how they change during life processes.	model:claude-sonnet-5-5	draft
+囊空如洗	ㄋㄤˊ ㄎㄨㄥ ㄖㄨˊ ㄒㄧˇ	形	0455b0916368	penniless、flat broke	Figuratively, extremely poor.	model:claude-sonnet-5-5	draft
+氣	ㄑㄧˋ	名	0456245866a6	talent、character、manner	The ability or conduct and style that a person displays.	model:claude-sonnet-5-5	draft
+兩鬢飛霜	ㄌㄧㄤˇ ㄅㄧㄣˋ ㄈㄟ ㄕㄨㄤ	形	0456dded909d	with graying temples、white at the temples	Describes the hair at the temples turning white with age.	model:claude-sonnet-5-5	draft
+冷暖	ㄌㄥˇ ㄋㄨㄢˇ	名	0458caf616df	vicissitudes of life、fickleness of the world	Figuratively, the changing attitudes of people in the world, warm to the fortunate and cold to the unfortunate.	model:claude-sonnet-5-5	draft
+認知	ㄖㄣˋ ㄓ	名	0459550dd00e	cognition、awareness	In psychology, the mental process by which an individual comes to know and understand things through conscious activity.	model:claude-sonnet-5-5	draft
+傅	ㄈㄨˋ	名	045a0ec12e32	teacher、master、instructor	A teacher; a person who passes on a skill or learning.	model:claude-sonnet-5-5	draft
+手腕	ㄕㄡˇ ㄨㄢˋ	名	045a62574855	skill、tactics、finesse	Means, methods, or ability.	model:claude-sonnet-5-5	draft
+文以載道	ㄨㄣˊ ㄧˇ ㄗㄞˋ ㄉㄠˋ	名	045b5cece1ef	literature as a vehicle for the Way	A view of literature held by Song dynasty Neo-Confucians, holding that the purpose of writing is to expound the Way of the sages.	model:claude-sonnet-5-5	draft
+胞妹	ㄅㄠ ㄇㄟˋ	名	045dcb3476f7	full younger sister、younger sister	A younger sister born to the same parents.	model:claude-sonnet-5-5	draft
