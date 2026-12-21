@@ -22,7 +22,7 @@
 import { MAX_EQUIVALENTS, TRANSLATION_SEPARATOR } from './english_translations.mjs';
 import { toMaxEquivalentChars } from './english_translation_checks.mjs';
 import { MOE_PARTS_OF_SPEECH } from './moe_senses.mjs';
-import { isMoePair, MAX_DEFINITION_CHARS } from './moe_translations.mjs';
+import { isMoePair, MAX_DEFINITION_CHARS, MOE_POS_PAIR } from './moe_translations.mjs';
 
 // Items per request: small enough that one bad answer costs little, large
 // enough that the shared instructions are a small part of each request.
@@ -76,13 +76,21 @@ const LANGUAGE_NAMES = {
     'zh-Hant-ja': 'Japanese',
 };
 
+// What the model does with a part of speech the item gives. The one a
+// zh-Hant-en item gives was matched from 重編本 and is sometimes another
+// sense's, so the model corrects it; every other pair takes the one its
+// zh-Hant-en row settled, so all languages show the same.
+const toGivenPosRule = (pair) => (pair === MOE_POS_PAIR
+    ? 'When the item gives one, keep it unless it plainly does not fit this sense: it was matched from another dictionary and is sometimes wrong.'
+    : 'When the item gives one, return it unchanged.');
+
 // What the model does with one 教育部 sense, besides the common rules.
-const MOE_RULES = [
+const toMoeRules = (pair) => [
     'Each item is one sense of a word in 教育部《國語辭典簡編本》, the Taiwan Ministry of Education dictionary: the headword, its 注音 and 拼音, the Chinese definition and its examples.',
     'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely: every part of it, however long.',
     `The translated definition has at most ${MAX_DEFINITION_CHARS} characters; keep any (1) (2) parts it has.`,
     'A definition that only points to another word ("→行行") is translated as "See 行行." with the equivalents of the headword in that sense.',
-    `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). When the item gives one, return it unchanged.`,
+    `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). ${toGivenPosRule(pair)}`,
     'Do not translate the examples; they show how the word is used.',
 ];
 
@@ -202,7 +210,7 @@ const buildParams = (model, system, user, schema) => ({
 const writeSystem = (pair) => (isMoePair(pair)
     ? [
         `You translate the senses of a Traditional Chinese dictionary into ${LANGUAGE_NAMES[pair]} for a bilingual dictionary in an ebook reader.`,
-        ...MOE_RULES,
+        ...toMoeRules(pair),
         ...LANGUAGE_RULES[pair],
         ...toCommonRules(pair),
         'Answer every item, by its id.',
@@ -325,13 +333,16 @@ export const readEquivalents = (entry) => {
 // The translated definition of a write answer entry, one line.
 export const readDefinition = (entry) => String(entry?.definition ?? '').replace(/\s+/g, ' ').trim();
 
-// The part of speech of a write answer entry for `item`: the item's own when
-// it has one, else the answer's when it is a known one, else ''.
-export const readPos = (item, entry) => {
-    if (item.pos) {
+// The part of speech of a write answer entry for `item` in `pair`. On
+// zh-Hant-en the answer's wins when it is a known one (toGivenPosRule); on
+// any other pair the item's own wins when it has one. Else the answer's when
+// it is a known one, else ''.
+export const readPos = (pair, item, entry) => {
+    const answered = MOE_PARTS_OF_SPEECH.includes(entry?.pos) ? entry.pos : '';
+    if (item.pos && !(pair === MOE_POS_PAIR && answered)) {
         return item.pos;
     }
-    return MOE_PARTS_OF_SPEECH.includes(entry?.pos) ? entry.pos : '';
+    return answered;
 };
 
 // Whether a candidate matches the reference outright: an equivalent the
