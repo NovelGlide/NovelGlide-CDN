@@ -217,8 +217,8 @@ export const loadIdioms = async () => parseIdiomsDict(await readIdiomsRows());
 // ── CC-CEDICT (繁/简 bridge + 大陸 reading + English) ──────────────────────────
 
 // Parse CC-CEDICT into one record per line: the 繁 (trad) + 简 (simp) forms,
-// the 大陸 pinyin (numbered, verbatim — the numbered→accented polish is the
-// deferred reading-format ticket), and the '|'-joined English glosses.
+// the 大陸 pinyin (numbered, verbatim — cjk_pack_words.mjs turns it into tone
+// marks when it writes a pack), and the '|'-joined English glosses.
 export const parseCedict = (txt) => {
     const entries = []; // { trad, simp, pinyin, glosses }
 

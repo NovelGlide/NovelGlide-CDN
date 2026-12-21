@@ -11,12 +11,12 @@ test('中→中: one word per reading row, glosses become definitions', () => {
     assert.deepEqual(words, [
         {
             headword: '行',
-            readings: [{ kind: 'zhuyin', text: 'ㄒㄧㄥˊ' }, { kind: 'pinyin', text: 'xing2' }],
+            readings: [{ kind: 'zhuyin', text: 'ㄒㄧㄥˊ' }, { kind: 'pinyin', text: 'xíng' }],
             senses: [{ definition: '走路。' }, { definition: '可以。' }],
         },
         {
             headword: '行',
-            readings: [{ kind: 'zhuyin', text: 'ㄏㄤˊ' }, { kind: 'pinyin', text: 'hang2' }],
+            readings: [{ kind: 'zhuyin', text: 'ㄏㄤˊ' }, { kind: 'pinyin', text: 'háng' }],
             senses: [{ definition: '行列。' }],
         },
     ]);
@@ -27,7 +27,7 @@ test('中→英 and 日→英: glosses split on ";" into equivalents; kana readi
         { surface: '书', readingZhuyin: '', readingPinyin: 'shu1', glosses: 'book; letter\x1d ; ' },
     ]), [{
         headword: '书',
-        readings: [{ kind: 'pinyin', text: 'shu1' }],
+        readings: [{ kind: 'pinyin', text: 'shū' }],
         senses: [{ translation: ['book', 'letter'] }],
     }]);
     assert.deepEqual(toCjkPackWords('ja', 'en', [
