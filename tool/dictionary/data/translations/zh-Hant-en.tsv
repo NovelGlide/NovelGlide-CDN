@@ -59130,3 +59130,493 @@ headword	reading	pos	key	translation	definition	source	status
 以德報怨	ㄧˇ ㄉㄜˊ ㄅㄠˋ ㄩㄢˋ	動	fffd25f08a72	to repay evil with kindness、to return good for evil	To hold no grudge over past enmity and instead repay others with kindness.	model:claude-sonnet-5-5	draft
 票價	ㄆㄧㄠˋ ㄐㄧㄚˋ	名	fffdd587a720	ticket price、fare	The price of a ticket.	model:claude-sonnet-5-5	draft
 根據地	ㄍㄣ ㄐㄩˋ ㄉㄧˋ	名	ffffc207311d	base of operations、stronghold	A place relied upon as a base in the course of development or competition.	model:claude-sonnet-5-5	draft
+分	ㄈㄣ	量	07eb5d3201cb	fen、cent、minute	Measure word: (1) A unit of weight, one hundredth of a liang. (2) A unit of land area, one tenth of a mu. (3) A unit of currency, one hundredth of a yuan. (4) A unit of time; sixty minutes make one hour. (5) A unit of angle, one sixtieth of a degree. (6) A unit for measuring degree or extent.	model:claude-opus-5-5	draft
+納吉	ㄋㄚˋ ㄐㄧˊ	名	08223b0be995	betrothal divination rite、presenting the good omen	The third of the six rites of marriage in ancient times. After the rite of asking the bride's name, the groom's family informed the bride's family of the auspicious omen obtained by divining about the marriage.	model:claude-opus-5-5	draft
+先妣	ㄒㄧㄢ ㄅㄧˇ	名	08f81ba66134	ancestress、foremother	A term for the mother of one's forebears.	model:claude-opus-5-5	draft
+位	ㄨㄟˋ	量	0a322452b8ff	measure word for people	Measure word used for counting people, usually showing respect.	model:claude-opus-5-5	draft
+過河拆橋	ㄍㄨㄛˋ ㄏㄜˊ ㄔㄞ ㄑㄧㄠˊ	動	0b1c120e26b2	to be ungrateful、to kick away the ladder、to bite the hand that fed one	To tear down the bridge once one has crossed the river. Figuratively, to disregard past kindness or to be ungrateful to those who helped one.	model:claude-opus-5-5	draft
+乾	ㄍㄢ	形	0b35fa6f02df	god-、sworn、adoptive	Describing a kinship relation not based on blood but formed by formally acknowledging someone as a relative.	model:claude-opus-5-5	draft
+小聰明	ㄒㄧㄠˇ ㄘㄨㄥ ㄇㄧㄥˊ	名	0f9c3b4dc15e	petty cleverness、smartness	A bit of intelligence or cleverness; usually used disparagingly.	model:claude-opus-5-5	draft
+倒帳	ㄉㄠˇ ㄓㄤˋ	名	1268024e059e	bad debt、default on payment	Accounts payable that were not paid, or accounts receivable that cannot be collected.	model:claude-opus-5-5	draft
+因噎廢食	ㄧㄣ ㄧㄝ ㄈㄟˋ ㄕˊ	動	13c15ea24e81	to throw the baby out with the bathwater、to give up for fear of a small risk	To stop eating because one once choked. Figuratively, to abandon an entire important undertaking because a small problem arose. From the Lüshi Chunqiu, chapter "Dang Bing" of "Meng Qiu Ji".	model:claude-opus-5-5	draft
+小寒	ㄒㄧㄠˇ ㄏㄢˊ	名	14db46eef9f1	Minor Cold、Lesser Cold	One of the twenty-four solar terms. It falls in the first ten days of the twelfth lunar month, fifteen days after the Winter Solstice, around January 6 or 7 in the Gregorian calendar. It is so named because the weather is cold at this time.	model:claude-opus-5-5	draft
+除暴安良	ㄔㄨˊ ㄅㄠˋ ㄢ ㄌㄧㄤˊ	動	152cc8a01542	to root out evil and protect the good、to fight evil and protect the innocent	To get rid of violent, cruel people and bring peace and security to good, law-abiding people.	model:claude-opus-5-5	draft
+死灰復燃	ㄙˇ ㄏㄨㄟ ㄈㄨˋ ㄖㄢˊ	動	170fc722eb87	to rekindle、to flare up again	Ashes that had already gone out start burning again.	model:claude-opus-5-5	draft
+逅	ㄏㄡˋ	動	1a170d271901	to meet by chance	See 邂逅.	model:claude-opus-5-5	draft
+人無遠慮，必有近憂	ㄖㄣˊ ㄨˊ ㄩㄢˇ ㄌㄩˋ ㄅㄧˋ ㄧㄡˇ ㄐㄧㄣˋ ㄧㄡ	名	1b0c061d1b9a	lack of foresight brings trouble、plan ahead or face trouble	(Proverb) If a person does not make long-term plans and guard against possible changes in circumstances, troubles will soon arise right in front of them.	model:claude-opus-5-5	draft
+囌	ㄙㄨ	形	1bd02b0debcb	long-winded、wordy	See 嚕囌.	model:claude-opus-5-5	draft
+起家	ㄑㄧˇ ㄐㄧㄚ	動	1d734707bb6b	to build up a business、to make one's fortune、to rise in the world	To build up one's family fortune and establish one's career.	model:claude-opus-5-5	draft
+鰱	ㄌㄧㄢˊ	名	23fa81df2dc3	silver carp、bighead carp	An animal of the subphylum Vertebrata, class Osteichthyes, order Cypriniformes, family Cyprinidae. Its body is laterally compressed and fairly deep, spindle-shaped, with small grayish-white scales; this kind is called the silver carp. It is lively and good at leaping. The darker-bodied kind is called the dark silver carp, and because of its larger head it is also called the bighead carp; it is milder in temperament. Both feed mainly on plankton and live in freshwater rivers or lakes. It is one of the important freshwater farmed fish in China.	model:claude-opus-5-5	draft
+粥	ㄓㄨˋ	形	280da5c4036d	meek、weak and timid	See 粥粥.	model:claude-opus-5-5	draft
+窮算命，富燒香	ㄑㄩㄥˊ ㄙㄨㄢˋ ㄇㄧㄥˋ ㄈㄨˋ ㄕㄠ ㄒㄧㄤ	名	2a0aaef5d2ae	the poor seek fortunes, the rich pray、the poor divine, the rich pray	(Proverb) When poor, people have their fortunes told, hoping to become rich; when rich, they burn incense and pray to become even richer.	model:claude-opus-5-5	draft
+場	ㄔㄤˇ	名	2bc969b4b3ee	scene、act	The beginning or end of a theatrical performance, or a section of a story's plot.	model:claude-opus-5-5	draft
+濫竽充數	ㄌㄢˋ ㄩˊ ㄔㄨㄥ ㄕㄨˋ	動	2c3b97984614	to make up the numbers、to pass oneself off as competent	King Xuan of Qi loved listening to the yu (a reed mouth organ) and always had three hundred players perform together. Mr. Nanguo, who could not play, mixed into the band to make up the numbers. After King Xuan died, King Min succeeded him and preferred solo performances, so Mr. Nanguo had to flee. Figuratively, a person without real ability mixing among experts to make up the numbers; or fake and inferior goods mixed in with genuine ones. Also used modestly of oneself, meaning one lacks talent or virtue. From Han Feizi, "Nei Chu Shuo, Part One".	model:claude-opus-5-5	draft
+雙手萬能	ㄕㄨㄤ ㄕㄡˇ ㄨㄢˋ ㄋㄥˊ	形	2ca03a79de9d	able to do anything、skillful with one's hands	A person's two hands are very skillful and can do anything.	model:claude-opus-5-5	draft
+電擊法	ㄉㄧㄢˋ ㄐㄧˊ ㄈㄚˇ	名	2d747351fe6f	defibrillation、electric shock treatment	An emergency medical technique in which an electric current is used to stimulate the heart in order to save a critically ill patient.	model:claude-opus-5-5	draft
+嘴巴	ㄗㄨㄟˇ ㄅㄚ	名	2ea6c82c51f7	mouth、cheek、face	The part of the face around the mouth.	model:claude-opus-5-5	draft
+角	ㄐㄧㄠˇ	名	2f04a7405ea8	horn、angle	See sense (2) 1; this is its spoken pronunciation.	model:claude-opus-5-5	draft
+鍰	ㄏㄨㄢˊ	量	303dd6758761	huan、ancient unit of weight	A measure word: an ancient unit of weight. One huan is variously said to equal six liang, or eleven and thirteen twenty-fifths zhu.	model:claude-opus-5-5	draft
+冬菇	ㄉㄨㄥ ㄍㄨ	名	3105abec29df	winter mushroom、winter-harvested mushroom	Mushrooms in general that are produced and harvested in winter, including shiitake, button mushrooms, straw mushrooms, etc.	model:claude-opus-5-5	draft
+材	ㄘㄞˊ	量	312ea0ad0db9	cai、unit of building material	A measure word: a unit for calculating the volume or area of certain building materials.	model:claude-opus-5-5	draft
+盡人事，聽天命	ㄐㄧㄣˋ ㄖㄣˊ ㄕˋ ㄊㄧㄥˋ ㄊㄧㄢ ㄇㄧㄥˋ	動	31a3f1fef0f6	to do one's best and trust to fate、to do all one can	To try one's utmost; whether one succeeds depends on how things turn out.	model:claude-opus-5-5	draft
+慢	ㄇㄢˋ	副	3214e4aa0d5a	for the time being、for now、not just yet	For a little while; holding off for now.	model:claude-opus-5-5	draft
+六月雪	ㄌㄧㄡˋ ㄩㄝˋ ㄒㄩㄝˇ	名	3275df5478ef	Snow in June	The title of a traditional Chinese opera, a story play set in the Yuan dynasty. It tells of Dou E, who is wrongfully accused and cannot clear her name; at her execution she vows that if she is truly innocent, three feet of snow will fall even in the heat of June. Adapted from Guan Hanqing's Yuan zaju The Injustice to Dou E, it is a famous play of the Cheng school. In the Ming dynasty, Ye Xianzu adapted it again as a zaju, describing how Dou E's husband Cai Changzong wore a gold lock around his neck and was nicknamed Suo'er ("little lock"), so it was called The Golden Lock.	model:claude-opus-5-5	draft
+親眼	ㄑㄧㄣ ㄧㄢˇ	副	33a2efbe5f82	with one's own eyes、personally	Seeing something oneself, in person.	model:claude-opus-5-5	draft
+誤傳	ㄨˋ ㄔㄨㄢˊ	動	3412ca5c1cba	to pass by mistake、to make a bad pass	To make an error in passing something on.	model:claude-opus-5-5	draft
+無事不登三寶殿	ㄨˊ ㄕˋ ㄅㄨˋ ㄉㄥ ㄙㄢ ㄅㄠˇ ㄉㄧㄢˋ	動	34acc073f667	to visit only when one needs something、to call with a favor to ask	The "Hall of the Three Treasures" refers generally to a Buddhist temple hall. The phrase means that someone does not come calling without a reason; when they do visit, they must have a favor to ask.	model:claude-opus-5-5	draft
+蟠	ㄆㄢˊ	名	34b15c823e04	flat peach、peach of immortality	See 蟠桃.	model:claude-opus-5-5	draft
+罰站	ㄈㄚˊ ㄓㄢˋ	動	34cf46f91682	to be made to stand as punishment、to stand in the corner	A form of punishment in which one is made to stand.	model:claude-opus-5-5	draft
+無所謂	ㄨˊ ㄙㄨㄛˇ ㄨㄟˋ	動	3535f840e81d	cannot be said to be、there is no question of	Cannot be spoken of as; is not a matter of.	model:claude-opus-5-5	draft
+字母	ㄗˋ ㄇㄨˇ	名	36311877cdfe	initial、representative initial character	In traditional Chinese phonology, the character used to represent an initial consonant, as in the thirty-six initials.	model:claude-opus-5-5	draft
+天涯若比鄰	ㄊㄧㄢ ㄧㄚˊ ㄖㄨㄛˋ ㄅㄧˋ ㄌㄧㄣˊ	名	364dd0be137d	close friends though far apart、distance cannot separate true friends	Describes a deep friendship between friends: though far apart, their hearts and minds are connected and they do not feel alone.	model:claude-opus-5-5	draft
+汛	ㄒㄩㄣˋ	名	371c8878ee01	seasonal flood、high water、freshet	The periodic rise of water in rivers and seas.	model:claude-opus-5-5	draft
+頭	ㄊㄡˊ	量	3752c0a85bfa	head	A measure word: (1) used for livestock such as cattle, donkeys, mules, sheep and pigs, or for head-like things. (2) used for matters or affairs.	model:claude-opus-5-5	draft
+寧缺勿濫	ㄋㄧㄥˊ ㄑㄩㄝ ㄨˋ ㄌㄢˋ	動	37e699688be5	better nothing than second-rate、quality over quantity	Rather to go short than to accept something of poor quality.	model:claude-opus-5-5	draft
+捧場	ㄆㄥˇ ㄔㄤˇ	動	37fa88797782	to come and support、to cheer on、to attend a show in support	Originally, to go to the theater to enjoy a performer's show; now also to be present to support and cheer someone on.	model:claude-opus-5-5	draft
+總理	ㄗㄨㄥˇ ㄌㄧˇ	名	384d4d939737	Director-General、Party Leader	Sun Yat-sen, the Father of the Nation, was elected Director-General of the Tongmenghui he founded, and of its later reorganized forms, the Chinese Revolutionary Party and the Kuomintang. After his death the title was kept permanently for him, becoming party members' special and respectful title for him.	model:claude-opus-5-5	draft
+積非成是	ㄐㄧ ㄈㄟ ㄔㄥˊ ㄕˋ	動	3907951c8129	a wrong repeated becomes right、an error accepted through long use	Errors accumulated over a long time come to be regarded as correct.	model:claude-opus-5-5	draft
+福如東海	ㄈㄨˊ ㄖㄨˊ ㄉㄨㄥ ㄏㄞˇ	名	390df8c72d30	may your blessings be as vast as the sea、boundless good fortune	Describes a person's great good fortune; mostly used as a blessing or birthday wish.	model:claude-opus-5-5	draft
+詩餘	ㄕ ㄩˊ	名	396cea14a903	ci poetry、lyric verse	Another name for ci (lyric verse). Some held that ci evolved from shi poetry, hence the name "remnant of poetry".	model:claude-opus-5-5	draft
+來者可追	ㄌㄞˊ ㄓㄜˇ ㄎㄜˇ ㄓㄨㄟ	名	399e69c45e7d	the future can still be shaped、it is not too late for the future	What lies in the future can still be pursued and taken in hand. From the Analects (Weizi).	model:claude-opus-5-5	draft
+蒹	ㄐㄧㄢ	名	39e1e4ac5ada	reed、silver grass	The name of a plant, i.e. di (Amur silver grass), a perennial herb of the family Asteraceae. Its stems are slender, upright and white; its leaves are alternate, long, thin and pointed.	model:claude-opus-5-5	draft
+枒	ㄧㄚˊ	形	39f8bdb105d7	forked、branching	See 枒杈.	model:claude-opus-5-5	draft
+長命百歲	ㄔㄤˊ ㄇㄧㄥˋ ㄅㄞˇ ㄙㄨㄟˋ	動	3b3791a85cc8	to live to a hundred、to live long、to enjoy a long life	To be healthy and long-lived, living to a hundred years old. Often used as a wish for someone's long life.	model:claude-opus-5-5	draft
+肥水不落外人田	ㄈㄟˊ ㄕㄨㄟˇ ㄅㄨˋ ㄌㄨㄛˋ ㄨㄞˋ ㄖㄣˊ ㄊㄧㄢˊ	動	3b5025ce19f6	to keep the benefits within the family、to keep a good thing in the family	(proverb) Figuratively, to keep all the benefits for one's own people, sharing none of them with outsiders.	model:claude-opus-5-5	draft
+懶腰	ㄌㄢˇ ㄧㄠ	名	3c2996c45b8d	stretch、tired body	Tired muscles and bones; a weary body.	model:claude-opus-5-5	draft
+嫡母	ㄉㄧˊ ㄇㄨˇ	名	3c53ee2f322c	father's principal wife	Form of address. In former times, what the children of a concubine called their father's principal wife.	model:claude-opus-5-5	draft
+外祖母	ㄨㄞˋ ㄗㄨˇ ㄇㄨˇ	名	3c55ea99482c	maternal grandmother、grandmother	Form of address. What one calls one's mother's mother; nowadays also called 祖母 (grandmother).	model:claude-opus-5-5	draft
+鑽牛角尖	ㄗㄨㄢ ㄋㄧㄡˊ ㄐㄧㄠˇ ㄐㄧㄢ	動	3cbe274b8c2c	to split hairs、to obsess over trivial problems、to get stuck on a problem	Figuratively, to be stubborn and inflexible, laboriously studying problems that are useless or cannot be solved.	model:claude-opus-5-5	draft
+扇	ㄕㄢˋ	量	3cc337f056ef	panel、leaf、pane	Measure word. A unit for counting board-like or sheet-like objects.	model:claude-opus-5-5	draft
+材質	ㄘㄞˊ ㄓˊ	名	3d2dd2058c94	material、materials	The materials used in industrial design or artistic creation.	model:claude-opus-5-5	draft
+筋	ㄐㄧㄣ	名	3dfe4d0c3a2f	elastic band、rod、bar	Generally, any object that is elastic or stretchable, or is round, long, tough and strong in shape.	model:claude-opus-5-5	draft
+同年	ㄊㄨㄥˊ ㄋㄧㄢˊ	名	3e61b3294382	fellow graduate of the same year、classmate in the imperial exams	In the era of the imperial examinations, a term for those who were on the same list of successful candidates or passed the exam in the same year.	model:claude-opus-5-5	draft
+觥	ㄍㄨㄥ	名	3eb2e8a60f77	horn wine vessel、drinking horn	An ancient drinking vessel made from the horn of a rhinoceros.	model:claude-opus-5-5	draft
+粥	ㄩˋ	名	3ec57412b067	Xunyu	See 葷粥.	model:claude-opus-5-5	draft
+餘音繞梁	ㄩˊ ㄧㄣ ㄖㄠˋ ㄌㄧㄤˊ	形	3f57ab2bc3c6	lingering、haunting、resonant	The lingering sound circles the roof beams and does not go away. Describes music that is beautiful and moving, with a charm that lingers on.	model:claude-opus-5-5	draft
+歸案	ㄍㄨㄟ ㄢˋ	動	40cda01b4501	to file away、to file with a case	To file something with the case it belongs to.	model:claude-opus-5-5	draft
+太	ㄊㄞˋ	名	41023a4c2f61	great-grandparent、wife	Form of address: (1) A respectful term for elders of an extremely high or the highest generation. (2) What others call a man's wife.	model:claude-opus-5-5	draft
+請君入甕	ㄑㄧㄥˇ ㄐㄩㄣ ㄖㄨˋ ㄨㄥˋ	動	415654c5c539	to hoist someone by his own petard、to turn someone's own trick on them	In the Tang dynasty, Zhou Xing interrogated prisoners by putting them in a large jar and roasting it over a fire. Later, the cruel official Lai Junchen used the same method to punish Zhou Xing. Figuratively, to punish someone with the very method he uses against others. From Zhang Zhuo's Chaoye Qianzai of the Tang dynasty.	model:claude-opus-5-5	draft
+佛	ㄈㄨˊ	副	418012c5d435	as if、seemingly	Same as 彿.	model:claude-opus-5-5	draft
+虺	ㄏㄨㄟ	形	41a684caa4b7	exhausted、ill	See 虺隤.	model:claude-opus-5-5	draft
+換手	ㄏㄨㄢˋ ㄕㄡˇ	動	41c9e69b0b14	to switch hands、to swap hands	To change from one hand to the other.	model:claude-opus-5-5	draft
+寒蟬	ㄏㄢˊ ㄔㄢˊ	名	42876c6dcc15	autumn cicada、Meimuna opalifera	Name of an animal. A kind of cicada about an inch long, with black and green markings on the thorax and back and transparent wings with pale birch-colored veins. It usually chirps at dusk in autumn, with a soft, subdued sound.	model:claude-opus-5-5	draft
+表	ㄅㄧㄠˇ	名	435f5851aac7	cousin、cousin on the female side	Cousin relationship. Used for the children of one's father's or grandfather's sisters, or of one's mother's or grandmother's brothers and sisters.	model:claude-opus-5-5	draft
+雰	ㄈㄣ	形	4375f65cac33	heavy、thick	See 雰雰.	model:claude-opus-5-5	draft
+裝潢	ㄓㄨㄤ ㄏㄨㄤˊ	動	43a5ca516e25	to mount、to mount and bind	To mount calligraphy and paintings, or to bind books.	model:claude-opus-5-5	draft
+筆鋒	ㄅㄧˇ ㄈㄥ	名	44334ade6138	edge of a brushstroke、stroke tip	The sharp, angular edges of the strokes in calligraphy.	model:claude-opus-5-5	draft
+不要	ㄅㄨˋ ㄧㄠˋ	動	4471b4b99cc4	to not want、to not need	The opposite of 要 (to want).	model:claude-opus-5-5	draft
+爽	ㄕㄨㄤˇ	動	44abbe197523	to err、to fail、to break	To make a mistake; to go against or break (a promise, etc.).	model:claude-opus-5-5	draft
+過路財神	ㄍㄨㄛˋ ㄌㄨˋ ㄘㄞˊ ㄕㄣˊ	名	44c4407d66bd	person who handles others' money、money handler	A person who handles money or property that does not belong to him.	model:claude-opus-5-5	draft
+眼不見為淨	ㄧㄢˇ ㄅㄨˋ ㄐㄧㄢˋ ㄨㄟˊ ㄐㄧㄥˋ	動	453927d89c77	ignorance is bliss、what you don't see can't hurt you	If you haven't seen it, you can treat it as clean. Usually said to reassure oneself when one suspects that food is unclean.	model:claude-opus-5-5	draft
+見	ㄐㄧㄢˋ	副	455a781ad891	me、to me	Used before a verb to show that the action is directed at oneself, the speaker.	model:claude-opus-5-5	draft
+吃軟不吃硬	ㄔ ㄖㄨㄢˇ ㄅㄨˋ ㄔ ㄧㄥˋ	動	45c39881f022	to yield to coaxing but not force、to respond to kindness, not threats	Figuratively, to accept gentle persuasion but refuse to give in to force or pressure.	model:claude-opus-5-5	draft
+回頭是岸	ㄏㄨㄟˊ ㄊㄡˊ ㄕˋ ㄢˋ	動	4848d9bc9c1a	to repent and be saved、it's never too late to turn back	Figuratively, to correct one's mistakes and make a fresh start; also used to urge someone to turn to good.	model:claude-opus-5-5	draft
+洋裝	ㄧㄤˊ ㄓㄨㄤ	名	4891a58fe339	Western-style binding、modern bookbinding	A method of bookbinding in which the binding stitches are hidden inside the cover, as opposed to traditional thread binding.	model:claude-opus-5-5	draft
+烘雲托月	ㄏㄨㄥ ㄩㄣˊ ㄊㄨㄛ ㄩㄝˋ	名	48ad2177540d	indirect portrayal、using a foil	In painting, shading in the clouds to set off the moon. Later, figuratively, depicting the main point not directly but by touching on things around it, so that it stands out by contrast.	model:claude-opus-5-5	draft
+畫餅充饑	ㄏㄨㄚˋ ㄅㄧㄥˇ ㄔㄨㄥ ㄐㄧ	動	48fee45603bd	to feed on illusions、to fool oneself with empty hopes	Emperor Wen of Wei ordered his minister Lu Yu to recommend men of talent, stressing that they must have real ability and learning, not just a reputation; otherwise it would be like drawing a cake on the ground to satisfy one's hunger: it can be looked at but not eaten. Figuratively, having only an empty name, of no practical use. From the biography of Lu Yu in the Book of Wei, volume 22 of the Records of the Three Kingdoms.	model:claude-opus-5-5	draft
+生吞活剝	ㄕㄥ ㄊㄨㄣ ㄏㄨㄛˊ ㄅㄛ	動	4910eadd0fe3	to copy uncritically、to swallow whole	Figuratively, in scholarship or in learning something, to simply copy other people's experience or results without digesting them.	model:claude-opus-5-5	draft
+互不侵犯	ㄏㄨˋ ㄅㄨˋ ㄑㄧㄣ ㄈㄢˋ	動	4acada8dd0ac	to not encroach on each other、to leave each other alone	To respect each other and not invade or offend the other side.	model:claude-opus-5-5	draft
+偃武修文	ㄧㄢˇ ㄨˇ ㄒㄧㄡ ㄨㄣˊ	動	4b0a6d8169a1	to give up arms and promote culture	To stop military activities and promote culture and education.	model:claude-opus-5-5	draft
+揶	ㄧㄝˊ	綴	4b9ac2e5c5d3	to mock、to ridicule	See 揶揄.	model:claude-opus-5-5	draft
+將錯就錯	ㄐㄧㄤ ㄘㄨㄛˋ ㄐㄧㄡˋ ㄘㄨㄛˋ	動	4ba1f15319c9	to go along with a mistake、to make the best of a mistake	To accept a mistake that has already been made and carry on with it instead of correcting it.	model:claude-opus-5-5	draft
+女人心海底針	ㄋㄩˇ ㄖㄣˊ ㄒㄧㄣ ㄏㄞˇ ㄉㄧˇ ㄓㄣ	名	4bad00bc07a8	a woman's heart is unfathomable、women are fickle	Describes women's thoughts as changeable and as hard to grasp as a needle at the bottom of the sea; usually derogatory.	model:claude-opus-5-5	draft
+不知所終	ㄅㄨˋ ㄓ ㄙㄨㄛˇ ㄓㄨㄥ	動	4bc2087214cf	to vanish without a trace、whereabouts unknown	Not knowing how something ended or where someone went.	model:claude-opus-5-5	draft
+滿眼	ㄇㄢˇ ㄧㄢˇ	形	4c2796c8734d	filling the eyes、as far as the eye can see	Filling the whole of one's eyes.	model:claude-opus-5-5	draft
+圍爐	ㄨㄟˊ ㄌㄨˊ	動	4ce1f92f50dc	to have a New Year's Eve family dinner、to gather for New Year's Eve	Specifically, to gather together as a family on Chinese New Year's Eve.	model:claude-opus-5-5	draft
+熱力	ㄖㄜˋ ㄌㄧˋ	名	4cf0c22f3152	thermal force、heat	The driving force produced by heat energy.	model:claude-opus-5-5	draft
+人心不古	ㄖㄣˊ ㄒㄧㄣ ㄅㄨˋ ㄍㄨˇ	動	4d3beb29f416	morals are not what they used to be、public morals have declined	A lament that people today have lost the honesty and simple goodness of people of the past.	model:claude-opus-5-5	draft
+奸	ㄐㄧㄢ	形	4dd65c19c913	adulterous、illicit	Same as 姦.	model:claude-opus-5-5	draft
+有理走遍天下	ㄧㄡˇ ㄌㄧˇ ㄗㄡˇ ㄅㄧㄢˋ ㄊㄧㄢ ㄒㄧㄚˋ	動	4e1e010c5138	right will prevail、reason prevails everywhere	Reasonable behavior will be accepted everywhere.	model:claude-opus-5-5	draft
+一了百了	ㄧ ㄌㄧㄠˇ ㄅㄞˇ ㄌㄧㄠˇ	動	4ed72afcac3b	to settle everything at once、to end all troubles at once	Once the main matter is resolved, all the other related matters are settled along with it. From Zhuzi Yulei, chapter 8, "General Discussion on the Method of Learning."	model:claude-opus-5-5	draft
+貴人	ㄍㄨㄟˋ ㄖㄣˊ	名	4f95dddade30	imperial concubine、noble lady	A rank of palace lady established by Emperor Guangwu of the Eastern Han, second in status only to the empress. Later dynasties mostly kept the title, though its rank varied. For example, when Empress Dowager Cixi was first chosen to enter the palace by the Xianfeng Emperor, she was given the title Noble Lady Lan.	model:claude-opus-5-5	draft
+滑	ㄍㄨˇ	形	5054f2ee3df7	comical、humorous	The literary reading of sense (1) 4.	model:claude-opus-5-5	draft
+大塊	ㄉㄚˋ ㄎㄨㄞˋ	形	51711d760980	in large chunks、big、chunky	In large pieces or large lumps.	model:claude-opus-5-5	draft
+脊	ㄐㄧˇ	名	51fc4abd1b3b	ridge、spine、back	Generally, the raised, ridge-like back of an object, standing upright in a strip like a spine.	model:claude-opus-5-5	draft
+坷	ㄎㄜˇ	形	520a6b578e4b	bumpy、rough	See 坎坷.	model:claude-opus-5-5	draft
+進士	ㄐㄧㄣˋ ㄕˋ	名	529a68cec380	palace graduate、imperial exam graduate	A degree category of the imperial examination era. Emperor Yang of the Sui set up the jinshi examination to select talent. The Tang and Song continued this system: provincial graduates who passed the examination held by the Ministry of Rites were called jinshi. The Ming and Qing modified it slightly: provincial graduates who passed the metropolitan examination then took the palace examination, and those who passed it were granted the ranks of first class, second class or third class jinshi, all called jinshi.	model:claude-opus-5-5	draft
+此一時彼一時	ㄘˇ ㄧ ㄕˊ ㄅㄧˇ ㄧ ㄕˊ	動	52f7b81c76c3	times have changed、that was then, this is now	Describes how the present situation differs from what it was before.	model:claude-opus-5-5	draft
+縱隊	ㄗㄨㄥ ㄉㄨㄟˋ	名	530e24367a9b	column、army corps	A unit in the organization of an army.	model:claude-opus-5-5	draft
+舴	ㄗㄜˊ	名	5366a92100d1	small boat	See 舴艋.	model:claude-opus-5-5	draft
+便	ㄆㄧㄢˊ	形	53fe34f25243	cheap、fawning、potbellied	See 便宜, 便辟, 便便.	model:claude-opus-5-5	draft
+沒齒難忘	ㄇㄛˋ ㄔˇ ㄋㄢˊ ㄨㄤˋ	動	54509757f39f	to never forget、to remember for the rest of one's life	沒齒 means one's whole life. The phrase means it will never be forgotten.	model:claude-opus-5-5	draft
+忠恕	ㄓㄨㄥ ㄕㄨˋ	名	54d404253bda	loyalty and forgiveness、conscientiousness and consideration	Doing one's utmost wholeheartedly and putting oneself in others' place, thinking of others.	model:claude-opus-5-5	draft
+語	ㄩˇ	名	55deaeeb053e	signals、signs	An action or signal used to convey a message.	model:claude-opus-5-5	draft
+笨鳥先飛	ㄅㄣˋ ㄋㄧㄠˇ ㄒㄧㄢ ㄈㄟ	動	5631d29ab7ed	the slow bird starts early、to start early to make up for slowness	Describes a person of limited ability who, afraid of falling behind, often starts acting before others. Now mostly used as a humble expression about oneself.	model:claude-opus-5-5	draft
+分身乏術	ㄈㄣ ㄕㄣ ㄈㄚˊ ㄕㄨˋ	形	56fcd96f2631	too busy to do anything else、swamped	Extremely busy and unable to attend to anything else.	model:claude-opus-5-5	draft
+皇天不負苦心人	ㄏㄨㄤˊ ㄊㄧㄢ ㄅㄨˋ ㄈㄨˋ ㄎㄨˇ ㄒㄧㄣ ㄖㄣˊ	名	5753db06d612	hard work always pays off、Heaven rewards the diligent	(Proverb) Heaven sees everything and will never fail those who are determined and work hard.	model:claude-opus-5-5	draft
+偷天換日	ㄊㄡ ㄊㄧㄢ ㄏㄨㄢˋ ㄖˋ	動	57655f6eaf05	to hoodwink、to deceive by sleight of hand、to substitute a fake for the real	To secretly replace the genuine with a fake, or to obscure the truth of a matter.	model:claude-opus-5-5	draft
+射	ㄧˋ	名	5772ed255b57	one of the twelve pitch standards	See 無射.	model:claude-opus-5-5	draft
+最拿手	ㄗㄨㄟˋ ㄋㄚˊ ㄕㄡˇ	形	580a1aca14ce	best at、strongest	What one is best at.	model:claude-opus-5-5	draft
+慕名	ㄇㄨˋ ㄇㄧㄥˊ	動	585a97b1e8de	to admire someone's reputation、to be drawn by fame	To admire someone's good reputation.	model:claude-opus-5-5	draft
+開卷有益	ㄎㄞ ㄐㄩㄢˋ ㄧㄡˇ ㄧˋ	動	5875de26b1e4	reading is always beneficial、books always teach something	Opening a book and reading brings benefit.	model:claude-opus-5-5	draft
+倍數	ㄅㄟˋ ㄕㄨˋ	名	5893fb139095	multiple、doubling	An amount that has been doubled.	model:claude-opus-5-5	draft
+敏	ㄇㄧㄣˇ	副	58ad95bdb322	diligently、industriously	Diligently; industriously.	model:claude-opus-5-5	draft
+師弟	ㄕ ㄉㄧˋ	名	5aad9e6afad9	junior fellow student、younger male schoolmate	Form of address: (1) A male who studies under the same teacher and is younger than oneself or began studying later. (2) A son of one's teacher, or a male student of one's parent, who is younger than oneself.	model:claude-opus-5-5	draft
+戈	ㄍㄜ	名	5b5a8d2e0ea0	dagger-axe、halberd	An ancient weapon: a flat-headed halberd with a long shaft and a horizontal blade.	model:claude-opus-5-5	draft
+物以稀為貴	ㄨˋ ㄧˇ ㄒㄧ ㄨㄟˊ ㄍㄨㄟˋ	名	5bd1bf782486	scarcity makes things precious、the rarer, the dearer	When something is scarce, it seems valuable.	model:claude-opus-5-5	draft
+言多必失	ㄧㄢˊ ㄉㄨㄛ ㄅㄧˋ ㄕ	名	5bf657c3bcdf	he who talks much errs much、too much talk leads to mistakes	If you talk too much, you are bound to say something wrong at some point.	model:claude-opus-5-5	draft
+鈷	ㄍㄨˇ	名	5c2401891c4b	iron pot、flat iron	See 鈷鉧.	model:claude-opus-5-5	draft
+欲擒故縱	ㄩˋ ㄑㄧㄣˊ ㄍㄨˋ ㄗㄨㄥˋ	動	5c3377410c01	to give rope in order to catch、to play cat and mouse	Wanting to capture or control someone, one deliberately loosens one's grip first so that the other relaxes their guard and is more easily brought under control.	model:claude-opus-5-5	draft
+城門失火，殃及池魚	ㄔㄥˊ ㄇㄣˊ ㄕ ㄏㄨㄛˇ ㄧㄤ ㄐㄧˊ ㄔˊ ㄩˊ	名	5c57e0a0697c	innocent bystanders get hurt、to suffer collateral damage	殃 means harm or disaster. 池魚 is said by some to be a person's name, Chi Zhongyu, from the story of a fire at the city gate of Song that spread to his house and burned him to death. Others say that when the city gate of Song caught fire, people took water from the moat to put it out, and the fish in the moat died when it dried up. Figuratively, being harmed by getting caught up in something through no fault of one's own.	model:claude-opus-5-5	draft
+吃裡扒外	ㄔ ㄌㄧˇ ㄆㄚˊ ㄨㄞˋ	動	5d70212a4cbd	to bite the hand that feeds one、to betray one's own side	吃裡 means living off one's own people; 扒外 means stealing property from one's own family to give to outsiders. Figuratively, being disloyal to the group one belongs to and helping outsiders instead.	model:claude-opus-5-5	draft
+浪	ㄌㄤˋ	名	5dd9c16a7733	blue-green water、dark blue	See 滄浪.	model:claude-opus-5-5	draft
+開銷	ㄎㄞ ㄒㄧㄠ	動	5e8285575a7f	to spend、to pay expenses、to defray	To spend money; to pay expenses.	model:claude-opus-5-5	draft
+十二萬分	ㄕˊ ㄦˋ ㄨㄢˋ ㄈㄣ	副	5ee6b898d7ff	extremely、utterly、with all one's heart	Describes the highest possible degree.	model:claude-opus-5-5	draft
+深明大義	ㄕㄣ ㄇㄧㄥˊ ㄉㄚˋ ㄧˋ	形	5efa737dde63	reasonable、understanding、sensible	Describes a person who readily understands what is right and reasonable.	model:claude-opus-5-5	draft
+頭部	ㄊㄡˊ ㄅㄨˋ	名	5fd6ae376bb1	top、resistance level	Stock market term. When a share price rises to a certain level and then falls back because it meets resistance for some reason, this price range is called the "top."	model:claude-opus-5-5	draft
+風雲際會	ㄈㄥ ㄩㄣˊ ㄐㄧˋ ㄏㄨㄟˋ	名	604b37cd9c94	a meeting of talent and opportunity、a talent finding a wise ruler	The ancients believed that wind follows the tiger and clouds follow the dragon, and used this as a figure for talented people. The phrase means a talented person meeting a wise ruler and being put to use by his times, just as the wind meets the tiger and the clouds meet the dragon.	model:claude-opus-5-5	draft
+分心	ㄈㄣ ㄒㄧㄣ	動	60517852ac12	to divert one's attention、to attend to something else as well	To devote part of one's energy to something else at the same time.	model:claude-opus-5-5	draft
+因循苟且	ㄧㄣ ㄒㄩㄣˊ ㄍㄡˇ ㄑㄧㄝˇ	形	606c8a01b736	perfunctory、complacent and sloppy	Sticking to old habits, not seeking improvement, and doing things carelessly and perfunctorily.	model:claude-opus-5-5	draft
+彳	ㄔˋ	動	607d15c6addc	to walk slowly、to plod	See 彳亍.	model:claude-opus-5-5	draft
+餘生	ㄩˊ ㄕㄥ	名	60d700118acb	survival、a life spared	A life that has survived (a disaster).	model:claude-opus-5-5	draft
+夙興夜寐	ㄙㄨˋ ㄒㄧㄥ ㄧㄝˋ ㄇㄟˋ	動	6109ebae65a6	to rise early and retire late、to work diligently	夙 means early; 興 means to get up; 寐 means to sleep. 夙興夜寐 means getting up early and going to bed late. Figuratively, being hardworking. From the Book of Songs, "Minor Odes: Xiao Wan."	model:claude-opus-5-5	draft
+不是	ㄅㄨˋ ㄕˋ	副	615755595f07	no、not so	Not so; no.	model:claude-opus-5-5	draft
+法網恢恢，疏而不漏	ㄈㄚˇ ㄨㄤˇ ㄏㄨㄟ ㄏㄨㄟ ㄕㄨ ㄦˊ ㄅㄨˋ ㄌㄡˋ	動	620bd46775c7	justice has a long arm、no criminal escapes the law	Criminals can hardly stay out of the law's reach forever; in the end they must face legal punishment.	model:claude-opus-5-5	draft
+準	ㄓㄨㄣˇ	形	62101cc2ab48	accurate、precise	Correct; precise.	model:claude-opus-5-5	draft
+即日	ㄐㄧˊ ㄖˋ	副	6211b56bb51a	in a few days、shortly、soon	In the near future; within the next few days.	model:claude-opus-5-5	draft
+逢	ㄆㄥˊ	名	62ba210e1105	Peng	A surname.	model:claude-opus-5-5	draft
+年年有餘	ㄋㄧㄢˊ ㄋㄧㄢˊ ㄧㄡˇ ㄩˊ	名	62c6b98de074	may you have surplus every year、prosperity year after year	Having a surplus every year. An auspicious phrase commonly used at New Year.	model:claude-opus-5-5	draft
+拉麵	ㄌㄚ ㄇㄧㄢˋ	動	62cd2fa00651	to pull noodles、to hand-stretch noodles	To stretch dough by hand, fold it in half, dust it with dry flour, and stretch it again.	model:claude-opus-5-5	draft
+涼拌	ㄌㄧㄤˊ ㄅㄢˋ	動	634cb88133c3	to dress cold food、to toss cold dishes with dressing	To prepare food by mixing cold dishes with seasonings and dressings.	model:claude-opus-5-5	draft
+焚膏繼晷	ㄈㄣˊ ㄍㄠ ㄐㄧˋ ㄍㄨㄟˇ	動	63a9f30bf7cd	to burn the midnight oil、to work day and night	膏 means oil or fat, used here to refer to lamps and candles; 晷 means the sun's shadow or sunlight. The phrase means burning lamps and candles until daylight appears. It describes working hard day and night without stopping. From Han Yu's "Jin Xue Jie" of the Tang dynasty.	model:claude-opus-5-5	draft
+趕快	ㄍㄢˇ ㄎㄨㄞˋ	副	6487c9bcf4f0	quickly、at once、hurriedly	Quickly; with increased speed.	model:claude-opus-5-5	draft
+鍍金	ㄉㄨˋ ㄐㄧㄣ	動	648c9657fc53	to gain superficial credentials、to gild one's reputation	A mocking term for someone who goes somewhere for further study or training and then becomes smug and thinks himself superior to others, though in fact he has only an empty reputation and no real ability or learning.	model:claude-opus-5-5	draft
+毋枉毋縱	ㄨˊ ㄨㄤˇ ㄨˊ ㄗㄨㄥˋ	動	64baefd56f9d	to be strictly impartial、to judge fairly	To neither wrongly accuse good people nor let bad people go unpunished.	model:claude-opus-5-5	draft
+合	ㄍㄜˇ	量	64e3834f2ed9	ge、deciliter	A measure word: a unit of volume. In the metric system, one ge equals one tenth of a liter.	model:claude-opus-5-5	draft
+攻心	ㄍㄨㄥ ㄒㄧㄣ	動	6503efb1defe	to be overwhelmed、to be overcome	Describes being extremely agitated emotionally, or an illness being very severe.	model:claude-opus-5-5	draft
+一時之間	ㄧ ㄕˊ ㄓ ㄐㄧㄢ	副	653c1e146915	for a moment、momentarily、for a while	Describes a very short period of time.	model:claude-opus-5-5	draft
+朵	ㄉㄨㄛˇ	動	65c313acacc4	to move	To move.	model:claude-opus-5-5	draft
+申	ㄕㄣ	名	663ba6e05e16	shen、ninth Earthly Branch	The ninth of the twelve Earthly Branches.	model:claude-opus-5-5	draft
+好事多磨	ㄏㄠˇ ㄕˋ ㄉㄨㄛ ㄇㄛˊ	動	67860c0e2aed	good things come hard、the road to happiness is rocky	The good things one longs for often come true only after many setbacks.	model:claude-opus-5-5	draft
+黿	ㄩㄢˊ	名	67faa07dcb52	Asian giant softshell turtle、giant softshell turtle	An animal of the softshell turtle family, class Reptilia. It resembles a softshell turtle but is larger, with a nearly round, dark green carapace scattered with small warts and a white underside. The outer edges of the forelimbs and the webbing are white. It lives in rivers and is found in Yunnan, Guangdong, Guangxi, Fujian, Zhejiang and other parts of mainland China.	model:claude-opus-5-5	draft
+楞	ㄌㄥˊ	名	6815f4a7c14c	Buddhist transliteration character	A character used in translating Buddhist scriptures.	model:claude-opus-5-5	draft
+尋	ㄒㄩㄣˊ	量	692a1d4d1d26	fathom	A measure word: an ancient unit of length equal to eight chi.	model:claude-opus-5-5	draft
+門	ㄇㄣˊ	量	69679ad162d6	measure word for subjects、measure word for cannons、measure word for relatives	A measure word: (1) used for academic subjects, skills and fields; (2) used for cannons; (3) used for families of relatives.	model:claude-opus-5-5	draft
+彼一時，此一時	ㄅㄧˇ ㄧ ㄕˊ ㄘˇ ㄧ ㄕˊ	動	6a280c375f3f	times have changed、that was then, this is now	That was one time, and this is another. When the times are different, the circumstances are different, and the two cannot be compared.	model:claude-opus-5-5	draft
+鞭	ㄅㄧㄢ	名	6b41e5902872	whip-like object、rod	A long, thin object resembling a whip.	model:claude-opus-5-5	draft
+柄	ㄅㄧㄥˇ	名	6d1e14de66b3	leverage、something to use against one、butt of jokes	Words or actions that others can use to attack or blackmail someone, or that become a subject of ridicule.	model:claude-opus-5-5	draft
+蛉	ㄌㄧㄥˊ	名	6d8b82267bcb	green caterpillar、adopted son	See 螟蛉.	model:claude-opus-5-5	draft
+箜	ㄎㄨㄥ	名	6d8b841461f4	konghou、ancient harp	See 箜篌.	model:claude-opus-5-5	draft
+碌	ㄌㄨˋ	副	6dbed0792e94	busily、laboriously	See 碌碌.	model:claude-opus-5-5	draft
+彷	ㄆㄤˊ	動	6dd8d86f5878	to hesitate、to wander	See 彷徨.	model:claude-opus-5-5	draft
+冤家路窄	ㄩㄢ ㄐㄧㄚ ㄌㄨˋ ㄓㄞˇ	動	6e785236747f	enemies are bound to meet、it's a small world	One is all the more likely to run into an enemy or someone one does not want to see, with no way to avoid them.	model:claude-opus-5-5	draft
+婕	ㄐㄧㄝˊ	名	6eda5a09b8b1	imperial concubine	See 婕妤.	model:claude-opus-5-5	draft
+聞所未聞	ㄨㄣˊ ㄙㄨㄛˇ ㄨㄟˋ ㄨㄣˊ	形	6ef2ded7651a	unheard of、never heard of before	Unheard of: describing something one hears that one has never heard before.	model:claude-opus-5-5	draft
+汪	ㄨㄤ	名	6f202e3b000b	pool、pond	A pool.	model:claude-opus-5-5	draft
+旎	ㄋㄧˇ	形	706272009811	charming、enchanting	See 旖旎.	model:claude-opus-5-5	draft
+得寸進尺	ㄉㄜˊ ㄘㄨㄣˋ ㄐㄧㄣˋ ㄔˇ	動	70d7d7a8911d	to take a mile when given an inch、to be insatiable	Figuratively, to be insatiably greedy.	model:claude-opus-5-5	draft
+自營	ㄗˋ ㄧㄥˊ	動	726964096b35	to run on one's own、to operate independently	To run or manage something oneself.	model:claude-opus-5-5	draft
+偷雞不著蝕把米	ㄊㄡ ㄐㄧ ㄅㄨˋ ㄓㄠˊ ㄕˊ ㄅㄚˇ ㄇㄧˇ	動	727a1d0cbf2d	to go for wool and come back shorn、to backfire	(Proverb) Figuratively, to try to gain an advantage but end up suffering a loss instead.	model:claude-opus-5-5	draft
+社會心理	ㄕㄜˋ ㄏㄨㄟˋ ㄒㄧㄣ ㄌㄧˇ	名	72861240c0f1	public mood、collective mentality、social mindset	The shared psychology of the people of a whole society.	model:claude-opus-5-5	draft
+早知今日，何必當初	ㄗㄠˇ ㄓ ㄐㄧㄣ ㄖˋ ㄏㄜˊ ㄅㄧˋ ㄉㄤ ㄔㄨ	動	728edc27ab17	if only I had known、too late for regrets	To regret one's past mistakes; implies that regret now comes too late.	model:claude-opus-5-5	draft
+頓首	ㄉㄨㄣˋ ㄕㄡˇ	動	730692e2db4c	respectfully yours、with a bow	In old-style letters, a polite expression showing respect for the recipient.	model:claude-opus-5-5	draft
+囫	ㄏㄨˊ	形	734e58429ab9	whole、entire	See 囫圇.	model:claude-opus-5-5	draft
+孺子可教	ㄖㄨˊ ㄗˇ ㄎㄜˇ ㄐㄧㄠˋ	形	746ed3930bd7	teachable、promising、worth teaching	Used to praise a young person as worth teaching and capable of being developed. From Records of the Grand Historian, Volume 55, Hereditary House of the Marquis of Liu.	model:claude-opus-5-5	draft
+術業有專攻	ㄕㄨˋ ㄧㄝˋ ㄧㄡˇ ㄓㄨㄢ ㄍㄨㄥ	動	7471634e4ae7	each has his own specialty、to specialize in a field	To have knowledge or skill in a particular field of specialty.	model:claude-opus-5-5	draft
+廳	ㄊㄧㄥ	名	750c4f5afbd5	subprefecture	In the Qing dynasty, a local administrative unit set up under a prefecture, ranking equal to a department or county; for example, in Taiwan the Qing set up Tamsui Subprefecture, Kavalan Subprefecture, etc.	model:claude-opus-5-5	draft
+來信	ㄌㄞˊ ㄒㄧㄣˋ	動	75788e794896	to write in、to send a letter	To write a letter to someone.	model:claude-opus-5-5	draft
+漁翁得利	ㄩˊ ㄨㄥ ㄉㄜˊ ㄌㄧˋ	動	75eb21dd644f	a third party profits、the onlooker benefits	Figuratively, when two sides are locked in a dispute, a third party benefits.	model:claude-opus-5-5	draft
+探囊取物	ㄊㄢˋ ㄋㄤˊ ㄑㄩˇ ㄨˋ	形	7637267b6ca1	as easy as pie、in the bag、child's play	Figuratively, something extremely easy to do.	model:claude-opus-5-5	draft
+輊	ㄓˋ	名	76902e20e030	low rear of a carriage	See 軒輊.	model:claude-opus-5-5	draft
+鉧	ㄇㄨˇ	名	76c2d4ea5136	flat iron pot	See 鈷鉧.	model:claude-opus-5-5	draft
+瞞上欺下	ㄇㄢˊ ㄕㄤˋ ㄑㄧ ㄒㄧㄚˋ	動	76c90e8c141f	to deceive superiors, bully inferiors	To deceive one's superiors and oppress one's subordinates.	model:claude-opus-5-5	draft
+死亡	ㄙˇ ㄨㄤˊ	動	77751b321013	to die、to pass away	To lose one's life.	model:claude-opus-5-5	draft
+乳	ㄖㄨˇ	名	77954aec7c90	breast	Breast; a short form of the word for breast.	model:claude-opus-5-5	draft
+生菜	ㄕㄥ ㄘㄞˋ	名	77d437e509e2	raw vegetables、salad greens	Vegetables that have not been cooked.	model:claude-opus-5-5	draft
+萄	ㄊㄠˊ	名	780afd7f1af8	grape	See 葡萄.	model:claude-opus-5-5	draft
+寡	ㄍㄨㄚˇ	代	787aba82158e	I、we	Short for 寡人, the term used by kings and feudal lords in ancient times to refer to themselves.	model:claude-opus-5-5	draft
+師兄	ㄕ ㄒㄩㄥ	名	79c3aad7dc01	senior fellow student、senior fellow disciple、teacher's son	Term of address: (1) A male who studies under the same teacher and is older than oneself or began studying earlier. (2) A son of one's teacher, or a male student of one's parents, who is older than oneself.	model:claude-opus-5-5	draft
+圇	ㄌㄨㄣˊ	形	79c41c811d23	whole、in one piece	See 囫圇.	model:claude-opus-5-5	draft
+比重	ㄅㄧˇ ㄓㄨㄥˋ	名	7abf6f9442aa	specific gravity、relative density	The ratio of an object's weight to its volume. For example, the specific gravity of water is 1, and that of mercury is 13.59.	model:claude-opus-5-5	draft
+旖	ㄧˇ	形	7acd963b353d	charming、graceful	See 旖旎.	model:claude-opus-5-5	draft
+腦中樞	ㄋㄠˇ ㄓㄨㄥ ㄕㄨ	名	7ba75b4ed5eb	brain center、central nervous system of the brain	A part of the nervous system of vertebrates.	model:claude-opus-5-5	draft
+安步當車	ㄢ ㄅㄨˋ ㄉㄤ ㄔㄜ	動	7c201d7d547f	to walk instead of riding、to stroll at a leisurely pace	To walk slowly, treating it as riding in a carriage. Describes being leisurely, relaxed and unhurried. Based on the Strategies of the Warring States (Qi Strategies IV).	model:claude-opus-5-5	draft
+在商言商	ㄗㄞˋ ㄕㄤ ㄧㄢˊ ㄕㄤ	動	7cb4e7561f16	business is business、to talk business as a businessman	People in business all speak from a business standpoint.	model:claude-opus-5-5	draft
+甫	ㄈㄨˇ	名	7d0f3e025e24	courtesy name、style name	See 臺甫.	model:claude-opus-5-5	draft
+單軌	ㄉㄢ ㄍㄨㄟˇ	名	7d1a4593ebbf	single track、single-track line	A railway or similar line that allows only one vehicle to pass at a time, so that trains traveling in opposite directions must pass each other at designated places.	model:claude-opus-5-5	draft
+眾口鑠金	ㄓㄨㄥˋ ㄎㄡˇ ㄕㄨㄛˋ ㄐㄧㄣ	動	7d24ae1b3b3c	rumors can confuse right and wrong、many voices can melt metal	鑠 means to melt. The phrase originally meant that when many people say the same thing, their combined force is enough to melt metal and stone. It later came to mean that when many people talk, they can confuse right and wrong. From the Discourses of the States (Discourses of Zhou II).	model:claude-opus-5-5	draft
+一言以蔽之	ㄧ ㄧㄢˊ ㄧˇ ㄅㄧˋ ㄓ	副	7d3c397973c6	in a word、in a nutshell、in short	In a word; summing it all up in a single sentence.	model:claude-opus-5-5	draft
+前倨後恭	ㄑㄧㄢˊ ㄐㄩˋ ㄏㄡˋ ㄍㄨㄥ	形	7db6db52b818	arrogant at first, then deferential、snobbish	Arrogant and rude at first, then humble and respectful later. Describes treating people according to their status and changing one's attitude quickly. Based on the Strategies of the Warring States (Qin Strategies I).	model:claude-opus-5-5	draft
+即可	ㄐㄧˊ ㄎㄜˇ	動	7e40c8527b0e	can then、will suffice、is all it takes	Then one can; that is enough.	model:claude-opus-5-5	draft
+曲	ㄑㄩˇ	名	7ea5071aa64d	Yuan verse、Chinese song-verse	A form of classical Chinese rhymed verse. It developed under the influence of folk songs, has more flexible sentence patterns than ci poetry, and its wording and rhymes are close to the spoken language. It is divided into two kinds: sanqu (non-dramatic songs) and juqu (dramatic songs). Because it flourished in the Yuan dynasty, it is also called Yuan qu.	model:claude-opus-5-5	draft
+鬥牛	ㄉㄡˋ ㄋㄧㄡˊ	名	7f509f23724f	pickup basketball game	See 正集團.	model:claude-opus-5-5	draft
+跽	ㄐㄧˋ	動	7f5ec195309d	to kneel upright、to kneel	To kneel upright. In ancient times, sitting with both knees on the ground and resting on the heels was called 坐; keeping the body straight without the thighs touching the heels was called 跪; kneeling while raising the body and straightening the back was called 跽.	model:claude-opus-5-5	draft
+如人飲水，冷暖自知	ㄖㄨˊ ㄖㄣˊ ㄧㄣˇ ㄕㄨㄟˇ ㄌㄥˇ ㄋㄨㄢˇ ㄗˋ ㄓ	動	7faca2ac7dad	to learn by personal experience、to know best from experience	A metaphor meaning that one must experience something personally to truly understand it.	model:claude-opus-5-5	draft
+霖	ㄌㄧㄣˊ	名	7fe43862ea85	continuous rain、prolonged rain	Rain that falls continuously for three days or more.	model:claude-opus-5-5	draft
+站牌	ㄓㄢˋ ㄆㄞˊ	名	7ff823d686a6	bus stop sign、station sign	A sign set up for public transportation that shows the name of the stop, where vehicles briefly stop and passengers get on and off.	model:claude-opus-5-5	draft
+錦上添花	ㄐㄧㄣˇ ㄕㄤˋ ㄊㄧㄢ ㄏㄨㄚ	動	80c7695bcb71	to make something good even better、to add the finishing touch	錦 means decorated silk fabric. The phrase means embroidering flowers onto silk fabric that already has colorful patterns. Figuratively, to make something that is already good even better.	model:claude-opus-5-5	draft
+隻	ㄓ	量	80eb64f66d1a	measure word for animals、measure word for objects	Measure word: (1) Used for birds, beasts and other animals. (2) Used for counting items or objects.	model:claude-opus-5-5	draft
+佝	ㄎㄡˋ	形	80f3845a6f91	hunchbacked、stooped	See 佝僂.	model:claude-opus-5-5	draft
+自	ㄗˋ	副	81400b9388fb	naturally、of course	Naturally; as a matter of course.	model:claude-opus-5-5	draft
+万	ㄇㄛˋ	名	81cddd69a64d	Moqi、part of the surname Moqi	See 万俟.	model:claude-opus-5-5	draft
+什麼	ㄕㄣˊ ˙ㄇㄜ	代	81ea515d8664	what、what do you mean	An indefinite interrogative word.	model:claude-opus-5-5	draft
+汕	ㄕㄢˋ	名	821d1a81d624	Shantou	See 汕頭.	model:claude-opus-5-5	draft
+不入虎穴，焉得虎子	ㄅㄨˋ ㄖㄨˋ ㄏㄨˇ ㄒㄩㄝˋ ㄧㄢ ㄉㄜˊ ㄏㄨˇ ㄗˇ	名	8250e23416f6	nothing ventured, nothing gained、no risk, no reward	(proverb) If you do not go deep into danger, you cannot reach your goal.	model:claude-opus-5-5	draft
+虎	ㄏㄨ	形	8264b6f1f418	careless、sloppy	See 馬虎.	model:claude-opus-5-5	draft
+氏	ㄕˋ	名	826d8b2a3708	honorific for a notable person、honorific for a scholar	A title for a person who is learned in a specialty or who has a good reputation.	model:claude-opus-5-5	draft
+儸	ㄌㄨㄛˊ	名	82b58375e2bb	Lolo	See 儸儸.	model:claude-opus-5-5	draft
+雙語	ㄕㄨㄤ ㄩˇ	名	8374bb62c9f6	two languages、bilingual	Two languages.	model:claude-opus-5-5	draft
+自撰	ㄗˋ ㄓㄨㄢˋ	動	83fb6490cfc1	to write oneself、to author personally	To write an article or piece of writing oneself.	model:claude-opus-5-5	draft
+巴巴	ㄅㄚ ㄅㄚ	綴	8411b081e6a9	sticky、stuck together	Describes the appearance of things sticking together.	model:claude-opus-5-5	draft
+染缸	ㄖㄢˇ ㄍㄤ	名	8431fe4e8aee	corrupting environment、bad influence	A figure of speech for an environment that easily changes a person's character.	model:claude-opus-5-5	draft
+拆字	ㄔㄞ ㄗˋ	名	84d211a9b4e6	character decomposition、breaking down characters	In shape-based input methods of Chinese computer systems, the analysis of each character into its shape codes. For example, in the Cangjie input method, the character 分 can be broken down into the codes 金, 尸 and 竹.	model:claude-opus-5-5	draft
+枋	ㄈㄤ	名	85108e461d38	Fang	A character used in place names.	model:claude-opus-5-5	draft
+三十六計	ㄙㄢ ㄕˊ ㄌㄧㄡˋ ㄐㄧˋ	名	85646c9010d9	the Thirty-Six Stratagems、every trick in the book	Thirty-six was originally not an exact number, but described a great many stratagems. Later, people fond of such things made associations and took many four-character idioms to make up an actual count of thirty-six, with names such as: 瞞天過海, 圍魏救趙, 借刀殺人, 以逸待勞, 趁火打劫, 聲東擊西, 無中生有, 暗度陳倉, 隔岸觀火, 笑裡藏刀, 李代桃僵, 順手牽羊, 打草驚蛇, 借屍還魂, 調虎離山, 欲擒故縱, 拋磚引玉, 擒賊擒王, 釜底抽薪, 混水摸魚, 金蟬脫殼, 關門捉賊, 遠交近攻, 假道伐虢, 偷梁換柱, 指桑罵槐, 假痴不癲, 上屋抽梯, 樹上開花, 反客為主, 美人計 (the beauty trap), 空城計 (the empty fort strategy), 反間計 (sowing discord), 苦肉計 (self-injury to win trust), 連環計 (chained stratagems), 走為上計 (if all else fails, retreat), and so on.	model:claude-opus-5-5	draft
+蘭	ㄌㄢˊ	名	85ee123e9bef	Lan	A surname.	model:claude-opus-5-5	draft
+殺雞焉用牛刀	ㄕㄚ ㄐㄧ ㄧㄢ ㄩㄥˋ ㄋㄧㄡˊ ㄉㄠ	名	867fd0a9656c	why use a sledgehammer to crack a nut	Why use a knife for slaughtering oxen to kill a chicken? A figure of speech meaning that handling a small matter does not require great talent. From the Analects, "Yang Huo".	model:claude-opus-5-5	draft
+紫丁香	ㄗˇ ㄉㄧㄥ ㄒㄧㄤ	名	869edf4a317b	lilac、common lilac	A plant of the genus Syringa in the olive family (Oleaceae). An ornamental shrub with elliptic to ovate leaves; the leaves and twigs have short hairs. Its flowers are violet and fragrant, and can be used to make perfume.	model:claude-opus-5-5	draft
+喇	ㄌㄚˇ	綴	86efd1bdd2d3	syllable used in transliterations	See 喇叭, 喇嘛.	model:claude-opus-5-5	draft
+鄯	ㄕㄢˋ	名	870086a17c7a	Shanshan	See 鄯善.	model:claude-opus-5-5	draft
+見諒	ㄐㄧㄢˋ ㄌㄧㄤˋ	動	8713d8a8ce19	to forgive、please excuse	To ask someone for forgiveness.	model:claude-opus-5-5	draft
+巧固球	ㄑㄧㄠˇ ㄍㄨˋ ㄑㄧㄡˊ	名	882b941ed28e	tchoukball ball	The ball used in the sport of tchoukball. It is round, 56 to 60 cm in circumference, weighs 400 to 467 g, and is very bouncy when inflated.	model:claude-opus-5-5	draft
+平	ㄆㄧㄥˊ	名	8885fe8e5553	level tone	One of the tones of Chinese; refers to the level tone.	model:claude-opus-5-5	draft
+前功盡棄	ㄑㄧㄢˊ ㄍㄨㄥ ㄐㄧㄣˋ ㄑㄧˋ	動	894ac307ccc1	to waste all previous efforts、to have all one's work go to waste	To throw away entirely the results one has worked hard to build up.	model:claude-opus-5-5	draft
+家	ㄐㄧㄚ	形	899bf8c1c680	my	A humble term used when speaking to others of one's own elder relatives.	model:claude-opus-5-5	draft
+碾米	ㄋㄧㄢˇ ㄇㄧˇ	動	8a24df5b7433	to mill rice、to husk rice	To crush unhusked rice or remove its husks.	model:claude-opus-5-5	draft
+上梁不正下梁歪	ㄕㄤˋ ㄌㄧㄤˊ ㄅㄨˋ ㄓㄥˋ ㄒㄧㄚˋ ㄌㄧㄤˊ ㄨㄞ	名	8a253ae548dd	a crooked top beam bends the lower one、as the elders do, so the young follow	Figuratively, when those in higher positions or elders behave improperly, those below them or the younger generation are influenced and also behave improperly.	model:claude-opus-5-5	draft
+藝苑	ㄧˋ ㄩㄢˋ	名	8a4d3be64eb4	arts center、artistic circles、literary and art world	A place where literature and the arts are gathered together.	model:claude-opus-5-5	draft
+抱不平	ㄅㄠˋ ㄅㄨˋ ㄆㄧㄥˊ	動	8a54c4eb2d87	to be indignant at an injustice、to stand up for someone wronged	To feel angry and indignant about something that has happened to someone else.	model:claude-opus-5-5	draft
+牋	ㄐㄧㄢ	名	8ac8ddc87c77	letter paper、note、annotation	Same as 箋.	model:claude-opus-5-5	draft
+茂	ㄇㄠˋ	形	8b87934f4b92	rich and fine、excellent	Rich and beautiful.	model:claude-opus-5-5	draft
+繼室	ㄐㄧˋ ㄕˋ	名	8b9615b1f817	second wife、widower's second wife	A wife married after the death of one's first wife.	model:claude-opus-5-5	draft
+任重道遠	ㄖㄣˋ ㄓㄨㄥˋ ㄉㄠˋ ㄩㄢˇ	動	8d15ae428e7d	to shoulder a heavy, long-term task、to have a long way to go	To carry a heavy load over a long road. Figuratively, to bear an important task over a long period of time.	model:claude-opus-5-5	draft
+莪	ㄜˊ	名	8d70328765e1	Artemisia、mugwort	See 莪蒿.	model:claude-opus-5-5	draft
+不出	ㄅㄨˋ ㄔㄨ	助	8eada08dae10	unable to、cannot	Used after a verb to indicate that something is beyond one's ability.	model:claude-opus-5-5	draft
+比數	ㄅㄧˇ ㄕㄨˋ	名	8f7b3fffd76d	score	The ratio of the two sides' points in a competition.	model:claude-opus-5-5	draft
+成竹在胸	ㄔㄥˊ ㄓㄨˊ ㄗㄞˋ ㄒㄩㄥ	動	9047761f27de	to have a well-thought-out plan、to have a clear idea in mind	Figuratively, to have firm views on how to handle a matter, or to have already worked out a thorough plan in one's mind. Derived from a poem by Chao Buzhi of the Song dynasty.	model:claude-opus-5-5	draft
+數來寶	ㄕㄨˇ ㄌㄞˊ ㄅㄠˇ	名	90bab202dbc0	shulaibao、clapper ballad	A form of folk performing art popular throughout northern China. One or two performers beat time with bamboo clappers or an ox thighbone hung with brass bells while speaking and singing. Originally performers recited along the streets, improvising lyrics inspired by what they saw, much like doggerel; later it moved into small theaters, its content changed somewhat, and some performers sang folk legends and historical stories.	model:claude-opus-5-5	draft
+遊蹤	ㄧㄡˊ ㄗㄨㄥ	名	91948f021ab1	travels、traces of one's travels	The course or whereabouts of one's travels.	model:claude-opus-5-5	draft
+是	ㄕˋ	副	9262b923f0a4	indeed、it is ... that	Used for emphasis in a sentence.	model:claude-opus-5-5	draft
+大展	ㄉㄚˋ ㄓㄢˇ	動	92e2b393ede3	to fully display、to develop greatly	To develop or display greatly.	model:claude-opus-5-5	draft
+大開方便之門	ㄉㄚˋ ㄎㄞ ㄈㄤ ㄅㄧㄢˋ ㄓ ㄇㄣˊ	動	937dd932ee57	to make things easy for others、to open the door wide	Figuratively, to give people convenience.	model:claude-opus-5-5	draft
+胸有成竹	ㄒㄩㄥ ㄧㄡˇ ㄔㄥˊ ㄓㄨˊ	動	939c7eccf4cb	to have a well-thought-out plan、to be confident of success	Originally, to have a complete image of the bamboo in one's mind before painting it. Later, figuratively, to have a thorough plan and be sure of success. Derived from a poem by Chao Buzhi of the Song dynasty.	model:claude-opus-5-5	draft
+巡捕	ㄒㄩㄣˊ ㄅㄨˇ	名	94258c479e01	patrol officer、police official	Name of official posts in former times: (1) In the Qing dynasty, an official who maintained public order in the capital. (2) In the Qing dynasty, a subordinate of a general, governor-general, or provincial governor, divided into civil and military types: civil ones handled the transmission of orders, military ones handled policing.	model:claude-opus-5-5	draft
+嚕	ㄌㄨ	形	94f027127acb	long-winded、wordy	See 嚕囌.	model:claude-opus-5-5	draft
+打滾	ㄉㄚˇ ㄍㄨㄣˇ	動	95dc35b61c25	to knock about、to make one's way in	To rise and fall while dealing with things in a certain sphere.	model:claude-opus-5-5	draft
+自由戀愛	ㄗˋ ㄧㄡˊ ㄌㄧㄢˋ ㄞˋ	名	962ee8c13398	love match、marrying for love、freedom to choose a partner	A romantic relationship based solely on the two people's feelings for each other, unconstrained by gender, family, religion, or wealth.	model:claude-opus-5-5	draft
+平安夜	ㄆㄧㄥˊ ㄢ ㄧㄝˋ	名	96b70f6bbd9a	Christmas Eve	The evening of December 24 each year, the night before Christmas.	model:claude-opus-5-5	draft
+登高	ㄉㄥ ㄍㄠ	動	9775aa62c1c0	to climb heights on Double Ninth、to climb a mountain	To follow the custom of climbing mountains on the Double Ninth Festival, the ninth day of the ninth lunar month.	model:claude-opus-5-5	draft
+得罪	ㄉㄜˊ ㄗㄨㄟˋ	動	984799d3b507	excuse me、sorry for any offense	A polite expression of apology to someone.	model:claude-opus-5-5	draft
+咖	ㄎㄚ	名	985f4b7d1e2e	character used in transliteration	A character used to transliterate foreign sounds.	model:claude-opus-5-5	draft
+天生我才必有用	ㄊㄧㄢ ㄕㄥ ㄨㄛˇ ㄘㄞˊ ㄅㄧˋ ㄧㄡˇ ㄩㄥˋ	名	98f1525798b8	everyone has their talents、heaven made me for a purpose	Means that every person has their own strengths.	model:claude-opus-5-5	draft
+奉	ㄈㄥˋ	副	98f5a4b92098	respectfully、humbly	A word expressing respect.	model:claude-opus-5-5	draft
+未嘗	ㄨㄟˋ ㄔㄤˊ	副	9916fe803660	not necessarily、not exactly	Not necessarily; not for certain.	model:claude-opus-5-5	draft
+寶玉	ㄅㄠˇ ㄩˋ	名	99286b3254ee	precious jade	Precious jade.	model:claude-opus-5-5	draft
+嘀	ㄉㄧˊ	動	992db64d9be4	to mutter、to whisper	See 嘀咕.	model:claude-opus-5-5	draft
+南	ㄋㄚˊ	名	99596b5c94fd	namo	See 南無.	model:claude-opus-5-5	draft
+撈	ㄌㄠˊ	名	99bda9a9c7ce	confounded thing	See 撈什子.	model:claude-opus-5-5	draft
+提	ㄕˊ	名	99f260d91ddf	Zhushi silver	See 朱提.	model:claude-opus-5-5	draft
+墀	ㄔˊ	名	9a0158300cd1	terrace、landing at the top of steps	The flat ground at the top of a flight of steps.	model:claude-opus-5-5	draft
+十年樹木，百年樹人	ㄕˊ ㄋㄧㄢˊ ㄕㄨˋ ㄇㄨˋ ㄅㄞˇ ㄋㄧㄢˊ ㄕㄨˋ ㄖㄣˊ	名	9ba348942c43	education is a long-term undertaking、it takes a hundred years to rear people	It takes ten years to grow trees and a hundred years to cultivate talented people. A metaphor for how hard it is to train talented people, or for the training of talent being a long-term plan. From the Guanzi, "Quan Xiu".	model:claude-opus-5-5	draft
+除舊布新	ㄔㄨˊ ㄐㄧㄡˋ ㄅㄨˋ ㄒㄧㄣ	動	9babc1af4ae5	to make a fresh start、to ring out the old and ring in the new	To clear away the old scene and establish a new atmosphere.	model:claude-opus-5-5	draft
+旁敲側擊	ㄆㄤˊ ㄑㄧㄠ ㄘㄜˋ ㄐㄧˊ	動	9c8f3299d319	to sound out indirectly、to make indirect inquiries、to probe indirectly	To find out the truth by probing indirectly rather than asking questions directly.	model:claude-opus-5-5	draft
+有容乃大	ㄧㄡˇ ㄖㄨㄥˊ ㄋㄞˇ ㄉㄚˋ	名	9cafec7b5157	tolerance leads to greatness、greatness lies in tolerance	Only by being broad-minded and tolerant can one achieve great things.	model:claude-opus-5-5	draft
+飲水思源	ㄧㄣˇ ㄕㄨㄟˇ ㄙ ㄩㄢˊ	動	9ce64175bd35	to remember one's roots、to be grateful to the source	When drinking water, to think of where the water comes from. A metaphor for not forgetting one's roots. From the sixth of the six "Zheng Diao Qu" poems by Yu Xin of the Northern Zhou.	model:claude-opus-5-5	draft
+畦	ㄑㄧˊ	量	9d90a95ff2c4	plot、bed	Measure word: (1) An ancient unit of area, equal to fifty mu. (2) A unit for counting the planted sections of a garden or vegetable plot.	model:claude-opus-5-5	draft
+與	ㄩˇ	介	9e3dd791fcb3	with、along with	Preposition: (1) Equivalent to "with" or "and", marking the person or thing one deals with. (2) Equivalent to "with" or "along with", marking what something follows or keeps pace with.	model:claude-opus-5-5	draft
+加	ㄐㄧㄚ	動	9e66d5974e94	to add、to increase	To add to; to increase. The opposite of 減 (to reduce).	model:claude-opus-5-5	draft
+尷	ㄍㄢ	形	9f121c883a2c	awkward、embarrassed	See 尷尬.	model:claude-opus-5-5	draft
+傳導	ㄔㄨㄢˊ ㄉㄠˇ	名	9f4f7fdd0145	conduction	In physics, the phenomenon in which heat or electric current passes from one object to another when the two are in contact.	model:claude-opus-5-5	draft
+彿	ㄈㄨˊ	副	9f8ea4378d14	as if、seemingly	See 彷彿.	model:claude-opus-5-5	draft
+漢	ㄏㄢˋ	名	a09d94c77d34	Milky Way	The Milky Way, the river of heaven, is called 漢.	model:claude-opus-5-5	draft
+冬令進補	ㄉㄨㄥ ㄌㄧㄥˋ ㄐㄧㄣˋ ㄅㄨˇ	名	a11a18b17254	taking tonics in winter、winter tonic regimen	The traditional custom of eating tonic foods in the winter season, in the belief that this builds strength and helps resist the cold.	model:claude-opus-5-5	draft
+律	ㄌㄩˋ	名	a178c1a04242	rhythm	Rhythm.	model:claude-opus-5-5	draft
+壢	ㄌㄧˋ	名	a23889e4f6e0	character used in place names	A character used in place names, such as Zhongli and Neili in Taiwan.	model:claude-opus-5-5	draft
+天網恢恢	ㄊㄧㄢ ㄨㄤˇ ㄏㄨㄟ ㄏㄨㄟ	名	a2dcde92a5e0	the long arm of the law、justice will prevail、the guilty cannot escape	Heaven's net of justice, though wide and loose-meshed, never lets evildoers go free. Figuratively, lawbreakers cannot escape punishment by the law. From Laozi, Chapter 73.	model:claude-opus-5-5	draft
+入夜	ㄖㄨˋ ㄧㄝˋ	動	a305fa6dedd8	to get dark、to become night	To become night; for evening to come.	model:claude-opus-5-5	draft
+河東獅吼	ㄏㄜˊ ㄉㄨㄥ ㄕ ㄏㄡˇ	名	a364cc5b0075	shrewish wife、henpecked husband、roar of a shrew	Hedong was an ancient place name where the Liu family was prominent, so "Hedong" came to stand for the surname Liu. The phrase comes from the story of Chen Zao of the Song dynasty, whose wife, Lady Liu, was fierce and jealous and often scolded him angrily, so that he came to fear her. It was used to mock a fierce wife and a husband who fears her, and later to describe a wife flying into a rage. From Su Shi's Song-dynasty poem "To Wu Deren, also to Chen Jichang."	model:claude-opus-5-5	draft
+擂	ㄌㄟˊ	名	a3c054d474f9	platform for martial arts contests、arena	See 擂臺.	model:claude-opus-5-5	draft
+清醒	ㄑㄧㄥ ㄒㄧㄥˇ	形	a3e86e6cff9d	clear-headed、alert、lucid	Clear and lucid in mind.	model:claude-opus-5-5	draft
+虛脫	ㄒㄩ ㄊㄨㄛ	動	a4074a12f37b	to be exhausted、to collapse、to be drained	To be mentally worn out and physically exhausted.	model:claude-opus-5-5	draft
+天無絕人之路	ㄊㄧㄢ ㄨˊ ㄐㄩㄝˊ ㄖㄣˊ ㄓ ㄌㄨˋ	名	a4d59545d7fd	there is always a way out、never give up hope、Heaven never bars one's way	(Proverb) Heaven will never cut off people's means of survival.	model:claude-opus-5-5	draft
+內行看門道，外行看熱鬧	ㄋㄟˋ ㄏㄤˊ ㄎㄢˋ ㄇㄣˊ ㄉㄠˋ ㄨㄞˋ ㄏㄤˊ ㄎㄢˋ ㄖㄜˋ ㄋㄠˋ	名	a4db522aac69	experts see depth, laymen see the show	Faced with the same thing, experts look into its substance, while laymen only see its surface.	model:claude-opus-5-5	draft
+趁人不備	ㄔㄣˋ ㄖㄣˊ ㄅㄨˋ ㄅㄟˋ	動	a50cf1d1145c	to catch someone off guard、to take someone by surprise	To take advantage of a moment when others are not on guard.	model:claude-opus-5-5	draft
+羽	ㄩˇ	形	a51057bc09d7	feathered、made of feathers	Made of feathers.	model:claude-opus-5-5	draft
+秀才	ㄒㄧㄡˋ ㄘㄞˊ	名	a5e2ea1a883e	licentiate、scholar	The name of a category in the imperial examination system. It began in the Han dynasty and was later renamed maocai to avoid the name taboo of Emperor Guangwu, Liu Xiu. In the Tang it was one of the examination categories alongside mingjing and jinshi; in the Song anyone who took the imperial examinations was called a xiucai; in the Ming and Qing it referred specifically to students admitted to the county school.	model:claude-opus-5-5	draft
+家破人亡	ㄐㄧㄚ ㄆㄛˋ ㄖㄣˊ ㄨㄤˊ	形	a6e9f422f6df	with one's family ruined、family broken and members dead	Describes a family destroyed by disaster or upheaval.	model:claude-opus-5-5	draft
+麻雀雖小，五臟俱全	ㄇㄚˊ ㄑㄩㄝˋ ㄙㄨㄟ ㄒㄧㄠˇ ㄨˇ ㄗㄤˋ ㄐㄩˋ ㄑㄩㄢˊ	名	a825fc54e709	small but complete、small but well equipped	(Proverb) Figuratively, though something is small, it has everything it needs.	model:claude-opus-5-5	draft
+秭	ㄗˇ	名	a8c391dfd5c9	trillion	A number. In old usage, ten thousand times a hundred million (one trillion) was called zi.	model:claude-opus-5-5	draft
+狗頭軍師	ㄍㄡˇ ㄊㄡˊ ㄐㄩㄣ ㄕ	名	a8d791c1fc99	inept adviser、bad adviser、good-for-nothing counselor	A sarcastic term for someone who likes to give others bad ideas behind the scenes but can never accomplish anything important.	model:claude-opus-5-5	draft
+萊姆酒	ㄌㄞˊ ㄇㄨˇ ㄐㄧㄡˇ	名	aa921f7f78c5	lime liqueur、lime wine	An alcoholic drink made from limes. It has a low alcohol content and can be added to dishes and pastries in cooking, or used as a base for cocktails.	model:claude-opus-5-5	draft
+足	ㄗㄨˊ	副	aad7bf1d657c	worth、worthy of	Worth; deserving of.	model:claude-opus-5-5	draft
+石鐘乳	ㄕˊ ㄓㄨㄥ ㄖㄨˇ	名	ab84187493b1	stalactite	In geology, a deposit formed when rainwater falling on limestone ground seeps along cracks in the rock and dissolves the limestone; when the water, saturated with calcium bicarbonate, drips from the roof of a cave, it gradually solidifies into a deposit. It is shaped like a hanging bell or teat, hence the name.	model:claude-opus-5-5	draft
+三天打魚，兩天晒網	ㄙㄢ ㄊㄧㄢ ㄉㄚˇ ㄩˊ ㄌㄧㄤˇ ㄊㄧㄢ ㄕㄞˋ ㄨㄤˇ	動	abff04434694	to work by fits and starts、to lack perseverance	(Proverb) Figuratively, to do things without perseverance, stopping and starting, unable to keep at it.	model:claude-opus-5-5	draft
+茸	ㄖㄨㄥˊ	名	ac0486710d90	tender shoots、fine sprouts	The soft, fine shoots of newly sprouted plants.	model:claude-opus-5-5	draft
+臥薪嘗膽	ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ	動	ac37a8ff8a5d	to endure hardship to achieve one's goal、to sleep on brushwood and taste gall	From the story of Goujian, King of Yue, who after his defeat slept on brushwood and often licked bitter gall to constantly remind himself never to forget the suffering he had endured. Later used figuratively for enduring hardship to spur oneself on.	model:claude-opus-5-5	draft
+捉迷藏	ㄓㄨㄛ ㄇㄧˊ ㄘㄤˊ	名	ac5c1b2a975e	blind man's buff、blindman's bluff	A game in which one person is blindfolded and gropes about trying to catch the others, who dodge back and forth around him.	model:claude-opus-5-5	draft
+苦盡甘來	ㄎㄨˇ ㄐㄧㄣˋ ㄍㄢ ㄌㄞˊ	動	acdd880a5a25	after rain comes sunshine、the hard times are over	Hard times have ended, and things are gradually getting better.	model:claude-opus-5-5	draft
+青衣	ㄑㄧㄥ ㄧ	名	ad35c474efcd	dignified female role in Chinese opera、black-robed female role	One of the female (dan) roles in traditional Chinese opera. The actors mostly wear black or plain-colored costumes, hence the name "qingyi" (black clothes). They usually play dignified, virtuous women, and the role emphasizes singing.	model:claude-opus-5-5	draft
+綿	ㄇㄧㄢˊ	副	adc2547592a8	continuously、unceasingly、on and on	Continuously and without interruption.	model:claude-opus-5-5	draft
+槽	ㄘㄠˊ	量	adfd85b24ac7	set、section	Beijing dialect. A measure word for doors, windows, or partitions inside a room.	model:claude-opus-5-5	draft
+聚沙成塔	ㄐㄩˋ ㄕㄚ ㄔㄥˊ ㄊㄚˇ	名	ae23f6c0fbda	piling sand into a pagoda、building sand pagodas	Originally referred to the children's game of piling up sand into a pagoda, which, though only a game, could still earn religious merit.	model:claude-opus-5-5	draft
+打雷	ㄉㄚˇ ㄌㄟˊ	名	aea85f050494	thunder、a clap of thunder	The phenomenon in which clouds carrying opposite electric charges come into contact, producing an intense flash of light and a loud noise.	model:claude-opus-5-5	draft
+勝之不武	ㄕㄥˋ ㄓ ㄅㄨˋ ㄨˇ	動	af26c31e61a5	to win unfairly、to win without glory、to have an unfair advantage	To win a victory under conditions of overwhelming advantage, which is neither fair nor in any way creditable.	model:claude-opus-5-5	draft
+烏合之眾	ㄨ ㄏㄜˊ ㄓ ㄓㄨㄥˋ	名	af369644001e	rabble、motley crew、disorderly mob	烏合 means gathering hastily, like crows flocking together. Figuratively, a group of people thrown together temporarily, without organization or discipline.	model:claude-opus-5-5	draft
+慷	ㄎㄤ	形	af8c14fef8fd	generous、impassioned	See 慷慨.	model:claude-opus-5-5	draft
+江湖	ㄐㄧㄤ ㄏㄨˊ	名	b09165861d78	the world、society at large、the wider world	In former times, a general term for all the regions of the Central Plains. Today it mostly refers to the environment one lives or works in.	model:claude-opus-5-5	draft
+兒子	ㄦˊ ˙ㄗ	名	b0efab9e35de	son	A form of address. What parents call a boy they have given birth to.	model:claude-opus-5-5	draft
+打麻將	ㄉㄚˇ ㄇㄚˊ ㄐㄧㄤˋ	動	b23d9539bb4b	to play mahjong	To play with mahjong tiles for amusement or gambling.	model:claude-opus-5-5	draft
+鄒	ㄗㄡ	名	b25b751abfe1	Zou、State of Zou	Name of an ancient state. It was the state of Zhu in the Spring and Autumn period, located in present-day Zou County, Shandong; in the Warring States period it was renamed Zou, and it was conquered by Chu.	model:claude-opus-5-5	draft
+痧	ㄕㄚ	名	b282cca26a0e	acute illness、cholera、measles	In traditional Chinese medicine, refers to illnesses such as heatstroke, cholera, and measles. For example, cholera is called 絞腸痧 or 弔腳痧, and measles is called 痧子.	model:claude-opus-5-5	draft
+為止	ㄨㄟˊ ㄓˇ	動	b2fe75b2cf41	to end、to stop、to come to an end	To come to an end; to stop at a certain point.	model:claude-opus-5-5	draft
+是	ㄕˋ	動	b312739f48ec	to be	Used to mark the distinction between things being listed.	model:claude-opus-5-5	draft
+畝	ㄇㄨˇ	量	b35d9132a9ee	mu	A measure word. A unit of land area. (One are equals 100 square meters.)	model:claude-opus-5-5	draft
+轂	ㄍㄨ	名	b361e9ae2a58	wheel、hub	See 轂轆.	model:claude-opus-5-5	draft
+姮娥	ㄏㄥˊ ㄜˊ	名	b383b4269d6d	Chang'e、moon goddess	The moon goddess of legend. In the Han dynasty, to avoid the personal name of Emperor Wen, Liu Heng, she was renamed 常娥, now known as 嫦娥.	model:claude-opus-5-5	draft
+借小喻大	ㄐㄧㄝˋ ㄒㄧㄠˇ ㄩˋ ㄉㄚˋ	動	b393567ca405	to use small things to explain big ideas、to illustrate the great by the small	To use small things as metaphors for great principles.	model:claude-opus-5-5	draft
+伉儷	ㄎㄤˋ ㄌㄧˋ	名	b3a1677cbeea	husband and wife、married couple	A respectful term for another person's husband and wife.	model:claude-opus-5-5	draft
+墘	ㄑㄧㄢˊ	名	b3dca91e1d31	edge、side、vicinity	The side of something; nearby.	model:claude-opus-5-5	draft
+苦瓜	ㄎㄨˇ ㄍㄨㄚ	名	b475d33bfe54	bitter melon、bitter gourd	Name of a plant. An annual vine of the genus Momordica in the gourd family. Its stems are long and slender with tendrils, and its leaves are deeply lobed. In summer it bears small yellow flowers, with male and female flowers on the same plant. Its elongated fruit, also called 苦瓜, has bitter flesh and skin covered with many wart-like bumps.	model:claude-opus-5-5	draft
+抵免	ㄉㄧˇ ㄇㄧㄢˇ	動	b4bc4522c2f7	to offset、to waive、to credit	To offset and waive.	model:claude-opus-5-5	draft
+官話	ㄍㄨㄢ ㄏㄨㄚˋ	名	b4db55ae3072	Mandarin、Mandarin Chinese	An old name for Mandarin, the national language.	model:claude-opus-5-5	draft
+棵	ㄎㄜ	量	b5721b0b3617	measure word for plants、measure word for trees	A measure word. A unit for counting plants.	model:claude-opus-5-5	draft
+債臺高築	ㄓㄞˋ ㄊㄞˊ ㄍㄠ ㄓㄨˊ	形	b5d5021ff756	deep in debt、heavily in debt、up to one's ears in debt	Describes owing a great deal of debt. From Fu Qian's words quoted in Yan Shigu's commentary on the preface to the Table of Feudal Kings, chapter 14 of the Book of Han.	model:claude-opus-5-5	draft
+天下無難事，只怕有心人	ㄊㄧㄢ ㄒㄧㄚˋ ㄨˊ ㄋㄢˊ ㄕˋ ㄓˇ ㄆㄚˋ ㄧㄡˇ ㄒㄧㄣ ㄖㄣˊ	名	b6fe503cdb0a	where there's a will, there's a way、nothing is impossible to a willing heart	(Proverb) However difficult something in the world may be, as long as one is determined and works hard at it, one will succeed in the end.	model:claude-opus-5-5	draft
+傢	ㄐㄧㄚ	名	b75f4d8c7ae0	fellow、guy	See 傢伙.	model:claude-opus-5-5	draft
+如	ㄖㄨˊ	綴	b760afba3141	-ly、-like	An affix placed after an adjective or adverb. Equivalent to 然, indicating a certain situation or state.	model:claude-opus-5-5	draft
+承	ㄔㄥˊ	動	b7ca23076086	to please、to serve dutifully、to wait upon	To serve and please (someone, especially one's elders).	model:claude-opus-5-5	draft
+斯文掃地	ㄙ ㄨㄣˊ ㄙㄠˇ ㄉㄧˋ	形	b8a9c97556ef	disgraceful for a scholar、shameless、a disgrace to learning	斯 means "this"; 文 refers to culture, including the system of rites and music; 掃地 figuratively means destroyed completely. Originally referred to the destruction of the system of rites and music. Later used of literati who disregard their reputation and integrity and have no sense of shame.	model:claude-opus-5-5	draft
+順延	ㄕㄨㄣˋ ㄧㄢˊ	動	b99eb2c3973c	to postpone、to defer、to put off	To push a scheduled date back in order.	model:claude-opus-5-5	draft
+新新人類	ㄒㄧㄣ ㄒㄧㄣ ㄖㄣˊ ㄌㄟˋ	名	b9a91cd0e31c	Generation X、the newest generation	Originally a new Japanese term, referring roughly to people born after 1971. In their attitude to life, they emphasize the self and reject tradition even more than the "new human race" generation before them.	model:claude-opus-5-5	draft
+翟	ㄉㄧˊ	名	b9eb4aa108ed	Di	A character used in personal names, e.g. Mo Di (Mozi) of the state of Lu in the Warring States period.	model:claude-opus-5-5	draft
+跑單幫	ㄆㄠˇ ㄉㄢ ㄅㄤ	動	b9f09ac3938f	to work as a peddler、to be a traveling trader	To carry goods from another place on one's own and peddle them for profit, as a speculative kind of trade.	model:claude-opus-5-5	draft
+開	ㄎㄞ	量	ba2ec6af4856	fold、-mo	A measure word for paper size. Cutting a large sheet of paper into a certain number of equal parts gives the size called 開.	model:claude-opus-5-5	draft
+難	ㄋㄢˊ	副	ba439a1209e0	bad、un-	Not good.	model:claude-opus-5-5	draft
+得	ㄉㄜˊ	動	bab297519ca0	enough、that's enough、all right	Enough. Used mostly in conversation to express objection, prohibition or agreement.	model:claude-opus-5-5	draft
+篌	ㄏㄡˊ	名	bc25aa5eb48c	konghou、Chinese harp	See 箜篌.	model:claude-opus-5-5	draft
+駘	ㄉㄞˋ	形	bc42fefc8e27	pleasant、balmy	See 駘蕩.	model:claude-opus-5-5	draft
+勞役	ㄌㄠˊ ㄧˋ	名	bca23d7957d1	forced labor、hard labor、corvée	Physical labor provided at another's command.	model:claude-opus-5-5	draft
+床	ㄔㄨㄤˊ	量	bdf2baf22bac	measure word for quilts and blankets	A measure word for bedding such as quilts and blankets.	model:claude-opus-5-5	draft
+莆	ㄆㄨˊ	名	bf3d96ada70a	Putian	See 莆田縣.	model:claude-opus-5-5	draft
+太宗	ㄊㄞˋ ㄗㄨㄥ	名	bfe643c692d2	Minister of Rites、Chief of Rites	The name of an ancient official post, namely the Zongbo (Minister of Rites) of the Zhou dynasty.	model:claude-opus-5-5	draft
+歷盡滄桑	ㄌㄧˋ ㄐㄧㄣˋ ㄘㄤ ㄙㄤ	動	c07a2e4960cc	to have seen many ups and downs、to have been through the mill	To have experienced the impermanence and changes of the world.	model:claude-opus-5-5	draft
+銳	ㄖㄨㄟˋ	名	c0e8a0d52d30	vigor、strength、energy	Fine, powerful strength.	model:claude-opus-5-5	draft
+氤	ㄧㄣ	形	c13c94a5acda	misty、dense	See 氤氳.	model:claude-opus-5-5	draft
+活生生	ㄏㄨㄛˊ ㄕㄥ ㄕㄥ	副	c16834dd2f95	alive、literally、outright	Alive; while still alive; outright.	model:claude-opus-5-5	draft
+河漢	ㄏㄜˊ ㄏㄢˋ	名	c25c06f38533	the Milky Way、the Silver River	The Milky Way; the Silver River (the band of stars across the night sky).	model:claude-opus-5-5	draft
+道不同，不相為謀	ㄉㄠˋ ㄅㄨˋ ㄊㄨㄥˊ ㄅㄨˋ ㄒㄧㄤ ㄨㄟˊ ㄇㄡˊ	名	c291ca8b7517	different paths, no common plans、no common ground, no common cause	If people's ideas and aims differ, they cannot discuss things or work together. From the Analects, "Wei Ling Gong".	model:claude-opus-5-5	draft
+胚子	ㄆㄟ ˙ㄗ	名	c4179fce711c	the makings of、seed、innate nature	A seed. Since the quality of a seed affects how good the plant will be, the word is used figuratively for a person's innate character and temperament.	model:claude-opus-5-5	draft
+電擊	ㄉㄧㄢˋ ㄐㄧˊ	名	c54b18ec2301	defibrillation、electric shock	An emergency measure in which an electric current is used as a stimulus to save a critically ill patient.	model:claude-opus-5-5	draft
+齬	ㄩˇ	綴	c68991f1323e	discord、disagreement	See 齟齬.	model:claude-opus-5-5	draft
+總是	ㄗㄨㄥˇ ㄕˋ	副	c75a151a48d8	always、all the time	Always; consistently so all along.	model:claude-opus-5-5	draft
+首	ㄕㄡˇ	量	c83888878783	piece、number	Measure word. Used for counting poems, ci lyrics, songs, etc.	model:claude-opus-5-5	draft
+上行下效	ㄕㄤˋ ㄒㄧㄥˊ ㄒㄧㄚˋ ㄒㄧㄠˋ	動	c88960674794	subordinates follow their superiors、like master, like man	Whatever those in high positions do, those below them will follow and imitate. Based on Ban Gu of the Han dynasty, Baihu Tong, vol. 7, "Three Teachings".	model:claude-opus-5-5	draft
+何足掛齒	ㄏㄜˊ ㄗㄨˊ ㄍㄨㄚˋ ㄔˇ	形	c9040ee675ef	not worth mentioning、don't mention it	掛齒 means to mention or talk about; the phrase means "how is it worth mentioning?" It originally implied contempt, but is now used as a polite, modest expression.	model:claude-opus-5-5	draft
+老外	ㄌㄠˇ ㄨㄞˋ	名	c92f24b517c8	foreigner、foreign guy	A jocular term for a foreigner.	model:claude-opus-5-5	draft
+不已	ㄅㄨˋ ㄧˇ	副	c9361301e68a	endlessly、incessantly、no end	Unable to stop; without end.	model:claude-opus-5-5	draft
+貌合神離	ㄇㄠˋ ㄏㄜˊ ㄕㄣˊ ㄌㄧˊ	形	c97958b02470	outwardly united but divided at heart、superficially harmonious	Seeming to be in close agreement on the surface, while actually each holding different ideas.	model:claude-opus-5-5	draft
+鬚	ㄒㄩ	名	ca09cd09706d	rootlet、filament、tassel	Something resembling whiskers or a beard.	model:claude-opus-5-5	draft
+威震寰宇	ㄨㄟ ㄓㄣˋ ㄏㄨㄢˊ ㄩˇ	動	ca5b10089867	to awe the whole world、to strike awe far and wide	寰宇 means the whole world. The phrase describes power and prestige so great that they astonish everyone.	model:claude-opus-5-5	draft
+世風日下	ㄕˋ ㄈㄥ ㄖˋ ㄒㄧㄚˋ	名	cbf70c1ccc4f	public morals are declining day by day、moral decline	The customs and morals of society are growing more and more corrupt.	model:claude-opus-5-5	draft
+受精	ㄕㄡˋ ㄐㄧㄥ	動	cc09d8555fdd	to be fertilized、to be inseminated	(Of humans or animals) for a sperm and an egg to unite. The process mostly takes place inside the body, though fish are fertilized outside the body. Fertilization can occur through natural or artificial mating.	model:claude-opus-5-5	draft
+飢餓	ㄐㄧ ㄜˋ	名	cc86c435003c	hunger	The feeling of having an empty stomach and urgently wanting food.	model:claude-opus-5-5	draft
+無時無刻	ㄨˊ ㄕˊ ㄨˊ ㄎㄜˋ	副	cd106c1f14b7	at all times、constantly、always	Literally "at no time". Usually used with a negative word, meaning at every moment; all the time.	model:claude-opus-5-5	draft
+欲蓋彌彰	ㄩˋ ㄍㄞˋ ㄇㄧˊ ㄓㄤ	名	cd2d56245eed	the more one hides, the more it shows、a cover-up only reveals more	Trying to cover something up only makes it all the more obvious. Based on the Zuo Zhuan, "Duke Zhao, Year 31".	model:claude-opus-5-5	draft
+機先	ㄐㄧ ㄒㄧㄢ	名	cd35a0958dbe	the first signs、the moment before something happens	The time when a matter shows slight signs but has not yet happened.	model:claude-opus-5-5	draft
+行	ㄒㄧㄥˊ	名	cd3cbecc961b	ballad、song	A form of yuefu and classical poetry.	model:claude-opus-5-5	draft
+倫常	ㄌㄨㄣˊ ㄔㄤˊ	名	cdc4b051df35	moral principles、proper human relationships、ethics	The constant principles governing how people should treat one another.	model:claude-opus-5-5	draft
+見笑	ㄐㄧㄢˋ ㄒㄧㄠˋ	動	ce9c697d9743	to laugh at me、to make fun of me	To laugh at me (used humbly).	model:claude-opus-5-5	draft
+槍身	ㄑㄧㄤ ㄕㄣ	名	cf115e1c9bec	gun body、body of a gun	The main part of the structure of a gun.	model:claude-opus-5-5	draft
+窮則變，變則通	ㄑㄩㄥˊ ㄗㄜˊ ㄅㄧㄢˋ ㄅㄧㄢˋ ㄗㄜˊ ㄊㄨㄥ	動	cf5aa78ea795	necessity is the mother of invention、when stuck, change course	When things reach their limit, one must seek change; once one adapts, one can meet one's needs. From the Book of Changes, Appended Remarks, Part II.	model:claude-opus-5-5	draft
+你爭我奪	ㄋㄧˇ ㄓㄥ ㄨㄛˇ ㄉㄨㄛˊ	動	d09c047d9485	to fight over、to scramble for、to compete fiercely	To fight with each other over something.	model:claude-opus-5-5	draft
+大功	ㄉㄚˋ ㄍㄨㄥ	名	d1339a725cd7	mourning of the third degree、nine-month mourning dress	One of the five grades of mourning dress. Made of processed hemp cloth, it is worn for paternal male cousins, unmarried paternal female cousins, married paternal aunts, sisters and nieces, as well as grandchildren, the wives of one's sons, and the wives of one's nephews. It is worn for nine months.	model:claude-opus-5-5	draft
+攔腰	ㄌㄢˊ ㄧㄠ	副	d1e82e8899ff	around the waist、by the waist、across the middle	Blocking or encircling something around its middle.	model:claude-opus-5-5	draft
+出將入相	ㄔㄨ ㄐㄧㄤˋ ㄖㄨˋ ㄒㄧㄤˋ	動	d223a86877a0	to excel in both war and statecraft、general abroad and minister at court	To be a great general in the field and a prime minister at court. Refers to a high official talented in both civil and military affairs.	model:claude-opus-5-5	draft
+涓滴歸公	ㄐㄩㄢ ㄉㄧ ㄍㄨㄟ ㄍㄨㄥ	動	d28c6da2bf64	to hand every penny over to the state、to turn in every last cent	涓滴 means a drop of water, a metaphor for something tiny. The phrase means that even the smallest amount of money or property must be turned over to the public.	model:claude-opus-5-5	draft
+感同身受	ㄍㄢˇ ㄊㄨㄥˊ ㄕㄣ ㄕㄡˋ	動	d2b0bf7decc2	to take it as a personal favor、to feel equally grateful	To feel as grateful as if one had personally received the other person's kindness. Mostly used to express thanks on someone else's behalf.	model:claude-opus-5-5	draft
+阢	ㄨˋ	形	d2d32d891c64	unsteady、precarious	See 阢隉.	model:claude-opus-5-5	draft
+靦顏事仇	ㄊㄧㄢˇ ㄧㄢˊ ㄕˋ ㄔㄡˊ	動	d3b0f0a1426c	to shamelessly serve the enemy	靦顏 means brazen-faced; 事 means to serve. The phrase means to shamelessly serve one's enemy. Describes a person who has no sense of shame and cannot tell right from wrong.	model:claude-opus-5-5	draft
+醐	ㄏㄨˊ	名	d3ba72eec90f	ghee、clarified butter	See 醍醐.	model:claude-opus-5-5	draft
+州官放火	ㄓㄡ ㄍㄨㄢ ㄈㄤˋ ㄏㄨㄛˇ	動	d4146f4a9248	to apply double standards、to have one rule for oneself	A sarcastic remark on those in power who act recklessly on the strength of their position while denying the basic rights of those below them. Also a metaphor for allowing oneself to do whatever one likes while forbidding others to exercise their proper freedoms. From Lu You of the Song dynasty, Notes from the Old Scholar's Hut, Volume 5.	model:claude-opus-5-5	draft
+大象	ㄉㄚˋ ㄒㄧㄤˋ	名	d50ea52c6295	Great Image、Great Image commentary	Each hexagram in the Book of Changes comes with an Image commentary; the part that, based on the hexagram's basic idea, explains the changes of things and human affairs as a whole is called the Great Image. The parts explaining the individual lines are called the Small Image.	model:claude-opus-5-5	draft
+小巫見大巫	ㄒㄧㄠˇ ㄨ ㄐㄧㄢˋ ㄉㄚˋ ㄨ	動	d6adec4c8a8d	to pale in comparison、to be no match for	A minor sorcerer meeting a great sorcerer, whose power he cannot match. A metaphor for a great difference revealed by comparison, so that the two cannot be mentioned in the same breath.	model:claude-opus-5-5	draft
+來去匆匆	ㄌㄞˊ ㄑㄩˋ ㄘㄨㄥ ㄘㄨㄥ	形	d6b596d709cf	in a rush、hurried、brief and hurried	Describes being in a hurry and staying only a short time.	model:claude-opus-5-5	draft
+司徒	ㄙ ㄊㄨˊ	名	d74512ee93ec	Minister over the Masses、Minister of Education	An official post in ancient times. In the Zhou dynasty it was one of the six ministers, in charge of education and moral instruction. In the Eastern Han it became one of the Three Excellencies together with the Grand Marshal and the Minister of Works. It was used by later dynasties until abolished in the Ming dynasty.	model:claude-opus-5-5	draft
+大人	ㄉㄚˋ ㄖㄣˊ	名	d7c75644d6ce	honored parent、respected elder	A respectful form of address for one's parents or elders, mostly used in letters.	model:claude-opus-5-5	draft
+比	ㄅㄧˇ	介	d7e4e930f2ae	to	Indicates the comparison of results in a contest, as in a score.	model:claude-opus-5-5	draft
+將	ㄐㄧㄤ	助	d85db138f29f	verbal particle	A particle. Placed after a verb, often used together with complements such as 進來, 起來 and 進去.	model:claude-opus-5-5	draft
+歸	ㄍㄨㄟ	動	d90c486ffbb4	to stay as、to be treated as	Placed between two identical words to indicate that each thing belongs in its own category.	model:claude-opus-5-5	draft
+出產	ㄔㄨ ㄔㄢˇ	動	d9301d073602	to produce、to yield	To develop natural resources or manufacture goods.	model:claude-opus-5-5	draft
+瓏	ㄌㄨㄥˊ	形	d9355b003d48	exquisite、finely made	See 玲瓏.	model:claude-opus-5-5	draft
+事半功倍	ㄕˋ ㄅㄢˋ ㄍㄨㄥ ㄅㄟˋ	動	d94f0389f667	to achieve more with less effort、to work smarter	To spend little energy and labor yet achieve great results. Based on Mencius, Gongsun Chou, Part I.	model:claude-opus-5-5	draft
+老	ㄌㄠˇ	綴	da0149e88b59	old、dear	Added to a form of address or a surname to show respect or affection.	model:claude-opus-5-5	draft
+肱	ㄍㄨㄥ	名	da593156ac37	arm、upper arm	The arm; or specifically the part from where the shoulder joins the arm down to the wrist.	model:claude-opus-5-5	draft
+粗線條	ㄘㄨ ㄒㄧㄢˋ ㄊㄧㄠˊ	形	da902773c7fa	careless、easygoing、not attentive to detail	Figuratively, a careless, easygoing personality that does not bother with small details.	model:claude-opus-5-5	draft
+天誅地滅	ㄊㄧㄢ ㄓㄨ ㄉㄧˋ ㄇㄧㄝˋ	動	daee87d628ab	to be destroyed by heaven and earth、to meet divine retribution	To be so steeped in wickedness that one cannot be tolerated by heaven and earth.	model:claude-opus-5-5	draft
+辰	ㄔㄣˊ	名	db6f656daab9	the fifth double hour、7 to 9 a.m.	Name of one of the traditional two-hour periods of the day, roughly from 7 to 9 a.m.	model:claude-opus-5-5	draft
+芝蘭	ㄓ ㄌㄢˊ	名	dc903a899dc1	fragrant herbs、noble character、virtuous person	The two fragrant herbs zhi and lan, often used figuratively for a person's noble moral character or outstanding talent.	model:claude-opus-5-5	draft
+主稿	ㄓㄨˇ ㄍㄠˇ	動	dd7918966ba5	to draft、to be the main drafter	For official business handled jointly by many people or several agencies, to draft the document on behalf of all as the one person or agency responsible.	model:claude-opus-5-5	draft
+四海之內皆兄弟	ㄙˋ ㄏㄞˇ ㄓ ㄋㄟˋ ㄐㄧㄝ ㄒㄩㄥ ㄉㄧˋ	名	df00e7606667	all men are brothers、within the four seas all are brothers	All the people in the world are as close as brothers.	model:claude-opus-5-5	draft
+居士	ㄐㄩ ㄕˋ	名	df9c441fc9ca	literary sobriquet、self-styled title	A title adopted by scholars and men of letters for themselves, e.g. Li Bai called himself Qinglian Jushi and Su Shi called himself Dongpo Jushi.	model:claude-opus-5-5	draft
+同	ㄊㄨㄥˊ	綴	dfac9ac972a7	hutong	See 胡同.	model:claude-opus-5-5	draft
+異母	ㄧˋ ㄇㄨˇ	形	dfb32061f1f1	half、with different mothers、paternal half-	Having the same father but different mothers.	model:claude-opus-5-5	draft
+飛砂走石	ㄈㄟ ㄕㄚ ㄗㄡˇ ㄕˊ	形	dfe29817c9eb	sand flying and stones rolling、violent gale	Describes a fierce, violent wind.	model:claude-opus-5-5	draft
+拍板	ㄆㄞ ㄅㄢˇ	名	dff447f66e53	clappers、wooden clappers	Name of a musical instrument. A percussion instrument made of three pieces of hardwood, two in front and one behind, joined by a thin string or cloth strap. When played, the left hand holds the back board so that its raised lower part strikes the two front boards to make a sound. Generally used to accompany traditional opera and in instrumental ensembles, often together with the bangu drum.	model:claude-opus-5-5	draft
+錙	ㄗ	量	e035a3605de3	ancient unit of weight、quarter tael	Measure word. An ancient unit of weight: six zhu make one zi, and twenty-four zhu make one liang.	model:claude-opus-5-5	draft
+鐵杵磨成針	ㄊㄧㄝˇ ㄔㄨˇ ㄇㄛˊ ㄔㄥˊ ㄓㄣ	名	e03e6880889e	perseverance pays off、an iron rod ground into a needle	Figuratively, as long as one keeps working with perseverance, one is sure to achieve something. From Song dynasty Zhu Mu's Fangyu Shenglan, volume 53, Meizhou, Mozhen Creek.	model:claude-opus-5-5	draft
+大	ㄉㄚˋ	形	e1172a100de0	further、even more remote	Further back or further forward in time, with an emphatic sense.	model:claude-opus-5-5	draft
+三更燈火五更雞	ㄙㄢ ㄍㄥ ㄉㄥ ㄏㄨㄛˇ ㄨˇ ㄍㄥ ㄐㄧ	名	e2aa558dabda	to burn the midnight oil、late to bed and early to rise	(Proverb) Describes a person who is diligent and hardworking, going to bed late and getting up early.	model:claude-opus-5-5	draft
+韙	ㄨㄟˇ	名	e2d68c4f2cbc	right、correctness	Right; correct.	model:claude-opus-5-5	draft
+往常	ㄨㄤˇ ㄔㄤˊ	名	e32eae2f6327	usual、ordinarily、as usual	Usually; ordinarily.	model:claude-opus-5-5	draft
+嗓門	ㄙㄤˇ ㄇㄣˊ	名	e3e916f58aac	voice、loudness of voice	Voice; the sound of one's voice.	model:claude-opus-5-5	draft
+久病成醫	ㄐㄧㄡˇ ㄅㄧㄥˋ ㄔㄥˊ ㄧ	名	e3ee618637c0	a long illness makes one a doctor、experience makes an expert	A person who has been ill for a long time becomes familiar with medicines and medical principles. Figuratively, one who has extensive experience of something naturally gains deep knowledge and becomes an expert.	model:claude-opus-5-5	draft
+亍	ㄔㄨˋ	動	e41b96c923fa	to walk slowly、to step with the right foot	See 彳亍.	model:claude-opus-5-5	draft
+竟敢	ㄐㄧㄥˋ ㄍㄢˇ	副	e4f4d0d793e6	to dare to、to have the nerve to、to actually dare	To actually dare to; expresses surprise.	model:claude-opus-5-5	draft
+抓週	ㄓㄨㄚ ㄓㄡ	名	e51280dd61da	first-birthday object-grabbing ceremony	An old custom on a child's first birthday: elders place various objects such as books, an abacus, and a brush and ink before the child and let it grab whatever it likes, from which its future ambitions are predicted.	model:claude-opus-5-5	draft
+放下屠刀，立地成佛	ㄈㄤˋ ㄒㄧㄚˋ ㄊㄨˊ ㄉㄠ ㄌㄧˋ ㄉㄧˋ ㄔㄥˊ ㄈㄛˊ	動	e5c9b1526608	to repent and become good、lay down the cleaver, become a Buddha	(Proverb) A saying Buddhists use to urge people to cultivate themselves. Later used figuratively to mean that as long as one sincerely gives up evil and turns to good, one immediately becomes a good person.	model:claude-opus-5-5	draft
+親筆	ㄑㄧㄣ ㄅㄧˇ	形	e5dba3bb1819	in one's own handwriting、handwritten、autographed	Written personally by one's own hand.	model:claude-opus-5-5	draft
+虧	ㄎㄨㄟ	副	e6c0affdb9ba	and to think、how could you、shame on you	Used to express a rebuke or sarcasm.	model:claude-opus-5-5	draft
+蛇吞象	ㄕㄜˊ ㄊㄨㄣ ㄒㄧㄤˋ	名	e805b483eecc	insatiable greed、a snake swallowing an elephant	According to legend, in ancient times there was a giant Ba snake that could swallow an elephant. Later this image of something small swallowing something large was used as a metaphor for the boundless greed of the human heart.	model:claude-opus-5-5	draft
+學然後知不足	ㄒㄩㄝˊ ㄖㄢˊ ㄏㄡˋ ㄓ ㄅㄨˋ ㄗㄨˊ	動	e82ef867b71f	learning reveals one's ignorance、the more you learn, the less you know	Only after starting to learn does one discover that one's knowledge is still incomplete.	model:claude-opus-5-5	draft
+個	ㄍㄜˇ	綴	e83522b278a9	oneself	See 自個兒.	model:claude-opus-5-5	draft
+弓	ㄍㄨㄥ	名	e8763a814f54	bow	A device used to shoot arrows or pellets, which can be used as a weapon.	model:claude-opus-5-5	draft
+乾親家	ㄍㄢ ㄑㄧㄥˋ ㄐㄧㄚ	名	e8ac3ef0ad8c	godparent-in-law、parent of one's godchild	The relationship of in-laws formed with the parents of a child one has taken as a godchild.	model:claude-opus-5-5	draft
+募股	ㄇㄨˋ ㄍㄨˇ	動	e9aee04c62cc	to raise capital through shares、to offer shares、to solicit investment	To raise share capital or solicit shareholders.	model:claude-opus-5-5	draft
+顧此失彼	ㄍㄨˋ ㄘˇ ㄕ ㄅㄧˇ	動	e9b01e0a0f3e	to be stretched too thin、to be unable to cope with everything	Unable to take care of all aspects at the same time.	model:claude-opus-5-5	draft
+父	ㄈㄨˋ	名	e9b6bdf033cf	father、male elder relative、elderly man	A form of address: (1) A term for one's father. (2) A respectful term for male elders among one's relatives. (3) A respectful term for an old man.	model:claude-opus-5-5	draft
+明槍易躲，暗箭難防	ㄇㄧㄥˊ ㄑㄧㄤ ㄧˋ ㄉㄨㄛˇ ㄢˋ ㄐㄧㄢˋ ㄋㄢˊ ㄈㄤˊ	動	e9e2caaed37e	open attacks are easy, hidden ones hard、a stab in the back is hard to avoid	A metaphor meaning that open attacks are easy to deal with, while covert attacks are comparatively hard to guard against.	model:claude-opus-5-5	draft
+巴	ㄅㄚ	綴	ec5ed8b3b93d	attached part、appendage	An affix. Refers to something attached to the bottom or the back of an object.	model:claude-opus-5-5	draft
+甫	ㄈㄨˇ	副	ec6c2b66ad1d	just、only just、barely	Just; only then; only just.	model:claude-opus-5-5	draft
+膀	ㄅㄤˋ	名	ec7ff8460907	flirting	See 弔膀子.	model:claude-opus-5-5	draft
+文戲	ㄨㄣˊ ㄒㄧˋ	名	ed53c56608b6	civil drama、non-action play、non-action scene	A play that emphasizes singing, spoken dialogue, or acting, without staged fighting or martial arts. Contrasted with martial plays (武戲).	model:claude-opus-5-5	draft
+螟	ㄇㄧㄥˊ	名	ed53c5e94b3c	snout moth、borer	See 螟蛾.	model:claude-opus-5-5	draft
+慎	ㄕㄣˋ	副	ed9cec417fb7	by all means、be sure to	By all means; on no account. Used together with 勿, 無, 毋, etc. to express an instruction or warning.	model:claude-opus-5-5	draft
+荼	ㄕㄨ	名	eda935e6afc6	Shenshu、door god	See 神荼鬱壘.	model:claude-opus-5-5	draft
+朔	ㄕㄨㄛˋ	形	edc9286eff26	bewildering、confusing	See 撲朔迷離.	model:claude-opus-5-5	draft
+壞	ㄏㄨㄞˋ	名	ee0e4b96b580	dirty trick、mischief、evil idea	A wicked idea; a mean trick.	model:claude-opus-5-5	draft
+己所不欲，勿施於人	ㄐㄧˇ ㄙㄨㄛˇ ㄅㄨˋ ㄩˋ ㄨˋ ㄕ ㄩˊ ㄖㄣˊ	名	ee7fdb81d8d4	do as you would be done by、the Golden Rule	Do not impose on others what you yourself dislike; that is, one should put oneself in others' shoes and consider their feelings.	model:claude-opus-5-5	draft
+魂飛魄散	ㄏㄨㄣˊ ㄈㄟ ㄆㄛˋ ㄙㄢˋ	動	ee825059aeaa	to die、the soul departs and scatters	The soul departs and scatters; refers to death.	model:claude-opus-5-5	draft
+勝	ㄕㄥ	副	eec9404a8d6f	completely、fully、entirely	Completely; to the full.	model:claude-opus-5-5	draft
+牡	ㄇㄨˇ	名	ef28f216b494	male animal、male	A male animal. The opposite of 牝.	model:claude-opus-5-5	draft
+虎頭蛇尾	ㄏㄨˇ ㄊㄡˊ ㄕㄜˊ ㄨㄟˇ	形	ef9050c6cfce	anticlimactic、half-hearted、fizzling out	A metaphor for doing things incompletely, having a beginning but no end.	model:claude-opus-5-5	draft
+有賺頭	ㄧㄡˇ ㄓㄨㄢˋ ˙ㄊㄡ	動	efd05d5d2af3	to be profitable、to have money to be made、to be worth it	To offer a chance of making a profit.	model:claude-opus-5-5	draft
+估	ㄍㄨˋ	名	f0427cb5f8c6	secondhand clothes、old clothes	See 估衣.	model:claude-opus-5-5	draft
+羔	ㄍㄠ	名	f0af6107490b	young animal、young、baby animal	A general term for any young or baby creature.	model:claude-opus-5-5	draft
+不遂	ㄅㄨˋ ㄙㄨㄟˋ	形	f2907c7213ef	impaired、not functioning properly、paralyzed	Not working smoothly; not functioning properly.	model:claude-opus-5-5	draft
+詞餘	ㄘˊ ㄩˊ	名	f2ab4cd9107a	qu、qu verse	Another name for qu (a form of Chinese verse and song). It is so called because some believe it developed out of ci poetry. For example, Mr. Wu Mei's lecture notes on qu are titled "Lecture Notes on Ciyu."	model:claude-opus-5-5	draft
+蠱	ㄍㄨˇ	名	f2dbc2505dae	gu poison、venomous insect、magical poison	The poisonous creature that survives after many venomous insects are kept in a vessel and devour one another. According to legend, it could be put into food so that whoever ate it would be poisoned.	model:claude-opus-5-5	draft
+做人情	ㄗㄨㄛˋ ㄖㄣˊ ㄑㄧㄥˊ	動	f2de39a6179d	to do someone a favor、to grant a favor	To do a kindness or favor for someone.	model:claude-opus-5-5	draft
+茱萸	ㄓㄨ ㄩˊ	名	f2f2a49c006a	cornel、dogwood、evodia	A general name for three plants: evodia (wu zhuyu), prickly ash (shi zhuyu) and Asiatic cornel (shan zhuyu). By old custom, on the Double Ninth Festival, the ninth day of the ninth lunar month, people picked sprigs of it and wore them in their hair to ward off evil.	model:claude-opus-5-5	draft
+壽比南山	ㄕㄡˋ ㄅㄧˇ ㄋㄢˊ ㄕㄢ	動	f2fa4fadacc4	may you live a long life、long may you live	To live as long as the Southern Mountain endures; an expression wishing someone a long life. From the Book of Songs (Minor Odes, "Tian Bao").	model:claude-opus-5-5	draft
+買空賣空	ㄇㄞˇ ㄎㄨㄥ ㄇㄞˋ ㄎㄨㄥ	動	f3556e861893	to speculate、to buy and sell on margin、to buy long and sell short	A form of commercial speculation, usually in stocks, government bonds, foreign currency, gold, futures and the like. Buying first when prices are expected to rise and selling once they have risen is called "buying long"; selling first when prices are expected to fall and buying back once they have fallen is called "selling short." The aim is to profit from the price difference. Its feature is that one need not put up enough cash or actual goods; one only pays a certain percentage as margin, as a guarantee of settlement, to make the trade.	model:claude-opus-5-5	draft
+袈	ㄐㄧㄚ	名	f48c53f152d9	kasaya、monk's robe	See 袈裟.	model:claude-opus-5-5	draft
+茁	ㄓㄨㄛˊ	形	f5626fd77d22	sprouting、growing、vigorous	Growing.	model:claude-opus-5-5	draft
+跳機	ㄊㄧㄠˋ ㄐㄧ	動	f596fcd75a54	to overstay a visa、to stay illegally	To emigrate illegally: that is, after flying abroad, deliberately to stay in hiding and not leave even after one's visa has expired.	model:claude-opus-5-5	draft
+目前	ㄇㄨˋ ㄑㄧㄢˊ	名	f5b6f9785c06	the present、present time、now	The present; the here and now.	model:claude-opus-5-5	draft
+一往情深	ㄧ ㄨㄤˇ ㄑㄧㄥˊ ㄕㄣ	形	f650d574c5ca	deeply devoted、deeply attached	Describes feelings that are deep and sincere and, once given, never change. From Liu Yiqing (Liu Song dynasty of the Southern Dynasties), A New Account of Tales of the World ("Rendan").	model:claude-opus-5-5	draft
+賁	ㄅㄣ	形	f6a46c2f3399	swollen、distended	See 賁張.	model:claude-opus-5-5	draft
+墊板	ㄉㄧㄢˋ ㄅㄢˇ	名	f7d8e5bcc6ab	writing board、pencil board、plastic writing board	A board placed under paper to give a flat, smooth surface for writing. It is usually made of plastic.	model:claude-opus-5-5	draft
+吩	ㄈㄣ	動	f88b76d9d9d7	to instruct、to tell	See 吩咐.	model:claude-opus-5-5	draft
+回春	ㄏㄨㄟˊ ㄔㄨㄣ	動	f91b9068e74d	spring returns、to turn to spring	Winter ends and spring arrives.	model:claude-opus-5-5	draft
+招贅	ㄓㄠ ㄓㄨㄟˋ	動	f95f9bb0a18a	to take a son-in-law into the family、to have the groom marry into the family	To bring a man into one's family as a son-in-law, who then takes his wife's surname.	model:claude-opus-5-5	draft
+音容宛在	ㄧㄣ ㄖㄨㄥˊ ㄨㄢˇ ㄗㄞˋ	動	f98405be7004	voice and face still seem present、as if still with us	The person's voice and face seem to still be before one's eyes. Mostly used in condolences for the dead.	model:claude-opus-5-5	draft
+當局者迷	ㄉㄤ ㄐㄩˊ ㄓㄜˇ ㄇㄧˊ	動	f9fce9a71649	can't see the forest for the trees、those involved are blind to the truth	The people directly involved in a matter often cannot see the truth of it clearly.	model:claude-opus-5-5	draft
+然則	ㄖㄢˊ ㄗㄜˊ	連	fa52a4838ea8	however、but、nevertheless	Expresses a contrast or turn in the sentence, like "however" in spoken language.	model:claude-opus-5-5	draft
+勝不驕，敗不餒	ㄕㄥˋ ㄅㄨˋ ㄐㄧㄠ ㄅㄞˋ ㄅㄨˋ ㄋㄟˇ	動	fa57e4f35167	humble in victory, undaunted in defeat、win with grace, lose with dignity	To not be arrogant in victory nor lose heart in defeat. The phrase is based on The Book of Lord Shang ("Methods of Warfare").	model:claude-opus-5-5	draft
+侃	ㄎㄢˇ	動	fa6ce88aa375	to chat、to banter、to talk confidently	See 侃侃 and 調侃.	model:claude-opus-5-5	draft
+令人不齒	ㄌㄧㄥˋ ㄖㄣˊ ㄅㄨˋ ㄔˇ	形	fa74f96ebc85	contemptible、despicable、shameful	不齒 means to disdain associating with someone. 令人不齒 describes behavior that makes people look down on it and hold it in contempt.	model:claude-opus-5-5	draft
+退潮	ㄊㄨㄟˋ ㄔㄠˊ	名	fa8cd8dbc254	ebb tide、low tide、ebb	The period in the ocean's tidal cycle during which the sea level gradually falls from high to low.	model:claude-opus-5-5	draft
+耳邊風	ㄦˇ ㄅㄧㄢ ㄈㄥ	名	fc2eb08d9435	in one ear and out the other、unheeded advice、words that fall on deaf ears	Wind blowing past one's ear; figuratively, paying no attention at all to what one hears. The phrase is based on the Han dynasty work Wu Yue Chunqiu (Annals of Wu and Yue), "Biography of King Shoumeng of Wu," by Zhao Ye.	model:claude-opus-5-5	draft
+行行出狀元	ㄏㄤˊ ㄏㄤˊ ㄔㄨ ㄓㄨㄤˋ ㄩㄢˊ	動	fc688d9379d7	every trade has its master、excellence is possible in any field	(Proverb) Every trade and profession has its outstanding people.	model:claude-opus-5-5	draft
+附庸	ㄈㄨˋ ㄩㄥ	動	fe50ecc095c1	to follow in the wake of、to echo others、to imitate others	To go along with other people's opinions or actions in order to raise one's own standing.	model:claude-opus-5-5	draft
+氏	ㄕˋ	名	fefdd04007a5	née、Mrs.	In ancient times, a term for a married woman, often attached after her father's surname or her husband's surname.	model:claude-opus-5-5	draft
