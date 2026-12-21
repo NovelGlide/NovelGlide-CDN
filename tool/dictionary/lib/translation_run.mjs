@@ -25,7 +25,7 @@
 //   done.    A model passes a language at PASS_RATE.
 // =============================================================================
 
-import { checkEquivalent } from './english_translation_checks.mjs';
+import { keepListedEquivalents } from './english_translation_checks.mjs';
 import {
     buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, isReferenceMatch, readEquivalents,
     toTranslationLine,
@@ -126,22 +126,23 @@ export const toBatchParams = (state, planned) => planned.chunks.map((chunk) => {
     return buildJudgeParams(state.pair, chunk);
 });
 
-// What the checks say of a written answer: '' when it passes.
-const checkAnswer = (pair, equivalents, context) => {
-    if (equivalents.length === 0) {
-        return NO_ANSWER;
+// A written answer after the checks: the equivalents kept (a 繁 word the
+// 教育部 dictionaries do not list is dropped) and what is wrong with them,
+// '' when nothing is. An answer left with nothing is no answer.
+const checkAnswer = (pair, written, context) => {
+    const { kept, problems } = keepListedEquivalents(pair, written, context);
+    const dropped = written.filter((word) => !kept.includes(word));
+    if (kept.length === 0) {
+        return { equivalents: kept, dropped, problem: NO_ANSWER };
     }
-    const problems = equivalents.flatMap((word) => checkEquivalent(pair, word, context, false)
-        .map((problem) => `"${word}": ${problem}`));
-    return problems.join('; ');
+    return { equivalents: kept, dropped, problem: problems.join('; ') };
 };
 
 // Write answers → results, after the checks. `final` is the second round:
 // a failure is no longer sent back.
 const takeWriteAnswers = (state, answers, context, final) => {
     for (const id of answers.ids) {
-        const equivalents = readEquivalents(answers.get(id));
-        const problem = checkAnswer(state.pair, equivalents, context);
+        const { equivalents, problem } = checkAnswer(state.pair, readEquivalents(answers.get(id)), context);
         let outcome = 'checked';
         if (problem !== '') {
             outcome = final ? 'unwritten' : 'rejected';
@@ -167,15 +168,14 @@ const takeReviewAnswers = (state, answers, final) => {
 const takeBlindWrites = (state, model, answers, context) => {
     for (const id of answers.ids) {
         const item = state.items.find((it) => it.id === id);
-        const equivalents = readEquivalents(answers.get(id));
-        const problem = checkAnswer(state.pair, equivalents, context);
+        const { equivalents, dropped, problem } = checkAnswer(state.pair, readEquivalents(answers.get(id)), context);
         let verdict = 'judge';
         if (problem !== '') {
             verdict = equivalents.length ? 'failedChecks' : 'noAnswer';
         } else if (isReferenceMatch(equivalents, item.reference)) {
             verdict = 'match';
         }
-        state.blind[model][id] = { equivalents, verdict, problem };
+        state.blind[model][id] = { equivalents, dropped, verdict, problem };
     }
 };
 
@@ -271,7 +271,8 @@ export const summarizeBlindTest = (state) => Object.fromEntries(state.writeModel
         if (verdict !== 'match') {
             judged.push({
                 headword: item.headword, pos: item.pos, definition: item.definition,
-                reference: item.reference, equivalents: answer?.equivalents ?? [], verdict,
+                reference: item.reference, equivalents: answer?.equivalents ?? [],
+                dropped: answer?.dropped ?? [], verdict,
             });
         }
     }

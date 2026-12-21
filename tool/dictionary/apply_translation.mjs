@@ -123,6 +123,7 @@ const reportBlindTest = (result) => [
         toTable(r.judged, [
             ['Headword', (x) => x.headword], ['POS', (x) => x.pos], ['Definition', (x) => x.definition],
             ['Wiktionary', (x) => x.reference.join('、')], ['Model', (x) => x.equivalents.join('、')],
+            ['Dropped (not in 教育部)', (x) => (x.dropped ?? []).join('、')],
             ['Verdict', (x) => x.verdict],
         ]),
         '</details>',
