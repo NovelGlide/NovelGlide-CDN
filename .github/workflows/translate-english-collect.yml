@@ -12,9 +12,10 @@ name: Translate dictionary (collect)
 #     (a PR opened with this workflow's token would start no workflow);
 #   • blind-test mode writes the scores to the job summary.
 #
-# Three jobs. `advance` is bound to the `translation` environment
-# (ANTHROPIC_API_KEY) and runs only this repo's code and the Anthropic SDK.
-# `apply` holds no API key; it may push a branch.
+# Three jobs. `advance` is bound to the `translation` environment, which holds
+# the Workload Identity Federation settings (no API key), and runs only this
+# repo's code and the Anthropic SDK. `apply` can't reach the API; it may push
+# a branch.
 
 on:
   workflow_dispatch:
@@ -44,6 +45,12 @@ jobs:
     environment: translation
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    # id-token: the GitHub OIDC token the Anthropic SDK exchanges for an
+    # access token (Workload Identity Federation): no API key is stored.
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
     outputs:
       stage: ${{ steps.advance.outputs.stage }}
     steps:
@@ -67,8 +74,16 @@ jobs:
       - name: Wait for the batches and send the next stages
         id: advance
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/anthropic-identity-token
         run: |
+          # A GitHub token lasts about 5 minutes and this step waits for hours,
+          # so a background loop keeps the token file fresh.
+          tool/dictionary/translate/fetch_identity_token.sh
+          (while sleep 180; do tool/dictionary/translate/fetch_identity_token.sh || true; done) &
+          refresher=$!
+          trap 'kill "$refresher"' EXIT
           stage=$(node tool/dictionary/translate/run_translation.mjs advance --dir "$RUN_DIR" --wait-minutes 330)
           echo "stage=$stage" >> "$GITHUB_OUTPUT"
 
