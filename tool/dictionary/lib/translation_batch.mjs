@@ -2,7 +2,10 @@
 // tool/dictionary/lib/translation_batch.mjs
 //
 // The requests and answers of the model that writes English equivalents
-// (spec 字典.md 「模型怎麼寫」). Pure: no network and no file. The runner
+// (spec 字典.md 「模型怎麼寫」), and that translates the 教育部 senses of the
+// 繁 packs into English and Japanese (「綜合字典」, the zh-Hant-* pairs: each
+// answer also gives the definition translated and, where 教育部 gives none,
+// the part of speech). Pure: no network and no file. The runner
 // (translate/run_translation.mjs) sends what these build through the
 // Message Batches API and hands the answers back here.
 //
@@ -18,6 +21,8 @@
 
 import { MAX_EQUIVALENTS, TRANSLATION_SEPARATOR } from './english_translations.mjs';
 import { MAX_EQUIVALENT_CHARS } from './english_translation_checks.mjs';
+import { MOE_PARTS_OF_SPEECH } from './moe_senses.mjs';
+import { isMoePair, MAX_DEFINITION_CHARS } from './moe_translations.mjs';
 
 // Items per request: small enough that one bad answer costs little, large
 // enough that the shared instructions are a small part of each request.
@@ -27,10 +32,21 @@ export const EFFORT = 'medium';
 export const JUDGE_MODEL = 'claude-opus-5-5';
 export const WRITE_MODELS = ['claude-sonnet-5-5', 'claude-opus-5-5'];
 
+const JAPANESE_RULES = [
+    'Write natural modern Japanese, with kanji and kana as a Japanese dictionary writes the word.',
+    'Give the dictionary form of verbs and adjectives (e.g. 諦める, 美しい).',
+];
+
 const LANGUAGE_RULES = {
-    'en-ja': [
-        'Write natural modern Japanese, with kanji and kana as a Japanese dictionary writes the word.',
-        'Give the dictionary form of verbs and adjectives (e.g. 諦める, 美しい).',
+    'en-ja': JAPANESE_RULES,
+    'zh-Hant-ja': [
+        ...JAPANESE_RULES,
+        'Write the translated definition in the plain style of a Japanese dictionary (である調, never です/ます), e.g. 文字や絵が書かれた冊子。',
+    ],
+    'zh-Hant-en': [
+        'Write natural, plain English as a learner\'s dictionary does.',
+        'Give a verb with "to" (to walk), as Chinese–English dictionaries do.',
+        'Write no Chinese characters in the equivalents.',
     ],
     'en-zh-Hant': [
         'Write Traditional Chinese exactly as it is used in Taiwan (Taiwan Mandarin, as in the Ministry of Education dictionaries).',
@@ -52,7 +68,23 @@ const COMMON_RULES = [
     'The hints, when given, are words other dictionaries list for the headword; they may be wrong or belong to another sense.',
 ];
 
-const LANGUAGE_NAMES = { 'en-ja': 'Japanese', 'en-zh-Hant': 'Traditional Chinese (Taiwan)', 'en-zh-Hans': 'Simplified Chinese (Mainland China)' };
+const LANGUAGE_NAMES = {
+    'en-ja': 'Japanese',
+    'en-zh-Hant': 'Traditional Chinese (Taiwan)',
+    'en-zh-Hans': 'Simplified Chinese (Mainland China)',
+    'zh-Hant-en': 'English',
+    'zh-Hant-ja': 'Japanese',
+};
+
+// What the model does with one 教育部 sense, besides the common rules.
+const MOE_RULES = [
+    'Each item is one sense of a word in 教育部《國語辭典簡編本》, the Taiwan Ministry of Education dictionary: the headword, its 注音 and 拼音, the Chinese definition and its examples.',
+    'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely, in one or two sentences.',
+    `The translated definition has at most ${MAX_DEFINITION_CHARS} characters; keep any (1) (2) parts it has.`,
+    'A definition that only points to another word ("→行行") is translated as "See 行行." with the equivalents of the headword in that sense.',
+    `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). When the item gives one, return it unchanged.`,
+    'Do not translate the examples; they show how the word is used.',
+];
 
 const WRITE_SCHEMA = {
     type: 'object',
@@ -66,6 +98,28 @@ const WRITE_SCHEMA = {
                     equivalents: { type: 'array', items: { type: 'string' } },
                 },
                 required: ['id', 'equivalents'],
+                additionalProperties: false,
+            },
+        },
+    },
+    required: ['items'],
+    additionalProperties: false,
+};
+
+const MOE_WRITE_SCHEMA = {
+    type: 'object',
+    properties: {
+        items: {
+            type: 'array',
+            items: {
+                type: 'object',
+                properties: {
+                    id: { type: 'string' },
+                    pos: { type: 'string', enum: [...MOE_PARTS_OF_SPEECH] },
+                    equivalents: { type: 'array', items: { type: 'string' } },
+                    definition: { type: 'string' },
+                },
+                required: ['id', 'pos', 'equivalents', 'definition'],
                 additionalProperties: false,
             },
         },
@@ -129,6 +183,7 @@ export const chunkItems = (items, size = ITEMS_PER_REQUEST) => {
 const describeItem = (item, extra = {}) => ({
     id: item.id,
     headword: item.headword,
+    ...(item.reading ? { reading: item.reading } : {}),
     pos: item.pos,
     definition: item.definition,
     ...(item.examples?.length ? { examples: item.examples } : {}),
@@ -144,37 +199,69 @@ const buildParams = (model, system, user, schema) => ({
     messages: [{ role: 'user', content: user }],
 });
 
-const writeSystem = (pair) => [
-    `You write the ${LANGUAGE_NAMES[pair]} equivalents of English senses for a bilingual learner's dictionary in an ebook reader.`,
-    ...LANGUAGE_RULES[pair],
-    ...COMMON_RULES,
-    'Answer every item, by its id.',
-].join('\n');
+const writeSystem = (pair) => (isMoePair(pair)
+    ? [
+        `You translate the senses of a Traditional Chinese dictionary into ${LANGUAGE_NAMES[pair]} for a bilingual dictionary in an ebook reader.`,
+        ...MOE_RULES,
+        ...LANGUAGE_RULES[pair],
+        ...COMMON_RULES,
+        'Answer every item, by its id.',
+    ]
+    : [
+        `You write the ${LANGUAGE_NAMES[pair]} equivalents of English senses for a bilingual learner's dictionary in an ebook reader.`,
+        ...LANGUAGE_RULES[pair],
+        ...COMMON_RULES,
+        'Answer every item, by its id.',
+    ]).join('\n');
+
+// What an item rejected earlier carries back to the writer.
+const toRejected = (pair, rejected) => (isMoePair(pair)
+    ? {
+        pos: rejected.pos,
+        equivalents: rejected.equivalents,
+        definition: rejected.definition,
+        problem: rejected.problem,
+    }
+    : { equivalents: rejected.equivalents, problem: rejected.problem });
 
 // The write request for `chunk` of `pair`. An item with `rejected` (a
 // rejected earlier answer and why) is written again with that in view.
 export const buildWriteParams = (pair, model, chunk) => buildParams(
     model,
     writeSystem(pair),
-    `Write the ${LANGUAGE_NAMES[pair]} equivalents of these senses:\n${JSON.stringify(chunk.map((item) => describeItem(item, item.rejected
-        ? { rejected: { equivalents: item.rejected.equivalents, problem: item.rejected.problem } }
+    `${isMoePair(pair) ? 'Translate these senses into' : 'Write the equivalents of these senses in'} ${LANGUAGE_NAMES[pair]}:\n${JSON.stringify(chunk.map((item) => describeItem(item, item.rejected
+        ? { rejected: toRejected(pair, item.rejected) }
         : {})), null, 1)}`,
-    WRITE_SCHEMA,
+    isMoePair(pair) ? MOE_WRITE_SCHEMA : WRITE_SCHEMA,
 );
+
+// What the review is shown of a written item.
+const toReviewed = (pair, item) => (isMoePair(pair)
+    ? { written: { pos: item.writtenPos, equivalents: item.equivalents, definition: item.translatedDefinition } }
+    : { equivalents: item.equivalents });
+
+const reviewIntro = (pair) => (isMoePair(pair)
+    ? [
+        `You review the ${LANGUAGE_NAMES[pair]} translations of the senses of a Traditional Chinese dictionary (教育部《國語辭典簡編本》), written for a bilingual dictionary.`,
+        'An item is ok only if the part of speech fits the sense, every equivalent is a correct, natural word for this specific sense, and the translated definition says what the Chinese definition says, completely and in natural language, following these rules:',
+    ]
+    : [
+        `You review the ${LANGUAGE_NAMES[pair]} equivalents of English senses written for a bilingual learner's dictionary.`,
+        'An item is ok only if every equivalent is a correct, natural word for this specific sense and part of speech, and follows these rules:',
+    ]);
 
 // The review request for `chunk` of `pair`: each item carries the
 // equivalents written for it, and nothing of why.
 export const buildReviewParams = (pair, model, chunk) => buildParams(
     model,
     [
-        `You review the ${LANGUAGE_NAMES[pair]} equivalents of English senses written for a bilingual learner's dictionary.`,
-        'An item is ok only if every equivalent is a correct, natural word for this specific sense and part of speech, and follows these rules:',
+        ...reviewIntro(pair),
         ...LANGUAGE_RULES[pair],
         ...COMMON_RULES.slice(1, 3),
         'When an item is not ok, say in one short English sentence what is wrong; when it is ok, leave problem empty.',
         'Answer every item, by its id.',
     ].join('\n'),
-    `Review these equivalents:\n${JSON.stringify(chunk.map((item) => describeItem(item, { equivalents: item.equivalents })), null, 1)}`,
+    `Review these ${isMoePair(pair) ? 'translations' : 'equivalents'}:\n${JSON.stringify(chunk.map((item) => describeItem(item, toReviewed(pair, item))), null, 1)}`,
     REVIEW_SCHEMA,
 );
 
@@ -233,6 +320,18 @@ export const readEquivalents = (entry) => {
         }
     }
     return words.slice(0, MAX_EQUIVALENTS);
+};
+
+// The translated definition of a write answer entry, one line.
+export const readDefinition = (entry) => String(entry?.definition ?? '').replace(/\s+/g, ' ').trim();
+
+// The part of speech of a write answer entry for `item`: the item's own when
+// it has one, else the answer's when it is a known one, else ''.
+export const readPos = (item, entry) => {
+    if (item.pos) {
+        return item.pos;
+    }
+    return MOE_PARTS_OF_SPEECH.includes(entry?.pos) ? entry.pos : '';
 };
 
 // Whether a candidate matches the reference outright: an equivalent the

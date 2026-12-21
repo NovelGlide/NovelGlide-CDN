@@ -10,6 +10,7 @@
 // USAGE:
 //   node tool/dictionary/prepare_translation.mjs --pair en-zh-Hant --mode write [--count 1000]
 //   node tool/dictionary/prepare_translation.mjs --pair en-ja --mode blindtest [--count 200]
+//   node tool/dictionary/prepare_translation.mjs --pair zh-Hant-en --mode write [--count 1000]
 //
 //   write      the next `count` senses of the worklist (lib/english_worklist.mjs):
 //              the commonest 3,000 words and 1,000 phrases, the senses with no
@@ -18,6 +19,10 @@
 //   blindtest  `count` senses whose equivalents the pack already takes from
 //              Wiktionary, with those equivalents as the reference the model
 //              does not see.
+//
+// The zh-Hant-en and zh-Hant-ja pairs translate the 教育部 senses of the 繁
+// packs instead (spec 字典.md 「綜合字典」, lib/moe_worklist.mjs). Their blind
+// test is English only, against CC-CEDICT.
 //
 // Output (.build/dictionary/translate/<pair>/):
 //   items.json    [{ id, headword, pos, key, definition, examples, hints, reference? }]
@@ -34,7 +39,12 @@ import { loadEnglishWordsAsync, PHRASE_WORD_RANK, readFrequency } from './lib/en
 import { pickBlindTestItems } from './lib/translation_batch.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import { loadCedict, loadIdioms, loadJmdict, loadMoedict } from './lib/sources.mjs';
-import { readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
+import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
+import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
+import {
+    isMoePair, MOE_POS_PAIR, MOE_TRANSLATION_PAIRS, readMoeTranslationFile,
+} from './lib/moe_translations.mjs';
+import { buildMoeBlindTestItems, buildMoeItems, indexCedictGlosses } from './lib/moe_worklist.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
@@ -61,13 +71,50 @@ const loadMoeWordsAsync = async () => {
     return words;
 };
 
+const writeOutput = (pair, mode, items, context) => {
+    const outDir = resolve(WORK_DIR, 'translate', pair);
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(resolve(outDir, 'items.json'), `${JSON.stringify(items)}\n`);
+    writeFileSync(resolve(outDir, 'context.json'), `${JSON.stringify({
+        hantOnly: [...context.charSets.hantOnly],
+        hansOnly: [...context.charSets.hansOnly],
+        taiwanTerms: context.taiwanTerms,
+        moeWords: [...context.moeWords],
+    })}\n`);
+    console.error(`${pair} ${mode}: ${items.length} items → ${outDir}`);
+};
+
+// The items of a zh-Hant-* run: the 教育部 senses (lib/moe_worklist.mjs).
+const prepareMoeAsync = async (pair, mode, count) => {
+    if (mode === 'blindtest' && pair !== MOE_POS_PAIR) {
+        throw new Error(`the blind test of the 教育部 senses is ${MOE_POS_PAIR} only`);
+    }
+    const cedict = loadCedict();
+    const words = readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson()));
+    const cedictByTrad = indexCedictGlosses(cedict);
+    const items = mode === 'blindtest'
+        ? buildMoeBlindTestItems({ words, cedictByTrad, count })
+        : buildMoeItems({
+            pair, words, cedictByTrad, count,
+            ownRows: readMoeTranslationFile(pair),
+            posRows: readMoeTranslationFile(MOE_POS_PAIR),
+        });
+    const context = { charSets: buildScriptCharSets(cedict), taiwanTerms: readTaiwanTerms(), moeWords: new Set() };
+    writeOutput(pair, mode, items, context);
+};
+
 const main = async () => {
     const pair = readArg('pair', '');
     const mode = readArg('mode', 'write');
-    if (!TRANSLATION_PAIRS.includes(pair) || !MODES.includes(mode)) {
-        throw new Error(`--pair must be one of ${TRANSLATION_PAIRS.join(', ')}; --mode one of ${MODES.join(', ')}`);
+    const pairs = [...TRANSLATION_PAIRS, ...MOE_TRANSLATION_PAIRS];
+    if (!pairs.includes(pair) || !MODES.includes(mode)) {
+        throw new Error(`--pair must be one of ${pairs.join(', ')}; --mode one of ${MODES.join(', ')}`);
     }
     const count = Number(readArg('count', mode === 'write' ? '1000' : '200'));
+    if (isMoePair(pair)) {
+        await prepareMoeAsync(pair, mode, count);
+        return;
+    }
 
     const cedict = loadCedict();
     const context = {
@@ -129,16 +176,7 @@ const main = async () => {
         items = pickBlindTestItems(candidates, count);
     }
 
-    const outDir = resolve(WORK_DIR, 'translate', pair);
-    mkdirSync(outDir, { recursive: true });
-    writeFileSync(resolve(outDir, 'items.json'), `${JSON.stringify(items)}\n`);
-    writeFileSync(resolve(outDir, 'context.json'), `${JSON.stringify({
-        hantOnly: [...context.charSets.hantOnly],
-        hansOnly: [...context.charSets.hansOnly],
-        taiwanTerms: context.taiwanTerms,
-        moeWords: [...context.moeWords],
-    })}\n`);
-    console.error(`${pair} ${mode}: ${items.length} items → ${outDir}`);
+    writeOutput(pair, mode, items, context);
 };
 
 main().catch((e) => { console.error(e); process.exit(1); });

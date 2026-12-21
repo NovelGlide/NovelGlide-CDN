@@ -37,6 +37,7 @@ import {
 } from '../lib/translation_run.mjs';
 import { JUDGE_MODEL, readAnswer, toCustomId, WRITE_MODELS } from '../lib/translation_batch.mjs';
 import { TRANSLATION_PAIRS } from '../lib/english_translations.mjs';
+import { MOE_TRANSLATION_PAIRS } from '../lib/moe_translations.mjs';
 
 const POLL_MS = 60_000;
 
@@ -120,8 +121,9 @@ const writeResult = (dir, state) => {
 const startAsync = async (client, dir) => {
     const pair = readArg('pair', '');
     const mode = readArg('mode', 'write');
-    if (!TRANSLATION_PAIRS.includes(pair) || !['write', 'blindtest'].includes(mode)) {
-        throw new Error(`--pair must be one of ${TRANSLATION_PAIRS.join(', ')}; --mode write or blindtest`);
+    const pairs = [...TRANSLATION_PAIRS, ...MOE_TRANSLATION_PAIRS];
+    if (!pairs.includes(pair) || !['write', 'blindtest'].includes(mode)) {
+        throw new Error(`--pair must be one of ${pairs.join(', ')}; --mode write or blindtest`);
     }
     const writeModel = readArg('write-model', WRITE_MODELS[0]);
     if (!WRITE_MODELS.includes(writeModel)) {

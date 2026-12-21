@@ -16,10 +16,11 @@
 //              was not written.
 //   blindtest  changes no file and writes the report to <file>.
 // =============================================================================
-import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { readTranslationFile, TRANSLATIONS_DIR } from './lib/english_translations.mjs';
+import { isMoePair, MOE_TRANSLATION_HEADER, readMoeTranslationFile } from './lib/moe_translations.mjs';
 import { PASS_RATE } from './lib/translation_run.mjs';
 
 // The items a person reviews out of each run (spec: 200 of about 1,000).
@@ -58,12 +59,19 @@ const pickSample = (rows) => [...rows]
     .slice(0, SAMPLE_SIZE);
 
 const applyWrite = (result) => {
-    const own = readTranslationFile(result.pair);
-    const fresh = result.lines.filter((line) => !own.has(line.split('\t')[2]));
+    const isMoe = isMoePair(result.pair);
+    const own = isMoe ? readMoeTranslationFile(result.pair) : readTranslationFile(result.pair);
+    // The key's column: after the reading in a 教育部 file.
+    const keyOf = (line) => line.split('\t')[isMoe ? 3 : 2];
+    const fresh = result.lines.filter((line) => !own.has(keyOf(line)));
+    const path = resolve(TRANSLATIONS_DIR, `${result.pair}.tsv`);
     if (fresh.length > 0) {
-        appendFileSync(resolve(TRANSLATIONS_DIR, `${result.pair}.tsv`), `${fresh.join('\n')}\n`);
+        if (isMoe && !existsSync(path)) {
+            writeFileSync(path, `${MOE_TRANSLATION_HEADER.join('\t')}\n`);
+        }
+        appendFileSync(path, `${fresh.join('\n')}\n`);
     }
-    const freshKeys = new Set(fresh.map((line) => line.split('\t')[2]));
+    const freshKeys = new Set(fresh.map(keyOf));
     const accepted = result.accepted.filter((row) => freshKeys.has(row.key));
     return [
         `Adds ${fresh.length} model-written ${result.pair} equivalents as \`draft\` rows (source \`model:${result.model}\`), each checked by the automatic checks and accepted by a review with ${result.reviewModel}.`,
@@ -79,7 +87,9 @@ const applyWrite = (result) => {
         '',
         toTable(pickSample(accepted), [
             ['Headword', (r) => r.headword], ['POS', (r) => r.pos], ['Definition', (r) => r.definition],
-            ['Equivalents', (r) => r.equivalents.join('、')], ['Key', (r) => r.key],
+            ['Equivalents', (r) => r.equivalents.join('、')],
+            ...(isMoe ? [['Translated definition', (r) => r.translatedDefinition ?? '']] : []),
+            ['Key', (r) => r.key],
         ]),
         '</details>',
         '',

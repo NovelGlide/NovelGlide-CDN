@@ -1,6 +1,6 @@
-name: Translate English (collect)
+name: Translate dictionary (collect)
 
-# Takes the answers of a run "Translate English (start)" sent (spec 字典.md
+# Takes the answers of a run "Translate dictionary (start)" sent (spec 字典.md
 # 「模型怎麼寫」), sends the next stages and waits for them, for up to about
 # five and a half hours. Give it the id of the start run, or of an earlier
 # collect run that ran out of time: it goes on from that run's state.
@@ -22,7 +22,7 @@ on:
       pair:
         description: "Language pair (the same as the start run's)"
         type: choice
-        options: [en-ja, en-zh-Hant, en-zh-Hans]
+        options: [en-ja, en-zh-Hant, en-zh-Hans, zh-Hant-en, zh-Hant-ja]
       run_id:
         description: "Id of the start run, or of the collect run to go on from"
         type: string
@@ -84,7 +84,7 @@ jobs:
       - name: Not done yet
         if: ${{ steps.advance.outputs.stage != 'done' }}
         run: |
-          echo "Stage \`${{ steps.advance.outputs.stage }}\` is still running. Run **Translate English (collect)** again with run id \`${{ github.run_id }}\`." >> "$GITHUB_STEP_SUMMARY"
+          echo "Stage \`${{ steps.advance.outputs.stage }}\` is still running. Run **Translate dictionary (collect)** again with run id \`${{ github.run_id }}\`." >> "$GITHUB_STEP_SUMMARY"
 
   apply:
     needs: advance

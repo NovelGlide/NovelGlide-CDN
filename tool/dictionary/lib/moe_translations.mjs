@@ -1,0 +1,110 @@
+// =============================================================================
+// tool/dictionary/lib/moe_translations.mjs
+//
+// The English and Japanese of each 教育部 sense (spec 字典.md 「綜合字典」): the
+// 繁→英 and 繁→日 packs show the senses of 繁→繁 (moe_senses.mjs), each with
+// its equivalents and its definition translated. A sense not yet translated
+// has no row here; the build lists it.
+//
+// The part of speech: the 教育部 data gives one for some senses
+// (moe_senses.mjs). The zh-Hant-en rows carry it for every sense, from there
+// or from the model, and every 繁 pack takes it from them, so the three
+// packs show the same.
+//
+// The data files are one row per sense, tab-separated, with a header:
+//   headword  reading  pos  key  translation  definition  source  status
+//   • reading      the 注音 of the word, as 簡編本 writes it
+//   • key          moe_senses.mjs's toMoeSenseKey
+//   • translation  1 to MAX_EQUIVALENTS equivalents, joined by
+//                  TRANSLATION_SEPARATOR
+//   • definition   the 教育部 definition, translated
+//   • source       `model:<model id>`, or `novelglide` for a row we wrote
+//   • status       draft or reviewed (reviewed: a person checked it)
+// =============================================================================
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+import {
+    isModelSource, MAX_EQUIVALENTS, TRANSLATION_SEPARATOR, TRANSLATION_STATUSES, TRANSLATIONS_DIR,
+} from './english_translations.mjs';
+import { MOE_PARTS_OF_SPEECH } from './moe_senses.mjs';
+
+// The 繁 packs whose senses are translated, by their manifest pair.
+export const MOE_TRANSLATION_PAIRS = Object.freeze(['zh-Hant-en', 'zh-Hant-ja']);
+
+// The pair whose rows give every 繁 sense its part of speech.
+export const MOE_POS_PAIR = 'zh-Hant-en';
+
+export const MOE_TRANSLATION_HEADER = Object.freeze([
+    'headword', 'reading', 'pos', 'key', 'translation', 'definition', 'source', 'status',
+]);
+
+// The longest translated definition, in characters.
+export const MAX_DEFINITION_CHARS = 300;
+
+export const isMoePair = (pair) => MOE_TRANSLATION_PAIRS.includes(pair);
+
+const splitEquivalents = (text) => text
+    .split(TRANSLATION_SEPARATOR)
+    .map((t) => t.trim())
+    .filter((t) => t !== '');
+
+// Parses one data file. Throws on a bad header or row: the file may be
+// hand-edited, and a silent skip would hide the mistake.
+export const parseMoeTranslationFile = (text, name) => {
+    const lines = text.split('\n').filter((line) => line !== '' && !line.startsWith('#'));
+    if (lines.length === 0 || lines[0] !== MOE_TRANSLATION_HEADER.join('\t')) {
+        throw new Error(`${name}: the first line must be the header ${MOE_TRANSLATION_HEADER.join(' ')}`);
+    }
+    const rows = new Map();
+    for (const [index, line] of lines.slice(1).entries()) {
+        const where = `${name} row ${index + 1}`;
+        const cells = line.split('\t');
+        if (cells.length !== MOE_TRANSLATION_HEADER.length) {
+            throw new Error(`${where}: ${cells.length} cells, want ${MOE_TRANSLATION_HEADER.length}`);
+        }
+        const [headword, reading, pos, key, translation, definition, source, status] = cells.map((c) => c.trim());
+        if (!/^[0-9a-f]{12}$/.test(key)) {
+            throw new Error(`${where}: key "${key}" is not 12 hex digits`);
+        }
+        if (!MOE_PARTS_OF_SPEECH.includes(pos)) {
+            throw new Error(`${where}: unknown part of speech "${pos}"`);
+        }
+        if (source !== 'novelglide' && !isModelSource(source)) {
+            throw new Error(`${where}: unknown source "${source}"`);
+        }
+        if (!TRANSLATION_STATUSES.has(status)) {
+            throw new Error(`${where}: unknown status "${status}"`);
+        }
+        const equivalents = splitEquivalents(translation);
+        if (equivalents.length === 0 || equivalents.length > MAX_EQUIVALENTS) {
+            throw new Error(`${where}: ${equivalents.length} equivalents, want 1 to ${MAX_EQUIVALENTS}`);
+        }
+        if (definition === '' || [...definition].length > MAX_DEFINITION_CHARS) {
+            throw new Error(`${where}: the definition must have 1 to ${MAX_DEFINITION_CHARS} characters`);
+        }
+        if (rows.has(key)) {
+            throw new Error(`${where}: key ${key} is given twice`);
+        }
+        rows.set(key, { headword, reading, pos, key, equivalents, definition, source, status });
+    }
+    return rows;
+};
+
+// The data file of `pair`; an absent file is an empty one.
+export const readMoeTranslationFile = (pair) => {
+    const path = resolve(TRANSLATIONS_DIR, `${pair}.tsv`);
+    return existsSync(path) ? parseMoeTranslationFile(readFileSync(path, 'utf8'), `${pair}.tsv`) : new Map();
+};
+
+// A data-file line for one written item.
+export const toMoeTranslationLine = (item, { equivalents, definition, pos }, model) => [
+    item.headword,
+    item.reading,
+    pos,
+    item.key,
+    equivalents.join(TRANSLATION_SEPARATOR),
+    definition,
+    `model:${model}`,
+    'draft',
+].join('\t');
