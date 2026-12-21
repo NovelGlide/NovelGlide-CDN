@@ -52,7 +52,9 @@ import { buildEnglishPacksAsync } from './lib/english_packs.mjs';
 import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_checks.mjs';
 import { readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
-import { countEntries, createPackDb, DICT_GS, encodeRecord } from './lib/schema.mjs';
+import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
+import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
+import { DICT_GS } from './lib/schema.mjs';
 import {
     loadCedict, loadIdioms, loadJmdict, loadMoedict,
 } from './lib/sources.mjs';
@@ -150,7 +152,8 @@ const assembleHansGlossRecords = (hansGlosses, cedict) => {
 
 // Build all 5 packs' record arrays from the parsed sources. Returns
 // Map<packKey, { sourceLang, glossLang, records }> where each record is the
-// encodeRecord shape { surface, readingZhuyin, readingPinyin, glosses }.
+// row shape { surface, readingZhuyin, readingPinyin, glosses }, which
+// cjk_pack_words.mjs turns into the pack's words.
 const assemblePacks = (moedict, idioms, cedict, jmdict, hansGlosses) => {
     const packs = new Map();
     const add = (sourceLang, glossLang, record) => {
@@ -253,13 +256,13 @@ const main = async () => {
 
     const manifest = [];
     for (const [key, { sourceLang, glossLang, records }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
-        const recordsPath = resolve(OUT_DIR, `${key}.records`);
         const dbPath = resolve(OUT_DIR, `${key}.db`);
-        writeFileSync(recordsPath, `${records.map(encodeRecord).join('\n')}\n`);
-        createPackDb(dbPath, recordsPath);
-        rmSync(recordsPath, { force: true });
+        createPackDb(dbPath, {
+            meta: { format: PACK_FORMAT, pair: key },
+            words: toCjkPackWords(sourceLang, glossLang, records),
+        });
 
-        const rows = countEntries(dbPath);
+        const rows = countPackRows(dbPath).words;
         const sizeBytes = statSync(dbPath).size;
         const floor = MIN_ROWS[key] ?? 0;
         if (rows < floor) {

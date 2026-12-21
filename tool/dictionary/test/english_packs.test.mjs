@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { addEquivalents } from '../lib/english_packs.mjs';
+import { addEquivalents, toPackWord } from '../lib/english_packs.mjs';
 
 const words = [
     {
@@ -31,4 +31,14 @@ test('a sense with no equivalent is kept as it is, so the pack still has every w
     assert.equal(added.words[0].senses.length, 2);
     assert.deepEqual(added.words[0].senses.map((s) => s.translation), [undefined, undefined]);
     assert.equal(added.sensesWithEquivalents, 0);
+});
+
+test('a word goes into the pack with its IPA as readings, US and UK first', () => {
+    const senses = [{ pos: 'verb', definition: 'To move.', examples: [], key: 'k' }];
+    assert.deepEqual(toPackWord({ headword: 'go', ipaUs: '/ɡoʊ/', ipaUk: '/ɡəʊ/', ipaOther: '/ɡo/', senses }), {
+        headword: 'go',
+        readings: [{ kind: 'ipa_us', text: '/ɡoʊ/' }, { kind: 'ipa_uk', text: '/ɡəʊ/' }, { kind: 'ipa', text: '/ɡo/' }],
+        senses,
+    });
+    assert.deepEqual(toPackWord({ headword: 'give up', ipaUs: '', ipaUk: '', ipaOther: '', senses }).readings, []);
 });
