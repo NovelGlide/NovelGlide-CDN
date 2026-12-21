@@ -176,7 +176,7 @@ const takeWriteAnswers = (state, answers, context, final) => {
         const result = { equivalents: checked.equivalents, problem: checked.problem };
         if (isMoe) {
             result.definition = readDefinition(entry);
-            result.pos = readPos(state.items.find((item) => item.id === id), entry);
+            result.pos = readPos(state.pair, state.items.find((item) => item.id === id), entry);
             const more = entry ? checkMoeAnswer(state.pair, result) : '';
             result.problem = [result.problem, more].filter((p) => p !== '').join('; ');
         }

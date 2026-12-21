@@ -272,7 +272,7 @@ describe('translation_run, a 教育部 pair', () => {
 
     it('checks the definition, the part of speech and Chinese in English, then writes full rows', () => {
         // 1 passes; 2 has no definition; 3 gives an unknown part of speech;
-        // 4 keeps its own part of speech; 5 writes Chinese in English.
+        // 4 corrects the part of speech it was given; 5 writes Chinese in English.
         const state = start([moeItem('1'), moeItem('2'), moeItem('3'), moeItem('4', '動'), moeItem('5')]);
         let planned = planStage(state);
         finishStage(state, planned, answersOf(planned, [{
@@ -284,7 +284,7 @@ describe('translation_run, a 教育部 pair', () => {
         }]), CONTEXT);
         assert.equal(state.results['2'].problem, 'no translated definition');
         assert.equal(state.results['3'].problem, 'no part of speech');
-        assert.equal(state.results['4'].pos, '動');
+        assert.equal(state.results['4'].pos, '名');
         assert.match(state.results['5'].problem, /Chinese characters/);
 
         planned = planStage(state);
@@ -303,9 +303,33 @@ describe('translation_run, a 教育部 pair', () => {
         const summary = summarizeWrite(state);
         assert.deepEqual(summary.lines, [
             '字1\tㄗˋ\t名\t000000000001\tletter\tA written message.\tmodel:claude-sonnet-5-5\tdraft',
-            '字4\tㄗˋ\t動\t000000000004\tto write\tTo write.\tmodel:claude-sonnet-5-5\tdraft',
+            '字4\tㄗˋ\t名\t000000000004\tto write\tTo write.\tmodel:claude-sonnet-5-5\tdraft',
         ]);
         assert.deepEqual(summary.accepted.map((r) => r.translatedDefinition), ['A written message.', 'To write.']);
+    });
+
+    it('keeps the part of speech a zh-Hant-ja item was given', () => {
+        const state = createRunState({
+            pair: 'zh-Hant-ja', mode: 'write', items: [moeItem('1', '動')],
+            writeModels: ['claude-sonnet-5-5'], reviewModel: 'claude-opus-5-5',
+        });
+        const planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{
+            1: { pos: '名', equivalents: ['書く'], definition: '書くこと。' },
+        }]), CONTEXT);
+        assert.equal(state.results['1'].pos, '動');
+    });
+
+    it('lets only zh-Hant-en correct the part of speech it was given', () => {
+        const [en] = toBatchParams(start([moeItem('1')]), planStage(start([moeItem('1')]))[0]);
+        assert.match(en.system, /keep it unless it plainly does not fit/);
+        const ja = createRunState({
+            pair: 'zh-Hant-ja', mode: 'write', items: [moeItem('1', '動')],
+            writeModels: ['claude-sonnet-5-5'], reviewModel: 'claude-opus-5-5',
+        });
+        const [jaParams] = toBatchParams(ja, planStage(ja)[0]);
+        assert.match(jaParams.system, /return it unchanged/);
+        assert.doesNotMatch(jaParams.system, /plainly does not fit/);
     });
 
     it('builds a write request that asks for the part of speech and the definition', () => {
