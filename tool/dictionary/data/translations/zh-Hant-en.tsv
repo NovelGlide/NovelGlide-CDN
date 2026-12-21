@@ -59620,3 +59620,20 @@ headword	reading	pos	key	translation	definition	source	status
 行行出狀元	ㄏㄤˊ ㄏㄤˊ ㄔㄨ ㄓㄨㄤˋ ㄩㄢˊ	動	fc688d9379d7	every trade has its master、excellence is possible in any field	(Proverb) Every trade and profession has its outstanding people.	model:claude-opus-5-5	draft
 附庸	ㄈㄨˋ ㄩㄥ	動	fe50ecc095c1	to follow in the wake of、to echo others、to imitate others	To go along with other people's opinions or actions in order to raise one's own standing.	model:claude-opus-5-5	draft
 氏	ㄕˋ	名	fefdd04007a5	née、Mrs.	In ancient times, a term for a married woman, often attached after her father's surname or her husband's surname.	model:claude-opus-5-5	draft
+把	ㄅㄚˇ	介	e138667ac08a	object marker、to make、to cause	Preposition, used like 將: (1) introduces the object that is dealt with or handled; (2) introduces what is caused or brought about.	model:claude-opus-5-5	draft
+白道	ㄅㄞˊ ㄉㄠˋ	名	6c6a328bfaf6	forces behind a legal front、the white way	Forces that use legality as a cover for illegal acts, and respectability as a cover for lawlessness.	model:claude-opus-5-5	draft
+不分彼此	ㄅㄨˋ ㄈㄣ ㄅㄧˇ ㄘˇ	動	adbf63217e26	to be of one mind、to pull together	To be of one heart and join forces.	model:claude-opus-5-5	draft
+憑	ㄆㄧㄥˊ	連	728eb985d710	no matter、however much、let	No matter how; letting someone do as they will.	model:claude-opus-5-5	draft
+動	ㄉㄨㄥˋ	副	f0fac93c6c60	budge、move	Used after a verb to show the result, that the thing actually moves or budges, as in being unable to lift something.	model:claude-opus-5-5	draft
+寧為雞口，不為牛後	ㄋㄧㄥˊ ㄨㄟˊ ㄐㄧ ㄎㄡˇ ㄅㄨˋ ㄨㄟˊ ㄋㄧㄡˊ ㄏㄡˋ	動	536dbb46c2b7	better a big fish in a small pond、better to lead than to follow	A chicken's mouth is small and clean; an ox's rear is large and filthy. The saying means one would rather be in charge of something small than be ordered about in something large.	model:claude-opus-5-5	draft
+來者不善，善者不來	ㄌㄞˊ ㄓㄜˇ ㄅㄨˋ ㄕㄢˋ ㄕㄢˋ ㄓㄜˇ ㄅㄨˋ ㄌㄞˊ	動	d8c513050f1f	whoever comes means no good、they come looking for trouble	(Proverb) Said when the other side has ill intentions and has come deliberately to make trouble.	model:claude-opus-5-5	draft
+例外	ㄌㄧˋ ㄨㄞˋ	動	b6db8567d920	to be an exception、to be exempt	To fall outside a general principle or usual practice.	model:claude-opus-5-5	draft
+龍鳳餅	ㄌㄨㄥˊ ㄈㄥˋ ㄅㄧㄥˇ	名	6ea5aa3a3494	dragon and phoenix cakes、wedding pastries	Pastries stamped with dragon and phoenix patterns, which the groom's family gives to the bride's family as a wedding gift; today's wedding pastries.	model:claude-opus-5-5	draft
+貴族	ㄍㄨㄟˋ ㄗㄨˊ	名	4d1736b348fd	set、crowd	A group of people who prize a certain situation, as in "the single set".	model:claude-opus-5-5	draft
+管	ㄍㄨㄢˇ	介	bcfc89980fe8	object marker	Used like the object markers 將 and 把, together with 叫 (to call), as in "everyone calls her Mama Li".	model:claude-opus-5-5	draft
+齊	ㄑㄧˊ	名	9d9c152237d2	qichi、i-medial class	Short for qichihu in Chinese phonology: the class of syllables with i as the medial or the main vowel.	model:claude-opus-5-5	draft
+頃	ㄑㄧㄥˇ	量	c557c6b2ed7f	qing、hectare	Measure word. A unit of area; in the metric system one qing equals one hundred mu, that is, one hectare.	model:claude-opus-5-5	draft
+小生	ㄒㄧㄠˇ ㄕㄥ	名	4a125e1f7f46	xiaosheng、young male role in Chinese opera	A role type in traditional Chinese opera that mainly plays young men. Usually beardless and handsome, the role sings in a high falsetto.	model:claude-opus-5-5	draft
+一口	ㄧ ㄎㄡˇ	形	ceefccc65875	pure、perfect	A whole mouthful; said of speech entirely in one accent or dialect, as in speaking perfect Beijing dialect.	model:claude-opus-5-5	draft
+應選	ㄧㄥ ㄒㄩㄢˇ	形	bf37ca8c671c	to be elected、up for election	That is to be elected, as in the number of seats to be filled in an election.	model:claude-opus-5-5	draft
+外鄉	ㄨㄞˋ ㄒㄧㄤ	名	31aeb40fceb6	other places、somewhere else	Any place outside one's own hometown.	model:claude-opus-5-5	draft
