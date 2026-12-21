@@ -17,11 +17,13 @@
 //     • ord       order within the word, as the dictionary gives it
 //     • pos       part of speech; '' when the source has none
 //     • definition  the explanation in the book's own language (English for
-//                 English, 中文 for 中→中); '' when the sense has only
-//                 equivalents (中→英, 日→英)
+//                 English, 中文 for 中→中), or, for a translated 教育部 sense
+//                 (繁→英, 繁→日), in the gloss language; '' when the sense has
+//                 only equivalents (日→英)
 //     • examples  DICT_GS-joined usage examples, two at most
-//     • sense_key the sense's key (english_translations.mjs), which a reader's
-//                 report of a wrong equivalent names; '' outside English
+//     • sense_key the sense's key (english_translations.mjs, or moe_senses.mjs
+//                 for a 教育部 sense), which a reader's report of a wrong
+//                 equivalent names; '' for the other sources
 //     • translation  DICT_GS-joined equivalents in the pack's gloss language;
 //                 '' when the gloss language is the book's own and for a sense
 //                 with none yet
