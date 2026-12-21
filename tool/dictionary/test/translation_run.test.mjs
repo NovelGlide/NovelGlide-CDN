@@ -218,9 +218,15 @@ describe('translation_run, blind test', () => {
         assert.equal(state.stage, Stage.Done);
 
         const report = summarizeBlindTest(state);
-        assert.deepEqual(report['claude-sonnet-5-5'], {
+        const { judged, ...counts } = report['claude-sonnet-5-5'];
+        assert.deepEqual(counts, {
             match: 1, acceptable: 1, wrong: 0, failedChecks: 1, noAnswer: 1, judge: 0, total: 4, rate: 0.5, passed: false,
         });
+        assert.deepEqual(judged.map((j) => [j.headword, j.equivalents, j.verdict]), [
+            ['word2', ['貓咪'], 'acceptable'], ['word3', ['猫'], 'failedChecks'], ['word4', [], 'noAnswer'],
+        ]);
+        assert.deepEqual(judged[0].reference, ['貓']);
+        assert.deepEqual(report['claude-opus-5-5'].judged, []);
         assert.equal(report['claude-opus-5-5'].rate, 1);
         assert.equal(report['claude-opus-5-5'].passed, true);
     });

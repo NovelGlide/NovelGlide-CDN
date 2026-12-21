@@ -258,13 +258,24 @@ export const summarizeWrite = (state) => {
     return { lines, accepted, forKai, unwritten };
 };
 
-// What a finished blind test gives, per model: the counts and the rate.
+// What a finished blind test gives, per model: the counts, the rate, and
+// every answer that didn't match the reference outright, so a person can
+// check the judge.
 export const summarizeBlindTest = (state) => Object.fromEntries(state.writeModels.map((model) => {
     const counts = { match: 0, acceptable: 0, wrong: 0, failedChecks: 0, noAnswer: 0, judge: 0 };
+    const judged = [];
     for (const item of state.items) {
-        counts[state.blind[model][item.id]?.verdict ?? 'noAnswer'] += 1;
+        const answer = state.blind[model][item.id];
+        const verdict = answer?.verdict ?? 'noAnswer';
+        counts[verdict] += 1;
+        if (verdict !== 'match') {
+            judged.push({
+                headword: item.headword, pos: item.pos, definition: item.definition,
+                reference: item.reference, equivalents: answer?.equivalents ?? [], verdict,
+            });
+        }
     }
     const correct = counts.match + counts.acceptable;
     const rate = state.items.length ? correct / state.items.length : 0;
-    return [model, { ...counts, total: state.items.length, rate, passed: rate >= PASS_RATE }];
+    return [model, { ...counts, total: state.items.length, rate, passed: rate >= PASS_RATE, judged }];
 }));
