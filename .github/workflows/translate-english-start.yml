@@ -1,8 +1,8 @@
-name: Translate English (start)
+name: Translate dictionary (start)
 
 # Starts one run of the model that writes the Japanese and Chinese equivalents
 # of English senses (spec 字典.md 「模型怎麼寫」), through the Anthropic Message
-# Batches API. "Translate English (collect)" takes the answers back, runs the
+# Batches API. "Translate dictionary (collect)" takes the answers back, runs the
 # next stages and pushes the rows on a branch; give it this run's id.
 #
 #   mode write      the next `count` senses of the worklist with no equivalent:
@@ -22,7 +22,7 @@ on:
       pair:
         description: "Language pair"
         type: choice
-        options: [en-ja, en-zh-Hant, en-zh-Hans]
+        options: [en-ja, en-zh-Hant, en-zh-Hans, zh-Hant-en, zh-Hant-ja]
       mode:
         description: "write: add equivalents; blindtest: score the models first"
         type: choice
@@ -115,4 +115,4 @@ jobs:
 
       - name: Summary
         run: |
-          echo "Sent. Run **Translate English (collect)** with run id \`${{ github.run_id }}\` and pair \`${{ inputs.pair }}\`." >> "$GITHUB_STEP_SUMMARY"
+          echo "Sent. Run **Translate dictionary (collect)** with run id \`${{ github.run_id }}\` and pair \`${{ inputs.pair }}\`." >> "$GITHUB_STEP_SUMMARY"

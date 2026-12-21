@@ -261,3 +261,59 @@ describe('translation_run, blind test', () => {
         assert.equal(summarizeBlindTest(state)['claude-sonnet-5-5'].wrong, 1);
     });
 });
+
+describe('translation_run, a 教育部 pair', () => {
+    const moeItem = (id, pos = '') => ({
+        id, headword: `字${id}`, reading: 'ㄗˋ', pos, key: id.padStart(12, '0'), definition: `釋義${id}`, examples: [],
+    });
+    const start = (items) => createRunState({
+        pair: 'zh-Hant-en', mode: 'write', items, writeModels: ['claude-sonnet-5-5'], reviewModel: 'claude-opus-5-5',
+    });
+
+    it('checks the definition, the part of speech and Chinese in English, then writes full rows', () => {
+        // 1 passes; 2 has no definition; 3 gives an unknown part of speech;
+        // 4 keeps its own part of speech; 5 writes Chinese in English.
+        const state = start([moeItem('1'), moeItem('2'), moeItem('3'), moeItem('4', '動'), moeItem('5')]);
+        let planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{
+            1: { pos: '名', equivalents: ['letter'], definition: 'A written message.' },
+            2: { pos: '名', equivalents: ['book'], definition: ' ' },
+            3: { pos: 'noun', equivalents: ['book'], definition: 'A book.' },
+            4: { pos: '名', equivalents: ['to write'], definition: 'To write.' },
+            5: { pos: '名', equivalents: ['書 book'], definition: 'A book.' },
+        }]), CONTEXT);
+        assert.equal(state.results['2'].problem, 'no translated definition');
+        assert.equal(state.results['3'].problem, 'no part of speech');
+        assert.equal(state.results['4'].pos, '動');
+        assert.match(state.results['5'].problem, /Chinese characters/);
+
+        planned = planStage(state);
+        const reviewed = planned[0].chunks.flat();
+        assert.deepEqual(reviewed.map((it) => it.id), ['1', '4']);
+        assert.equal(reviewed[0].translatedDefinition, 'A written message.');
+        assert.equal(reviewed[0].writtenPos, '名');
+        finishStage(state, planned, answersOf(planned, [{ 1: { ok: true }, 4: { ok: true } }]), CONTEXT);
+
+        planned = planStage(state);
+        assert.deepEqual(planned[0].chunks.flat().map((it) => it.id), ['2', '3', '5']);
+        finishStage(state, planned, answersOf(planned, [{}]), CONTEXT);
+        planned = planStage(state);
+        assert.deepEqual(planned, []);
+
+        const summary = summarizeWrite(state);
+        assert.deepEqual(summary.lines, [
+            '字1\tㄗˋ\t名\t000000000001\tletter\tA written message.\tmodel:claude-sonnet-5-5\tdraft',
+            '字4\tㄗˋ\t動\t000000000004\tto write\tTo write.\tmodel:claude-sonnet-5-5\tdraft',
+        ]);
+        assert.deepEqual(summary.accepted.map((r) => r.translatedDefinition), ['A written message.', 'To write.']);
+    });
+
+    it('builds a write request that asks for the part of speech and the definition', () => {
+        const state = start([moeItem('1')]);
+        const [planned] = planStage(state);
+        const [params] = toBatchParams(state, planned);
+        assert.match(params.messages[0].content, /字1/);
+        assert.match(JSON.stringify(params), /definition/);
+        assert.match(JSON.stringify(params), /"名"/);
+    });
+});

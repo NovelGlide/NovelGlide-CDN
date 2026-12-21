@@ -53,13 +53,16 @@ versions that read them.
 The English → 日 / 繁 / 简 packs take a sense's equivalents from our own rows in
 `tool/dictionary/data/translations/<pair>.tsv`, else from Wiktionary. Where
 neither has one, a Claude model writes it, through the Anthropic Message
-Batches API, by hand-started workflows:
+Batches API, by hand-started workflows. The pairs `zh-Hant-en` and
+`zh-Hant-ja` translate each 教育部 sense the same way (equivalents, a
+translated definition, and for `zh-Hant-en` the part of speech the source
+lacks; `zh-Hant-ja` reuses that part of speech):
 
-1. **Translate English (start)** picks the senses (`prepare_translation.mjs`,
+1. **Translate dictionary (start)** picks the senses (`prepare_translation.mjs`,
    no secret) and sends the first batch (`translate/run_translation.mjs`, in
    the `translation` environment, which holds `ANTHROPIC_API_KEY` and installs
    only the Anthropic SDK).
-2. **Translate English (collect)**, given the start run's id, takes the
+2. **Translate dictionary (collect)**, given the start run's id, takes the
    answers and runs the next stages: the automatic checks
    (`lib/english_translation_checks.mjs`), a review by a second request that
    does not see the writer's reasons, one rewrite of what failed either with

@@ -26,9 +26,10 @@
 // =============================================================================
 
 import { keepListedEquivalents } from './english_translation_checks.mjs';
+import { isMoePair, MAX_DEFINITION_CHARS, toMoeTranslationLine } from './moe_translations.mjs';
 import {
-    buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, isReferenceMatch, readEquivalents,
-    toTranslationLine,
+    buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, isReferenceMatch, readDefinition, readEquivalents,
+    readPos, toTranslationLine,
 } from './translation_batch.mjs';
 
 export const PASS_RATE = 0.95;
@@ -90,15 +91,19 @@ export const planStage = (state) => {
         return [{ model: writeModel, kind: 'write', chunks: chunkItems(state.items) }];
     case Stage.Review1:
     case Stage.Review2: {
-        const items = itemsByIds(state, idsWith(state, 'checked'))
-            .map((item) => ({ ...item, equivalents: state.results[item.id].equivalents }));
+        const items = itemsByIds(state, idsWith(state, 'checked')).map((item) => ({
+            ...item,
+            equivalents: state.results[item.id].equivalents,
+            translatedDefinition: state.results[item.id].definition,
+            writtenPos: state.results[item.id].pos,
+        }));
         return items.length ? [{ model: state.reviewModel, kind: 'review', chunks: chunkItems(items) }] : [];
     }
     case Stage.Write2: {
-        const items = itemsByIds(state, idsWith(state, 'rejected')).map((item) => ({
-            ...item,
-            rejected: { equivalents: state.results[item.id].equivalents, problem: state.results[item.id].problem },
-        }));
+        const items = itemsByIds(state, idsWith(state, 'rejected')).map((item) => {
+            const { outcome: _outcome, ...rejected } = state.results[item.id];
+            return { ...item, rejected };
+        });
         return items.length ? [{ model: writeModel, kind: 'write', chunks: chunkItems(items) }] : [];
     }
     case Stage.Write:
@@ -138,16 +143,48 @@ const checkAnswer = (pair, written, context) => {
     return { equivalents: kept, dropped, problem: problems.join('; ') };
 };
 
+const HAN = /\p{Script=Han}/u;
+
+// What is wrong with the rest of a 教育部 sense's answer: its translated
+// definition and part of speech, and Chinese characters in an English
+// equivalent. '' when nothing is.
+const checkMoeAnswer = (pair, { equivalents, definition, pos }) => {
+    const problems = [];
+    if (definition === '') {
+        problems.push('no translated definition');
+    } else if ([...definition].length > MAX_DEFINITION_CHARS) {
+        problems.push(`definition longer than ${MAX_DEFINITION_CHARS} characters`);
+    }
+    if (pos === '') {
+        problems.push('no part of speech');
+    }
+    if (pair === 'zh-Hant-en') {
+        for (const word of equivalents.filter((w) => HAN.test(w))) {
+            problems.push(`"${word}": Chinese characters in an English equivalent`);
+        }
+    }
+    return problems.join('; ');
+};
+
 // Write answers → results, after the checks. `final` is the second round:
 // a failure is no longer sent back.
 const takeWriteAnswers = (state, answers, context, final) => {
+    const isMoe = isMoePair(state.pair);
     for (const id of answers.ids) {
-        const { equivalents, problem } = checkAnswer(state.pair, readEquivalents(answers.get(id)), context);
+        const entry = answers.get(id);
+        const checked = checkAnswer(state.pair, readEquivalents(entry), context);
+        const result = { equivalents: checked.equivalents, problem: checked.problem };
+        if (isMoe) {
+            result.definition = readDefinition(entry);
+            result.pos = readPos(state.items.find((item) => item.id === id), entry);
+            const more = entry ? checkMoeAnswer(state.pair, result) : '';
+            result.problem = [result.problem, more].filter((p) => p !== '').join('; ');
+        }
         let outcome = 'checked';
-        if (problem !== '') {
+        if (result.problem !== '') {
             outcome = final ? 'unwritten' : 'rejected';
         }
-        state.results[id] = { equivalents, problem, outcome };
+        state.results[id] = { ...result, outcome };
     }
 };
 
@@ -243,11 +280,14 @@ export const summarizeWrite = (state) => {
     for (const item of state.items) {
         const result = state.results[item.id];
         const row = {
-            headword: item.headword, pos: item.pos, key: item.key, definition: item.definition,
+            headword: item.headword, pos: result?.pos || item.pos, key: item.key, definition: item.definition,
             equivalents: result?.equivalents ?? [], problem: result?.problem ?? NO_ANSWER,
+            ...(result?.definition ? { translatedDefinition: result.definition } : {}),
         };
         if (result?.outcome === 'accepted') {
-            lines.push(toTranslationLine(item, result.equivalents, writeModel));
+            lines.push(isMoePair(state.pair)
+                ? toMoeTranslationLine(item, result, writeModel)
+                : toTranslationLine(item, result.equivalents, writeModel));
             accepted.push(row);
         } else if (result?.outcome === 'forKai') {
             forKai.push(row);

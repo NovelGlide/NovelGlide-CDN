@@ -35,3 +35,13 @@ test('an English → 日 / 繁 / 简 pack lists Wiktionary and CMUdict, then whe
     assert.deepEqual(names(findPackSources('en-zh-Hans', ['cc-cedict', 'ejdict'])), ['Wiktionary（英文版）', 'CMUdict', 'CC-CEDICT', 'EJDict-hand']);
     assert.throws(() => findPackSources('en-zh-Hant', ['somewhere']), /somewhere/);
 });
+
+test('a translated 繁 pack lists 教育部, then the translations\' source', () => {
+    assert.deepEqual(findPackSources('zh-Hant-ja', ['model:claude-sonnet-5-5']).map((s) => s.name), [
+        '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》', 'NovelGlide',
+    ]);
+    assert.deepEqual(findPackSources('zh-Hant-en', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(1), [
+        'NovelGlide', 'CC-CEDICT',
+    ]);
+    assert.throws(() => findPackSources('zh-Hant-en', ['someone']), /someone/);
+});

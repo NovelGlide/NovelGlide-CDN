@@ -14,7 +14,7 @@
 const CC_BY_SA_4 = { license: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 
 const MOE = {
-    name: '教育部《國語辭典簡編本》、《成語典》',
+    name: '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
     license: '© 教育部 · CC BY-ND 3.0 TW',
     url: 'https://creativecommons.org/licenses/by-nd/3.0/tw/',
 };
@@ -43,6 +43,7 @@ const EQUIVALENT_SOURCES = new Map([
 const SOURCES = new Map([
     ['zh-Hant-zh-Hant', [MOE]],
     ['zh-Hant-en', [MOE, CC_CEDICT]],
+    ['zh-Hant-ja', [MOE]],
     ['zh-Hans-en', [CC_CEDICT]],
     ['zh-Hans-zh-Hans', [ZH_WIKTIONARY, CC_CEDICT]],
     ['ja-en', [JMDICT]],
@@ -53,7 +54,8 @@ const SOURCES = new Map([
 // 日 / 繁 / 简 pack lists the English Wiktionary and CMUdict (words and
 // IPA, as English → English) and then the source of each
 // id in `equivalentSources`, the ids its equivalents came from; a model's
-// draft (`model:…`) is listed as ours. Throws for a pack or an id with none
+// draft (`model:…`) is listed as ours. Another pack lists its own sources,
+// with those of `equivalentSources` after the first. Throws for a pack or an id with none
 // listed, so a new pack or source cannot ship without its attribution.
 export const findPackSources = (key, equivalentSources = []) => {
     if (key.startsWith('en-') && key !== 'en-en') {
@@ -73,5 +75,17 @@ export const findPackSources = (key, equivalentSources = []) => {
     if (sources === undefined) {
         throw new Error(`pack ${key}: no sources listed in pack_sources.mjs`);
     }
-    return sources.map((source) => ({ ...source }));
+    // A 繁 pack whose senses are translated (moe_translations.mjs) adds the
+    // translations' source after 教育部.
+    const listed = [...sources];
+    for (const id of equivalentSources) {
+        const source = EQUIVALENT_SOURCES.get(id.startsWith('model:') ? 'novelglide' : id);
+        if (source === undefined) {
+            throw new Error(`pack ${key}: no source listed for equivalents from "${id}"`);
+        }
+        if (!listed.includes(source)) {
+            listed.splice(1, 0, source);
+        }
+    }
+    return listed.map((source) => ({ ...source }));
 };

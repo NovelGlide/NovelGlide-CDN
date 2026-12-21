@@ -5,7 +5,7 @@
 // → English, and English → 日 / 繁 / 简, which are the same words and senses
 // with an equivalent added to each sense that has one
 // (english_translations.mjs). Each pack is cut into shards of at most
-// MAX_SHARD_BYTES (see shard_key.mjs for the rule and english_schema.mjs for
+// MAX_SHARD_BYTES (see shard_key.mjs for the rule and pack_schema.mjs for
 // the file). Each shard is one manifest item with a `shard` field; the app
 // downloads only the shards a lookup needs.
 //
@@ -35,7 +35,7 @@ import { createInterface } from 'node:readline';
 import { createGunzip } from 'node:zlib';
 
 import { fillUsIpa, loadCmudict } from './cmudict.mjs';
-import { countEnglishRows, createEnglishPackDb, ENGLISH_PACK_FORMAT } from './english_schema.mjs';
+import { countPackRows, createPackDb, PACK_FORMAT } from './pack_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
 import { checkEquivalent, checkTranslationRows } from './english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './english_translations.mjs';
@@ -111,8 +111,17 @@ const toPlanItems = ({ words, forms, phrases }) => [
     ...phrases.map((row) => ({ kind: 'phrase', key: toShardKey(row.word), row, size: 12 + (bytes(row.word) + bytes(row.phrase)) * 2 })),
 ];
 
+// A parsed word in the pack's shape: its IPA as readings, US and UK first.
+export const toPackWord = (word) => ({
+    headword: word.headword,
+    readings: [
+        ['ipa_us', word.ipaUs], ['ipa_uk', word.ipaUk], ['ipa', word.ipaOther],
+    ].filter(([, text]) => text !== '').map(([kind, text]) => ({ kind, text })),
+    senses: word.senses,
+});
+
 const toShardRows = (items) => ({
-    words: items.filter((i) => i.kind === 'word').map((i) => i.row),
+    words: items.filter((i) => i.kind === 'word').map((i) => toPackWord(i.row)),
     forms: items.filter((i) => i.kind === 'form').map((i) => i.row),
     phrases: items.filter((i) => i.kind === 'phrase').map((i) => i.row),
 });
@@ -126,7 +135,7 @@ const buildShards = (plan, dir, meta) => {
     const built = [];
     for (const [shard, items] of plan) {
         const dbPath = resolve(dir, `${shard}.db`);
-        createEnglishPackDb(dbPath, { meta: { ...meta, shard }, ...toShardRows(items) });
+        createPackDb(dbPath, { meta: { ...meta, shard }, ...toShardRows(items) });
         built.push({ shard, dbPath, sizeBytes: statSync(dbPath).size });
     }
     return built;
@@ -157,7 +166,7 @@ const buildPairShards = ({ pair, parsed, meta, outDir, sources }) => {
     const totals = { words: 0, senses: 0, forms: 0, phrases: 0 };
     const manifest = [];
     for (const { shard, dbPath, sizeBytes } of built) {
-        const rows = countEnglishRows(dbPath);
+        const rows = countPackRows(dbPath);
         for (const key of Object.keys(totals)) {
             totals[key] += rows[key];
         }
@@ -228,7 +237,7 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) 
     log(`    US IPA from CMUdict for ${fillUsIpa(parsed.words, loadCmudict(workDir))} words Wiktionary gives none`);
 
     const meta = {
-        format: ENGLISH_PACK_FORMAT,
+        format: PACK_FORMAT,
         source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
         dump_last_modified: dump.lastModified,
         dump_sha256: dump.sha256,

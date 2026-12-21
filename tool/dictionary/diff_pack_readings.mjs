@@ -7,7 +7,7 @@
 //
 // USAGE: node tool/dictionary/diff_pack_readings.mjs <old.db> <new.db> [--limit <n>]
 //
-// A surface's readings are the set of (注音, 拼音) pairs of its rows. Reported:
+// A surface's readings are the set of (注音, 拼音) pairs of its words. Reported:
 //   added      surfaces only in the new pack
 //   removed    surfaces only in the old pack
 //   changed    surfaces in both whose reading set differs
@@ -23,21 +23,34 @@ import { DICT_FS, SQLITE3 } from './lib/schema.mjs';
 const DEFAULT_LIMIT = 20;
 const MAX_QUERY_OUTPUT_BYTES = 256 * 1024 * 1024;
 
-// surface -> sorted list of distinct "注音 / 拼音" strings.
+// surface -> sorted list of distinct "注音 / 拼音" strings, one per word of
+// the pack (a 單字多音 surface has several words). A Japanese word's kana
+// readings stand in the 拼音 place, joined by "、".
 export const readReadings = (dbPath) => {
     const output = execFileSync(
         SQLITE3,
-        ['-readonly', '-separator', DICT_FS, dbPath, 'SELECT surface, reading_zhuyin, reading_pinyin FROM entries'],
+        ['-readonly', '-separator', DICT_FS, dbPath,
+            'SELECT w.id, w.headword, r.kind, r.text FROM words w LEFT JOIN readings r ON r.word_id = w.id ORDER BY w.id, r.ord'],
         { encoding: 'utf8', maxBuffer: MAX_QUERY_OUTPUT_BYTES },
     );
-    const bySurface = new Map();
+    const words = new Map();
     for (const line of output.split('\n')) {
         if (line === '') {
             continue;
         }
-        const [surface, zhuyin, pinyin] = line.split(DICT_FS);
+        const [id, surface, kind, text] = line.split(DICT_FS);
+        const word = words.get(id) ?? { surface, zhuyin: [], other: [] };
+        if (kind === 'zhuyin') {
+            word.zhuyin.push(text);
+        } else if (kind) {
+            word.other.push(text);
+        }
+        words.set(id, word);
+    }
+    const bySurface = new Map();
+    for (const { surface, zhuyin, other } of words.values()) {
         const readings = bySurface.get(surface) ?? new Set();
-        readings.add(`${zhuyin} / ${pinyin}`);
+        readings.add(`${zhuyin.join('、')} / ${other.join('、')}`);
         bySurface.set(surface, readings);
     }
     return new Map([...bySurface].map(([surface, readings]) => [surface, [...readings].sort()]));
