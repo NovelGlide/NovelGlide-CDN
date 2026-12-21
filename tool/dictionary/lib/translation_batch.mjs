@@ -36,9 +36,11 @@ const LANGUAGE_RULES = {
         'Write Traditional Chinese exactly as it is used in Taiwan (Taiwan Mandarin, as in the Ministry of Education dictionaries).',
         'Never use Mainland China terms (write 軟體, 記憶體, 計程車, 品質, 資訊; never their Mainland counterparts).',
         'Write the Taiwan word directly; never write Simplified Chinese and convert it.',
+        'Give each equivalent as a dictionary headword: no 的 or 地 after an adjective or adverb (write 可怕, not 可怕的).',
     ],
     'en-zh-Hans': [
         'Write Simplified Chinese as it is used in Mainland China (Putonghua).',
+        'Give each equivalent as a dictionary headword: no 的 or 地 after an adjective or adverb (write 可怕, not 可怕的).',
     ],
 };
 

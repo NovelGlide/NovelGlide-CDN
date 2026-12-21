@@ -14,6 +14,11 @@
 //     dictionaries do not list (a new loanword, a phrase).
 //   • Every equivalent is at most MAX_EQUIVALENT_CHARS long: an equivalent is
 //     a word or a short phrase, not a definition.
+//
+// A model's answer is a list of up to three equivalents. A 繁 word the
+// 教育部 dictionaries do not list is dropped from it rather than failing it
+// (keepListedEquivalents): what is kept is still all listed, and the answer
+// fails only when nothing is left or a kept word breaks another check.
 // =============================================================================
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -23,6 +28,8 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 export const TAIWAN_TERMS_PATH = resolve(SCRIPT_DIR, '../data/taiwan_terms.tsv');
 
 export const MAX_EQUIVALENT_CHARS = 20;
+
+export const NOT_A_MOE_WORD = 'not a word of the 教育部 dictionaries (needs review)';
 
 // The characters only one script uses, from CC-CEDICT's paired forms: a
 // character that differs between a word's Traditional and Simplified form
@@ -108,10 +115,28 @@ export const checkEquivalent = (pair, word, context, isReviewed) => {
             problems.push(`mainland term ${term.mainland} (Taiwan: ${term.taiwan})`);
         }
         if (!isReviewed && !context.moeWords.has(word)) {
-            problems.push('not a word of the 教育部 dictionaries (needs review)');
+            problems.push(NOT_A_MOE_WORD);
         }
     }
     return problems;
+};
+
+// A model's equivalents without the ones whose only problem is that the
+// 教育部 dictionaries do not list them, and what the others break, one line
+// per problem. Every equivalent is dropped when none is listed: the answer
+// then has nothing to show and the caller treats it as no answer.
+export const keepListedEquivalents = (pair, words, context) => {
+    const kept = [];
+    const problems = [];
+    for (const word of words) {
+        const found = checkEquivalent(pair, word, context, false);
+        if (found.length === 1 && found[0] === NOT_A_MOE_WORD) {
+            continue;
+        }
+        kept.push(word);
+        problems.push(...found.map((problem) => `"${word}": ${problem}`));
+    }
+    return { kept, problems };
 };
 
 // Checks every row of a data file; returns one line per problem.

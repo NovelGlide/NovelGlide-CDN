@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-    buildScriptCharSets, checkEquivalent, checkTranslationRows, findMainlandTerms, MAX_EQUIVALENT_CHARS, parseTaiwanTerms,
-    readTaiwanTerms,
+    buildScriptCharSets, checkEquivalent, checkTranslationRows, findMainlandTerms, keepListedEquivalents, MAX_EQUIVALENT_CHARS,
+    parseTaiwanTerms, readTaiwanTerms,
 } from '../lib/english_translation_checks.mjs';
 
 const charSets = buildScriptCharSets([
@@ -60,4 +60,16 @@ test('every failing equivalent of a data file is listed with its row', () => {
         'en-zh-Hant give up (verb, aaaaaaaaaaaa) "放弃": Simplified-only characters 弃',
         'en-zh-Hant give up (verb, aaaaaaaaaaaa) "放弃": not a word of the 教育部 dictionaries (needs review)',
     ]);
+});
+
+test('an answer drops the 繁 words the 教育部 dictionaries do not list, and keeps what else is wrong', () => {
+    assert.deepEqual(keepListedEquivalents('en-zh-Hant', ['放棄', '拋棄', '軟體'], context), {
+        kept: ['放棄', '軟體'], problems: [],
+    });
+    assert.deepEqual(keepListedEquivalents('en-zh-Hant', ['放棄', '软体'], context), {
+        kept: ['放棄', '软体'],
+        problems: ['"软体": Simplified-only characters 软体', '"软体": not a word of the 教育部 dictionaries (needs review)'],
+    });
+    assert.deepEqual(keepListedEquivalents('en-zh-Hant', ['拋棄的'], context), { kept: [], problems: [] });
+    assert.deepEqual(keepListedEquivalents('en-ja', ['捨てる'], context), { kept: ['捨てる'], problems: [] });
 });
