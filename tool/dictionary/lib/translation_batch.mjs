@@ -20,7 +20,7 @@
 // =============================================================================
 
 import { MAX_EQUIVALENTS, TRANSLATION_SEPARATOR } from './english_translations.mjs';
-import { MAX_EQUIVALENT_CHARS } from './english_translation_checks.mjs';
+import { toMaxEquivalentChars } from './english_translation_checks.mjs';
 import { MOE_PARTS_OF_SPEECH } from './moe_senses.mjs';
 import { isMoePair, MAX_DEFINITION_CHARS } from './moe_translations.mjs';
 
@@ -60,9 +60,9 @@ const LANGUAGE_RULES = {
     ],
 };
 
-const COMMON_RULES = [
+const toCommonRules = (pair) => [
     `Give 1 to ${MAX_EQUIVALENTS} equivalents for each item, the most common first.`,
-    `Each equivalent is a word or a short phrase of at most ${MAX_EQUIVALENT_CHARS} characters: no explanations, no parentheses, no notes, no romanization.`,
+    `Each equivalent is a word or a short phrase of at most ${toMaxEquivalentChars(pair)} characters: no explanations, no parentheses, no notes, no romanization.`,
     'Match the specific sense given by the definition and the part of speech, not the headword\'s most common meaning.',
     'If the language has no word for the sense, give the shortest natural phrase that a bilingual dictionary would print.',
     'The hints, when given, are words other dictionaries list for the headword; they may be wrong or belong to another sense.',
@@ -204,13 +204,13 @@ const writeSystem = (pair) => (isMoePair(pair)
         `You translate the senses of a Traditional Chinese dictionary into ${LANGUAGE_NAMES[pair]} for a bilingual dictionary in an ebook reader.`,
         ...MOE_RULES,
         ...LANGUAGE_RULES[pair],
-        ...COMMON_RULES,
+        ...toCommonRules(pair),
         'Answer every item, by its id.',
     ]
     : [
         `You write the ${LANGUAGE_NAMES[pair]} equivalents of English senses for a bilingual learner's dictionary in an ebook reader.`,
         ...LANGUAGE_RULES[pair],
-        ...COMMON_RULES,
+        ...toCommonRules(pair),
         'Answer every item, by its id.',
     ]).join('\n');
 
@@ -257,7 +257,7 @@ export const buildReviewParams = (pair, model, chunk) => buildParams(
     [
         ...reviewIntro(pair),
         ...LANGUAGE_RULES[pair],
-        ...COMMON_RULES.slice(1, 3),
+        ...toCommonRules(pair).slice(1, 3),
         'When an item is not ok, say in one short English sentence what is wrong; when it is ok, leave problem empty.',
         'Answer every item, by its id.',
     ].join('\n'),

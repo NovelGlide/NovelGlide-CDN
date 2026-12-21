@@ -12,8 +12,10 @@
 //   • 繁 is a word of the 教育部 dictionaries (簡編本, 重編本, 成語典). A
 //     reviewed row may skip this one: a person has checked a word the
 //     dictionaries do not list (a new loanword, a phrase).
-//   • Every equivalent is at most MAX_EQUIVALENT_CHARS long: an equivalent is
-//     a word or a short phrase, not a definition.
+//   • Every equivalent is at most toMaxEquivalentChars(pair) long: an
+//     equivalent is a word or a short phrase, not a definition. English
+//     (zh-Hant-en) spells a phrase with more letters than Chinese or
+//     Japanese, so it gets a longer limit.
 //
 // A model's answer is a list of up to three equivalents. A 繁 word the
 // 教育部 dictionaries do not list is dropped from it rather than failing it
@@ -28,6 +30,10 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 export const TAIWAN_TERMS_PATH = resolve(SCRIPT_DIR, '../data/taiwan_terms.tsv');
 
 export const MAX_EQUIVALENT_CHARS = 20;
+export const MAX_ENGLISH_EQUIVALENT_CHARS = 40;
+
+// The longest equivalent `pair` allows, in characters.
+export const toMaxEquivalentChars = (pair) => (pair.endsWith('-en') ? MAX_ENGLISH_EQUIVALENT_CHARS : MAX_EQUIVALENT_CHARS);
 
 export const NOT_A_MOE_WORD = 'not a word of the 教育部 dictionaries (needs review)';
 
@@ -97,8 +103,9 @@ export const findMainlandTerms = (text, terms) => terms.filter(({ mainland, exce
 // word the 教育部 dictionaries do not list through.
 export const checkEquivalent = (pair, word, context, isReviewed) => {
     const problems = [];
-    if ([...word].length > MAX_EQUIVALENT_CHARS) {
-        problems.push(`longer than ${MAX_EQUIVALENT_CHARS} characters`);
+    const maxChars = toMaxEquivalentChars(pair);
+    if ([...word].length > maxChars) {
+        problems.push(`longer than ${maxChars} characters`);
     }
     if (pair === 'en-zh-Hans') {
         const wrong = [...word].filter((c) => context.charSets.hantOnly.has(c));
