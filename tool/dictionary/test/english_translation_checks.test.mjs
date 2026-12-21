@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-    buildScriptCharSets, checkEquivalent, checkTranslationRows, findMainlandTerms, keepListedEquivalents, MAX_EQUIVALENT_CHARS,
+    buildScriptCharSets, checkEquivalent, checkTranslationRows, findMainlandTerms, keepListedEquivalents, MAX_ENGLISH_EQUIVALENT_CHARS,
+    MAX_EQUIVALENT_CHARS, toMaxEquivalentChars,
     parseTaiwanTerms, readTaiwanTerms,
 } from '../lib/english_translation_checks.mjs';
 
@@ -72,4 +73,12 @@ test('an answer drops the 繁 words the 教育部 dictionaries do not list, and 
     });
     assert.deepEqual(keepListedEquivalents('en-zh-Hant', ['拋棄的'], context), { kept: [], problems: [] });
     assert.deepEqual(keepListedEquivalents('en-ja', ['捨てる'], context), { kept: ['捨てる'], problems: [] });
+});
+
+test('an English equivalent may be longer than a Chinese or Japanese one', () => {
+    const context = { charSets: { hantOnly: new Set(), hansOnly: new Set() }, taiwanTerms: [], moeWords: new Set() };
+    assert.equal(toMaxEquivalentChars('en-ja'), MAX_EQUIVALENT_CHARS);
+    assert.equal(toMaxEquivalentChars('zh-Hant-en'), MAX_ENGLISH_EQUIVALENT_CHARS);
+    assert.deepEqual(checkEquivalent('zh-Hant-en', 'to have tears in one\'s eyes', context, false), []);
+    assert.match(checkEquivalent('zh-Hant-en', 'a'.repeat(MAX_ENGLISH_EQUIVALENT_CHARS + 1), context, false).join(), /longer than 40/);
 });
