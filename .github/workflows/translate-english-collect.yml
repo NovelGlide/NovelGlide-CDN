@@ -130,7 +130,9 @@ jobs:
         env:
           PAIR: ${{ inputs.pair }}
         run: |
-          if git diff --quiet -- tool/dictionary/data/translations; then
+          # `git status`, not `git diff`: a pair's first rows create its file,
+          # which `git diff` doesn't see.
+          if [ -z "$(git status --porcelain -- tool/dictionary/data/translations)" ]; then
             echo "No rows to push."
             exit 0
           fi
