@@ -63,9 +63,10 @@ lacks; `zh-Hant-ja` reuses that part of speech):
    the `translation` environment, which installs only the Anthropic SDK).
    No API key is stored: the job trades its GitHub OIDC token for a
    short-lived Anthropic token (Workload Identity Federation), with the rule
-   and organization ids in that environment's secrets
-   `ANTHROPIC_FEDERATION_RULE_ID` and `ANTHROPIC_ORGANIZATION_ID` (secrets,
-   not variables, so the public run logs mask them).
+   organization, service account and workspace ids in that environment's
+   secrets `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`,
+   `ANTHROPIC_SERVICE_ACCOUNT_ID` and `ANTHROPIC_WORKSPACE_ID` (secrets, not
+   variables, so the public run logs mask them).
 2. **Translate dictionary (collect)**, given the start run's id, takes the
    answers and runs the next stages: the automatic checks
    (`lib/english_translation_checks.mjs`), a review by a second request that
