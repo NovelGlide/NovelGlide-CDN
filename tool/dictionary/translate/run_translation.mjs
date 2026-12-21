@@ -7,10 +7,11 @@
 // The stages and what each does are in ../lib/translation_run.mjs; this file
 // only talks to the API and keeps the state on disk.
 //
-// It runs in the job that holds ANTHROPIC_API_KEY, which installs nothing but
-// this folder's one dependency (the Anthropic SDK) and runs nothing but this
-// repo's code: the sources were downloaded and read by prepare_translation.mjs
-// in a job without the key.
+// It runs in the job that can reach the API (Workload Identity Federation,
+// fetch_identity_token.sh), which installs nothing but this folder's one
+// dependency (the Anthropic SDK) and runs nothing but this repo's code: the
+// sources were downloaded and read by prepare_translation.mjs in a job that
+// can't.
 //
 // USAGE (from the repo root):
 //   node tool/dictionary/translate/run_translation.mjs start --dir <dir> --pair <pair> --mode write|blindtest \
@@ -177,7 +178,9 @@ const main = async () => {
     if (!existsSync(resolve(dir, 'items.json'))) {
         throw new Error(`--dir ${dir} has no items.json (run prepare_translation.mjs first)`);
     }
-    // The key comes from ANTHROPIC_API_KEY.
+    // Credentials come from the environment: the federation variables the
+    // workflows set (ANTHROPIC_FEDERATION_RULE_ID, ANTHROPIC_ORGANIZATION_ID,
+    // ANTHROPIC_IDENTITY_TOKEN_FILE), or ANTHROPIC_API_KEY for a local run.
     const client = new Anthropic();
     let state;
     if (command === 'start') {

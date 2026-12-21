@@ -12,7 +12,9 @@ name: Translate dictionary (start)
 #
 # Two jobs. `prepare` downloads and reads the sources (third-party code and
 # data), so it binds no environment and reads no secret. `start` is bound to
-# the `translation` environment, which holds ANTHROPIC_API_KEY; it installs only
+# the `translation` environment, which holds the Workload Identity Federation
+# settings (no API key: the job trades its GitHub OIDC token for a short-lived
+# Anthropic token); it installs only
 # the Anthropic SDK (tool/dictionary/translate, its own lockfile) and runs only
 # this repo's code.
 
@@ -81,6 +83,11 @@ jobs:
     needs: prepare
     environment: translation
     runs-on: ubuntu-latest
+    # id-token: the GitHub OIDC token the Anthropic SDK exchanges for an
+    # access token (Workload Identity Federation): no API key is stored.
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5
 
@@ -99,10 +106,15 @@ jobs:
 
       - name: Send the first stage
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: >-
-          node tool/dictionary/translate/run_translation.mjs start --dir "$RUN_DIR"
-          --pair "${{ inputs.pair }}" --mode "${{ inputs.mode }}" --write-model "${{ inputs.model }}"
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ secrets.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ secrets.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ secrets.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/anthropic-identity-token
+        run: |
+          tool/dictionary/translate/fetch_identity_token.sh
+          node tool/dictionary/translate/run_translation.mjs start --dir "$RUN_DIR" \
+            --pair "${{ inputs.pair }}" --mode "${{ inputs.mode }}" --write-model "${{ inputs.model }}"
 
       # Collect reads this artifact by this run's id. It holds Wiktionary's
       # public text and the model's answers, nothing secret.
