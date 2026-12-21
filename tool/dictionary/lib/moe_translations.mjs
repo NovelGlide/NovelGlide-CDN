@@ -39,8 +39,10 @@ export const MOE_TRANSLATION_HEADER = Object.freeze([
     'headword', 'reading', 'pos', 'key', 'translation', 'definition', 'source', 'status',
 ]);
 
-// The longest translated definition, in characters.
-export const MAX_DEFINITION_CHARS = 300;
+// The longest translated definition, in characters. A whole translation of
+// the longest 教育部 definition (220 characters) runs to about 900 in English,
+// so this only stops an answer that runs on.
+export const MAX_DEFINITION_CHARS = 1000;
 
 export const isMoePair = (pair) => MOE_TRANSLATION_PAIRS.includes(pair);
 
