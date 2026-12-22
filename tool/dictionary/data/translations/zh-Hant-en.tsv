@@ -3,31 +3,9 @@ headword	reading	pos	key	translation	definition	source	status
 紛紛	ㄈㄣ ㄈㄣ	形	9ed8e0871169	numerous and disorderly、profuse	Numerous and disorderly in appearance.	model:claude-sonnet-5-5	translated
 豪情	ㄏㄠˊ ㄑㄧㄥˊ	名	ad734ce0a16d	bold spirit、heroic sentiment	Bold, unrestrained emotion.	model:claude-sonnet-5-5	translated
 部	ㄅㄨˋ	量	bb3331295507	measure word for books and films、measure word for vehicles and machines	Measure word: (1) used for books, films, dramas and the like. (2) used for vehicles, machines and the like.	model:claude-sonnet-5-5	translated
-妹	ㄇㄟˋ	名	c7a695baaa70	younger sister、little sister	A term of kinship or address: (1) a female born of the same parents who is younger than oneself; (2) a female of the same generation who is younger than oneself; (3) a female who joined the same teacher, school or discipline later than oneself; (4) a young woman.	model:claude-sonnet-5-5	translated
-公報私仇	ㄍㄨㄥ ㄅㄠˋ ㄙ ㄔㄡˊ	動	c9d03d01f48b	to avenge a grudge in office、to settle scores officially	To use public business as a pretext to take revenge for a personal grudge.	model:claude-sonnet-5-5	translated
-槍	ㄑㄧㄤ	名	d08fbb5a842d	gun-shaped tool、gun	An object shaped like a gun.	model:claude-sonnet-5-5	translated
 適	ㄕˋ	副	d23de21bf61f	just、exactly	Just right; exactly; precisely.	model:claude-sonnet-5-5	translated
 桿	ㄍㄢˇ	量	e030ac037d4e	measure word for long thin objects	Measure word: a unit for counting long, slender objects.	model:claude-sonnet-5-5	translated
-雲端	ㄩㄣˊ ㄉㄨㄢ	名	e1344009f45c	high in the clouds、above the clouds	The inside of the clouds or the area above the cloud layer.	model:claude-sonnet-5-5	translated
-腦	ㄋㄠˇ	名	e1631b7d8291	brain-like substance	Something whose shape or color resembles brain matter.	model:claude-sonnet-5-5	translated
-不堪	ㄅㄨˋ ㄎㄢ	形	e1f922be37bb	wretched、unbearable	Describes a very bad condition; used after a word to indicate a great degree, meaning extremely so.	model:claude-sonnet-5-5	translated
-吐	ㄊㄨˇ	動	e21bd6184718	to put forth、to emit、to reveal	To reveal or give off.	model:claude-sonnet-5-5	translated
 耐	ㄋㄞˋ	副	e3584321216c	durable、long-lasting、-resistant	Lasting a long time; able to withstand long use or wear.	model:claude-sonnet-5-5	translated
-盲	ㄇㄤˊ	名	e6de4c34de61	person who is illiterate in a field、person unable to discern something	A person who cannot recognize or discern something in a certain respect.	model:claude-sonnet-5-5	translated
-故意	ㄍㄨˋ ㄧˋ	名	e86dd8d02525	intent、criminal intent	In law, the mental state in which the actor knows the facts that constitute a crime and is determined to bring them about, or lets them happen. Contrasted with negligence.	model:claude-sonnet-5-5	translated
-龍	ㄌㄨㄥˊ	名	e95d95e08421	dragon-shaped thing、long string of things	A long, narrow object shaped like a dragon.	model:claude-sonnet-5-5	translated
-平日	ㄆㄧㄥˊ ㄖˋ	名	eb3e981b68cf	ordinary days、usual times	Ordinary times; usual times.	model:claude-sonnet-5-5	translated
-不了了之	ㄅㄨˋ ㄌㄧㄠˇ ㄌㄧㄠˇ ㄓ	動	ebea585af8cc	to leave a matter unresolved、to let a matter drop	When a problem is hard to handle or solve, to gloss over it vaguely and consider it finished. Usually used to criticize an irresponsible attitude.	model:claude-sonnet-5-5	translated
-不彰	ㄅㄨˋ ㄓㄤ	形	eca36a4087f4	not evident、not apparent	(of things or principles) not obvious or manifest.	model:claude-sonnet-5-5	translated
-期滿	ㄑㄧˊ ㄇㄢˇ	動	f0bf3e1020f3	to expire、to reach the deadline	To reach the agreed time limit.	model:claude-sonnet-5-5	translated
-電擊	ㄉㄧㄢˋ ㄐㄧˊ	動	f0e3fa017d2c	to get an electric shock	To be struck by electric current.	model:claude-sonnet-5-5	translated
-悶酒	ㄇㄣˋ ㄐㄧㄡˇ	名	f2882f4033fb	drink to drown one's sorrows、melancholy drink	Alcohol drunk when one is feeling low or troubled.	model:claude-sonnet-5-5	translated
-入土為安	ㄖㄨˋ ㄊㄨˇ ㄨㄟˊ ㄢ	名	f320a8b5f4c8	rest in peace once buried	The idea that once a dead person is buried in the grave, this is the greatest comfort to the deceased.	model:claude-sonnet-5-5	translated
-孵育	ㄈㄨ ㄩˋ	動	f4628a17498e	to incubate、to hatch	To cause the eggs of insects, fish, birds and similar animals to develop from embryos into young, either naturally or by artificial means.	model:claude-sonnet-5-5	translated
-敘	ㄒㄩˋ	動	f5176afe2a36	to assess and grant rank、to confer awards	To deliberate on the grade of an appointment to office, or to reward meritorious service.	model:claude-sonnet-5-5	translated
-透氣	ㄊㄡˋ ㄑㄧˋ	動	f591c8a92927	to be breathable、to ventilate	For air to circulate freely.	model:claude-sonnet-5-5	translated
-迨	ㄉㄞˋ	動	f5e7a2ac9b19	to reach、to wait until	To reach; to wait until.	model:claude-sonnet-5-5	translated
-停經	ㄊㄧㄥˊ ㄐㄧㄥ	動	f5ef356e0b4c	to stop menstruating	For a woman's menstruation to stop, usually because of menopause, pregnancy, or illness.	model:claude-sonnet-5-5	translated
 歷	ㄌㄧˋ	形	f993120f7512	past、previous	Past; of earlier times.	model:claude-sonnet-5-5	translated
 芻狗	ㄔㄨˊ ㄍㄡˇ	名	f9fd1ba9b8b6	straw dog、useless thing	In ancient times, a dog shaped from tied straw, used in sacrificial rites and thrown away after use. Later used figuratively for something useless.	model:claude-sonnet-5-5	translated
 中間	ㄓㄨㄥ ㄐㄧㄢ	名	fb6211bc8b75	inside、the midst	The inside; the interior of a group or space.	model:claude-sonnet-5-5	translated
@@ -36,30 +14,8 @@ headword	reading	pos	key	translation	definition	source	status
 無福消受	ㄨˊ ㄈㄨˊ ㄒㄧㄠ ㄕㄡˋ	動	fd44d4cd8362	to not be fortunate enough to enjoy、to be unable to enjoy	To lack the good fortune to enjoy something.	model:claude-sonnet-5-5	translated
 祖師	ㄗㄨˇ ㄕ	名	fe39cd74f59c	founder、patriarch	The founder of a field of learning, a religion, a craft or a trade.	model:claude-sonnet-5-5	translated
 朴	ㄆㄛˋ	名	fefd7cddf539	Chinese hackberry、hackberry	The name of a plant, of the genus Celtis in the elm family; a deciduous tree. Its leaves are oval and pointed, and its fruit is sweet and edible. The bark and flowers can be used as medicine, and the wood can be made into utensils.	model:claude-sonnet-5-5	translated
-氏	ㄕˋ	名	826d8b2a3708	honorific for a notable person、honorific for a scholar	A title for a person who is learned in a specialty or who has a good reputation.	model:claude-opus-5-5	translated
-巴巴	ㄅㄚ ㄅㄚ	綴	8411b081e6a9	sticky、stuck together	Describes the appearance of things sticking together.	model:claude-opus-5-5	translated
-大	ㄉㄚˋ	形	e1172a100de0	further、even more remote	Further back or further forward in time, with an emphatic sense.	model:claude-opus-5-5	translated
-個	ㄍㄜˇ	綴	e83522b278a9	oneself	See 自個兒.	model:claude-opus-5-5	translated
-乾親家	ㄍㄢ ㄑㄧㄥˋ ㄐㄧㄚ	名	e8ac3ef0ad8c	godparent-in-law、parent of one's godchild	The relationship of in-laws formed with the parents of a child one has taken as a godchild.	model:claude-opus-5-5	translated
-巴	ㄅㄚ	綴	ec5ed8b3b93d	attached part、appendage	An affix. Refers to something attached to the bottom or the back of an object.	model:claude-opus-5-5	translated
-膀	ㄅㄤˋ	名	ec7ff8460907	flirting	See 弔膀子.	model:claude-opus-5-5	translated
-慎	ㄕㄣˋ	副	ed9cec417fb7	by all means、be sure to	By all means; on no account. Used together with 勿, 無, 毋, etc. to express an instruction or warning.	model:claude-opus-5-5	translated
-詞餘	ㄘˊ ㄩˊ	名	f2ab4cd9107a	qu、qu verse	Another name for qu (a form of Chinese verse and song). It is so called because some believe it developed out of ci poetry. For example, Mr. Wu Mei's lecture notes on qu are titled "Lecture Notes on Ciyu."	model:claude-opus-5-5	translated
 管	ㄍㄨㄢˇ	介	bcfc89980fe8	object marker	Used like the object markers 將 and 把, together with 叫 (to call), as in "everyone calls her Mama Li".	model:claude-opus-5-5	translated
-美不勝錄	ㄇㄟˇ ㄅㄨˋ ㄕㄥ ㄌㄨˋ	形	d479624d4462	too beautiful to take in all、too many fine things to record	Same as 美不勝收. See 美不勝收.	model:claude-sonnet-5-5	translated
-有目共睹	ㄧㄡˇ ㄇㄨˋ ㄍㄨㄥˋ ㄉㄨˇ	形	e1680bfca4e1	obvious to all、plain for everyone to see	Anyone who has eyes can see it. It refers to a fact that is extremely obvious and known to everyone. The phrase is based on Xu Gan's Zhong Lun (Han dynasty), vol. 1, "Gui Yan."	model:claude-sonnet-5-5	translated
-稠人廣眾	ㄔㄡˊ ㄖㄣˊ ㄍㄨㄤˇ ㄓㄨㄥˋ	名	e2a11eab748f	public places crowded with people、in public view	Same as 大庭廣眾. See 大庭廣眾.	model:claude-sonnet-5-5	translated
-傷天害理	ㄕㄤ ㄊㄧㄢ ㄏㄞˋ ㄌㄧˇ	形	e88f494ca332	outrageous、immoral and inhumane、against all reason and conscience	Describes conduct that goes against heavenly principle and extinguishes human nature. The phrase perhaps comes from Strange Tales from a Chinese Studio, Volume 8, "Lü Wubing".	model:claude-sonnet-5-5	translated
-百聞不如一見	ㄅㄞˇ ㄨㄣˊ ㄅㄨˋ ㄖㄨˊ ㄧ ㄐㄧㄢˋ	名	e8bceb2de17f	seeing is believing、seeing beats hearing	Hearing others describe something a hundred or a thousand times is not as reliable as seeing it once with one's own eyes. From the Book of Han, vol. 69, Biography of Zhao Chongguo and Xin Qingji, "Zhao Chongguo".	model:claude-sonnet-5-5	translated
-痛快淋漓	ㄊㄨㄥˋ ㄎㄨㄞˋ ㄌㄧㄣˊ ㄌㄧˊ	形	e948786bdb44	thoroughly satisfying、vivid and thorough、to one's heart's content	Very satisfying and thorough. Same as "淋漓盡致". See "淋漓盡致".	model:claude-sonnet-5-5	translated
-樂而忘返	ㄌㄜˋ ㄦˊ ㄨㄤˋ ㄈㄢˇ	動	eaf5f7ba3cc7	to be so happy as to forget to go home、to be reluctant to leave	To be so happy that one forgets to go back. The phrase is based on the Records of the Grand Historian, vol. 5, Annals of Qin.	model:claude-sonnet-5-5	translated
-中乾外強	ㄓㄨㄥ ㄍㄢ ㄨㄞˋ ㄑㄧㄤˊ	形	ecbc4ff5aa35	strong in appearance but weak inside、outwardly strong but inwardly empty	Same as "外強中乾". See the entry "外強中乾".	model:claude-sonnet-5-5	translated
-自以為是	ㄗˋ ㄧˇ ㄨㄟˊ ㄕˋ	形	ed4d8598c508	self-righteous、opinionated	Considering one's own views and methods to be correct and being unwilling to accept others' opinions with an open mind. The phrase comes from Mencius, "Jin Xin II."	model:claude-sonnet-5-5	translated
-四海為家	ㄙˋ ㄏㄞˇ ㄨㄟˊ ㄐㄧㄚ	動	f0dd0499bf11	to regard the whole world as one's home、to roam with no fixed home	四海 (the four seas): in ancient times China was thought to be surrounded by seas, so the four seas stood for the four directions and referred generally to every part of the country. 四海為家 describes an imperial enterprise that is grand, holding all within the four seas, with the world as one family. It comes from the Records of the Grand Historian, Volume 8, "Annals of Emperor Gaozu." Later it came to describe lofty ambition, or to describe a person who drifts about with no fixed abode.	model:claude-sonnet-5-5	translated
-妙手空空	ㄇㄧㄠˋ ㄕㄡˇ ㄎㄨㄥ ㄎㄨㄥ	名	f67a1bb796b0	thief、pickpocket	Originally a swordsman-knight in Tang dynasty romance (chuanqi) tales, from Pei Xing's Tang-era Chuanqi. Later the phrase was used to refer to thieves and pickpockets. It is also used to mean empty-handed, having nothing at all; or to refer to a person who lacks money and property but is good at juggling and getting by.	model:claude-sonnet-5-5	translated
-聲名狼籍	ㄕㄥ ㄇㄧㄥˊ ㄌㄤˊ ㄐㄧˊ	形	f80ea312e820	notorious、infamous、of ill repute	Same as "聲名狼藉". See the entry "聲名狼藉".	model:claude-sonnet-5-5	translated
 同床異夢	ㄊㄨㄥˊ ㄔㄨㄤˊ ㄧˋ ㄇㄥˋ	名	fcf3894269d2	sharing a bed but dreaming differently、partners with different agendas	Sleeping in the same bed but each having one's own dreams; a metaphor for people who live or work together but hold different views and each have their own plans. The phrase derives from Chen Liang of the Song dynasty, 'Another Letter, Spring of the Yisi Year, No. 1'.	model:claude-sonnet-5-5	translated
-起爐作灶	ㄑㄧˇ ㄌㄨˊ ㄗㄨㄛˋ ㄗㄠˋ	動	e3f890f0f432	to form one's own views、to develop one's own ideas	Figuratively, to establish one's own views. See 另起爐灶.	model:claude-opus-5-5	translated
 自棄自暴	ㄗˋ ㄑㄧˋ ㄗˋ ㄅㄠˋ	動	00017f46490e	to give up on oneself、to abandon oneself to despair、to give oneself up as hopeless	See 自暴自棄.	model:claude-opus-5-5	draft
 代理	ㄉㄞˋ ㄌㄧˇ	動	00023803ac18	to act for、to act on behalf of、to stand in for	If you act for someone, you do their job for a while or handle something for them in their place.	model:claude-opus-5-5	draft
 屆	ㄐㄧㄝˋ	量	0003e4f59f7f	session、term、class	A measure word used to count events that are held at regular intervals, such as meetings or games, or the periods during which people hold a post or belong to a group, such as a year's graduates.	model:claude-opus-5-5	draft
@@ -63503,3 +63459,47 @@ headword	reading	pos	key	translation	definition	source	status
 不辨菽麥	ㄅㄨˋ ㄅㄧㄢˋ ㄕㄨˊ ㄇㄞˋ	形	fffd7239c8e1	ignorant、clueless、unable to tell beans from wheat	So ignorant that you lack even the most basic knowledge or common sense.	model:claude-opus-5-5	draft
 票價	ㄆㄧㄠˋ ㄐㄧㄚˋ	名	fffdd587a720	fare、ticket price、admission fee	The price of a ticket, for example for travel or for entry to a show.	model:claude-opus-5-5	draft
 根據地	ㄍㄣ ㄐㄩˋ ㄉㄧˋ	名	ffffc207311d	base、base of operations、stronghold	A place that serves as a secure base from which a group can grow, compete or fight.	model:claude-opus-5-5	draft
+氏	ㄕˋ	綴	826d8b2a3708	honorific suffix	Added after the surname of a well-known scholar or authority as a respectful way of naming them, often when referring to a book they wrote.	model:claude-opus-5-5	draft
+巴巴	ㄅㄚ ㄅㄚ	綴	8411b081e6a9	stuck together、caked	Added after some adjectives to describe something stuck or caked together, often dry or crumpled, and to make the description stronger.	model:claude-opus-5-5	draft
+妹	ㄇㄟˋ	名	c7a695baaa70	younger sister、little sister、girl	A sister who is younger than you. More loosely, any girl or young woman younger than you or junior to you, or simply a young woman.	model:claude-opus-5-5	draft
+公報私仇	ㄍㄨㄥ ㄅㄠˋ ㄙ ㄔㄡˊ	動	c9d03d01f48b	to settle private scores officially、to abuse one's position for revenge	To use an official position or public business as a cover for getting back at someone you have a personal grudge against.	model:claude-opus-5-5	draft
+槍	ㄑㄧㄤ	名	d08fbb5a842d	gun、gun-shaped device	A tool or device shaped like a gun, usually one that fires or sprays something out of a nozzle.	model:claude-opus-5-5	draft
+美不勝錄	ㄇㄟˇ ㄅㄨˋ ㄕㄥ ㄌㄨˋ	形	d479624d4462	too many fine things to record、more good things than one can list	See 美不勝收.	model:claude-opus-5-5	draft
+大	ㄉㄚˋ	形	e1172a100de0	further、more remote	Placed before a word for a past or future day or year to take it one step further away from now.	model:claude-opus-5-5	draft
+雲端	ㄩㄣˊ ㄉㄨㄢ	名	e1344009f45c	the clouds、the skies、high in the clouds	The sky high up where the clouds are, used of something that rises very high.	model:claude-opus-5-5	draft
+腦	ㄋㄠˇ	名	e1631b7d8291	brainlike substance	A soft substance or other thing that looks like brain tissue in its shape or color.	model:claude-opus-5-5	draft
+有目共睹	ㄧㄡˇ ㄇㄨˋ ㄍㄨㄥˋ ㄉㄨˇ	形	e1680bfca4e1	obvious to all、plain for all to see、for all to see	So plain that everyone can see it; used of facts or achievements that nobody can deny.	model:claude-opus-5-5	draft
+不堪	ㄅㄨˋ ㄎㄢ	形	e1f922be37bb	extremely、utterly、terribly	Used after a word for a bad condition to stress just how bad it is, to the point of being almost unbearable.	model:claude-opus-5-5	draft
+吐	ㄊㄨˇ	動	e21bd6184718	to put forth、to send out、to show	Of a plant or the like, to push out or reveal something that was held inside, such as new ears or fibers.	model:claude-opus-5-5	draft
+稠人廣眾	ㄔㄡˊ ㄖㄣˊ ㄍㄨㄤˇ ㄓㄨㄥˋ	名	e2a11eab748f	a large crowd、a crowded public place、the public eye	See 大庭廣眾.	model:claude-opus-5-5	draft
+起爐作灶	ㄑㄧˇ ㄌㄨˊ ㄗㄨㄛˋ ㄗㄠˋ	動	e3f890f0f432	to form one's own views、to strike out on one's own	To come up with an explanation or theory of your own instead of following the accepted one. See 另起爐灶.	model:claude-opus-5-5	draft
+盲	ㄇㄤˊ	名	e6de4c34de61	illiterate、ignoramus	A person who is unable to see, tell apart or make sense of things in a particular area.	model:claude-opus-5-5	draft
+個	ㄍㄜˇ	綴	e83522b278a9	filler syllable	A syllable with no meaning of its own, found in a word meaning "oneself". See 自個兒.	model:claude-opus-5-5	draft
+故意	ㄍㄨˋ ㄧˋ	名	e86dd8d02525	intent、criminal intent、willful intent	In law, the state of mind of someone who commits an offence knowingly and on purpose, or who knowingly accepts that the result will follow; the opposite of negligence.	model:claude-opus-5-5	draft
+傷天害理	ㄕㄤ ㄊㄧㄢ ㄏㄞˋ ㄌㄧˇ	形	e88f494ca332	heinous、outrageous、unconscionable	So wicked or cruel that it goes against all morality and human decency.	model:claude-opus-5-5	draft
+乾親家	ㄍㄢ ㄑㄧㄥˋ ㄐㄧㄚ	名	e8ac3ef0ad8c	parent of one's godchild、godparent of one's child	The parent of your godchild, or the godparent of your child. The two families treat each other almost as if they were related by marriage.	model:claude-opus-5-5	draft
+百聞不如一見	ㄅㄞˇ ㄨㄣˊ ㄅㄨˋ ㄖㄨˊ ㄧ ㄐㄧㄢˋ	名	e8bceb2de17f	seeing is believing、better to see once than hear often	Used to say that seeing something for yourself is far more reliable than hearing about it again and again from others.	model:claude-opus-5-5	draft
+痛快淋漓	ㄊㄨㄥˋ ㄎㄨㄞˋ ㄌㄧㄣˊ ㄌㄧˊ	形	e948786bdb44	thoroughly satisfying、to one's heart's content、incisive	Done fully and with great gusto; of speech or writing, saying something vividly and completely, holding nothing back. See 淋漓盡致.	model:claude-opus-5-5	draft
+龍	ㄌㄨㄥˊ	名	e95d95e08421	long line、stream	Something long and winding that calls a dragon to mind, such as a long line of things or a hose.	model:claude-opus-5-5	draft
+樂而忘返	ㄌㄜˋ ㄦˊ ㄨㄤˋ ㄈㄢˇ	動	eaf5f7ba3cc7	to forget to go home、to be having too much fun to leave、to be reluctant to leave	To enjoy yourself so much somewhere that you forget about going home.	model:claude-opus-5-5	draft
+平日	ㄆㄧㄥˊ ㄖˋ	名	eb3e981b68cf	ordinary times、normal times、everyday life	The ordinary run of days, as opposed to holidays or special occasions.	model:claude-opus-5-5	draft
+不了了之	ㄅㄨˋ ㄌㄧㄠˇ ㄌㄧㄠˇ ㄓ	動	ebea585af8cc	to let the matter drop、to leave unresolved、to fizzle out	To let a hard problem slide and drop it without ever settling it; usually said critically of someone dodging responsibility.	model:claude-opus-5-5	draft
+巴	ㄅㄚ	綴	ec5ed8b3b93d	appendage、attached part	Found at the end of some nouns for a part that hangs down from or sticks out at the back or bottom of something, such as a tail.	model:claude-opus-5-5	draft
+膀	ㄅㄤˋ	名	ec7ff8460907	bound syllable	A syllable with no meaning of its own here, found in a slang word meaning to flirt. See 弔膀子.	model:claude-opus-5-5	draft
+不彰	ㄅㄨˋ ㄓㄤ	形	eca36a4087f4	not evident、barely noticeable、unclear	Not clearly seen or felt; hardly showing at all.	model:claude-opus-5-5	draft
+中乾外強	ㄓㄨㄥ ㄍㄢ ㄨㄞˋ ㄑㄧㄤˊ	形	ecbc4ff5aa35	outwardly strong but weak inside、all show and no substance	See 外強中乾.	model:claude-opus-5-5	draft
+自以為是	ㄗˋ ㄧˇ ㄨㄟˊ ㄕˋ	形	ed4d8598c508	opinionated、self-righteous、know-it-all	Sure that your own views and ways are right and unwilling to listen to anyone else.	model:claude-opus-5-5	draft
+慎	ㄕㄣˋ	副	ed9cec417fb7	on no account、be sure not to、never	Used before a word meaning "not" to give a strong warning that something must never be done.	model:claude-opus-5-5	draft
+期滿	ㄑㄧˊ ㄇㄢˇ	動	f0bf3e1020f3	to expire、to run out、to come to an end	Of an agreed period or term, to reach its end.	model:claude-opus-5-5	draft
+四海為家	ㄙˋ ㄏㄞˇ ㄨㄟˊ ㄐㄧㄚ	動	f0dd0499bf11	to make the world one's home、to roam with no fixed home、to feel at home anywhere	To treat the whole world as your home. Originally said of an emperor who rules everything within the seas, it was later used of a person with great ambitions, or of someone who drifts from place to place with no settled home.	model:claude-opus-5-5	draft
+電擊	ㄉㄧㄢˋ ㄐㄧˊ	動	f0e3fa017d2c	to get an electric shock、to be electrocuted	To be hit by an electric current passing through the body.	model:claude-opus-5-5	draft
+悶酒	ㄇㄣˋ ㄐㄧㄡˇ	名	f2882f4033fb	a drink to drown one's sorrows	Alcohol that someone drinks, often alone and in silence, because they are unhappy or worried.	model:claude-opus-5-5	draft
+詞餘	ㄘˊ ㄩˊ	名	f2ab4cd9107a	qu、qu verse	Another name for qu, the song verse of the Yuan dynasty and later, sung both in plays and as stand-alone songs. The name treats it as an offshoot of ci, the older song lyric, which it was thought to have grown out of.	model:claude-opus-5-5	draft
+入土為安	ㄖㄨˋ ㄊㄨˇ ㄨㄟˊ ㄢ	名	f320a8b5f4c8	rest in peace、the dead find peace in the grave	The belief that the dead can only rest in peace once they are buried, often said to urge that a burial not be put off.	model:claude-opus-5-5	draft
+孵育	ㄈㄨ ㄩˋ	動	f4628a17498e	to incubate、to hatch	To keep eggs, such as those of birds, fish or insects, in the right conditions until the young hatch, either naturally or artificially.	model:claude-opus-5-5	draft
+敘	ㄒㄩˋ	動	f5176afe2a36	to rank、to confer honors	To assess an official's record in order to set their rank, or to reward their services with honors.	model:claude-opus-5-5	draft
+透氣	ㄊㄡˋ ㄑㄧˋ	動	f591c8a92927	to be breathable、to ventilate、to let air through	To let air pass through or circulate freely.	model:claude-opus-5-5	draft
+迨	ㄉㄞˋ	動	f5e7a2ac9b19	to wait until、to reach、to come to	To come to, or wait until, a certain time; a literary word.	model:claude-opus-5-5	draft
+停經	ㄊㄧㄥˊ ㄐㄧㄥ	動	f5ef356e0b4c	to stop menstruating	Of a woman, to stop having periods, as happens at menopause, in pregnancy or through illness.	model:claude-opus-5-5	draft
+妙手空空	ㄇㄧㄠˋ ㄕㄡˇ ㄎㄨㄥ ㄎㄨㄥ	名	f67a1bb796b0	pickpocket、thief、empty-handed person	A thief or pickpocket. It can also mean someone who has nothing at all, or a person short of money who is clever at juggling what little they have.	model:claude-opus-5-5	draft
+聲名狼籍	ㄕㄥ ㄇㄧㄥˊ ㄌㄤˊ ㄐㄧˊ	形	f80ea312e820	notorious、infamous、disreputable	See 聲名狼藉.	model:claude-opus-5-5	draft
