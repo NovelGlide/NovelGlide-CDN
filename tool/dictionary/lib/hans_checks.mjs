@@ -61,14 +61,29 @@ export const indexCedictReadings = (cedict) => {
 
 const toReadingKey = (reading) => reading.toLowerCase().replace(/u:|v/g, 'ü').replace(/\s+/g, ' ').trim();
 
+// Readings of words CC-CEDICT doesn't list, though it lists another word written
+// the same way: its 降服 is "to surrender" (xiang2 fu2), not the lighter
+// mourning. Each one was checked by hand.
+const HOMOGRAPH_READINGS = new Map([
+    ['降服', 'jiang4 fu2'],
+    ['相称', 'xiang1 cheng1'],
+    ['褶子', 'xue2 zi5'],
+    ['暖暖', 'xuan1 xuan1'],
+    ['呼号', 'hu1 hao4'],
+    ['肚子', 'du3 zi5'],
+]);
+
 // The reading to store for `headword`, given the one written. CC-CEDICT's
 // reading of a word wins: its spelling of the written one when it lists that,
-// or its only reading when it lists another. Two cases leave the written
+// or its only reading when it lists another. Three cases leave the written
 // reading as it is, if it has a syllable per character: a word CC-CEDICT
-// doesn't list, and a single character, where CC-CEDICT leaves out the
-// readings of rare senses (排 pai3).
+// doesn't list, one of HOMOGRAPH_READINGS, and a single character, where
+// CC-CEDICT leaves out the readings of rare senses (排 pai3).
 // Returns { reading, problem }.
 export const settleReading = (headword, written, readingsBySimp) => {
+    if (HOMOGRAPH_READINGS.get(headword) === written) {
+        return { reading: written, problem: '' };
+    }
     const listed = readingsBySimp.get(headword) ?? [];
     const characters = [...headword.replace(/[^\p{L}\p{N}]/gu, '')];
     const match = listed.find((reading) => toReadingKey(reading) === toReadingKey(written))

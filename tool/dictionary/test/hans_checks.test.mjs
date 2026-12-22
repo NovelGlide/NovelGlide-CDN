@@ -29,6 +29,12 @@ test('a single character may have a reading CC-CEDICT does not list', () => {
     assert.match(settle('排', 'pai').problem, /numbered pinyin/);
 });
 
+test('a different word written like one CC-CEDICT lists keeps its own reading', () => {
+    const readings = new Map([['降服', ['xiang2 fu2']]]);
+    assert.equal(settleReading('降服', 'jiang4 fu2', readings).reading, 'jiang4 fu2');
+    assert.equal(settleReading('降服', 'xiang2 fu2', readings).reading, 'xiang2 fu2');
+});
+
 test('a word CC-CEDICT does not list needs a syllable per character', () => {
     assert.deepEqual(settle('甲乙，丙', 'jia3 yi3, bing3'), { reading: 'jia3 yi3 bing3', problem: '' });
     assert.match(settle('甲乙', 'jia3').problem, /one syllable per character/);
