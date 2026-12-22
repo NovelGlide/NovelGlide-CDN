@@ -8,7 +8,8 @@ name: Publish the library to R2
 #
 # `aws s3 sync --delete` makes the bucket match the build: a book taken out
 # of library/catalog.json is removed from the bucket too. library.json (the
-# build report) stays in the artifact only.
+# build report) stays in the artifact only. stats/ is the Worker's own (the
+# download counts it writes every day), so the sync leaves it alone.
 #
 # Secrets are read only by the job bound to the `cdn-publish` environment.
 # The library has its own R2 token, scoped to the library bucket alone.
@@ -74,6 +75,6 @@ jobs:
         # rebuilt checkout has new mtimes, and the set is small (~300 files).
         run: |
           aws s3 sync dist/ "s3://$LIBRARY_BUCKET/" \
-            --delete --exclude library.json --no-progress \
+            --delete --exclude library.json --exclude 'stats/*' --no-progress \
             --endpoint-url "$R2_ENDPOINT"
 

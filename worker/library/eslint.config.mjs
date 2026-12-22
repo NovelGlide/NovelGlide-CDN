@@ -6,6 +6,9 @@ export default eslintConfigBuilder.build(import.meta.dirname, [
     'LIBRARY_BUCKET',
     'FIREBASE_PROJECT_NUMBER',
     'APP_CHECK_MODE',
+    'BOOK_DOWNLOADS',
+    'CLOUDFLARE_ACCOUNT_ID',
+    'ANALYTICS_API_TOKEN',
     // wrangler configuration keys
     'r2_buckets',
     'bucket_name',

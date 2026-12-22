@@ -84,7 +84,7 @@ describe('buildEpub', () => {
 });
 
 const catalog = {
-    languages: { ja: { title: 'NovelGlide 精選', subtitle: 's', all: 'すべて', starter: 'はじめて', categoryGroup: 'ジャンル', authorGroup: '作家', searchTitle: '検索結果' } },
+    languages: { ja: { title: 'NovelGlide 精選', subtitle: 's', all: 'すべて', starter: 'はじめて', popular: '人気の本', categoryGroup: 'ジャンル', authorGroup: '作家', searchTitle: '検索結果' } },
     categories: [
         { id: 'short-stories', label: { ja: '短編小説' } },
         { id: 'novels', label: { ja: '長編小説' } },
@@ -97,8 +97,8 @@ const catalog = {
     ],
 };
 
-function feeds(books = catalog.books) {
-    const local = { ...catalog, books };
+function feeds(books = catalog.books, popular = undefined) {
+    const local = { ...catalog, books, popular };
     const editions = libraryCatalog.listEditions(local, 'ja');
     const updated = '2026-12-14T00:00:00Z';
     const entries = new Map(editions.map((edition) => [edition.book.id, opdsWriter.writeEntry({ edition, catalog: local, updated })]));
@@ -111,6 +111,21 @@ describe('OPDS feeds', () => {
         assert.ok(index.indexOf('羅生門') < index.indexOf('こころ'));
         assert.match(index, /rel="http:\/\/opds-spec.org\/featured" href="{{LIBRARY_BASE}}\/opds\/ja\/starter.xml"/);
         assert.match(index, /rel="search" href="{{LIBRARY_BASE}}\/opds\/ja\/search\?q={searchTerms}"/);
+    });
+
+    it("links the Worker's popular feed from the index only, when the language has a list", () => {
+        const link = /rel="http:\/\/opds-spec.org\/sort\/popular" href="{{LIBRARY_BASE}}\/opds\/ja\/popular.xml" type="[^"]+" title="人気の本"/;
+        assert.doesNotMatch(feeds().files.get('opds/ja/index.xml'), link);
+        const { files } = feeds(catalog.books, { ja: ['rashomon'] });
+        assert.match(files.get('opds/ja/index.xml'), link);
+        assert.doesNotMatch(files.get('opds/ja/starter.xml'), link);
+        assert.ok(!files.has('opds/ja/popular.xml'));
+    });
+
+    it('writes the popular list into the search index, without a book the build left out', () => {
+        const { editions, entries, local, updated } = feeds([catalog.books[1]], { ja: ['kokoro', 'rashomon'] });
+        const index = opdsWriter.writeSearchIndex({ catalog: local, language: 'ja', editions, entries, updated });
+        assert.deepEqual(index.popular, { title: '人気の本', ids: ['rashomon'] });
     });
 
     it('writes each book as open-access EPUB with its cover, language and year', () => {

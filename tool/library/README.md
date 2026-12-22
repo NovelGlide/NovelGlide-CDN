@@ -55,6 +55,10 @@ presumed dead; 17 U.S.C. 302(e)).
 A book with `"starter": true` is listed first and in `opds/<lang>/starter.xml`.
 `categories` are OPDS facets; their labels are in `categories`.
 
+`popular` lists up to 20 book ids per language, the most popular first. The
+language's index links to them by `rel="http://opds-spec.org/sort/popular"`, and
+the Worker writes that feed. A language without a list has no link.
+
 ## Output
 
 ```
@@ -65,7 +69,7 @@ dist/opds/<lang>/category/<id>.xml   one list per category (facet)
 dist/opds/<lang>/author/<id>.xml     one list per author (facet)
 dist/books/<lang>/<id>.epub
 dist/covers/<lang>/<id>.jpg
-dist/search/<lang>.json              what the Worker searches
+dist/search/<lang>.json              what the Worker searches, and the popular list
 dist/library.json                    build report (not uploaded)
 ```
 
@@ -77,6 +81,25 @@ own. The app reads that address from Remote Config (`explore_catalogs`,
 `explore_banners`), so this repository never names it. The Cache API does
 nothing on workers.dev, so the Worker keeps nothing in Cloudflare's cache and
 a publish needs no purge.
+
+## Download counts
+
+The Worker counts each EPUB it serves in a Workers Analytics Engine dataset:
+the language and the book id, nothing about the reader. Cloudflare deletes the
+points after three months. Once a day (the cron trigger in `wrangler.jsonc`) the
+Worker writes each language's last 30 days to `stats/popular-<lang>.json` in the
+bucket. No feed uses these counts yet: the popular feed shows the list in
+`catalog.json`. The sync below leaves `stats/` alone.
+
+To set this up once, with an account login:
+
+1. Turn on Workers Analytics Engine for the account in the Cloudflare
+   dashboard, before the first deploy with the dataset binding (it fails
+   otherwise).
+2. Create an API token with only Account Analytics: Read, and store it with
+   `wrangler secret put ANALYTICS_API_TOKEN`.
+3. After the deploy, run `wrangler triggers deploy` for the schedule: CI only
+   deploys versions, never triggers.
 
 ## Publishing
 
@@ -92,4 +115,4 @@ environment:
 | `LIBRARY_R2_ACCESS_KEY_ID`, `LIBRARY_R2_SECRET_ACCESS_KEY` | An R2 token with Object Read & Write on that bucket only. |
 | `FIREBASE_PROJECT_NUMBER` | The audience App Check tokens are issued for. |
 | `LIBRARY_CF_WORKER_TOKEN` | An account-owned Cloudflare API token scoped to the `novelglide-library` Worker only (Specified Workers, Editor). Editor can't create a Worker, so deploy it once by hand (`wrangler deploy` with an account login) before CI can update it. CI only uploads and deploys new versions; turning the workers.dev address on or off also needs a manual `wrangler deploy`. |
-| `R2_ACCOUNT_ID` | Shared with the other publish workflows. |
+| `R2_ACCOUNT_ID` | Shared with the other publish workflows. The library Worker also gets it, to read its download counts. |

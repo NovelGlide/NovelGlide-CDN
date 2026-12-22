@@ -12,7 +12,9 @@ name: Deploy the library Worker
 # (Specified Workers, Editor role). Editor can't create a Worker, so the
 # first deploy, which creates it with its bucket binding, is run by hand
 # with an account login. Turning its workers.dev address on or off is a
-# trigger, so it is also deployed by hand the same way.
+# trigger, and so is its daily schedule: both are deployed by hand the same
+# way. The Worker's own secret (ANALYTICS_API_TOKEN) is set by hand too, and a
+# new version keeps it.
 
 on:
   push:
@@ -67,6 +69,7 @@ jobs:
         env:
           LIBRARY_BUCKET: ${{ secrets.LIBRARY_BUCKET }}
           FIREBASE_PROJECT_NUMBER: ${{ secrets.FIREBASE_PROJECT_NUMBER }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
         run: npm run deploy-config
 
       - name: Bundle (dry run)

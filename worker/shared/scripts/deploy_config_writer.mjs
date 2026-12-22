@@ -9,16 +9,19 @@
 //                             workers.dev address, set in its wrangler.jsonc
 //   FIREBASE_PROJECT_NUMBER   the audience App Check tokens are issued for
 //
-// Each Worker's scripts/write_deploy_config.mjs names its two variables.
+//   <extra variables>         anything else a Worker reads, passed on as they are
+//
+// Each Worker's scripts/write_deploy_config.mjs names its variables.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { DeployConfigError } from './deploy_config_error.mjs';
 
 export class DeployConfigWriter {
-    constructor(bucketVariable, hostVariable = null) {
+    constructor(bucketVariable, hostVariable = null, extraVariables = []) {
         this._bucketVariable = bucketVariable;
         this._hostVariable = hostVariable;
+        this._extraVariables = extraVariables;
     }
 
     // wrangler.jsonc allows comments; strip whole-line ones before parsing.
@@ -33,7 +36,7 @@ export class DeployConfigWriter {
 
     buildDeployConfig(base, env) {
         const bucket = env[this._bucketVariable];
-        const required = [this._bucketVariable, this._hostVariable, 'FIREBASE_PROJECT_NUMBER'].filter((name) => name !== null);
+        const required = [this._bucketVariable, this._hostVariable, 'FIREBASE_PROJECT_NUMBER', ...this._extraVariables].filter((name) => name !== null);
         const missing = required.filter((name) => !env[name]);
         if (missing.length > 0) {
             throw new DeployConfigError(`missing ${missing.join(', ')}`);
@@ -53,7 +56,11 @@ export class DeployConfigWriter {
             $schema: undefined,
             r2_buckets: [{ binding: this._bucketVariable, bucket_name: bucket }],
             ...(host === null ? {} : { routes: [{ pattern: host, custom_domain: true }] }),
-            vars: { ...base.vars, FIREBASE_PROJECT_NUMBER: env.FIREBASE_PROJECT_NUMBER },
+            vars: {
+                ...base.vars,
+                FIREBASE_PROJECT_NUMBER: env.FIREBASE_PROJECT_NUMBER,
+                ...Object.fromEntries(this._extraVariables.map((name) => [name, env[name]])),
+            },
         };
     }
 

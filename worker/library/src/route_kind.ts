@@ -3,4 +3,5 @@ export enum RouteKind {
     Book = 'book',
     Cover = 'cover',
     Search = 'search',
+    Popular = 'popular',
 }
