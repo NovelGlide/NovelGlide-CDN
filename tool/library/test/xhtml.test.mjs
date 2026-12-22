@@ -75,7 +75,28 @@ describe('indent lists', () => {
     });
 });
 
-describe('spans holding blocks', () => {
+describe('verse set in <dt>', () => {
+    it('writes a <dl> with no <dd> as blocks', () => {
+        assert.equal(
+            xhtmlWriter.toXhtml(fragment('<dl><dd><dl><dt>詩一</dt><dt>詩二</dt></dl></dd></dl>')),
+            '<div class="indent-group"><div class="indent"><div class="indent-group"><div>詩一</div><div>詩二</div></div></div></div>',
+        );
+    });
+
+    it('writes a <dl> that ends with a <dt> as blocks', () => {
+        assert.equal(
+            xhtmlWriter.toXhtml(fragment('<dl><dt>甲</dt><dd>乙</dd><dt>丙</dt></dl>')),
+            '<div class="indent-group"><div>甲</div><div class="indent">乙</div><div>丙</div></div>',
+        );
+    });
+});
+
+describe('inline elements holding blocks', () => {
+    it('writes <small> that holds a block as a div', () => {
+        assert.equal(xhtmlWriter.toXhtml(fragment('<small><div><p>十一月六日</p></div></small>')), '<div><div><p>十一月六日</p></div></div>');
+        assert.equal(xhtmlWriter.toXhtml(fragment('<p><small>字</small></p>')), '<p><small>字</small></p>');
+    });
+
     it('writes a span that holds a list as a div', () => {
         assert.equal(
             xhtmlWriter.toXhtml(fragment('<li><span class="reference-text">回目：<ul><li>甲</li></ul></span></li>')),
