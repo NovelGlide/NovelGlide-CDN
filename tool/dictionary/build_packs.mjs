@@ -92,15 +92,18 @@ const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // Floors are set just under the measured counts. 繁→繁 draws only from the
 // two SHA-pinned 教育部 sources (簡編本 ∪ 成語典), so its count is deterministic
 // → a tight floor pins the idiom UNION (a dropped-idiom regression falls to ~45k).
-// 简→简 and 简→日 read committed files, so their counts only move with those. The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
+// 简→简 and 简→日 read committed files, so their counts only move with those.
+// 简→英 is CC-CEDICT and our own words: under its floor, ours are missing.
+// The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
 // floors that tolerate an upstream refresh while still catching an empty /
 // half-built pack.
 const MIN_ROWS = {
     'zh-Hant-zh-Hant': 48000,
     'zh-Hant-en': 48000,
     'zh-Hant-ja': 48000,
-    'zh-Hans-zh-Hans': 45000,
-    'zh-Hans-en': 80000,
+    'zh-Hans-zh-Hans': 70000,
+    'zh-Hans-en': 130000,
+    'zh-Hans-ja': 45000,
     'ja-en': 100000,
 };
 
@@ -220,8 +223,8 @@ const loadMoeSenses = async (idioms) => {
 };
 
 // The words of the 简 packs built on our own rows: Map(glossLang → words).
-// Empty until every sense has its row, so a new 教育部 release never ships a
-// 简 pack with holes: the packs then hold only what fills them.
+// Empty while a sense lacks its row, for example after a new 教育部 release:
+// the packs then fall under MIN_ROWS and the build fails.
 const loadHansWords = (words, posRows, cedict) => {
     const packs = new Map();
     const hansRows = readHansFile();

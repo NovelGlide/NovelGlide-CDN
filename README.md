@@ -105,10 +105,10 @@ The 简→简, 简→英 and 简→日 packs are built on our own rows in
 `tool/dictionary/data/translations/zh-Hans.tsv`, with idiom origins in
 `zh-Hans.allusions.tsv`. Each row answers one sense of the 繁 packs: the word
 the mainland uses for it, its reading (CC-CEDICT's when it lists the word), a
-definition and an example. A sense only Taiwan uses has a row marked
-`dropped`. 简→英 and 简→日 take the `zh-Hant-en` and `zh-Hant-ja` rows of the
-same sense. A word we have no row for comes from CC-CEDICT (简→英) or the
-Chinese Wiktionary (简→简).
+definition and an example. A sense only Taiwan uses, or one that repeats another
+sense of the same mainland word, has a row marked `dropped`. 简→英 and 简→日 take
+the `zh-Hant-en` and `zh-Hant-ja` rows of the same sense. A word we have no row
+for comes from CC-CEDICT (简→英) or the Chinese Wiktionary (简→简).
 
 Only facts come from 教育部: which senses a word has, their order, and what an
 idiom's origin tells. The writer sees our own English definition, never the
@@ -118,14 +118,13 @@ before it is kept (`lib/hans_checks.mjs`).
 `write_hans_senses.mjs` writes the rows that are missing, for example after a
 教育部 release adds senses. It calls no API: it saves requests as files, and
 Claude Code subagents, or any model that reads files, leave the answers beside
-them. Its header lists the steps. Until every sense has a row the build leaves
-our rows out, so a pack never has gaps. The same goes for 简→日 until every sense
-is in Japanese.
+them. Its header lists the steps. The build fails until every sense has a row,
+so a pack never ships with gaps.
 
 ## Licence
 
 The code is licensed under the AGPL-3.0 (see `LICENSE`). The content in
 `cdn-resources/` is not: all rights are reserved there (see
 `cdn-resources/COPYRIGHT.md`). Our own dictionary text, in
-`tool/dictionary/data/translations/zh-Han*.tsv`, is licensed CC BY-SA 4.0. Third-party data the build downloads keeps its
-own licence (see `NOTICE`).
+`tool/dictionary/data/translations/zh-Han*.tsv`, is licensed CC BY-SA 4.0.
+Third-party data the build downloads keeps its own licence (see `NOTICE`).

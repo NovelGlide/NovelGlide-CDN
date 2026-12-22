@@ -19,9 +19,9 @@
 //   example     our own example sentence, which holds the headword
 //   traditional the 教育部 headword the sense comes from
 //   source      `model:<model id>`, or `novelglide` for a row we wrote
-//   status      draft, reviewed (a person checked it), or dropped: Taiwan
-//               alone uses the word and the mainland has none for it, or
-//               another row already gives the same sense of the same headword
+//   status      draft, reviewed (a person checked it), or dropped: a sense
+//               only Taiwan uses, or one that repeats another sense of its
+//               mainland headword; its text cells are empty
 //
 // An idiom's origin is in zh-Hans.allusions.tsv, in the form of the 繁 pairs'
 // allusion files (moe_translations.mjs).
