@@ -96,9 +96,7 @@ To set this up once, with an account login:
 1. Turn on Workers Analytics Engine for the account in the Cloudflare
    dashboard, before the first deploy with the dataset binding (it fails
    otherwise).
-2. Create an API token with only Account Analytics: Read, and store it with
-   `wrangler secret put ANALYTICS_API_TOKEN`.
-3. After the deploy, run `wrangler triggers deploy` for the schedule: CI only
+2. After the deploy, run `wrangler triggers deploy` for the schedule: CI only
    deploys versions, never triggers.
 
 ## Publishing
@@ -115,4 +113,4 @@ environment:
 | `LIBRARY_R2_ACCESS_KEY_ID`, `LIBRARY_R2_SECRET_ACCESS_KEY` | An R2 token with Object Read & Write on that bucket only. |
 | `FIREBASE_PROJECT_NUMBER` | The audience App Check tokens are issued for. |
 | `LIBRARY_CF_WORKER_TOKEN` | An account-owned Cloudflare API token scoped to the `novelglide-library` Worker only (Specified Workers, Editor). Editor can't create a Worker, so deploy it once by hand (`wrangler deploy` with an account login) before CI can update it. CI only uploads and deploys new versions; turning the workers.dev address on or off also needs a manual `wrangler deploy`. |
-| `R2_ACCOUNT_ID` | Shared with the other publish workflows. The library Worker also gets it, to read its download counts. |
+| `R2_ACCOUNT_ID` | Shared with the other publish workflows. |

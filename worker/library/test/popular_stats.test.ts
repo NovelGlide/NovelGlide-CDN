@@ -3,15 +3,19 @@ import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 
 import { deployConfigWriter } from '../scripts/write_deploy_config.mjs';
-import { DownloadStatsSource } from '../src/download_stats_source.ts';
+import { type DownloadDatabase, DownloadStatsSource } from '../src/download_stats_source.ts';
 import { PopularStatsJob } from '../src/popular_stats_job.ts';
 
 const NOW = Date.parse('2026-12-22T18:00:00Z');
 
-function sourceAnswering(answer: () => Response, requests: { url: string; init: RequestInit }[] = []) {
-    return new DownloadStatsSource('account', 'token', (url, init) => {
-        requests.push({ url, init });
-        return Promise.resolve(answer());
+type Request = Parameters<DownloadDatabase['query']>[0];
+
+function sourceAnswering(data: Record<string, unknown>[], requests: Request[] = []) {
+    return new DownloadStatsSource({
+        query: (request) => {
+            requests.push(request);
+            return Promise.resolve({ data });
+        },
     });
 }
 
@@ -30,14 +34,14 @@ async function runJobAsync(source: DownloadStatsSource) {
 
 describe('PopularStatsJob', () => {
     it("ranks each language's books by the last 30 days' downloads", async () => {
-        const requests: { url: string; init: RequestInit }[] = [];
+        const requests: Request[] = [];
         const rows = [
             { language: 'ja', id: 'kokoro', downloads: '3' },
             { language: 'ja', id: 'rashomon', downloads: '12' },
             { language: 'ja', id: 'hana', downloads: 3 },
             { language: 'en', id: 'dracula', downloads: '1' },
         ];
-        const { files, logs, error } = await runJobAsync(sourceAnswering(() => Response.json({ data: rows }), requests));
+        const { files, logs, error } = await runJobAsync(sourceAnswering(rows, requests));
         assert.equal(error, undefined);
         assert.deepEqual([...files.keys()], ['stats/popular-ja.json', 'stats/popular-zh-Hant.json', 'stats/popular-zh-Hans.json', 'stats/popular-en.json']);
         assert.deepEqual(files.get('stats/popular-ja.json'), {
@@ -56,29 +60,21 @@ describe('PopularStatsJob', () => {
         assert.deepEqual(logs[0], { event: 'library_popular_stats', language: 'ja', books: 3, downloads: 18 });
 
         assert.equal(requests.length, 1);
-        assert.equal(requests[0].url, 'https://api.cloudflare.com/client/v4/accounts/account/analytics_engine/sql');
-        assert.deepEqual(requests[0].init.headers, { authorization: 'Bearer token' });
+        assert.deepEqual(requests[0].params, { since: '2026-11-22T18:00:00.000Z' });
         // The query reads the dataset the Worker is bound to.
         const { analytics_engine_datasets: datasets } = deployConfigWriter.readJsonc(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
-        assert.ok((requests[0].init.body as string).includes(`FROM ${datasets[0].dataset}\n`));
-        assert.match(requests[0].init.body as string, /SUM\(_sample_interval\)[\s\S]*INTERVAL '30' DAY/);
-    });
-
-    it('says why Analytics Engine refused the query', async () => {
-        const { error } = await runJobAsync(sourceAnswering(() => new Response('unknown table', { status: 422 })));
-        assert.match((error as Error).message, /422: unknown table/);
+        assert.ok(requests[0].query.includes(`FROM events.analyticsEngine.${datasets[0].dataset}\n`));
     });
 
     it('fails and keeps the old files when the counts cannot be read', async () => {
         const failing = [
-            sourceAnswering(() => new Response('no', { status: 403 })),
-            sourceAnswering(() => Response.json({ rows: 0 })),
-            sourceAnswering(() => Response.json({ data: [{ language: 'ja', id: 'kokoro', downloads: null }] })),
-            new DownloadStatsSource(undefined, undefined, () => assert.fail('must not ask without a token')),
+            new DownloadStatsSource({ query: () => Promise.reject(new Error('table not found')) }),
+            sourceAnswering([{ language: 'ja', id: 'kokoro', downloads: null }]),
+            sourceAnswering([{ id: 'kokoro', downloads: 1 }]),
         ];
         for (const source of failing) {
             const { files, error } = await runJobAsync(source);
-            assert.equal((error as Error).name, 'DownloadStatsError');
+            assert.ok(error instanceof Error);
             assert.equal(files.size, 0);
         }
     });

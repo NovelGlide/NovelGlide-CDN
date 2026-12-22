@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes wrangler.deploy.json: the committed wrangler.jsonc plus the bucket
-// (LIBRARY_BUCKET), FIREBASE_PROJECT_NUMBER and CLOUDFLARE_ACCOUNT_ID, read from the environment the
+// (LIBRARY_BUCKET) and FIREBASE_PROJECT_NUMBER, read from the environment the
 // deploy workflow sets (../shared/scripts/deploy_config_writer.mjs). The
 // Worker answers on its workers.dev address (wrangler.jsonc), so the config
 // names no host or route.
@@ -14,7 +14,7 @@ import { DeployConfigWriter } from '../../shared/scripts/deploy_config_writer.mj
 
 const HERE = dirname(dirname(fileURLToPath(import.meta.url)));
 
-export const deployConfigWriter = new DeployConfigWriter('LIBRARY_BUCKET', null, ['CLOUDFLARE_ACCOUNT_ID']);
+export const deployConfigWriter = new DeployConfigWriter('LIBRARY_BUCKET');
 
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isMain) {

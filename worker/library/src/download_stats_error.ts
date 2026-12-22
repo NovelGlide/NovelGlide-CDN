@@ -1,4 +1,4 @@
-// The download counts could not be read from Analytics Engine.
+// Analytics Engine's answer is not the download counts asked for.
 export class DownloadStatsError extends Error {
     constructor(message: string) {
         super(message);

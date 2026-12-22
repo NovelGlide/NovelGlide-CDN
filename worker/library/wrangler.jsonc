@@ -1,8 +1,7 @@
-// The library Worker's committed configuration. The R2 bucket binding,
-// FIREBASE_PROJECT_NUMBER and CLOUDFLARE_ACCOUNT_ID are added at deploy time by
+// The library Worker's committed configuration. The R2 bucket binding and
+// FIREBASE_PROJECT_NUMBER are added at deploy time by
 // scripts/write_deploy_config.mjs from the repository's secrets, so this
-// public repository names no bucket, project or account. ANALYTICS_API_TOKEN is
-// a Worker secret, set by hand.
+// public repository names no bucket or project.
 {
   "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "novelglide-library",
@@ -15,6 +14,8 @@
   "observability": { "enabled": true },
   // One data point per EPUB served: its language and id, nothing about the reader.
   "analytics_engine_datasets": [{ "binding": "BOOK_DOWNLOADS", "dataset": "novelglide_library_downloads" }],
+  // Reads the points back: the binding above can only write.
+  "analytics": { "binding": "ANALYTICS_SQL" },
   // The daily count of the last 30 days' downloads, at 18:00 UTC. CI doesn't
   // deploy triggers: after a change here, run `wrangler triggers deploy` by hand.
   "triggers": { "crons": ["0 18 * * *"] },

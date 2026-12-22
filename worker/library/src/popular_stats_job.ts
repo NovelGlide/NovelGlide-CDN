@@ -13,6 +13,7 @@ export interface StatsBucket {
 }
 
 const STATS_DAYS = 30;
+const DAY_MS = 24 * 60 * 60 * 1000;
 
 export class PopularStatsJob {
     constructor(
@@ -23,8 +24,9 @@ export class PopularStatsJob {
     ) {}
 
     async runAsync(): Promise<void> {
-        const counts = await this._source.readDownloadsAsync(STATS_DAYS);
-        const updated = new Date(this._now()).toISOString();
+        const now = this._now();
+        const counts = await this._source.readDownloadsAsync(new Date(now - STATS_DAYS * DAY_MS));
+        const updated = new Date(now).toISOString();
         for (const language of Object.values(Language)) {
             const books = this.rankBooks(counts, language);
             const downloads = books.reduce((sum, book) => sum + book.downloads, 0);
