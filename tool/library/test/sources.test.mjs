@@ -161,23 +161,13 @@ describe('wikisource', () => {
         assert.equal(title('第一章'), '第一章');
     });
 
-    it('starts a chapter at each heading of a page marked "split"', async () => {
-        const pages = {
-            '書/卷一': '<h2>鍾山</h2><p>甲</p><h2>報恩塔</h2><p>乙</p>',
-            '書/卷二': '<h2>孔廟檜</h2><p>丙</p>',
-        };
-        const downloader = {
-            fetchJsonAsync: async (url) => {
-                const title = new URL(url).searchParams.get('page');
-                return { parse: { title, revid: 1, text: `<div class="mw-parser-output">${pages[title]}</div>` } };
-            },
-        };
-        const source = { pages: [{ title: '書/卷一', split: true }, { title: '書/卷二' }] };
-        const { chapters } = await wikisourceSource.readWikisourceAsync({ language: 'zh-Hant', title: '書', book: { source } }, downloader);
-        assert.deepEqual(
-            chapters.map((chapter) => chapter.title),
-            ['鍾山', '報恩塔', '卷二'],
-        );
+    it('starts a chapter at each heading of a page marked "split"', () => {
+        function readTitles(page) {
+            const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><h2>鍾山</h2><p>甲</p><h2>報恩塔</h2><p>乙</p></div>');
+            return wikisourceSource.readChapters({ title: '書/卷一', header: [] }, page, root, null).map((chapter) => chapter.title);
+        }
+        assert.deepEqual(readTitles({ title: '書/卷一', split: true }), ['鍾山', '報恩塔']);
+        assert.deepEqual(readTitles({ title: '書/卷一' }), ['卷一']);
     });
 
     it('unwraps the text of a transcluded scan', () => {

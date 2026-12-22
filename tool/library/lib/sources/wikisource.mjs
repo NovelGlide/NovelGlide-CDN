@@ -73,17 +73,7 @@ export class WikisourceSource {
             used.push({ title: parsed.title, revision: parsed.revision });
             const root = this.cleanPage(parsed.html);
             this.cutEditorNotes(root, page);
-            if (single || page.split) {
-                const opening = single ? edition.title : this.findChapterTitle(parsed, page, root);
-                for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', opening)) {
-                    for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
-                        chapters.push({ title, body: this.writeNodes(root, part), continued: index > 0 });
-                    }
-                }
-            } else {
-                const title = this.findChapterTitle(parsed, page, root);
-                chapters.push({ title, body: this.writeHeading(root, title) + xhtmlWriter.toXhtml(root) });
-            }
+            chapters.push(...this.readChapters(parsed, page, root, single ? edition.title : null));
         }
         const language = edition.language;
         return {
@@ -95,6 +85,24 @@ export class WikisourceSource {
             images: [],
             colophon: this.writeColophon(language, used),
         };
+    }
+
+    // The chapters on one page: one for each h2 of a book kept on a single page
+    // (`bookTitle` is then its title) or of a page marked `split`, else the
+    // whole page.
+    readChapters(parsed, page, root, bookTitle) {
+        if (bookTitle === null && !page.split) {
+            const title = this.findChapterTitle(parsed, page, root);
+            return [{ title, body: this.writeHeading(root, title) + xhtmlWriter.toXhtml(root) }];
+        }
+        const opening = bookTitle ?? this.findChapterTitle(parsed, page, root);
+        const chapters = [];
+        for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', opening)) {
+            for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
+                chapters.push({ title, body: this.writeNodes(root, part), continued: index > 0 });
+            }
+        }
+        return chapters;
     }
 
     // The pages of a book, in reading order: either the list in the catalog, or
