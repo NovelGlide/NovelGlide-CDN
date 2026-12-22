@@ -68,7 +68,7 @@ import {
     toTranslatedHansPackWords,
 } from './lib/hans_pack_words.mjs';
 import { HANS_NAME, readHansFile } from './lib/hans_senses.mjs';
-import { mergeIdiomWords, toIdiomWords } from './lib/moe_idioms.mjs';
+import { mergeIdiomWords, removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
@@ -97,7 +97,8 @@ const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // half-built pack.
 const MIN_ROWS = {
     'zh-Hant-zh-Hant': 48000,
-    'zh-Hant-en': 30000,
+    'zh-Hant-en': 48000,
+    'zh-Hant-ja': 48000,
     'zh-Hans-zh-Hans': 45000,
     'zh-Hans-en': 80000,
     'ja-en': 100000,
@@ -201,7 +202,9 @@ const findCompleteLanguages = (words, what, posRows) => {
 // 成語」): the 簡編本 words and the 成語典 idioms by headword, and each
 // translated pair's rows when they cover every sense of the group (a pair
 // with gaps keeps its old source, or is not built). The two groups are
-// counted apart, so the 簡編本 words do not wait for the idioms.
+// counted apart, so the 簡編本 words do not wait for the idioms. A 簡編本
+// word that is also an idiom is left out of the count: the idiom replaces it
+// in every pack, so its 簡編本 senses have no rows.
 const loadMoeSenses = async (idioms) => {
     const words = readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson()));
     const idiomWords = toIdiomWords(idioms);
@@ -211,7 +214,7 @@ const loadMoeSenses = async (idioms) => {
         byHeadword: indexByHeadword(words),
         idiomsByHeadword: indexByHeadword(idiomWords),
         posRows,
-        complete: findCompleteLanguages(words, '簡編本', posRows),
+        complete: findCompleteLanguages(removeIdiomHeadwords(words, idiomWords), '簡編本', posRows),
         idiomComplete: findCompleteLanguages(idiomWords, '成語典', posRows),
     };
 };

@@ -24378,7 +24378,7 @@ headword	reading	pos	key	translation	definition	source	status
 蹚	ㄊㄤ	動	6269e0fc2786	渡る、踏み込む、ぬかるみを歩く	水やぬかるみの中に足を入れて歩く。	model:claude-opus-5-5	draft
 萬緒千頭	ㄨㄢˋ ㄒㄩˋ ㄑㄧㄢ ㄊㄡˊ	形	626b4558ddfb	複雑に入り組んだ、多岐にわたる、錯綜した	「千頭萬緒」を参照。	model:claude-opus-5-5	draft
 帝	ㄉㄧˋ	名	626c9a65dfc7	天帝、神、造物主	天にいて宇宙を治めるとされる神。	model:claude-opus-5-5	draft
-刻	ㄎㄜˋ	形	626e1aae0d48	厳しい、過酷な、苛酷な	程度がはなはだしく、容赦がない。	model:claude-opus-5-5	draft
+刻	ㄎㄜˋ	形	626e1aae0d48	はなはだしい、厳しい	程度が深く、はなはだしい。	model:claude-opus-5-5	draft
 人和	ㄖㄣˊ ㄏㄜˊ	名	626ec362dd87	人の和、団結、和	人々の心が一つにまとまり、互いに仲よく協力し合っていること。	model:claude-opus-5-5	draft
 傲世	ㄠˋ ㄕˋ	動	627032f38eee	世を見下す、人を見下す、世間を軽んじる	うぬぼれて、世間の人々を見下す。	model:claude-opus-5-5	draft
 學府	ㄒㄩㄝˊ ㄈㄨˇ	名	6273378128b8	学府、学校、学園	学問を修める所としての学校。多く大学など程度の高い学校についていう。	model:claude-opus-5-5	draft
@@ -45156,7 +45156,7 @@ headword	reading	pos	key	translation	definition	source	status
 袖	ㄒㄧㄡˋ	動	e5b380be4edb	袖に入れる、袖に隠す	手や物を袖の中に入れて、見えないようにする。	model:claude-opus-5-6	draft
 脯	ㄈㄨˇ	名	e5b391bcdf7a	干し肉、ジャーキー	保存がきくように、味を付けるなどして乾かした肉。	model:claude-opus-5-6	draft
 不假思索	ㄅㄨˋ ㄐㄧㄚˇ ㄙ ㄙㄨㄛˇ	副	e5b4f860169f	とっさに、何も考えずに、即座に	じっくり考えることなく、すぐに言ったり行動したりするさま。	model:claude-opus-5-6	draft
-聆訊	ㄌㄧㄥˊ ㄒㄩㄣˋ	動	e5b531448549	審理に出て話を聞く、審問に臨む	知らせや申し渡しに耳を傾ける。特に、裁判所などに出向いて審理の内容を聞く。	model:claude-opus-5-6	draft
+聆訊	ㄌㄧㄥˊ ㄒㄩㄣˋ	動	e5b531448549	知らせを聞く、話を聞く	知らせや申し渡しに耳を傾ける。裁判所に呼ばれて審理を聞く場合などにいう。	model:claude-opus-5-6	draft
 黏貼	ㄋㄧㄢˊ ㄊㄧㄝ	動	e5b645ac371b	貼る、貼り付ける、のり付けする	のりや接着剤などを使って、物を別の物の表面にくっつける。	model:claude-opus-5-6	draft
 洞察	ㄉㄨㄥˋ ㄔㄚˊ	動	95bda255955e	洞察する、見抜く、見通す	表面からは見えにくい物事の本質や人の心の奥を、鋭く見抜く。	model:claude-opus-5-6	draft
 囁嚅	ㄋㄧㄝˋ ㄖㄨˊ	形	95be9ddb56c2	口ごもる、言いよどむ、もごもごした	ためらいや気後れから、言いたいことをはっきり口に出せずにいるさま。	model:claude-opus-5-6	draft
