@@ -12,6 +12,13 @@
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true },
+  // One data point per EPUB served: its language and id, nothing about the reader.
+  "analytics_engine_datasets": [{ "binding": "BOOK_DOWNLOADS", "dataset": "novelglide_library_downloads" }],
+  // Reads the points back: the binding above can only write.
+  "analytics": { "binding": "ANALYTICS_SQL" },
+  // The daily count of the last 30 days' downloads, at 18:00 UTC. CI doesn't
+  // deploy triggers: after a change here, run `wrangler triggers deploy` by hand.
+  "triggers": { "crons": ["0 18 * * *"] },
   "vars": {
     // "log": record App Check results and serve everyone (the start, per the
     // spec). "enforce": refuse a request without a valid token.

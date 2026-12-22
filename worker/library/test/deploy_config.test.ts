@@ -23,6 +23,9 @@ describe('deploy config', () => {
         assert.equal(config.routes, undefined);
         assert.equal(config.workers_dev, true);
         assert.equal(config.vars.FIREBASE_PROJECT_NUMBER, '123');
+        assert.deepEqual(config.triggers, base.triggers);
+        assert.deepEqual(config.analytics_engine_datasets, base.analytics_engine_datasets);
+        assert.deepEqual(config.analytics, base.analytics);
         assert.equal(config.vars.APP_CHECK_MODE, 'log');
     });
 

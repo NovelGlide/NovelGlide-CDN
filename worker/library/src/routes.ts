@@ -1,5 +1,6 @@
 // Which request paths the library serves, and how. Anything else is a 404,
 // so the Worker can never be asked for a key outside the library's layout.
+import { BookRoute } from './book_route.ts';
 import { FileRoute } from './file_route.ts';
 import { Language } from './language.ts';
 import { RouteKind } from './route_kind.ts';
@@ -14,7 +15,7 @@ export type Route = FileRoute | SearchRoute;
 const LANGUAGES = Object.values(Language);
 const LANGUAGE_PATTERN = LANGUAGES.join('|');
 const FEED = new RegExp(`^opds/(?:index|(?:${LANGUAGE_PATTERN})/(?:[a-z0-9]+(?:-[a-z0-9]+)*/)?[a-z0-9]+(?:-[a-z0-9]+)*)\\.xml$`);
-const BOOK = new RegExp(`^books/(?:${LANGUAGE_PATTERN})/[a-z0-9]+(?:-[a-z0-9]+)*\\.epub$`);
+const BOOK = new RegExp(`^books/(${LANGUAGE_PATTERN})/([a-z0-9]+(?:-[a-z0-9]+)*)\\.epub$`);
 const COVER = new RegExp(`^covers/(?:${LANGUAGE_PATTERN})/[a-z0-9]+(?:-[a-z0-9]+)*\\.jpg$`);
 const SEARCH = new RegExp(`^opds/(${LANGUAGE_PATTERN})/search$`);
 
@@ -32,17 +33,22 @@ export class RouteFinder {
         if (FEED.test(path)) {
             return new FileRoute(RouteKind.Feed, path, FEED_TYPE, FEED_MAX_AGE);
         }
-        if (BOOK.test(path)) {
-            return new FileRoute(RouteKind.Book, path, 'application/epub+zip', FILE_MAX_AGE);
+        const book = BOOK.exec(path);
+        if (book) {
+            return new BookRoute(this.findLanguage(book[1]), book[2], FILE_MAX_AGE);
         }
         if (COVER.test(path)) {
             return new FileRoute(RouteKind.Cover, path, 'image/jpeg', FILE_MAX_AGE);
         }
         const search = SEARCH.exec(path);
         if (search) {
-            return new SearchRoute(LANGUAGES.find((language) => language.toString() === search[1]) ?? Language.En);
+            return new SearchRoute(this.findLanguage(search[1]));
         }
         return null;
+    }
+
+    private findLanguage(code: string): Language {
+        return LANGUAGES.find((language) => language.toString() === code) ?? Language.En;
     }
 }
 

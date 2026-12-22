@@ -78,6 +78,22 @@ own. The app reads that address from Remote Config (`explore_catalogs`,
 nothing on workers.dev, so the Worker keeps nothing in Cloudflare's cache and
 a publish needs no purge.
 
+## Download counts
+
+The Worker counts each EPUB it serves in a Workers Analytics Engine dataset:
+the language and the book id, nothing about the reader. Cloudflare deletes the
+points after three months. Once a day (the cron trigger in `wrangler.jsonc`) the
+Worker writes each language's last 30 days to `stats/popular-<lang>.json` in the
+bucket. No feed uses these counts yet. The sync below leaves `stats/` alone.
+
+To set this up once, with an account login:
+
+1. Turn on Workers Analytics Engine for the account in the Cloudflare
+   dashboard, before the first deploy with the dataset binding (it fails
+   otherwise).
+2. After the deploy, run `wrangler triggers deploy` for the schedule: CI only
+   deploys versions, never triggers.
+
 ## Publishing
 
 `publish-library.yml` builds (through `library-build.yml`, which also checks

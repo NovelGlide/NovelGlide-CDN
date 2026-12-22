@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
+import { BookRoute } from '../src/book_route.ts';
 import { FileRoute } from '../src/file_route.ts';
 import { RouteKind } from '../src/route_kind.ts';
 import { routeFinder } from '../src/routes.ts';
@@ -18,7 +19,10 @@ describe('findRoute', () => {
 
     it('serves books and covers with their types', () => {
         const book = routeFinder.findRoute('/books/ja/rashomon.epub');
-        assert.ok(book instanceof FileRoute);
+        assert.ok(book instanceof BookRoute);
+        assert.equal(book.language, 'ja');
+        assert.equal(book.bookId, 'rashomon');
+        assert.equal(book.key, 'books/ja/rashomon.epub');
         assert.equal(book.contentType, 'application/epub+zip');
         const cover = routeFinder.findRoute('/covers/en/dracula.jpg');
         assert.ok(cover instanceof FileRoute);
@@ -36,6 +40,7 @@ describe('findRoute', () => {
             '/',
             '/search/ja.json',
             '/library.json',
+            '/stats/popular-ja.json',
             '/opds/fr/index.xml',
             '/opds/ja/../index.xml',
             '/books/ja/../../secret.epub',

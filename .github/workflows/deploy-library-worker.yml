@@ -12,7 +12,8 @@ name: Deploy the library Worker
 # (Specified Workers, Editor role). Editor can't create a Worker, so the
 # first deploy, which creates it with its bucket binding, is run by hand
 # with an account login. Turning its workers.dev address on or off is a
-# trigger, so it is also deployed by hand the same way.
+# trigger, and so is its daily schedule: both are deployed by hand the same
+# way.
 
 on:
   push:

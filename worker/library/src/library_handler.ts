@@ -1,15 +1,18 @@
 // Answers one request to the library: checks the route, checks App Check
 // (logged only, until APP_CHECK_MODE is "enforce"), then serves the file from
-// the private bucket or a search.
+// the private bucket or a search. Each EPUB served is counted
+// (DownloadRecorder).
 //
 // Nothing is kept in Cloudflare's cache: the Worker answers on its workers.dev
 // address, where the Cache API does nothing, so every request reads R2 (or the
 // search index the isolate keeps).
 import { APP_CHECK_HEADER, type AppCheckVerifier } from '../../shared/src/app_check.ts';
+import { BookRoute } from './book_route.ts';
+import type { DownloadRecorder } from './download_recorder.ts';
 import type { FileRoute } from './file_route.ts';
 import type { Language } from './language.ts';
 import { RouteKind } from './route_kind.ts';
-import { BASE_PLACEHOLDER, routeFinder, SEARCH_MAX_AGE, SEARCH_TYPE } from './routes.ts';
+import { BASE_PLACEHOLDER, type Route, routeFinder, SEARCH_MAX_AGE, SEARCH_TYPE } from './routes.ts';
 import { librarySearch } from './search.ts';
 import { SearchIndex } from './search_index.ts';
 import { SearchRoute } from './search_route.ts';
@@ -45,6 +48,7 @@ export class LibraryHandler {
         private readonly _appCheckVerifier: AppCheckVerifier,
         private readonly _appCheckMode: AppCheckMode,
         private readonly _logger: LibraryLogger,
+        private readonly _downloadRecorder: DownloadRecorder,
         private readonly _now: () => number = Date.now,
     ) {}
 
@@ -63,12 +67,15 @@ export class LibraryHandler {
         // Never the query, the token or the address: the route kind, the
         // outcome and the status are enough to see how many requests fail.
         this._logger.log({ event: 'library_request', route: route.kind, appCheck, status: response.status });
+        if (request.method === 'GET' && response.ok && route instanceof BookRoute) {
+            this._downloadRecorder.recordDownload(route);
+        }
         return request.method === 'HEAD' ? new Response(null, response) : response;
     }
 
     // The answers are `private`: shared caches must not keep what App Check
     // gated, while the app may keep its own copy for max-age.
-    private serveAsync(route: FileRoute | SearchRoute, url: URL): Promise<Response> {
+    private serveAsync(route: Route, url: URL): Promise<Response> {
         return route instanceof SearchRoute ? this.searchAsync(route, url) : this.readFileAsync(route, url.origin);
     }
 
