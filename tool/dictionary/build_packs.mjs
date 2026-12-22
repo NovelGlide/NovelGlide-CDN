@@ -56,7 +56,9 @@ import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
 import { toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
-import { MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile } from './lib/moe_translations.mjs';
+import {
+    MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toWrittenRows,
+} from './lib/moe_translations.mjs';
 import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
@@ -168,7 +170,9 @@ const findCompleteLanguages = (words, what, posRows) => {
     const senses = words.reduce((n, word) => n + word.senses.length, 0);
     for (const glossLang of ['en', 'ja']) {
         const pair = `zh-Hant-${glossLang}`;
-        const rows = glossLang === 'en' ? posRows : readMoeTranslationFile(pair);
+        // A row still to be written again counts as missing; the part of
+        // speech of every row stands.
+        const rows = toWrittenRows(glossLang === 'en' ? posRows : readMoeTranslationFile(pair));
         const allusions = readMoeAllusionFile(pair);
         const missing = findMissingSenses(words, rows, allusions).length;
         log(`    ${pair}: ${senses - missing} of ${senses} ${what} senses translated`);

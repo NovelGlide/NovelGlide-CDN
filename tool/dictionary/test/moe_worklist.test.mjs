@@ -60,3 +60,26 @@ test('an idiom\'s item carries its allusion for the model to translate', () => {
     });
     assert.equal(item.allusion, '莊子的寓言。');
 });
+
+test('a row still to be written again comes back, keeping its part of speech, its equivalents first in the hints', () => {
+    const ownRows = new Map([
+        ['aaaaaaaaaaaa', { pos: '動', equivalents: ['to write', 'book'], status: 'translated' }],
+        ['bbbbbbbbbbbb', { pos: '名', equivalents: ['book'], status: 'draft' }],
+        ['cccccccccccc', { pos: '名', equivalents: ['cat'], status: 'reviewed' }],
+    ]);
+    const items = buildMoeItems({ pair: 'zh-Hant-en', words: WORDS, ownRows, posRows: new Map(), cedictByTrad: CEDICT, count: 10 });
+    assert.deepEqual(items.map((i) => [i.key, i.pos, i.hints]), [['aaaaaaaaaaaa', '動', ['to write', 'book', 'letter']]]);
+});
+
+test('Japanese: a row still to be written again comes back with its equivalents as hints', () => {
+    const items = buildMoeItems({
+        pair: 'zh-Hant-ja', words: WORDS,
+        ownRows: new Map([
+            ['aaaaaaaaaaaa', { pos: '名', equivalents: ['本'], status: 'translated' }],
+            ['bbbbbbbbbbbb', { pos: '名', equivalents: ['書物'], status: 'draft' }],
+        ]),
+        posRows: new Map([['aaaaaaaaaaaa', { pos: '名' }], ['bbbbbbbbbbbb', { pos: '名' }], ['cccccccccccc', { pos: '名' }]]),
+        cedictByTrad: CEDICT, count: 10,
+    });
+    assert.deepEqual(items.map((i) => [i.key, i.hints]), [['aaaaaaaaaaaa', ['本']], ['cccccccccccc', undefined]]);
+});

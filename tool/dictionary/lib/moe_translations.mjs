@@ -3,8 +3,10 @@
 //
 // The English and Japanese of each 教育部 sense (spec 字典.md 「綜合字典」): the
 // 繁→英 and 繁→日 packs show the senses of 繁→繁 (moe_senses.mjs), each with
-// its equivalents and its definition translated. A sense not yet translated
-// has no row here; the build lists it.
+// its equivalents and a definition of our own. 教育部's text is CC BY-ND, so
+// the definition is written in the model's own words, never translated
+// (spec 「釋義自己寫，不翻譯原文」). A sense not yet written has no row here;
+// the build lists it.
 //
 // The part of speech: the 教育部 data gives one for some senses
 // (moe_senses.mjs). The zh-Hant-en rows carry it for every sense, from there
@@ -17,9 +19,13 @@
 //   • key          moe_senses.mjs's toMoeSenseKey
 //   • translation  1 to MAX_EQUIVALENTS equivalents, joined by
 //                  TRANSLATION_SEPARATOR
-//   • definition   the 教育部 definition, translated
+//   • definition   our own definition of the sense
 //   • source       `model:<model id>`, or `novelglide` for a row we wrote
-//   • status       draft or reviewed (reviewed: a person checked it)
+//   • status       draft or reviewed (reviewed: a person checked it), or
+//                  REWRITE_STATUS: a row written before 2026-12-22, whose
+//                  definition translates 教育部's. It counts as missing
+//                  until it is written again, and its equivalents and part
+//                  of speech are kept as hints for that.
 // =============================================================================
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -39,12 +45,21 @@ export const MOE_TRANSLATION_HEADER = Object.freeze([
     'headword', 'reading', 'pos', 'key', 'translation', 'definition', 'source', 'status',
 ]);
 
-// The longest translated definition, in characters. A whole translation of
-// the longest 教育部 definition (220 characters) runs to about 900 in English,
-// so this only stops an answer that runs on.
+// The longest definition, in characters. It only stops an answer that runs
+// on: a definition is usually one or two short sentences.
 export const MAX_DEFINITION_CHARS = 1000;
 
 export const isMoePair = (pair) => MOE_TRANSLATION_PAIRS.includes(pair);
+
+// The status of a row whose definition (and allusion) must be written again.
+export const REWRITE_STATUS = 'translated';
+
+const MOE_TRANSLATION_STATUSES = new Set([...TRANSLATION_STATUSES, REWRITE_STATUS]);
+
+export const isRewriteRow = (row) => row?.status === REWRITE_STATUS;
+
+// The rows a pack may show: `rows` without those still to be written again.
+export const toWrittenRows = (rows) => new Map([...rows].filter(([, row]) => !isRewriteRow(row)));
 
 const splitEquivalents = (text) => text
     .split(TRANSLATION_SEPARATOR)
@@ -75,7 +90,7 @@ export const parseMoeTranslationFile = (text, name) => {
         if (source !== 'novelglide' && !isModelSource(source)) {
             throw new Error(`${where}: unknown source "${source}"`);
         }
-        if (!TRANSLATION_STATUSES.has(status)) {
+        if (!MOE_TRANSLATION_STATUSES.has(status)) {
             throw new Error(`${where}: unknown status "${status}"`);
         }
         const equivalents = splitEquivalents(translation);

@@ -3,8 +3,9 @@ import { test } from 'node:test';
 
 import { TRANSLATION_SEPARATOR } from '../lib/english_translations.mjs';
 import {
-    isMoePair, MAX_ALLUSION_CHARS, MAX_DEFINITION_CHARS, MOE_ALLUSION_HEADER, MOE_TRANSLATION_HEADER,
-    parseMoeAllusionFile, parseMoeTranslationFile, toMoeAllusionLine, toMoeTranslationLine,
+    isMoePair, isRewriteRow, MAX_ALLUSION_CHARS, MAX_DEFINITION_CHARS, MOE_ALLUSION_HEADER, MOE_TRANSLATION_HEADER,
+    parseMoeAllusionFile, parseMoeTranslationFile, REWRITE_STATUS, toMoeAllusionLine, toMoeTranslationLine,
+    toWrittenRows,
 } from '../lib/moe_translations.mjs';
 
 const HEADER = MOE_TRANSLATION_HEADER.join('\t');
@@ -72,4 +73,13 @@ test('a bad allusion file fails loudly', () => {
         () => parseMoeAllusionFile(`${header}\nabcdef012345\tA.\nabcdef012345\tB.\n`, 'x'),
         /given twice/,
     );
+});
+
+test('a row still to be written again parses, and a pack does not show it', () => {
+    const rows = parseMoeTranslationFile(
+        `${HEADER}\n${row({ status: REWRITE_STATUS })}\n${row({ key: '0123456789ab' })}\n`, 'x.tsv',
+    );
+    assert.ok(isRewriteRow(rows.get('abcdef012345')));
+    assert.ok(!isRewriteRow(rows.get('0123456789ab')));
+    assert.deepEqual([...toWrittenRows(rows).keys()], ['0123456789ab']);
 });

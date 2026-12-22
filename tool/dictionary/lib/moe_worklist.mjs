@@ -1,23 +1,28 @@
 // =============================================================================
 // tool/dictionary/lib/moe_worklist.mjs
 //
-// Which 教育部 senses a run of the model translates (spec 字典.md 「綜合字典」).
+// Which 教育部 senses a run of the model writes (spec 字典.md 「綜合字典」).
 // Pure: prepare_translation.mjs reads the sources and the data files and
 // hands them here.
 //
-//   • zh-Hant-en: every sense with no zh-Hant-en row yet. It also gives the
-//     part of speech of a sense 教育部 gives none for.
+//   • zh-Hant-en: every sense with no zh-Hant-en row yet, or one still to be
+//     written again (REWRITE_STATUS). It also gives the part of speech of a
+//     sense 教育部 gives none for.
 //   • zh-Hant-ja: every sense with a zh-Hant-en row (whose part of speech it
-//     takes) and no zh-Hant-ja row yet, so the two packs show the same.
+//     takes) and no zh-Hant-ja row yet, or one still to be written again, so
+//     the two packs show the same.
+//   • A row written again keeps its part of speech, and its equivalents go
+//     first in the hints.
 //   • A run takes `count` of them in key order: the keys are hashes, so the
 //     pick is spread over the whole dictionary, not its first radicals.
 //   • Hints, for English: the CC-CEDICT glosses of the same 繁 word.
 //   • A 成語典 idiom's sense (moe_idioms.mjs) also carries its allusion, which
-//     the model translates with the definition.
+//     the model reads for the facts and retells in its own words.
 //
 // The blind test (English only): a word 教育部 gives one sense and CC-CEDICT
 // one entry, whose glosses are the reference the model does not see.
 // =============================================================================
+import { isRewriteRow } from './moe_translations.mjs';
 import { DICT_GS } from './schema.mjs';
 
 const MAX_HINTS = 8;
@@ -51,12 +56,17 @@ export const buildMoeItems = ({ pair, words, ownRows, posRows, cedictByTrad, cou
     const items = [];
     for (const word of words) {
         for (const sense of word.senses) {
-            if (ownRows.has(sense.key)) {
+            const own = ownRows.get(sense.key);
+            if (own && !isRewriteRow(own)) {
                 continue;
             }
+            const before = own?.equivalents ?? [];
             if (pair === 'zh-Hant-en') {
-                const hints = (cedictByTrad.get(word.headword) ?? []).flat().slice(0, MAX_HINTS);
-                items.push(toItem(word, sense, sense.pos, hints.length ? { hints } : {}));
+                const hints = [...new Set([...before, ...(cedictByTrad.get(word.headword) ?? []).flat()])]
+                    .slice(0, MAX_HINTS);
+                items.push(toItem(word, sense, own?.pos ?? sense.pos, hints.length ? { hints } : {}));
+            } else if (posRows.has(sense.key)) {
+                items.push(toItem(word, sense, posRows.get(sense.key).pos, before.length ? { hints: before } : {}));
             } else if (posRows.has(sense.key)) {
                 items.push(toItem(word, sense, posRows.get(sense.key).pos));
             }
