@@ -25792,3 +25792,10 @@ SOS儿童村	S O S er2 tong2 cun1	6e4ac5f64564	格迈纳尔创办的国际慈善
 互动	hu4 dong4	b2ae5dd70409	人们在接触、交流或合作中相互作用、彼此影响。	这堂课师生互动很热烈。	互動	model:claude-sonnet-5-6	draft
 互动式媒体	hu4 dong4 shi4 mei2 ti3	634fafe8bfdb	用户能够作出回应并得到反馈的数字传播形式。	博物馆利用互动式媒体介绍展品。	互動式媒體	model:claude-sonnet-5-6	draft
 互通	hu4 tong1	1f02aee65d7c	彼此沟通、交换。	两个部门定期开会互通信息。	互通	model:claude-sonnet-5-6	draft
+疱	pao4	b96edec2f623	皮肤上鼓起的小水泡，常成片出现，又痛又痒，多半是病毒感染造成的。	他一上火，嘴角就起了一片疱。	疱	model:claude-opus-5-6	draft
+麻疹	ma2 zhen3	0657159b6a70	一种传染性很强的病，会发烧、咳嗽，全身起红疹；得过一次，一般就不会再得。	孩子按时打疫苗可以预防麻疹。	麻疹	model:claude-opus-5-6	draft
+大有为	da4 you3 wei2	f7a9485d6075	本领得到施展，干成一番大事。	如今正是青年人大有为的时候。	大有為	model:claude-opus-5-6	draft
+透澈	tou4 che4	aa85eb3e5d45	形容水、光线等清亮干净，一眼能看到底。	山里的溪水很透澈，鱼儿游来游去都数得清。	透澈	model:claude-opus-5-6	draft
+		e5b531448549			聆訊	model:claude-opus-5-6	dropped
+国有财产	guo2 you3 cai2 chan3	22b3d8b61ffb	归国家所有的各种财物和权益，如矿藏、国有厂房和国家投入的资金。	这批设备属于国有财产，不能私自变卖。	國有財產	model:claude-opus-5-6	draft
+刻	ke4	626e1aae0d48	形容程度很深，多用在“深刻”这样的词里。	那次旅行给我留下了深刻的印象。	刻	model:claude-opus-5-6	draft

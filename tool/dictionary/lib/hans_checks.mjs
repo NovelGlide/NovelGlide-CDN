@@ -6,7 +6,8 @@
 //
 //   • Script: no character only Traditional uses.
 //   • Words: no Taiwan term from data/mainland_terms.tsv.
-//   • Reading: one CC-CEDICT gives the headword, when it lists the headword;
+//   • Reading: one CC-CEDICT gives the headword, when it lists the headword
+//     (a single character may keep another: it lacks some, as 排 pai3);
 //     otherwise one syllable per character.
 //   • Example: one sentence that holds the headword.
 //   • Our own words: the definition, the example and the origin are compared
