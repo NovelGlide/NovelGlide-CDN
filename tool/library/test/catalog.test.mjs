@@ -80,6 +80,20 @@ describe('copyright rule', () => {
         assert.equal(libraryCatalog.findCopyrightProblem({ published: 1920 }, author('JP', 1955)), null);
     });
 
+    it('rule 1: an unknown death year passes only for a work published in 1905 or earlier', () => {
+        assert.equal(libraryCatalog.findCopyrightProblem({ published: 1905 }, author('CN', null)), null);
+        assert.match(libraryCatalog.findCopyrightProblem({ published: 1906 }, author('CN', null)), /death year is unknown/);
+    });
+
+    it('needs "died" to be written out, even when it is unknown', () => {
+        const catalog = minimal();
+        catalog.authors.soseki.died = null;
+        catalog.books[0].published = 1905;
+        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
+        delete catalog.authors.soseki.died;
+        assert.throws(() => libraryCatalog.checkCatalog(catalog), /"died" must be a year/);
+    });
+
     it('rule 2: published in 1930 or earlier', () => {
         assert.equal(libraryCatalog.findCopyrightProblem({ published: 1930 }, author('US', 1940)), null);
         assert.match(libraryCatalog.findCopyrightProblem({ published: 1931 }, author('US', 1940)), /rule 2/);

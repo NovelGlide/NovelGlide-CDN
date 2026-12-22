@@ -31,6 +31,8 @@ const FURNITURE = [
     '.ws-header',
     '.mw-empty-elt',
     '.metadata',
+    // "See … for other versions of this work", above the text.
+    '.hatnote',
     // The other reading of a word that differs between editions (一作「跌」),
     // shown on hover on the site.
     '.variant-tooltip',

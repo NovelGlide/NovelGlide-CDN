@@ -15,6 +15,10 @@
 //   3. a translation passes only when every translator passes rules 1 and 2
 //      too, with the year the translation was published.
 //
+// When nobody knows the year a person died, "died" is null. Their work then
+// passes only if it was published in 1905 or earlier: 120 years on, the author
+// is presumed to have died long enough ago (17 U.S.C. 302(e)).
+//
 // A book that fails any of them fails the build.
 import { readFileSync } from 'node:fs';
 import { LibraryBuildError } from './library_build_error.mjs';
@@ -26,6 +30,7 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const LAST_DEATH_YEAR = 1955;
 const LAST_US_PUBLICATION_YEAR = 1930;
 const LAST_URAA_SAFE_DEATH_YEAR = 1945;
+const LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH = 1905;
 const URAA_SAFE_COUNTRIES = Object.freeze(['JP', 'CN', 'TW']);
 const LANGUAGE_STRINGS = Object.freeze(['title', 'subtitle', 'all', 'starter', 'categoryGroup', 'authorGroup', 'searchTitle']);
 
@@ -111,8 +116,8 @@ export class LibraryCatalog {
         if (!ID.test(id)) {
             report('id is malformed');
         }
-        if (!Number.isInteger(author.died)) {
-            report('"died" must be a year');
+        if (author.died !== null && !Number.isInteger(author.died)) {
+            report('"died" must be a year, or null when nobody knows it');
         }
         if (typeof author.country !== 'string' || !/^[A-Z]{2}$/.test(author.country)) {
             report('"country" must be an ISO 3166 code');
@@ -212,6 +217,11 @@ export class LibraryCatalog {
     // Returns why the book may still be under copyright somewhere we serve it,
     // or null when it passes the rule in the header.
     findCopyrightProblem(book, author) {
+        if (author.died === null) {
+            return book.published <= LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH
+                ? null
+                : `published in ${book.published} by an author whose death year is unknown, after ${LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH} (rule 1)`;
+        }
         if (author.died > LAST_DEATH_YEAR) {
             return `author died in ${author.died}, after ${LAST_DEATH_YEAR} (rule 1)`;
         }

@@ -41,6 +41,10 @@ Add an entry to `books` in `library/catalog.json`, with its author in
 When the author is unknown, use the author `anonymous-zh` (佚名); its `died` is
 the year its latest book here was published.
 
+When nobody knows the year a person died, set `died` to `null`. Their work then
+passes only if it was published in 1905 or earlier (120 years on, the author is
+presumed dead; 17 U.S.C. 302(e)).
+
 | `source.type` | Fields | What the build does |
 |---|---|---|
 | `aozora` | `files`: the XHTML file URLs from the book's 図書カード | Keeps ruby, emphasis marks and indents; cuts chapters at 大見出し / 中見出し; keeps each file's 底本・入力・校正 record in the colophon. Vertical, right to left. |

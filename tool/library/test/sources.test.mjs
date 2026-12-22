@@ -142,6 +142,12 @@ describe('wikisource', () => {
         assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cutSmallNotes: true }), LibraryBuildError);
     });
 
+    it('drops the pointer to other versions of the work', () => {
+        const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div class="hatnote">可參見伊索寓言。</div><h2>序</h2><p>文</p></div>');
+        const chapters = wikisourceSource.readChapters({ title: '書', header: [] }, {}, root, '書');
+        assert.deepEqual(chapters.map((chapter) => chapter.title), ['序']);
+    });
+
     it('drops the contents box, whose heading would start a chapter', () => {
         const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div id="toc" class="toc"><h2>目录</h2><ul><li>甲</li></ul></div><h2>甲</h2><p>文</p></div>');
         assert.equal(root.textContent, '甲文');

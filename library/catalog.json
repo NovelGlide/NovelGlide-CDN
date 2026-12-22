@@ -139,6 +139,10 @@
     "charles-perrault": { "name": { "zh-Hant": "佩羅", "zh-Hans": "佩罗" }, "reading": "peiluo", "country": "FR", "died": 1703 },
     "friedrich-de-la-motte-fouque": { "name": { "zh-Hant": "福溝", "zh-Hans": "福沟" }, "reading": "fugou", "country": "DE", "died": 1843 },
     "dai-wangshu": { "name": { "zh-Hant": "戴望舒", "zh-Hans": "戴望舒" }, "reading": "daiwangshu", "country": "CN", "died": 1950 },
+    "aesop": { "name": { "zh-Hant": "伊索", "zh-Hans": "伊索" }, "reading": "yisuo", "country": "GR", "died": -564 },
+    "lin-shu": { "name": { "zh-Hant": "林紓", "zh-Hans": "林纾" }, "reading": "linshu", "country": "CN", "died": 1924 },
+    "yan-peinan": { "name": { "zh-Hant": "嚴培南", "zh-Hans": "严培南" }, "reading": "yanpeinan", "country": "CN", "died": null },
+    "yan-qu": { "name": { "zh-Hant": "嚴璩", "zh-Hans": "严璩" }, "reading": "yanqu", "country": "CN", "died": 1942 },
     "arthur-conan-doyle": { "name": { "en": "Arthur Conan Doyle" }, "country": "GB", "died": 1930 },
     "lewis-carroll": { "name": { "en": "Lewis Carroll" }, "country": "GB", "died": 1898 },
     "o-henry": { "name": { "en": "O. Henry" }, "country": "US", "died": 1910 },
@@ -1498,6 +1502,19 @@
           { "title": "渦堤孩/第十八章", "name": "第十八章　黑爾勃郎舉行婚禮情形", "revision": 1998694 },
           { "title": "渦堤孩/第十九章", "name": "第十九章　騎士黑爾勃郎埋葬情形", "revision": 1998783 }
         ]
+      }
+    },
+    {
+      "id": "yisuo-yuyan",
+      "title": { "zh-Hant": "伊索寓言", "zh-Hans": "伊索寓言" },
+      "reading": "yisuoyuyan",
+      "author": "aesop",
+      "translators": ["lin-shu", "yan-peinan", "yan-qu"],
+      "published": 1903,
+      "categories": ["childrens"],
+      "source": {
+        "type": "wikisource",
+        "pages": [{ "title": "伊索寓言 (林紓)", "revision": 2516645 }]
       }
     },
     {
