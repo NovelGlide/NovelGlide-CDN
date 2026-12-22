@@ -38675,7 +38675,7 @@ headword	reading	pos	key	translation	definition	source	status
 惦念	ㄉㄧㄢˋ ㄋㄧㄢˋ	動	cb958aa9ba01	気にかける、案じる、恋しく思う	離れている人などのことが心から離れず、いつも思っている。	model:claude-opus-5-6	draft
 佼	ㄐㄧㄠˇ	形	cb991b3551ab	美しい、見目よい	顔かたちや姿が整っていて美しいさま。	model:claude-opus-5-6	draft
 起首	ㄑㄧˇ ㄕㄡˇ	副	cb995f16cd43	最初は、初めは、当初	物事が始まったばかりのころに。	model:claude-opus-5-6	draft
-荇	ㄒㄧㄥˋ	名	cb9a329213bd	アサザ	池や沼に生えるミツガシワ科の多年生の水草。ハート形の葉を水面に浮かべ、夏に黄色い花をつける。若い葉は食用になる。	model:claude-opus-5-6	draft
+荇	ㄒㄧㄥˋ	名	cb9a329213bd	ヒユ、ヒユナ	ヒユ科の一年草。茎は細長く、葉はひし形に近い卵形で、緑のものと赤紫のものがある。夏から秋に緑色の小さな花が丸く固まって咲く。茎と葉は食用になる。	model:claude-opus-5-6	draft
 小夜曲	ㄒㄧㄠˇ ㄧㄝˋ ㄑㄩˇ	名	cb9b189c9791	小夜曲、セレナーデ	夕べに恋人の窓辺などで歌う、甘く叙情的な歌曲。また、それに似た趣をもつ、くつろいだ雰囲気の器楽曲。	model:claude-opus-5-6	draft
 響徹雲霄	ㄒㄧㄤˇ ㄔㄜˋ ㄩㄣˊ ㄒㄧㄠ	形	cb9cb67e68dd	響き渡る、天に届くほど鳴り響く	音や声が、空の果てまで届くかと思うほど大きく響くさま。	model:claude-opus-5-6	draft
 美髮	ㄇㄟˇ ㄈㄚˇ	動	cb9d8940b7e6	髪の手入れをする、髪を整える	髪を切ったり結ったり手入れをしたりして、美しく整える。	model:claude-opus-5-6	draft
@@ -58227,7 +58227,7 @@ headword	reading	pos	key	translation	definition	source	status
 難以捉摸	ㄋㄢˊ ㄧˇ ㄓㄨㄛ ㄇㄛ	形	fabd4549e34e	つかみどころのない、予測しにくい、計り知れない	変わりやすかったり複雑だったりして、どうなのか見当がつかないさま。	model:claude-opus-5-6	draft
 核心	ㄏㄜˊ ㄒㄧㄣ	名	fabfd786c6f8	炉心	原子炉の中心にあって、燃料を収め、核分裂の連鎖反応を起こさせる部分。	model:claude-opus-5-6	draft
 鬥雞眼	ㄉㄡˋ ㄐㄧ ㄧㄢˇ	名	fac0067547d8	寄り目、内斜視	両方の黒目が鼻のほうに寄っている状態。また、そのような目。	model:claude-opus-5-6	draft
-知更鳥	ㄓ ㄍㄥ ㄋㄧㄠˇ	名	fac06bcf3e53	コマドリ、ロビン	赤みがかった褐色の羽が目立つ、スズメほどの大きさの小鳥。澄んだ美しい声でさえずる。	model:claude-opus-5-6	draft
+知更鳥	ㄓ ㄍㄥ ㄋㄧㄠˇ	名	fac06bcf3e53	コマドリ、ロビン	スズメ目の小鳥。背と首筋は赤褐色で、額と喉は黒く、腹は白い。雌はやや淡い色をしている。澄んだ声でさえずる。	model:claude-opus-5-6	draft
 歡聚	ㄏㄨㄢ ㄐㄩˋ	名	fac0ae236061	楽しい集まり、団らん	親しい人たちが集まって、楽しく過ごすこと。	model:claude-opus-5-6	draft
 古風	ㄍㄨˇ ㄈㄥ	名	fac0fe5c644d	古風、昔ながらの気風	昔の人が持っていた気風や暮らしぶり。	model:claude-opus-5-6	draft
 僧尼	ㄙㄥ ㄋㄧˊ	名	fac3d6fa5fdb	僧尼、僧侶、お坊さん	出家して仏に仕える男女。	model:claude-opus-5-6	draft
