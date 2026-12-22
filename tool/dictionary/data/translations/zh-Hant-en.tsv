@@ -24417,7 +24417,7 @@ headword	reading	pos	key	translation	definition	source	status
 蹚	ㄊㄤ	動	6269e0fc2786	to wade、to trudge through mud、to slog through	To walk through water or mud.	model:claude-opus-5-5	draft
 萬緒千頭	ㄨㄢˋ ㄒㄩˋ ㄑㄧㄢ ㄊㄡˊ	形	626b4558ddfb	tangled and complicated、chaotic and confusing	See 千頭萬緒.	model:claude-opus-5-5	draft
 帝	ㄉㄧˋ	名	626c9a65dfc7	god、supreme deity、heavenly ruler	The supreme god who rules heaven and the universe.	model:claude-opus-5-5	draft
-刻	ㄎㄜˋ	形	626e1aae0d48	harsh、severe、oppressive	Something that is harsh is extremely strict or severe.	model:claude-opus-5-5	draft
+刻	ㄎㄜˋ	形	626e1aae0d48	severe、intense、extreme	Very great in degree or intensity.	model:claude-opus-5-5	draft
 人和	ㄖㄣˊ ㄏㄜˊ	名	626ec362dd87	harmony among people、unity、popular support	A situation in which people get on well together and are united.	model:claude-opus-5-5	draft
 傲世	ㄠˋ ㄕˋ	動	627032f38eee	to look down on the world、to be arrogantly aloof	To think you are better than everyone else and treat other people with contempt.	model:claude-opus-5-5	draft
 學府	ㄒㄩㄝˊ ㄈㄨˇ	名	6273378128b8	institution of learning、school、academy	A place of learning and scholarship, such as a school or university.	model:claude-opus-5-5	draft
@@ -57110,7 +57110,7 @@ headword	reading	pos	key	translation	definition	source	status
 袖	ㄒㄧㄡˋ	動	e5b380be4edb	to tuck into one's sleeve、to hide in one's sleeve	To put your hands or something else inside your sleeves, out of sight.	model:claude-opus-5-5	draft
 脯	ㄈㄨˇ	名	e5b391bcdf7a	dried meat、jerky	Meat that has been dried, usually seasoned and pressed into thin slices.	model:claude-opus-5-5	draft
 不假思索	ㄅㄨˋ ㄐㄧㄚˇ ㄙ ㄙㄨㄛˇ	副	e5b4f860169f	without thinking、without hesitation、instantly	If you do something without a moment's thought, you do it at once, without stopping to think about it.	model:claude-opus-5-5	draft
-聆訊	ㄌㄧㄥˊ ㄒㄩㄣˋ	動	e5b531448549	to attend a hearing、to be heard	To appear in court or before an official body to be questioned and to hear the case.	model:claude-opus-5-5	draft
+聆訊	ㄌㄧㄥˊ ㄒㄩㄣˋ	動	e5b531448549	to hear、to listen to	To listen to a message or to what is being announced, for example when someone is called to court to hear a case.	model:claude-opus-5-5	draft
 黏貼	ㄋㄧㄢˊ ㄊㄧㄝ	動	e5b645ac371b	to paste、to stick、to glue	To fix something to a surface with glue or paste.	model:claude-opus-5-5	draft
 海螺	ㄏㄞˇ ㄌㄨㄛˊ	名	e5b6b9a86b3f	conch、sea snail、whelk	A large sea snail with a thick spiral shell, which can be blown like a horn or used for decoration.	model:claude-opus-5-5	draft
 代步	ㄉㄞˋ ㄅㄨˋ	動	e5b6fc00891f	to ride instead of walking、to get around	To use a car, bicycle, boat, horse or other means of transport to get about instead of going on foot.	model:claude-opus-5-5	draft
