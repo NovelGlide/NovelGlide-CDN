@@ -63,8 +63,8 @@ jobs:
       - name: Install toolchain (sqlite3 + bsdtar)
         # schema.mjs shells out to the sqlite3 CLI; build_taiwan_reading_map.mjs
         # calls bsdtar (apt `libarchive-tools`). The build converts no script:
-        # the 简→简 definitions come from the committed
-        # tool/dictionary/data/zh_wiktionary_hans.tsv.
+        # the 简 definitions come from committed files under
+        # tool/dictionary/data/.
         run: |
           sudo apt-get update
           sudo apt-get install -y sqlite3 libarchive-tools

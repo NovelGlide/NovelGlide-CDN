@@ -17,6 +17,7 @@ const EN_ROWS = new Map([
 
 test('part-of-speech labels follow the gloss language', () => {
     assert.equal(toPosLabel('zh-Hant', '名'), '名詞');
+    assert.equal(toPosLabel('zh-Hans', '動'), '动词');
     assert.equal(toPosLabel('en', '量'), 'classifier');
     assert.equal(toPosLabel('ja', '連'), '接続詞');
     assert.equal(toPosLabel('en', ''), '');

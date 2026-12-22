@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 import { findPackSources } from '../lib/pack_sources.mjs';
 
-const PACKS = ['zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'ja-en', 'en-en'];
+const PACKS = ['zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'zh-Hans-ja', 'ja-en', 'en-en'];
 
 test('every pack the build makes lists its sources, each with a name, a licence and an https url', () => {
     for (const key of PACKS) {

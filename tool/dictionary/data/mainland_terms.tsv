@@ -1,0 +1,46 @@
+# Taiwan terms, in Simplified, that the 简 packs' own text must not use, with
+# the word the mainland uses. Columns: Taiwan term, mainland term, exceptions
+# (words that contain the Taiwan term and are fine, joined by 、). Read by
+# lib/hans_checks.mjs, the mirror of taiwan_terms.tsv. Only terms the mainland
+# does not use in any sense go here: one that is fine in some senses (资料,
+# 影片, 品质) would block a right sentence, so those are left to the review.
+软体	软件	软体动物、软体家具、柔软体操
+硬体	硬件	坚硬体
+韧体	固件
+网路	网络	电网路
+网际网路	互联网
+雷射	激光	雷射线
+滑鼠	鼠标
+萤幕	屏幕
+伺服器	服务器
+资料库	数据库	资料库房
+简讯	短信	新闻简讯
+优格	酸奶
+部落格	博客
+硬碟	硬盘
+光碟	光盘
+随身碟	U盘
+记忆体	内存	记忆体系
+计程车	出租车
+捷运	地铁
+脚踏车	自行车
+机车行	摩托车行
+录影	录像	录影带
+原子笔	圆珠笔
+幼稚园	幼儿园
+马铃薯条	薯条
+冷气机	空调
+国小	小学	国小民、国小兵、国小力、小国小
+高中职	高中
+便利商店	便利店
+塑胶	塑料
+奈米	纳米
+公尺	米
+公分	厘米	办公分、公分母、公分子、公分配
+公厘	毫米
+太空梭	航天飞机
+太空人	宇航员
+行动电话	手机
+电晶体	晶体管
+矽	硅
+台湾话	闽南话

@@ -20,7 +20,7 @@
 import { toToneMarkedPinyin } from './pinyin_tone_marks.mjs';
 
 // What heads the allusion paragraph, by gloss language.
-const ALLUSION_HEADS = Object.freeze({ 'zh-Hant': '典故：', en: 'Origin: ', ja: '由来：' });
+const ALLUSION_HEADS = Object.freeze({ 'zh-Hant': '典故：', 'zh-Hans': '典故：', en: 'Origin: ', ja: '由来：' });
 
 // A definition with its allusion paragraph, when there is one.
 export const toDefinitionWithAllusion = (glossLang, definition, allusion) => (allusion
@@ -32,6 +32,10 @@ const POS_LABELS = Object.freeze({
     'zh-Hant': {
         名: '名詞', 動: '動詞', 形: '形容詞', 副: '副詞', 代: '代名詞', 介: '介詞',
         連: '連詞', 助: '助詞', 歎: '歎詞', 擬: '狀聲詞', 量: '量詞', 綴: '詞綴',
+    },
+    'zh-Hans': {
+        名: '名词', 動: '动词', 形: '形容词', 副: '副词', 代: '代词', 介: '介词',
+        連: '连词', 助: '助词', 歎: '叹词', 擬: '拟声词', 量: '量词', 綴: '词缀',
     },
     en: {
         名: 'noun', 動: 'verb', 形: 'adjective', 副: 'adverb', 代: 'pronoun', 介: 'preposition',

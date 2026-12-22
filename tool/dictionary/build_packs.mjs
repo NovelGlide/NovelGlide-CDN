@@ -11,7 +11,11 @@
 // PACKS (source → gloss; English is the floor — unsupported pairs fall back to
 // the source's en pack at runtime, so every source ships an en pack):
 //   繁→繁 · 繁→英      (教育部 簡編本 + 成語典: reading + 釋義/內容; 英 = CC-CEDICT)
-//   简→简 · 简→英      (Chinese Wiktionary / CC-CEDICT; reading = CC-CEDICT 大陸拼音)
+//   简→简 · 简→英 · 简→日 (our own headwords, definitions and examples on the 繁
+//                       packs' senses: lib/hans_senses.mjs; 英 and 日 are the
+//                       繁→英 and 繁→日 rows of the same sense. A word they lack
+//                       comes from the Chinese Wiktionary (简) or CC-CEDICT
+//                       (英). 简→日 waits until every sense is in Japanese)
 //   日→英              (JMdict)
 //   英→英              (English Wiktionary via kaikki.org; cut into shards of at
 //                       most 3 MB, one manifest item per shard with a `shard`
@@ -27,11 +31,17 @@
 //   • 繁 readings + definitions are 教育部 (authoritative), verbatim. They are
 //     CC BY-ND, so they are never converted into Simplified: there is no 繁→简
 //     pack, and no 简→繁 pack built by bridging a 简 word to 教育部 text.
-//   • 简→简 definitions come from the Chinese Wiktionary (CC BY-SA), minus what
-//     was copied from 教育部, read from the committed
+//   • The 简 packs take only facts from 教育部: which senses a word has, in
+//     which order, and an idiom's origin. The text is ours
+//     (data/translations/zh-Hans.tsv), compared with 教育部's before it is
+//     kept (lib/hans_checks.mjs).
+//   • A mainland word with no row of ours (内卷) takes its 简→简 definitions
+//     from the Chinese Wiktionary (CC BY-SA), minus what was copied from
+//     教育部, read from the committed
 //     tool/dictionary/data/zh_wiktionary_hans.tsv (update_hans_glosses.mjs).
-//   • 繁 universe = 教育部 簡編本 ∪ 成語典; 简→英 universe = CC-CEDICT simp;
-//     简→简 universe = the Wiktionary file; ja = JMdict.
+//   • 繁 universe = 教育部 簡編本 ∪ 成語典; 简→英 universe = our rows ∪
+//     CC-CEDICT simp; 简→简 universe = our rows ∪ the Wiktionary file;
+//     简→日 universe = our rows; ja = JMdict.
 //   • 繁 reading = 教育部 注音 + 漢語拼音 (verbatim). 简 reading = CC-CEDICT 大陸
 //     拼音 (numbered, verbatim — accented formatting is a deferred ticket).
 //
@@ -53,7 +63,12 @@ import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
-import { removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
+import {
+    buildSimplifier, findMissingHansSenses, findUntranslatedHansSenses, groupHansWords, toHansPackWords,
+    toTranslatedHansPackWords,
+} from './lib/hans_pack_words.mjs';
+import { HANS_NAME, readHansFile } from './lib/hans_senses.mjs';
+import { mergeIdiomWords, removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
@@ -77,16 +92,18 @@ const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // Floors are set just under the measured counts. 繁→繁 draws only from the
 // two SHA-pinned 教育部 sources (簡編本 ∪ 成語典), so its count is deterministic
 // → a tight floor pins the idiom UNION (a dropped-idiom regression falls to ~45k).
-// 简→简 reads the committed Wiktionary file, so its count only moves when that
-// file is regenerated. The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
+// 简→简 and 简→日 read committed files, so their counts only move with those.
+// 简→英 is CC-CEDICT and our own words: under its floor, ours are missing.
+// The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
 // floors that tolerate an upstream refresh while still catching an empty /
 // half-built pack.
 const MIN_ROWS = {
     'zh-Hant-zh-Hant': 48000,
     'zh-Hant-en': 48000,
     'zh-Hant-ja': 48000,
-    'zh-Hans-zh-Hans': 45000,
-    'zh-Hans-en': 80000,
+    'zh-Hans-zh-Hans': 70000,
+    'zh-Hans-en': 130000,
+    'zh-Hans-ja': 45000,
     'ja-en': 100000,
 };
 
@@ -117,8 +134,8 @@ const mergeGlosses = (glossStrings) => {
 
 // ── pack assembly ─────────────────────────────────────────────────────────────
 
-// The 简→简 rows: one per Simplified surface and reading, every Wiktionary
-// definition of that surface in the gloss cell. The reading is CC-CEDICT's for
+// The 简→简 rows from Wiktionary: one per Simplified surface and reading, every
+// definition it has of that surface in the gloss cell. The reading is CC-CEDICT's for
 // the lines pairing this surface with one of the sense's Traditional forms (any
 // line of the surface when none pairs); a surface CC-CEDICT lacks gets none.
 const assembleHansGlossRecords = (hansGlosses, cedict) => {
@@ -196,6 +213,7 @@ const loadMoeSenses = async (idioms) => {
     const idiomWords = toIdiomWords(idioms);
     const posRows = readMoeTranslationFile(MOE_POS_PAIR);
     return {
+        words: mergeIdiomWords(words, idiomWords),
         byHeadword: indexByHeadword(words),
         idiomsByHeadword: indexByHeadword(idiomWords),
         posRows,
@@ -204,12 +222,42 @@ const loadMoeSenses = async (idioms) => {
     };
 };
 
+// The words of the 简 packs built on our own rows: Map(glossLang → words).
+// Empty while a sense lacks its row, for example after a new 教育部 release:
+// the packs then fall under MIN_ROWS and the build fails.
+const loadHansWords = (words, posRows, cedict) => {
+    const packs = new Map();
+    const hansRows = readHansFile();
+    const origins = readMoeAllusionFile(HANS_NAME);
+    const missing = findMissingHansSenses(words, hansRows, origins).length;
+    log(`    ${hansRows.size} rows, ${missing} senses missing`);
+    if (missing > 0) {
+        return packs;
+    }
+    const simplify = buildSimplifier(cedict);
+    const groups = groupHansWords({ words, hansRows, posRows, simplify });
+    packs.set('zh-Hans', toHansPackWords(groups, origins));
+    for (const glossLang of ['en', 'ja']) {
+        const pair = `zh-Hant-${glossLang}`;
+        const rows = toWrittenRows(glossLang === 'en' ? posRows : readMoeTranslationFile(pair));
+        const allusions = readMoeAllusionFile(pair);
+        const untranslated = findUntranslatedHansSenses(words, hansRows, rows, allusions).length;
+        log(`    zh-Hans-${glossLang}: ${untranslated} senses without a ${pair} row`);
+        if (untranslated === 0) {
+            packs.set(glossLang, toTranslatedHansPackWords({
+                groups, glossLang, words, hansRows, rows, allusions, simplify,
+            }));
+        }
+    }
+    return packs;
+};
+
 // Build every CJK pack's words from the parsed sources. Returns
 // Map<packKey, { sourceLang, glossLang, words }> in the shape of
 // pack_schema.mjs. Rows from the older sources ({ surface, readingZhuyin,
 // readingPinyin, glosses }) go through cjk_pack_words.mjs; the 教育部 words
 // through moe_pack_words.mjs.
-const assemblePacks = (moedict, moe, idioms, cedict, jmdict, hansGlosses) => {
+const assemblePacks = ({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGlosses }) => {
     const packs = new Map();
     const addWords = (sourceLang, glossLang, words) => {
         const key = packKey(sourceLang, glossLang);
@@ -278,14 +326,23 @@ const assemblePacks = (moedict, moe, idioms, cedict, jmdict, hansGlosses) => {
         }
     }
 
-    // 简→英 — universe = CC-CEDICT simp; reading = 大陸拼音 (CC-CEDICT).
-    for (const { simp, pinyin, glosses } of cedict) {
-        add('zh-Hans', 'en', { surface: simp, readingZhuyin: '', readingPinyin: pinyin, glosses });
+    // 简 — our own words, then the ones we have no row for: 简→英 from
+    // CC-CEDICT (its 大陸拼音 as the reading), 简→简 from the Chinese Wiktionary.
+    const hansHeadwords = new Map();
+    for (const [glossLang, words] of hansWords) {
+        addWords('zh-Hans', glossLang, words);
+        hansHeadwords.set(glossLang, new Set(words.map((word) => word.headword)));
     }
-
-    // 简→简 — the Chinese Wiktionary definitions.
+    const addHansFiller = (glossLang, record) => {
+        if (!hansHeadwords.get(glossLang)?.has(record.surface)) {
+            add('zh-Hans', glossLang, record);
+        }
+    };
+    for (const { simp, pinyin, glosses } of cedict) {
+        addHansFiller('en', { surface: simp, readingZhuyin: '', readingPinyin: pinyin, glosses });
+    }
     for (const record of assembleHansGlossRecords(hansGlosses, cedict)) {
-        add('zh-Hans', 'zh-Hans', record);
+        addHansFiller('zh-Hans', record);
     }
 
     // ja-source pack — JMdict surfaces; reading = かな ('|'-joined) in the pinyin slot.
@@ -323,16 +380,19 @@ const main = async () => {
     const cedict = loadCedict();
     log(`    ${cedict.length} entries`);
 
+    log('--- NovelGlide 简 senses');
+    const hansWords = loadHansWords(moe.words, moe.posRows, cedict);
+
     log('--- JMdict');
     const jmdict = loadJmdict();
     log(`    ${jmdict.length} surface rows`);
 
-    log('--- Chinese Wiktionary (简→简, committed file)');
+    log('--- Chinese Wiktionary (简→简 words we have no row for, committed file)');
     const hansGlosses = readHansGlosses();
     log(`    ${hansGlosses.length} senses`);
 
     // Assemble + write each pack; collect manifest rows.
-    const packs = assemblePacks(moedict, moe, idioms, cedict, jmdict, hansGlosses);
+    const packs = assemblePacks({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGlosses });
     rmSync(OUT_DIR, { recursive: true, force: true });
     mkdirSync(OUT_DIR, { recursive: true });
 

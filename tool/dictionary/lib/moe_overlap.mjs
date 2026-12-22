@@ -118,48 +118,48 @@ export const listMoeSegments = (csldRows, idiomRows, revised) => {
     return segments;
 };
 
-// Scores each sense against the corpus and returns the ones to keep.
-//
-// `senses`: [{ trad, simp, hans, old }] — `hans` is the t2s definition.
-// `segments`: [{ head, text }] from listMoeSegments.
-// `t2s`: batch opencc t2s (array in, array out).
-// Returns { kept, stats }.
-export const filterMoeCopies = (senses, segments, t2s) => {
-    const segmentNorms = t2s(segments.map((s) => s.text)).map(normalizeForCompare);
-    const segmentHeads = t2s(segments.map((s) => s.head)).map(normalizeForCompare);
+// The corpus ready to compare against: `segments` ([{ head, text }] from
+// listMoeSegments) through `t2s` (batch opencc t2s, array in, array out) and
+// normalizeForCompare.
+export const normalizeMoeSegments = (segments, t2s) => {
+    const texts = t2s(segments.map((s) => s.text)).map(normalizeForCompare);
+    const heads = t2s(segments.map((s) => s.head)).map(normalizeForCompare);
+    return texts.map((text, i) => ({ head: heads[i], text }));
+};
 
-    const words = [...new Set(senses.flatMap((s) => [...s.trad, ...s.simp]))];
-    const wordKeys = new Map(t2s(words).map((w, i) => [words[i], normalizeForCompare(w)]));
-    const scored = senses.map((sense) => {
-        const chars = Array.from(normalizeForCompare(sense.hans));
-        return {
-            sense,
-            chars,
-            grams: listRuns(chars, GRAM),
-            heads: new Set([...sense.trad, ...sense.simp].map((w) => wordKeys.get(w))),
-        };
+// Compares texts with the corpus. `entries`: [{ text, heads }], both
+// normalized, `heads` the headwords whose 教育部 text the entry is held
+// against. Returns, per entry, { chars, grams, sharedGrams, copiedRun,
+// isWholeCopy }: its characters, its number of 4-character runs, how many of
+// them the text of its headwords holds, the first run of COPIED_RUN
+// characters any 教育部 text holds ('' for none), and whether a text of
+// WHOLE_COPY_LENGTHS characters appears whole.
+export const compareWithMoe = (entries, corpus) => {
+    const scored = entries.map(({ text, heads }) => {
+        const chars = Array.from(text);
+        return { chars, grams: listRuns(chars, GRAM), runs: listRuns(chars, COPIED_RUN), heads };
     });
 
-    // Rule 1: 4-character runs per headword, built only for the headwords asked.
-    const wantedHeads = new Set(scored.flatMap((s) => [...s.heads]));
+    // The 4-character runs per headword, built only for the headwords asked.
+    const wantedHeads = new Set(scored.flatMap((s) => s.heads));
     const gramsByHead = new Map();
-    segmentHeads.forEach((head, i) => {
+    for (const { head, text } of corpus) {
         if (!wantedHeads.has(head)) {
-            return;
+            continue;
         }
         const set = gramsByHead.get(head) ?? new Set();
-        for (const gram of listRuns(Array.from(segmentNorms[i]), GRAM)) {
+        for (const gram of listRuns(Array.from(text), GRAM)) {
             set.add(gram);
         }
         gramsByHead.set(head, set);
-    });
+    }
 
-    // Rules 2 and 3: collect the runs the senses could match, then look for
-    // them in the whole corpus (a run of 8 shared anywhere means the sense
+    // The longer runs: collect the ones the entries could match, then look for
+    // them in the whole corpus (a run of 8 shared anywhere means the entry
     // shares a run of 8 or more).
     const wanted = new Map(WHOLE_COPY_LENGTHS.concat(COPIED_RUN).map((n) => [n, new Set()]));
     for (const s of scored) {
-        for (const run of listRuns(s.chars, COPIED_RUN)) {
+        for (const run of s.runs) {
             wanted.get(COPIED_RUN).add(run);
         }
         if (WHOLE_COPY_LENGTHS.includes(s.chars.length)) {
@@ -167,8 +167,8 @@ export const filterMoeCopies = (senses, segments, t2s) => {
         }
     }
     const found = new Map([...wanted.keys()].map((n) => [n, new Set()]));
-    for (const norm of segmentNorms) {
-        const chars = Array.from(norm);
+    for (const { text } of corpus) {
+        const chars = Array.from(text);
         for (const [n, set] of wanted) {
             for (const run of listRuns(chars, n)) {
                 if (set.has(run)) {
@@ -178,25 +178,51 @@ export const filterMoeCopies = (senses, segments, t2s) => {
         }
     }
 
+    return scored.map((s) => {
+        const headGrams = s.heads.map((h) => gramsByHead.get(h)).filter(Boolean);
+        return {
+            chars: s.chars,
+            grams: s.grams.length,
+            sharedGrams: s.grams.filter((g) => headGrams.some((set) => set.has(g))).length,
+            copiedRun: s.runs.find((run) => found.get(COPIED_RUN).has(run)) ?? '',
+            isWholeCopy: WHOLE_COPY_LENGTHS.includes(s.chars.length)
+                && found.get(s.chars.length).has(s.chars.join('')),
+        };
+    });
+};
+
+// Scores each sense against the corpus and returns the ones to keep.
+//
+// `senses`: [{ trad, simp, hans, old }] — `hans` is the t2s definition.
+// `segments`: [{ head, text }] from listMoeSegments.
+// `t2s`: batch opencc t2s (array in, array out).
+// Returns { kept, stats }.
+export const filterMoeCopies = (senses, segments, t2s) => {
+    const words = [...new Set(senses.flatMap((s) => [...s.trad, ...s.simp]))];
+    const wordKeys = new Map(t2s(words).map((w, i) => [words[i], normalizeForCompare(w)]));
+    const compared = compareWithMoe(senses.map((sense) => ({
+        text: normalizeForCompare(sense.hans),
+        heads: [...new Set([...sense.trad, ...sense.simp].map((w) => wordKeys.get(w)))],
+    })), normalizeMoeSegments(segments, t2s));
+
     const stats = { senses: senses.length, headOverlap: 0, copiedRun: 0, wholeCopy: 0, onlyOldLeft: 0 };
     const survivors = [];
     const dropped = [];
-    for (const s of scored) {
-        const headGrams = [...s.heads].map((h) => gramsByHead.get(h)).filter(Boolean);
-        const shared = s.grams.filter((g) => headGrams.some((set) => set.has(g))).length;
-        if (s.grams.length > 0 && shared / s.grams.length >= HEAD_OVERLAP_LIMIT) {
+    senses.forEach((sense, i) => {
+        const { grams, sharedGrams, copiedRun, isWholeCopy } = compared[i];
+        if (grams > 0 && sharedGrams / grams >= HEAD_OVERLAP_LIMIT) {
             stats.headOverlap += 1;
-            dropped.push(s.sense);
-        } else if (listRuns(s.chars, COPIED_RUN).some((run) => found.get(COPIED_RUN).has(run))) {
+            dropped.push(sense);
+        } else if (copiedRun !== '') {
             stats.copiedRun += 1;
-            dropped.push(s.sense);
-        } else if (WHOLE_COPY_LENGTHS.includes(s.chars.length) && found.get(s.chars.length).has(s.chars.join(''))) {
+            dropped.push(sense);
+        } else if (isWholeCopy) {
             stats.wholeCopy += 1;
-            dropped.push(s.sense);
+            dropped.push(sense);
         } else {
-            survivors.push(s.sense);
+            survivors.push(sense);
         }
-    }
+    });
 
     // A headword left with old senses only, after a current one was dropped.
     const lostCurrent = new Set(dropped.filter((s) => !s.old).map((s) => s.trad[0]));
