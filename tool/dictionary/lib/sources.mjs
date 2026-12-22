@@ -22,10 +22,13 @@
 // records out); fetch is the only I/O.
 // =============================================================================
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs';
+import {
+    existsSync, mkdirSync, readFileSync, renameSync, statSync,
+} from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { parseFrequencyList, parseJmdictEntries } from './jmdict_senses.mjs';
 import { DICT_GS } from './schema.mjs';
 import {
     IDIOM_BIAN_MARKER, isAllHan, normalizeReading, readCsldRows, readIdiomsRows, syllableCount,
@@ -45,21 +48,35 @@ const CEDICT_TXT = resolve(WORK_DIR, 'cc_cedict/cedict.txt');
 const JMDICT_URL = 'https://www.edrdg.org/pub/Nihongo/JMdict_e.gz';
 const JMDICT_XML = resolve(WORK_DIR, 'jmdict/JMdict_e');
 
+// FrequencyWords (OpenSubtitles, hermitdave/FrequencyWords): Japanese words by how often
+// subtitles use them. Only the order of words is taken from it. Pinned to a commit.
+const JA_FREQUENCY_URL = 'https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/ja/ja_full.txt';
+const JA_FREQUENCY_TXT = resolve(WORK_DIR, 'frequency_words/ja_full.txt');
+
 // ── fetch (cached) ────────────────────────────────────────────────────────────
+
+// Download `url` to `downloadPath`, unless `outPath` holds an earlier download
+// already. Returns whether it downloaded.
+const fetchFile = (url, outPath, downloadPath = outPath) => {
+    if (existsSync(outPath) && statSync(outPath).size > 0) {
+        console.error(`    cached: ${outPath.split('/').pop()}`);
+        return false;
+    }
+    mkdirSync(dirname(outPath), { recursive: true });
+    console.error(`    fetching: ${url}`);
+    // Under another name until it is whole, so a broken download is not reused.
+    execFileSync('curl', ['-fsSL', '--retry', '3', '-o', `${outPath}.part`, url]);
+    renameSync(`${outPath}.part`, downloadPath);
+    return true;
+};
 
 // Download a gzipped source + decompress to `outPath`, reusing a non-empty
 // cache hit. The .db is always rebuilt from the cache, so the cache never makes
 // a pack stale — delete .build/dictionary/ to force a fresh pull.
 const fetchGz = (url, outPath) => {
-    if (existsSync(outPath) && statSync(outPath).size > 0) {
-        console.error(`    cached: ${outPath.split('/').pop()}`);
-        return;
+    if (fetchFile(url, outPath, `${outPath}.gz`)) {
+        execFileSync('gunzip', ['-f', `${outPath}.gz`]);
     }
-    mkdirSync(dirname(outPath), { recursive: true });
-    console.error(`    fetching: ${url}`);
-    const gz = `${outPath}.gz`;
-    execFileSync('curl', ['-fsSL', '--retry', '3', '-o', gz, url]);
-    execFileSync('gunzip', ['-f', gz]);
 };
 
 // ── 教育部 簡編本 (繁中) ────────────────────────────────────────────────────────
@@ -318,4 +335,16 @@ export const parseJmdict = (xml) => {
 export const loadJmdict = () => {
     fetchGz(JMDICT_URL, JMDICT_XML);
     return parseJmdict(readFileSync(JMDICT_XML, 'utf8'));
+};
+
+// JMdict with the senses of each entry kept apart (jmdict_senses.mjs).
+export const loadJmdictEntries = () => {
+    fetchGz(JMDICT_URL, JMDICT_XML);
+    return parseJmdictEntries(readFileSync(JMDICT_XML, 'utf8'));
+};
+
+// Map(word → place) of the Japanese frequency list, 1 the most frequent.
+export const loadJaFrequency = () => {
+    fetchFile(JA_FREQUENCY_URL, JA_FREQUENCY_TXT);
+    return parseFrequencyList(readFileSync(JA_FREQUENCY_TXT, 'utf8'));
 };
