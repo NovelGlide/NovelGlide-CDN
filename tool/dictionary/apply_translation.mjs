@@ -20,7 +20,9 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs
 import { resolve } from 'node:path';
 
 import { readTranslationFile, TRANSLATIONS_DIR } from './lib/english_translations.mjs';
-import { isMoePair, MOE_TRANSLATION_HEADER, readMoeTranslationFile } from './lib/moe_translations.mjs';
+import {
+    isMoePair, MOE_ALLUSION_HEADER, MOE_TRANSLATION_HEADER, readMoeAllusionFile, readMoeTranslationFile,
+} from './lib/moe_translations.mjs';
 import { PASS_RATE } from './lib/translation_run.mjs';
 
 // The items a person reviews out of each run (spec: 200 of about 1,000).
@@ -58,6 +60,25 @@ const pickSample = (rows) => [...rows]
     .sort((a, b) => a.key.localeCompare(b.key))
     .slice(0, SAMPLE_SIZE);
 
+// Appends the allusions of the `freshKeys` rows to the pair's allusion file
+// (a key it already has is skipped); returns how many it wrote.
+const appendAllusions = (result, freshKeys) => {
+    const own = readMoeAllusionFile(result.pair);
+    const lines = (result.allusionLines ?? [])
+        .filter((line) => {
+            const [key] = line.split('\t');
+            return freshKeys.has(key) && !own.has(key);
+        });
+    const path = resolve(TRANSLATIONS_DIR, `${result.pair}.allusions.tsv`);
+    if (lines.length > 0) {
+        if (!existsSync(path)) {
+            writeFileSync(path, `${MOE_ALLUSION_HEADER.join('\t')}\n`);
+        }
+        appendFileSync(path, `${lines.join('\n')}\n`);
+    }
+    return lines.length;
+};
+
 const applyWrite = (result) => {
     const isMoe = isMoePair(result.pair);
     const own = isMoe ? readMoeTranslationFile(result.pair) : readTranslationFile(result.pair);
@@ -72,11 +93,13 @@ const applyWrite = (result) => {
         appendFileSync(path, `${fresh.join('\n')}\n`);
     }
     const freshKeys = new Set(fresh.map(keyOf));
+    const allusions = appendAllusions(result, freshKeys);
     const accepted = result.accepted.filter((row) => freshKeys.has(row.key));
     return [
         `Adds ${fresh.length} model-written ${result.pair} equivalents as \`draft\` rows (source \`model:${result.model}\`), each checked by the automatic checks and accepted by a review with ${result.reviewModel}.`,
         '',
         `- Written and accepted: ${fresh.length}${fresh.length < result.lines.length ? ` (${result.lines.length - fresh.length} skipped: the file already has their key)` : ''}`,
+        ...(allusions > 0 ? [`- With an allusion, written to \`${result.pair}.allusions.tsv\`: ${allusions}`] : []),
         `- Still rejected by the review after a rewrite, not written: ${result.forKai.length}`,
         `- Failed the checks after a rewrite, or no answer, not written: ${result.unwritten.length}`,
         '',

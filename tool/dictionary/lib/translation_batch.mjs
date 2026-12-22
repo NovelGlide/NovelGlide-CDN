@@ -4,10 +4,11 @@
 // The requests and answers of the model that writes English equivalents
 // (spec 字典.md 「模型怎麼寫」), and that translates the 教育部 senses of the
 // 繁 packs into English and Japanese (「綜合字典」, the zh-Hant-* pairs: each
-// answer also gives the definition translated and, where 教育部 gives none,
-// the part of speech). Pure: no network and no file. The runner
-// (translate/run_translation.mjs) sends what these build through the
-// Message Batches API and hands the answers back here.
+// answer also gives the definition translated, the part of speech where
+// 教育部 gives none, and a 成語典 idiom's allusion translated). Pure: no
+// network and no file. The runner (translate/run_translation.mjs) sends what
+// these build through the Message Batches API and hands the answers back
+// here.
 //
 // Three kinds of request, each over a chunk of items:
 //   • write: the equivalents of each sense, in the pair's language;
@@ -27,6 +28,10 @@ import { isMoePair, MAX_DEFINITION_CHARS, MOE_POS_PAIR } from './moe_translation
 // Items per request: small enough that one bad answer costs little, large
 // enough that the shared instructions are a small part of each request.
 export const ITEMS_PER_REQUEST = 25;
+// The Chinese a request may carry, definitions and allusions together: a
+// chunk of idioms, whose allusions run to hundreds of characters, closes
+// early so the answer fits in MAX_TOKENS.
+export const MAX_CHUNK_CHARS = 3000;
 export const MAX_TOKENS = 16000;
 export const EFFORT = 'medium';
 export const JUDGE_MODEL = 'claude-opus-5-5';
@@ -92,6 +97,7 @@ const toMoeRules = (pair) => [
     'A definition that only points to another word ("→行行") is translated as "See 行行." with the equivalents of the headword in that sense.',
     `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). ${toGivenPosRule(pair)}`,
     'Do not translate the examples; they show how the word is used.',
+    'An item that gives an allusion (典故) is an idiom from 教育部《成語典》, the Ministry of Education idiom dictionary; the allusion tells the story or text the idiom comes from. Translate it into allusion faithfully and completely, every part of it, however long, as one paragraph. Give an empty allusion for an item that has none.',
 ];
 
 const WRITE_SCHEMA = {
@@ -126,8 +132,9 @@ const MOE_WRITE_SCHEMA = {
                     pos: { type: 'string', enum: [...MOE_PARTS_OF_SPEECH] },
                     equivalents: { type: 'array', items: { type: 'string' } },
                     definition: { type: 'string' },
+                    allusion: { type: 'string' },
                 },
-                required: ['id', 'pos', 'equivalents', 'definition'],
+                required: ['id', 'pos', 'equivalents', 'definition', 'allusion'],
                 additionalProperties: false,
             },
         },
@@ -177,11 +184,27 @@ const JUDGE_SCHEMA = {
     additionalProperties: false,
 };
 
-// The items in chunks of `size`, in order.
-export const chunkItems = (items, size = ITEMS_PER_REQUEST) => {
+// The Chinese an item carries.
+const countChars = (item) => [...String(item.definition ?? '')].length + [...String(item.allusion ?? '')].length;
+
+// The items in chunks of at most `size`, in order. A chunk also closes
+// before it would carry more than `maxChars` (one item alone may).
+export const chunkItems = (items, size = ITEMS_PER_REQUEST, maxChars = MAX_CHUNK_CHARS) => {
     const chunks = [];
-    for (let i = 0; i < items.length; i += size) {
-        chunks.push(items.slice(i, i + size));
+    let chunk = [];
+    let chars = 0;
+    for (const item of items) {
+        const itemChars = countChars(item);
+        if (chunk.length === size || (chunk.length > 0 && chars + itemChars > maxChars)) {
+            chunks.push(chunk);
+            chunk = [];
+            chars = 0;
+        }
+        chunk.push(item);
+        chars += itemChars;
+    }
+    if (chunk.length > 0) {
+        chunks.push(chunk);
     }
     return chunks;
 };
@@ -196,6 +219,7 @@ const describeItem = (item, extra = {}) => ({
     definition: item.definition,
     ...(item.examples?.length ? { examples: item.examples } : {}),
     ...(item.hints?.length ? { hints: item.hints } : {}),
+    ...(item.allusion ? { allusion: item.allusion } : {}),
     ...extra,
 });
 
@@ -228,6 +252,7 @@ const toRejected = (pair, rejected) => (isMoePair(pair)
         pos: rejected.pos,
         equivalents: rejected.equivalents,
         definition: rejected.definition,
+        ...(rejected.allusion ? { allusion: rejected.allusion } : {}),
         problem: rejected.problem,
     }
     : { equivalents: rejected.equivalents, problem: rejected.problem });
@@ -245,13 +270,20 @@ export const buildWriteParams = (pair, model, chunk) => buildParams(
 
 // What the review is shown of a written item.
 const toReviewed = (pair, item) => (isMoePair(pair)
-    ? { written: { pos: item.writtenPos, equivalents: item.equivalents, definition: item.translatedDefinition } }
+    ? {
+        written: {
+            pos: item.writtenPos,
+            equivalents: item.equivalents,
+            definition: item.translatedDefinition,
+            ...(item.translatedAllusion ? { allusion: item.translatedAllusion } : {}),
+        },
+    }
     : { equivalents: item.equivalents });
 
 const reviewIntro = (pair) => (isMoePair(pair)
     ? [
         `You review the ${LANGUAGE_NAMES[pair]} translations of the senses of a Traditional Chinese dictionary (教育部《國語辭典簡編本》), written for a bilingual dictionary.`,
-        'An item is ok only if the part of speech fits the sense, every equivalent is a correct, natural word for this specific sense, and the translated definition says what the Chinese definition says, completely and in natural language, following these rules:',
+        'An item is ok only if the part of speech fits the sense, every equivalent is a correct, natural word for this specific sense, the translated definition says what the Chinese definition says, completely and in natural language, and, for an idiom of 教育部《成語典》 that gives an allusion (典故), the translated allusion says all the allusion says, following these rules:',
     ]
     : [
         `You review the ${LANGUAGE_NAMES[pair]} equivalents of English senses written for a bilingual learner's dictionary.`,
@@ -332,6 +364,9 @@ export const readEquivalents = (entry) => {
 
 // The translated definition of a write answer entry, one line.
 export const readDefinition = (entry) => String(entry?.definition ?? '').replace(/\s+/g, ' ').trim();
+
+// The translated allusion of a write answer entry, one line.
+export const readAllusion = (entry) => String(entry?.allusion ?? '').replace(/\s+/g, ' ').trim();
 
 // The part of speech of a write answer entry for `item` in `pair`. On
 // zh-Hant-en the answer's wins when it is a known one (toGivenPosRule); on

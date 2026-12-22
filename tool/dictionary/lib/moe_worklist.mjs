@@ -12,6 +12,8 @@
 //   • A run takes `count` of them in key order: the keys are hashes, so the
 //     pick is spread over the whole dictionary, not its first radicals.
 //   • Hints, for English: the CC-CEDICT glosses of the same 繁 word.
+//   • A 成語典 idiom's sense (moe_idioms.mjs) also carries its allusion, which
+//     the model translates with the definition.
 //
 // The blind test (English only): a word 教育部 gives one sense and CC-CEDICT
 // one entry, whose glosses are the reference the model does not see.
@@ -40,6 +42,7 @@ const toItem = (word, sense, pos, extra = {}) => ({
     key: sense.key,
     definition: sense.definition,
     examples: sense.examples,
+    ...(sense.allusion ? { allusion: sense.allusion } : {}),
     ...extra,
 });
 

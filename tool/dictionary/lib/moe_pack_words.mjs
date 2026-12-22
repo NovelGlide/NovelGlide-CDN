@@ -11,10 +11,21 @@
 //     stay in Chinese.
 //   • Part of speech: the zh-Hant-en row's, else the one 教育部 gives
 //     (moe_senses.mjs), written as a label in the pack's gloss language.
+//   • A 成語典 idiom (moe_idioms.mjs): its sense's allusion follows the
+//     definition as its own paragraph, headed 典故 / Origin / 由来; 繁→英 and
+//     繁→日 take the translated allusion from <pair>.allusions.tsv.
 //   • A translated pack is built only when every sense has its row (see
 //     findMissingSenses): a pack with gaps would show fewer senses than 繁→繁.
 // =============================================================================
 import { toToneMarkedPinyin } from './pinyin_tone_marks.mjs';
+
+// What heads the allusion paragraph, by gloss language.
+const ALLUSION_HEADS = Object.freeze({ 'zh-Hant': '典故：', en: 'Origin: ', ja: '由来：' });
+
+// A definition with its allusion paragraph, when there is one.
+export const toDefinitionWithAllusion = (glossLang, definition, allusion) => (allusion
+    ? `${definition}\n\n${ALLUSION_HEADS[glossLang]}${allusion}`
+    : definition);
 
 // The part-of-speech label of each MOE_PARTS_OF_SPEECH code, by gloss language.
 const POS_LABELS = Object.freeze({
@@ -41,9 +52,10 @@ export const toPosLabel = (glossLang, pos) => {
     return pos ? labels[pos] ?? '' : '';
 };
 
-// The senses of `words` that have no row in `rows`: [{ headword, key }].
-export const findMissingSenses = (words, rows) => words.flatMap((word) => word.senses
-    .filter((sense) => !rows.has(sense.key))
+// The senses of `words` that have no row in `rows`, or have an allusion
+// with no translation in `allusions`: [{ headword, key }].
+export const findMissingSenses = (words, rows, allusions = new Map()) => words.flatMap((word) => word.senses
+    .filter((sense) => !rows.has(sense.key) || (Boolean(sense.allusion) && !allusions.has(sense.key)))
     .map((sense) => ({ headword: word.headword, key: sense.key })));
 
 const toReadings = (word) => [
@@ -51,10 +63,11 @@ const toReadings = (word) => [
     ...(word.pinyin ? [{ kind: 'pinyin', text: toToneMarkedPinyin(word.pinyin) }] : []),
 ];
 
-// The pack words of `words` (readMoeWords) for `glossLang`. `posRows` are the
-// zh-Hant-en rows; `rows` are the pack's own translation rows, required for
-// a gloss language other than zh-Hant.
-export const toMoePackWords = ({ words, glossLang, posRows, rows }) => {
+// The pack words of `words` (readMoeWords, mergeIdiomWords) for `glossLang`.
+// `posRows` are the zh-Hant-en rows; `rows` and `allusions` are the pack's
+// own translation rows and translated allusions, required for a gloss
+// language other than zh-Hant.
+export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = new Map() }) => {
     const isOwnLanguage = glossLang === 'zh-Hant';
     return words.map((word) => ({
         headword: word.headword,
@@ -62,14 +75,27 @@ export const toMoePackWords = ({ words, glossLang, posRows, rows }) => {
         senses: word.senses.map((sense) => {
             const pos = toPosLabel(glossLang, posRows.get(sense.key)?.pos ?? sense.pos);
             if (isOwnLanguage) {
-                return { pos, definition: sense.definition, examples: sense.examples, key: sense.key };
+                return {
+                    pos,
+                    definition: toDefinitionWithAllusion(glossLang, sense.definition, sense.allusion),
+                    examples: sense.examples,
+                    key: sense.key,
+                };
             }
             const row = rows.get(sense.key);
             if (!row) {
                 throw new Error(`${glossLang}: no translation of ${word.headword} sense ${sense.key}`);
             }
+            const allusion = sense.allusion ? allusions.get(sense.key) : '';
+            if (allusion === undefined) {
+                throw new Error(`${glossLang}: no translated allusion of ${word.headword} sense ${sense.key}`);
+            }
             return {
-                pos, definition: row.definition, examples: sense.examples, key: sense.key, translation: row.equivalents,
+                pos,
+                definition: toDefinitionWithAllusion(glossLang, row.definition, allusion),
+                examples: sense.examples,
+                key: sense.key,
+                translation: row.equivalents,
             };
         }),
     }));

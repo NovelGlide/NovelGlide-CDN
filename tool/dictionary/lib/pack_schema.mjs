@@ -19,7 +19,9 @@
 //     • definition  the explanation in the book's own language (English for
 //                 English, 中文 for 中→中), or, for a translated 教育部 sense
 //                 (繁→英, 繁→日), in the gloss language; '' when the sense has
-//                 only equivalents (日→英)
+//                 only equivalents (日→英). The one column that may hold a
+//                 line break: a 成語典 idiom's allusion is a paragraph of its
+//                 own (moe_pack_words.mjs)
 //     • examples  DICT_GS-joined usage examples, two at most
 //     • sense_key the sense's key (english_translations.mjs, or moe_senses.mjs
 //                 for a 教育部 sense), which a reader's report of a wrong
@@ -44,8 +46,22 @@ export const PACK_FORMAT = '3';
 // The kinds of reading a pack may hold, in the order a word lists them.
 export const READING_KINDS = Object.freeze(['ipa_us', 'ipa_uk', 'ipa', 'zhuyin', 'pinyin', 'kana']);
 
-const clean = (v) => String(v ?? '').replace(/[\r\n\x1f]+/g, ' ').trim();
-const toLines = (rows) => `${rows.map((cells) => cells.map(clean).join(DICT_FS)).join('\n')}\n`;
+// Records are imported one per RECORD_SEPARATOR, so a cell may keep a line
+// break. A cell of MULTILINE_COLUMNS keeps the blank line between two
+// paragraphs; any other line break becomes a space, as in every other cell.
+const RECORD_SEPARATOR = '\x1e';
+const MULTILINE_COLUMNS = Object.freeze({ senses: [3] });
+
+const clean = (v) => String(v ?? '').replace(/[\r\n\x1e\x1f]+/g, ' ').trim();
+const cleanMultiline = (v) => String(v ?? '')
+    .split(/\r?\n[ \t]*\r?\n\s*/)
+    .map(clean)
+    .filter((paragraph) => paragraph !== '')
+    .join('\n\n');
+const toLines = (rows, multiline = []) => rows
+    .map((cells) => cells.map((cell, i) => (multiline.includes(i) ? cleanMultiline(cell) : clean(cell))).join(DICT_FS))
+    .map((line) => `${line}${RECORD_SEPARATOR}`)
+    .join('');
 
 // Writes a pack to `dbPath`. Each word is { headword, readings: [{ kind,
 // text }], senses: [{ pos, definition, examples, key, translation }] }; ids
@@ -73,7 +89,7 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [] }) 
     };
     const files = Object.fromEntries(Object.keys(tables).map((name) => [name, `${dbPath}.${name}.records`]));
     for (const [name, rows] of Object.entries(tables)) {
-        writeFileSync(files[name], rows.length === 0 ? '' : toLines(rows));
+        writeFileSync(files[name], rows.length === 0 ? '' : toLines(rows, MULTILINE_COLUMNS[name]));
     }
     const importIf = (name) => (tables[name].length === 0 ? '' : `.import "${files[name]}" ${name}`);
     const script = [
@@ -86,7 +102,7 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [] }) 
         'CREATE TABLE forms (form TEXT NOT NULL, lemma TEXT NOT NULL);',
         'CREATE TABLE phrases (word TEXT NOT NULL, phrase TEXT NOT NULL);',
         '.mode ascii',
-        `.separator "${DICT_FS}" "\\n"`,
+        `.separator "${DICT_FS}" "${RECORD_SEPARATOR}"`,
         ...Object.keys(tables).map(importIf),
         'CREATE INDEX idx_words_headword ON words(headword);',
         'CREATE INDEX idx_readings_word ON readings(word_id);',

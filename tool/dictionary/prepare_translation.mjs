@@ -25,7 +25,7 @@
 // test is English only, against CC-CEDICT.
 //
 // Output (.build/dictionary/translate/<pair>/):
-//   items.json    [{ id, headword, pos, key, definition, examples, hints, reference? }]
+//   items.json    [{ id, headword, pos, key, definition, examples, hints, allusion?, reference? }]
 //   context.json  the check context of lib/english_translation_checks.mjs, as JSON
 // =============================================================================
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -40,6 +40,7 @@ import { pickBlindTestItems } from './lib/translation_batch.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import { loadCedict, loadIdioms, loadJmdict, loadMoedict } from './lib/sources.mjs';
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
+import { mergeIdiomWords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
     isMoePair, MOE_POS_PAIR, MOE_TRANSLATION_PAIRS, readMoeTranslationFile,
@@ -84,7 +85,9 @@ const writeOutput = (pair, mode, items, context) => {
     console.error(`${pair} ${mode}: ${items.length} items → ${outDir}`);
 };
 
-// The items of a zh-Hant-* run: the 教育部 senses (lib/moe_worklist.mjs).
+// The items of a zh-Hant-* run: the 教育部 senses (lib/moe_worklist.mjs), the
+// 成語典 idioms' among them as the packs show them. The blind test keeps to
+// the 簡編本 words it was first run on.
 const prepareMoeAsync = async (pair, mode, count) => {
     if (mode === 'blindtest' && pair !== MOE_POS_PAIR) {
         throw new Error(`the blind test of the 教育部 senses is ${MOE_POS_PAIR} only`);
@@ -95,7 +98,8 @@ const prepareMoeAsync = async (pair, mode, count) => {
     const items = mode === 'blindtest'
         ? buildMoeBlindTestItems({ words, cedictByTrad, count })
         : buildMoeItems({
-            pair, words, cedictByTrad, count,
+            pair, cedictByTrad, count,
+            words: mergeIdiomWords(words, toIdiomWords((await loadIdioms()).idioms)),
             ownRows: readMoeTranslationFile(pair),
             posRows: readMoeTranslationFile(MOE_POS_PAIR),
         });

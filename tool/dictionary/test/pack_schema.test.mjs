@@ -62,3 +62,29 @@ test('a reading of an unknown kind or with no text is refused', () => {
         rmSync(dir, { recursive: true, force: true });
     }
 });
+
+test('a definition keeps the blank line between paragraphs; every other line break is a space', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'pack-'));
+    const db = join(dir, 'x.db');
+    try {
+        createPackDb(db, {
+            meta: {},
+            words: [{
+                headword: '朝三暮四\n',
+                readings: [],
+                senses: [
+                    { pos: '形\n容', definition: '比喻\n反覆無常。\n\n\n典故：莊子的\r\n寓言。\n', examples: ['一\n句'] },
+                    { pos: '', definition: '\n\n只有一段。' },
+                ],
+            }],
+        });
+        const query = (sql) => execFileSync(SQLITE3, [db, sql]).toString();
+        assert.equal(query("SELECT headword || '|' FROM words;"), '朝三暮四|\n');
+        assert.equal(
+            query("SELECT pos || '|' || definition || '|' || examples FROM senses ORDER BY ord;"),
+            '形 容|比喻 反覆無常。\n\n典故：莊子的 寓言。|一 句\n|只有一段。|\n',
+        );
+    } finally {
+        rmSync(dir, { recursive: true, force: true });
+    }
+});

@@ -3,7 +3,8 @@ import { test } from 'node:test';
 
 import { TRANSLATION_SEPARATOR } from '../lib/english_translations.mjs';
 import {
-    isMoePair, MAX_DEFINITION_CHARS, MOE_TRANSLATION_HEADER, parseMoeTranslationFile, toMoeTranslationLine,
+    isMoePair, MAX_ALLUSION_CHARS, MAX_DEFINITION_CHARS, MOE_ALLUSION_HEADER, MOE_TRANSLATION_HEADER,
+    parseMoeAllusionFile, parseMoeTranslationFile, toMoeAllusionLine, toMoeTranslationLine,
 } from '../lib/moe_translations.mjs';
 
 const HEADER = MOE_TRANSLATION_HEADER.join('\t');
@@ -48,4 +49,27 @@ test('a written item becomes a draft line the parser reads back', () => {
     const rows = parseMoeTranslationFile(`${HEADER}\n${line}`, 'x.tsv');
     assert.equal(rows.get('abcdef012345').status, 'draft');
     assert.deepEqual(rows.get('abcdef012345').equivalents, ['book']);
+});
+
+test('an allusion file parses into allusions by key, and a written one reads back', () => {
+    const header = MOE_ALLUSION_HEADER.join('\t');
+    const line = toMoeAllusionLine({ key: 'abcdef012345' }, 'A fable of Zhuangzi.');
+    const allusions = parseMoeAllusionFile(`${header}\n# a comment\n${line}\n`, 'x');
+    assert.deepEqual([...allusions], [['abcdef012345', 'A fable of Zhuangzi.']]);
+});
+
+test('a bad allusion file fails loudly', () => {
+    const header = MOE_ALLUSION_HEADER.join('\t');
+    assert.throws(() => parseMoeAllusionFile('key\n', 'x'), /header/);
+    assert.throws(() => parseMoeAllusionFile(`${header}\nabcdef012345\n`, 'x'), /1 cells/);
+    assert.throws(() => parseMoeAllusionFile(`${header}\nxyz\tA fable.\n`, 'x'), /12 hex/);
+    assert.throws(() => parseMoeAllusionFile(`${header}\nabcdef012345\t \n`, 'x'), /1 to/);
+    assert.throws(
+        () => parseMoeAllusionFile(`${header}\nabcdef012345\t${'a'.repeat(MAX_ALLUSION_CHARS + 1)}\n`, 'x'),
+        /1 to/,
+    );
+    assert.throws(
+        () => parseMoeAllusionFile(`${header}\nabcdef012345\tA.\nabcdef012345\tB.\n`, 'x'),
+        /given twice/,
+    );
 });
