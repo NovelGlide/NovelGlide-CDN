@@ -2,10 +2,12 @@
 // tool/dictionary/lib/translation_batch.mjs
 //
 // The requests and answers of the model that writes English equivalents
-// (spec 字典.md 「模型怎麼寫」), and that translates the 教育部 senses of the
-// 繁 packs into English and Japanese (「綜合字典」, the zh-Hant-* pairs: each
-// answer also gives the definition translated, the part of speech where
-// 教育部 gives none, and a 成語典 idiom's allusion translated). Pure: no
+// (spec 字典.md 「模型怎麼寫」), and that writes the 教育部 senses of the 繁
+// packs in English and Japanese (「綜合字典」, the zh-Hant-* pairs: each
+// answer also gives a definition of its own, the part of speech where 教育部
+// gives none, and a 成語典 idiom's origin told in its own words). 教育部's
+// text is CC BY-ND, so its definitions and allusions are only read to tell
+// the sense and the facts, never translated (「釋義自己寫，不翻譯原文」). Pure: no
 // network and no file. The runner (translate/run_translation.mjs) sends what
 // these build through the Message Batches API and hands the answers back
 // here.
@@ -46,10 +48,12 @@ const LANGUAGE_RULES = {
     'en-ja': JAPANESE_RULES,
     'zh-Hant-ja': [
         ...JAPANESE_RULES,
-        'Write the translated definition in the plain style of a Japanese dictionary (である調, never です/ます), e.g. 文字や絵が書かれた冊子。',
+        'Write the definition in the plain style of a Japanese dictionary (である調, never です/ます), e.g. 文字や絵が書かれた冊子。',
+        'Explain the sense the way a Japanese 国語辞典 would explain it to a native reader: everyday words, the phrasing Japanese speakers expect, not Chinese sentence structure or 漢文 wording.',
     ],
     'zh-Hant-en': [
         'Write natural, plain English as a learner\'s dictionary does.',
+        'Explain the sense the way an English dictionary explains it to a native reader, in everyday words and familiar patterns ("If you …, you …", "used to say that …", "a person who …"), not Chinese sentence structure.',
         'Give a verb with "to" (to walk), as Chinese–English dictionaries do.',
         'Write no Chinese characters in the equivalents.',
     ],
@@ -98,12 +102,15 @@ const CROSS_REFERENCES = Object.freeze({
 // What the model does with one 教育部 sense, besides the common rules.
 const toMoeRules = (pair) => [
     'Each item is one sense of a word in 教育部《國語辭典簡編本》, the Taiwan Ministry of Education dictionary: the headword, its 注音 and 拼音, the Chinese definition and its examples.',
-    'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely: every part of it, however long.',
-    `The translated definition has at most ${MAX_DEFINITION_CHARS} characters; keep any (1) (2) parts it has.`,
-    `A definition that only points to another word ("→行行") is translated as "${CROSS_REFERENCES[pair]}" with the equivalents of the headword in that sense.`,
+    'The Chinese definition is licensed with no derivatives allowed, so never translate it. Read it only to tell which sense of the headword this is.',
+    'Give the equivalents of the headword in this sense, and a definition of your own: say in your own words what the headword means in this sense, as a dictionary of your language would define it.',
+    'Your definition must not read as a translation of the Chinese one: do not follow its sentences, its order, its wording or its examples one by one. Write it from what you know of the word.',
+    `Your definition has at most ${MAX_DEFINITION_CHARS} characters, usually one or two short sentences.`,
+    `A definition that only points to another word ("→行行") becomes "${CROSS_REFERENCES[pair]}" with the equivalents of the headword in that sense.`,
     `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). ${toGivenPosRule(pair)}`,
     'Do not translate the examples; they show how the word is used.',
-    'An item that gives an allusion (典故) is an idiom from 教育部《成語典》, the Ministry of Education idiom dictionary; the allusion tells the story or text the idiom comes from. Translate it into allusion faithfully and completely, every part of it, however long, as one paragraph. Give an empty allusion for an item that has none.',
+    'An item that gives an allusion (典故) is an idiom from 教育部《成語典》, the Ministry of Education idiom dictionary; the allusion tells the story or text the idiom comes from. It is licensed with no derivatives allowed, so never translate it: use it only to check the facts (the source text, the people, what happened). In allusion, tell where the idiom comes from in your own words and your own order, as one paragraph, as long as it needs to be clear. Give an empty allusion for an item that has none.',
+    'The hints may include equivalents written for this sense before; keep the right ones.',
 ];
 
 const WRITE_SCHEMA = {
@@ -239,7 +246,7 @@ const buildParams = (model, system, user, schema) => ({
 
 const writeSystem = (pair) => (isMoePair(pair)
     ? [
-        `You translate the senses of a Traditional Chinese dictionary into ${LANGUAGE_NAMES[pair]} for a bilingual dictionary in an ebook reader.`,
+        `You write the senses of a Traditional Chinese dictionary in ${LANGUAGE_NAMES[pair]} for a bilingual dictionary in an ebook reader.`,
         ...toMoeRules(pair),
         ...LANGUAGE_RULES[pair],
         ...toCommonRules(pair),
@@ -268,7 +275,7 @@ const toRejected = (pair, rejected) => (isMoePair(pair)
 export const buildWriteParams = (pair, model, chunk) => buildParams(
     model,
     writeSystem(pair),
-    `${isMoePair(pair) ? 'Translate these senses into' : 'Write the equivalents of these senses in'} ${LANGUAGE_NAMES[pair]}:\n${JSON.stringify(chunk.map((item) => describeItem(item, item.rejected
+    `${isMoePair(pair) ? 'Write these senses in' : 'Write the equivalents of these senses in'} ${LANGUAGE_NAMES[pair]}:\n${JSON.stringify(chunk.map((item) => describeItem(item, item.rejected
         ? { rejected: toRejected(pair, item.rejected) }
         : {})), null, 1)}`,
     isMoePair(pair) ? MOE_WRITE_SCHEMA : WRITE_SCHEMA,
@@ -288,8 +295,10 @@ const toReviewed = (pair, item) => (isMoePair(pair)
 
 const reviewIntro = (pair) => (isMoePair(pair)
     ? [
-        `You review the ${LANGUAGE_NAMES[pair]} translations of the senses of a Traditional Chinese dictionary (教育部《國語辭典簡編本》), written for a bilingual dictionary.`,
-        'An item is ok only if the part of speech fits the sense, every equivalent is a correct, natural word for this specific sense, the translated definition says what the Chinese definition says, completely and in natural language, and, for an idiom of 教育部《成語典》 that gives an allusion (典故), the translated allusion says all the allusion says, following these rules:',
+        `You review the ${LANGUAGE_NAMES[pair]} senses written for a bilingual dictionary from the senses of a Traditional Chinese dictionary (教育部《國語辭典簡編本》).`,
+        'The Chinese definitions and allusions are licensed with no derivatives allowed, so the written definition and allusion must be the writer\'s own words, not translations.',
+        'An item is ok only if the part of speech fits the sense, every equivalent is a correct, natural word for this specific sense, the written definition means the same sense as the Chinese one, correctly and in natural language, and, for an idiom of 教育部《成語典》 that gives an allusion (典故), the written allusion tells the idiom\'s origin correctly.',
+        'Reject an item whose definition or allusion reads as a translation of the Chinese: it follows the Chinese sentence by sentence, keeps its order of clauses, or carries over its wording or its examples. Reject one, too, whose definition a native reader would find stiff or hard to follow. Follow these rules too:',
     ]
     : [
         `You review the ${LANGUAGE_NAMES[pair]} equivalents of English senses written for a bilingual learner's dictionary.`,
@@ -307,7 +316,7 @@ export const buildReviewParams = (pair, model, chunk) => buildParams(
         'When an item is not ok, say in one short English sentence what is wrong; when it is ok, leave problem empty.',
         'Answer every item, by its id.',
     ].join('\n'),
-    `Review these ${isMoePair(pair) ? 'translations' : 'equivalents'}:\n${JSON.stringify(chunk.map((item) => describeItem(item, toReviewed(pair, item))), null, 1)}`,
+    `Review these ${isMoePair(pair) ? 'senses' : 'equivalents'}:\n${JSON.stringify(chunk.map((item) => describeItem(item, toReviewed(pair, item))), null, 1)}`,
     REVIEW_SCHEMA,
 );
 
