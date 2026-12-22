@@ -69,6 +69,7 @@ export class OpdsWriter {
             `<dc:identifier>urn:novelglide:work:${book.id}</dc:identifier>`,
             `<updated>${updated}</updated>`,
             `<author><name>${xhtmlWriter.escapeText(edition.author.displayName)}</name><uri>urn:novelglide:author:${edition.author.id}</uri></author>`,
+            ...edition.translators.map((name) => `<contributor><name>${xhtmlWriter.escapeText(name)}</name></contributor>`),
             `<dc:language>${language}</dc:language>`,
             `<dc:issued>${book.published}</dc:issued>`,
             ...categories,
@@ -231,7 +232,8 @@ export class OpdsWriter {
 
     // What the Worker needs to answer a search in one language: the feed's
     // title, and each book's <entry> with the text a query is matched against
-    // (titles and author names in every script the catalog has, and readings).
+    // (titles and author names in every script the catalog has, readings, and
+    // the translators).
     writeSearchIndex({ catalog, language, editions, entries, updated }) {
         return {
             version: 1,
@@ -240,7 +242,7 @@ export class OpdsWriter {
             updated,
             books: editions.map((edition) => ({
                 id: edition.book.id,
-                text: [...Object.values(edition.book.title), edition.book.reading ?? '', ...Object.values(edition.author.name), edition.author.reading ?? '']
+                text: [...Object.values(edition.book.title), edition.book.reading ?? '', ...Object.values(edition.author.name), edition.author.reading ?? '', ...edition.translators]
                     .filter(Boolean)
                     .join(' '),
                 entry: entries.get(edition.book.id),

@@ -70,6 +70,10 @@ const OLD_FORMS = new Map(
 );
 const OLD_FORM_PATTERN = new RegExp(`[${[...OLD_FORMS.keys()].join('')}]`, 'gu');
 
+// Kangxi radical characters (⼈ U+2F08) that a scan's text layer uses in place
+// of the ordinary character (人). Fonts, search and read-aloud don't know them.
+const KANGXI_RADICALS = /[\u2F00-\u2FD5]/g;
+
 const CONFIG = Object.freeze({ 'zh-Hant': 't2tw.json', 'zh-Hans': 't2s.json' });
 const OPENCC_PATHS = Object.freeze(['/opt/homebrew/bin/opencc', '/usr/local/bin/opencc', '/usr/bin/opencc']);
 
@@ -79,7 +83,7 @@ export class ChineseScriptConverter {
     }
 
     replaceOldForms(text) {
-        return text.replace(OLD_FORM_PATTERN, (glyph) => OLD_FORMS.get(glyph));
+        return text.replace(KANGXI_RADICALS, (radical) => radical.normalize('NFKC')).replace(OLD_FORM_PATTERN, (glyph) => OLD_FORMS.get(glyph));
     }
 
     // Converts `text` (any string, markup included) to the script of `language`.

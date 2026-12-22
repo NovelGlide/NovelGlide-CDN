@@ -68,6 +68,9 @@ p { text-indent: 0; }
 .jisage_10 { margin-inline-start: 10em; }
 `;
 
+// How the title page credits a translator, by language.
+const TRANSLATOR_LABELS = Object.freeze({ ja: '訳', 'zh-Hant': '譯', 'zh-Hans': '译' });
+
 const CONTAINER = `<?xml version="1.0" encoding="UTF-8"?>
 <container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">
 <rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles>
@@ -89,7 +92,7 @@ export class EpubBuilder {
 
     // book: { identifier, title, author, language, published, modified (Date),
     //         chapters [{ title, body }], images [{ path, bytes }], colophon,
-    //         cover (jpeg bytes), titleLabel }
+    //         cover (jpeg bytes), titleLabel, translators [names]? }
     buildEpub(book) {
         const files = new Map();
         const vertical = this.isVertical(book.language);
@@ -104,7 +107,7 @@ export class EpubBuilder {
             xhtmlWriter.toContentDocument({
                 title: book.title,
                 language: book.language,
-                body: `<section class="title-page" epub:type="titlepage"><h1>${xhtmlWriter.escapeText(book.title)}</h1><p>${xhtmlWriter.escapeText(book.author)}</p></section>`,
+                body: `<section class="title-page" epub:type="titlepage"><h1>${xhtmlWriter.escapeText(book.title)}</h1><p>${xhtmlWriter.escapeText(book.author)}</p>${this.writeTranslatorLine(book)}</section>`,
             }),
         );
         const chapters = this.linkAcrossChapters(
@@ -127,6 +130,15 @@ export class EpubBuilder {
         files.set('OEBPS/toc.ncx', this.writeNcx(book, navItems));
         files.set('OEBPS/content.opf', this.writePackage(book, chapters, vertical));
         return this.zipFiles(files, book.modified);
+    }
+
+    writeTranslatorLine({ translators = [], language }) {
+        if (translators.length === 0) {
+            return '';
+        }
+        const names = translators.join('、');
+        const label = TRANSLATOR_LABELS[language];
+        return `<p>${xhtmlWriter.escapeText(label ? `${names}　${label}` : `Translated by ${translators.join(', ')}`)}</p>`;
     }
 
     // A note's marker and the note can land in different chapters once a text is
@@ -180,6 +192,12 @@ export class EpubBuilder {
             ...book.images.map((image, index) => `<item id="i${index + 1}" href="${xhtmlWriter.escapeAttribute(image.path)}" media-type="${this.findMediaType(image.path)}"/>`),
         ];
         const spine = ['<itemref idref="title"/>', ...chapters.map((_, index) => `<itemref idref="c${index + 1}"/>`), '<itemref idref="colophon"/>'];
+        const translators = (book.translators ?? [])
+            .map(
+                (name, index) =>
+                    `<dc:contributor id="translator-${index + 1}">${xhtmlWriter.escapeText(name)}</dc:contributor>\n<meta refines="#translator-${index + 1}" property="role" scheme="marc:relators">trl</meta>\n`,
+            )
+            .join('');
         const rights = book.rights ? `<dc:rights>${xhtmlWriter.escapeText(book.rights)}</dc:rights>` : '';
         const description = book.description ? `<dc:description>${xhtmlWriter.escapeText(book.description)}</dc:description>` : '';
         return `<?xml version="1.0" encoding="utf-8"?>
@@ -188,7 +206,7 @@ export class EpubBuilder {
 <dc:identifier id="uid">${xhtmlWriter.escapeText(book.identifier)}</dc:identifier>
 <dc:title>${xhtmlWriter.escapeText(book.title)}</dc:title>
 <dc:creator>${xhtmlWriter.escapeText(book.author)}</dc:creator>
-<dc:language>${book.language}</dc:language>
+${translators}<dc:language>${book.language}</dc:language>
 <dc:date>${book.published}</dc:date>
 <dc:publisher>NovelGlide</dc:publisher>
 ${rights}${description}<meta property="dcterms:modified">${modified}</meta>

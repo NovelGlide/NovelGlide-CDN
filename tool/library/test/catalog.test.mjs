@@ -43,10 +43,30 @@ describe('catalog', () => {
         );
     });
 
-    it('refuses translations', () => {
+    function translated(died, published, translators = ['yosano']) {
+        const catalog = minimal();
+        catalog.authors.yosano = { name: { ja: '与謝野晶子' }, country: 'JP', died };
+        Object.assign(catalog.books[0], { translators, published });
+        return catalog;
+    }
+
+    it('accepts a translation whose translator passes the rule, and names the translator', () => {
+        const catalog = translated(1942, 1938);
+        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
+        assert.deepEqual(libraryCatalog.listEditions(catalog, 'ja')[0].translators, ['与謝野晶子']);
+    });
+
+    it('refuses a translation whose translator fails the rule or is unknown', () => {
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1965, 1920)), /translator "yosano" \(rule 3\): .*rule 1/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1950, 1938)), /translator "yosano" \(rule 3\): .*rule 2/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1942, 1938, ['nobody'])), /translator "nobody" is not in "authors"/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1942, 1938, [])), /at least one id/);
+    });
+
+    it('refuses the singular "translator", which would skip the check', () => {
         const catalog = minimal();
         catalog.books[0].translator = 'someone';
-        assert.throws(() => libraryCatalog.checkCatalog(catalog), /translations/);
+        assert.throws(() => libraryCatalog.checkCatalog(catalog), /"translator" is not a field/);
     });
 });
 

@@ -15,6 +15,12 @@ import { LibraryBuildError } from './library_build_error.mjs';
 const USER_AGENT = 'NovelGlideLibraryBuild/1.0 (+https://github.com/NovelGlide/NovelGlide-CDN)';
 const PAUSE_MS = 1000;
 const ATTEMPTS = 4;
+// Wikimedia answers 429 for a while once an address has asked too often, and
+// its Retry-After can be as short as a second, so a 429 gets more tries with
+// longer waits than a server error does.
+const RATE_LIMIT_ATTEMPTS = 10;
+const RATE_LIMIT_WAIT_FACTOR = 5;
+const MAX_WAIT_FACTOR = 60;
 const TIMEOUT_MS = 60_000;
 
 export class Downloader {
@@ -50,7 +56,9 @@ export class Downloader {
 
     async downloadAsync(url) {
         let lastError;
-        for (let attempt = 1; attempt <= ATTEMPTS; attempt += 1) {
+        let attempts = ATTEMPTS;
+        for (let attempt = 1; attempt <= attempts; attempt += 1) {
+            let wait = this.pauseMs * 2 ** attempt;
             await this.waitForHostAsync(url);
             try {
                 const response = await this.fetchFn(url, {
@@ -64,12 +72,23 @@ export class Downloader {
                 if (response.status < 500 && response.status !== 429) {
                     break;
                 }
+                if (response.status === 429) {
+                    attempts = RATE_LIMIT_ATTEMPTS;
+                    wait = this.findRateLimitWait(response, attempt);
+                }
             } catch (error) {
                 lastError = new LibraryBuildError(`${url}: ${error.message}`);
             }
-            await sleep(this.pauseMs * 2 ** attempt);
+            await sleep(wait);
         }
         throw lastError;
+    }
+
+    // How long to wait after a 429: what the server asks for, or longer on
+    // each try, whichever is more, up to MAX_WAIT_FACTOR pauses.
+    findRateLimitWait(response, attempt) {
+        const asked = (Number(response.headers.get('retry-after')) || 0) * 1000;
+        return Math.min(Math.max(asked, this.pauseMs * RATE_LIMIT_WAIT_FACTOR * attempt), this.pauseMs * MAX_WAIT_FACTOR);
     }
 
     async waitForHostAsync(url) {
