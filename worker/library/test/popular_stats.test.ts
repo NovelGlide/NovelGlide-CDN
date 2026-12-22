@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 
+import { deployConfigWriter } from '../scripts/write_deploy_config.mjs';
 import { DownloadStatsSource } from '../src/download_stats_source.ts';
 import { PopularStatsJob } from '../src/popular_stats_job.ts';
 
@@ -56,7 +58,15 @@ describe('PopularStatsJob', () => {
         assert.equal(requests.length, 1);
         assert.equal(requests[0].url, 'https://api.cloudflare.com/client/v4/accounts/account/analytics_engine/sql');
         assert.deepEqual(requests[0].init.headers, { authorization: 'Bearer token' });
+        // The query reads the dataset the Worker is bound to.
+        const { analytics_engine_datasets: datasets } = deployConfigWriter.readJsonc(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
+        assert.ok((requests[0].init.body as string).includes(`FROM ${datasets[0].dataset}\n`));
         assert.match(requests[0].init.body as string, /SUM\(_sample_interval\)[\s\S]*INTERVAL '30' DAY/);
+    });
+
+    it('says why Analytics Engine refused the query', async () => {
+        const { error } = await runJobAsync(sourceAnswering(() => new Response('unknown table', { status: 422 })));
+        assert.match((error as Error).message, /422: unknown table/);
     });
 
     it('fails and keeps the old files when the counts cannot be read', async () => {

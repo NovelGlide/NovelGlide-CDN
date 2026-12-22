@@ -4,6 +4,10 @@
 import { BookDownloads } from './book_downloads.ts';
 import { DownloadStatsError } from './download_stats_error.ts';
 
+const TIMEOUT_MS = 30 * 1000;
+// Enough of an error answer to tell a bad query from a bad token.
+const ERROR_TEXT_LENGTH = 200;
+
 export class DownloadStatsSource {
     constructor(
         private readonly _accountId: string | undefined,
@@ -18,6 +22,7 @@ export class DownloadStatsSource {
         }
         const response = await this._fetch(`https://api.cloudflare.com/client/v4/accounts/${this._accountId}/analytics_engine/sql`, {
             method: 'POST',
+            signal: AbortSignal.timeout(TIMEOUT_MS),
             headers: { authorization: `Bearer ${this._apiToken}` },
             body: [
                 'SELECT blob1 AS language, blob2 AS id, SUM(_sample_interval) AS downloads',
@@ -28,7 +33,7 @@ export class DownloadStatsSource {
             ].join('\n'),
         });
         if (!response.ok) {
-            throw new DownloadStatsError(`Analytics Engine answered ${response.status}`);
+            throw new DownloadStatsError(`Analytics Engine answered ${response.status}: ${(await response.text()).slice(0, ERROR_TEXT_LENGTH)}`);
         }
         return this.parseRows(await response.json());
     }
