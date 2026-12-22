@@ -4977,6 +4977,7 @@ no shit	intj	2bceb3dc5228	廢話	model:claude-opus-5-6	draft
 all at once	adv	41f2a1bbb331	突然、忽然、冷不防	model:claude-opus-5-6	draft
 all at once	adv	5617da1a5acf	同時、一起	model:claude-opus-5-6	draft
 at once	adv	389d3ba19c6b	同時、一起	model:claude-opus-5-6	draft
+come to a head	verb	86cae7b8b530	白熱化	model:claude-opus-5-6	draft
 come to a head	verb	527ca25700a9	瓜熟蒂落	model:claude-opus-5-6	draft
 talking head	noun	88df5900e220	名嘴	model:claude-opus-5-6	draft
 used to	adj	8386a54af800	習慣、適應	model:claude-opus-5-6	draft
@@ -5112,6 +5113,7 @@ pay off	verb	8298cd03f19f	付清、償還	model:claude-opus-5-6	draft
 forget it	phrase	ea20f1a5abf6	休想	model:claude-opus-5-6	draft
 everybody and his brother	pron	1baeb31d2a5a	所有人	model:claude-opus-5-6	draft
 change of heart	noun	171f7814067d	回心轉意	model:claude-opus-5-6	draft
+by far	prep_phrase	a39abca9cf14	遠遠、絕對	model:claude-opus-5-6	draft
 who knows	phrase	3d07452b4cb2	天曉得	model:claude-opus-5-6	draft
 who knows	phrase	c9dc09ea1b21	說不定	model:claude-opus-5-6	draft
 make eyes	verb	f3f5850b1f29	眉目傳情	model:claude-opus-5-6	draft
@@ -5240,6 +5242,7 @@ response	noun	348ec383112c	回答、答覆、回應	model:claude-opus-5-6	draft
 cancel	verb	37f908d5660c	註銷	model:claude-opus-5-6	draft
 argument	noun	1711c071218e	論點、論據、理由	model:claude-opus-5-6	draft
 argument	noun	ca480df1b2b3	論證	model:claude-opus-5-6	draft
+principal	adj	469ace2a2f05	主	model:claude-opus-5-6	draft
 turkey	noun	29817744e7af	火雞	model:claude-opus-5-6	draft
 turkey	noun	2e3bc5fbf6ba	火雞	model:claude-opus-5-6	draft
 clinic	noun	2ab8ce22c527	門診	model:claude-opus-5-6	draft
@@ -5417,6 +5420,7 @@ determined	adj	0cbb543a91df	堅決	model:claude-opus-5-6	draft
 blown	adj	dd0bfb499fb1	鼓脹、脹氣	model:claude-opus-5-6	draft
 blown	adj	6070d1765c08	氣喘吁吁	model:claude-opus-5-6	draft
 hail	noun	772111c20787	冰雹	model:claude-opus-5-6	draft
+hail	noun	01beaae768c6	槍林彈雨	model:claude-opus-5-6	draft
 unhappy	adj	2e3af31f6306	不滿	model:claude-opus-5-6	draft
 booth	noun	93a6ba16cf4d	棚子、帳篷	model:claude-opus-5-6	draft
 pour	verb	2ee4a3fb9c92	傾吐、宣洩、傾注	model:claude-opus-5-6	draft
@@ -5452,6 +5456,7 @@ ouch	intj	02ec665a19f9	哎喲	model:claude-opus-5-6	draft
 ouch	intj	e2dcca7606d3	哎喲	model:claude-opus-5-6	draft
 nearby	adv	8d6cbabf53bc	附近	model:claude-opus-5-6	draft
 drank	noun	f0c7c848c4b5	酒、飲料	model:claude-opus-5-6	draft
+Jonathan	noun	f9b01eafc984	紅玉	model:claude-opus-5-6	draft
 Jonathan	noun	82879b116411	美國佬	model:claude-opus-5-6	draft
 Jonathan	noun	bf3c13c9727f	陰莖	model:claude-opus-5-6	draft
 benefit	noun	47729df66cf4	保險金、給付、津貼	model:claude-opus-5-6	draft
@@ -5530,6 +5535,9 @@ lousy	adj	3731c81b32a4	骯髒、髒亂	model:claude-opus-5-6	draft
 existence	noun	098e7cdf9059	存在、實在	model:claude-opus-5-6	draft
 belly	noun	98fb6e936ef7	胃、肚子	model:claude-opus-5-6	draft
 belly	noun	f610e076fa27	子宮、肚子	model:claude-opus-5-6	draft
+foster	adj	5d047e77b013	寄養	model:claude-opus-5-6	draft
+foster	adj	713d433d08c8	寄養	model:claude-opus-5-6	draft
+foster	adj	15cd770e66c1	寄養	model:claude-opus-5-6	draft
 returning	noun	5816c24bbdcf	歸來、返回、回來	model:claude-opus-5-6	draft
 ward	noun	9a3e2f8df5ee	看守、守衛、守望	model:claude-opus-5-6	draft
 ward	noun	5b650cd306ac	監護、看管	model:claude-opus-5-6	draft
@@ -5581,6 +5589,7 @@ traveling	noun	547a9cac3e7b	旅行、旅遊	model:claude-opus-5-6	draft
 traveling	adj	713a89eb36ed	旅行、巡迴、隨行	model:claude-opus-5-6	draft
 x	num	259001aa89a5	若干	model:claude-opus-5-6	draft
 X	num	61c72091adc8	未知數	model:claude-opus-5-6	draft
+X	noun	24942b651db3	叉	model:claude-opus-5-6	draft
 impact	noun	dbf2d3bce4b6	碰撞、撞擊	model:claude-opus-5-6	draft
 impact	noun	93be0e95c5d3	壓迫、擠壓	model:claude-opus-5-6	draft
 relief	noun	b32c5e2e91c4	寬慰、如釋重負、解脫	model:claude-opus-5-6	draft
@@ -5682,6 +5691,7 @@ geez	intj	3b6b85c1ff7e	哎呀	model:claude-opus-5-6	draft
 geez	noun	b7950460763c	老兄、大哥	model:claude-opus-5-6	draft
 gene	noun	2087a4f47fcc	基因	model:claude-opus-5-6	draft
 shed	verb	ebb6e26cf1ba	擺脫、脫落、去除	model:claude-opus-5-6	draft
+shed	verb	6c6950419144	流	model:claude-opus-5-6	draft
 shed	verb	1c49437c4b0b	散發、放射、投射	model:claude-opus-5-6	draft
 minor	adj	686dece6da92	次要、輕微	model:claude-opus-5-6	draft
 minor	adj	d50d38f85960	未成年	model:claude-opus-5-6	draft
@@ -5797,6 +5807,7 @@ testify	verb	279102938b48	證明、證實	model:claude-opus-5-6	draft
 studied	adj	06ea1c44b692	刻意、做作、深思熟慮	model:claude-opus-5-6	draft
 studied	adj	62008b6ba545	博學、精通、飽學	model:claude-opus-5-6	draft
 walker	noun	789779c80ccf	行人	model:claude-opus-5-6	draft
+pin	noun	fb4da1b058a7	大頭針	model:claude-opus-5-6	draft
 pin	noun	6b76485bd9ca	插銷、栓	model:claude-opus-5-6	draft
 imagined	adj	94be5ab84f64	想像、假想	model:claude-opus-5-6	draft
 drill	verb	2ae3ccaa693d	操練、演練、練習	model:claude-opus-5-6	draft
@@ -6001,6 +6012,7 @@ elder	noun	fe43fddfd76d	老人、長者	model:claude-opus-5-6	draft
 beard	noun	79b7031d6256	鬍子、鬍鬚	model:claude-opus-5-6	draft
 beard	noun	f2da80578c8e	鬚、觸鬚	model:claude-opus-5-6	draft
 salary	verb	51c81a9cce43	支薪	model:claude-opus-5-6	draft
+disturb	verb	901d5314a9ed	改變	model:claude-opus-5-6	draft
 pro	noun	f052177073a8	優點、好處	model:claude-opus-5-6	draft
 pro	prep	9356d0f66c30	贊成、支持	model:claude-opus-5-6	draft
 maintain	verb	5b73cc4f0119	主張、堅稱	model:claude-opus-5-6	draft
@@ -6027,6 +6039,7 @@ colleague	verb	b36e474ebb0e	聯合、結盟	model:claude-opus-5-6	draft
 warehouse	noun	056012a54fb0	倉庫、貨倉	model:claude-opus-5-6	draft
 warehouse	verb	f21dd4e0a0ac	入庫	model:claude-opus-5-6	draft
 hostage	noun	72c2ccd83c0f	人質	model:claude-opus-5-6	draft
+hostage	noun	7f74424ca158	牽制、顧忌	model:claude-opus-5-6	draft
 shore	noun	76dbfdf91d82	陸地	model:claude-opus-5-6	draft
 shore	noun	2bc83deb7ad0	支柱	model:claude-opus-5-6	draft
 visitor	noun	1054391a3ed1	訪客、遊客	model:claude-opus-5-6	draft
@@ -6074,6 +6087,7 @@ raw	adj	11a2aa97aa8d	生食	model:claude-opus-5-6	draft
 raw	adj	c6279deccd10	天然、原始	model:claude-opus-5-6	draft
 muscle	noun	3ff22cf51ef8	肌肉	model:claude-opus-5-6	draft
 muscle	noun	6782f62aed13	肌肉	model:claude-opus-5-6	draft
+management	noun	8a4342a516f1	高層	model:claude-opus-5-6	draft
 management	noun	89af1cbbfb8d	管理、運用	model:claude-opus-5-6	draft
 assignment	noun	282dcb661218	歸類、分類	model:claude-opus-5-6	draft
 blonde	adj	4fa36072fbd6	傻氣	model:claude-opus-5-6	draft
@@ -6145,6 +6159,7 @@ potato	noun	049006f143ae	馬鈴薯	model:claude-opus-5-6	draft
 wicked	adj	cf34213246a0	猛烈、凜冽、嚴酷	model:claude-opus-5-6	draft
 resource	noun	b3341ae95028	機智	model:claude-opus-5-6	draft
 resource	noun	053c7bea1284	資源、教材	model:claude-opus-5-6	draft
+native	adj	a156b5be6d26	本國	model:claude-opus-5-6	draft
 Native	adj	9d5fcd5b5920	原住民、土著	model:claude-opus-5-6	draft
 poetry	noun	193135ed1d9e	詩歌	model:claude-opus-5-6	draft
 multiple	det	f7a412e1deb9	許多、多重	model:claude-opus-5-6	draft
@@ -6199,6 +6214,7 @@ norman	noun	1312eaccf1ae	普通人	model:claude-opus-5-6	draft
 Norman	noun	90b903d3d389	諾曼人	model:claude-opus-5-6	draft
 mount	noun	f892d64d42f8	山、山丘	model:claude-opus-5-6	draft
 battery	noun	100be318349f	電池	model:claude-opus-5-6	draft
+battery	noun	f54cf379fed6	電池	model:claude-opus-5-6	draft
 battery	noun	db7d9f79371e	電量、電力、電	model:claude-opus-5-6	draft
 dessert	noun	dc62c34d5df1	甜點	model:claude-opus-5-6	draft
 motel	noun	df89548c3c04	汽車旅館	model:claude-opus-5-6	draft
@@ -6356,6 +6372,7 @@ radar	noun	c62f3b9dfc4f	雷達	model:claude-opus-5-6	draft
 prosecutor	noun	20721e8a99c6	起訴人	model:claude-opus-5-6	draft
 amber	noun	ffa974844f70	黃燈	model:claude-opus-5-6	draft
 vast	adj	3e765d4026ce	巨大、廣大、龐大	model:claude-opus-5-6	draft
+vast	noun	ae96e2a7e18a	廣漠	model:claude-opus-5-6	draft
 owned	adj	d3a01a221f71	擁有	model:claude-opus-5-6	draft
 cookie	noun	c434a97737f2	餅乾	model:claude-opus-5-6	draft
 finest	noun	2357649bc084	警察	model:claude-opus-5-6	draft
@@ -6546,6 +6563,7 @@ diary	noun	9e71cb88316a	行事曆、記事本	model:claude-opus-5-6	draft
 fucker	noun	3ad5c27b38f0	混蛋、王八蛋	model:claude-opus-5-6	draft
 fucker	noun	b6c399496411	傢伙、混帳	model:claude-opus-5-6	draft
 wagon	noun	ed933fdb4cde	手推車	model:claude-opus-5-6	draft
+wagon	noun	002ef0beab7c	車廂、貨車	model:claude-opus-5-6	draft
 audition	noun	755d288b167d	聽、聽覺	model:claude-opus-5-6	draft
 mitch	verb	5a335dde90db	蹺課、逃學	model:claude-opus-5-6	draft
 bacon	noun	2d8a27b3d42c	培根	model:claude-opus-5-6	draft
@@ -6560,6 +6578,8 @@ burst	verb	bb54ec9c73dc	弄破	model:claude-opus-5-6	draft
 burst	verb	4b166f6ccc50	撕開	model:claude-opus-5-6	draft
 interfere	verb	34f02e992202	干涉	model:claude-opus-5-6	draft
 chanting	noun	7f5827ad4b3d	吟唱	model:claude-opus-5-6	draft
+dammit	noun	dde26ac74f3f	一丁點	model:claude-opus-5-6	draft
+registered	adj	1d6ae590d044	登記、註冊	model:claude-opus-5-6	draft
 registered	adj	ed302c2e80e9	掛號	model:claude-opus-5-6	draft
 sunny	adj	08b07060faa8	晴朗、陽光普照	model:claude-opus-5-6	draft
 sunny	adj	18fb8b9d576d	向陽	model:claude-opus-5-6	draft
@@ -6706,6 +6726,7 @@ candidate	noun	7e2cf2c99c2f	人選、候選人	model:claude-opus-5-6	draft
 candidate	noun	f87661ba0309	考生	model:claude-opus-5-6	draft
 lance	noun	047e8db56669	長槍	model:claude-opus-5-6	draft
 bloke	noun	f935e1a063c3	硬漢、男子漢	model:claude-opus-5-6	draft
+bloke	noun	dc2e307d8a99	大老粗	model:claude-opus-5-6	draft
 explode	verb	4f5655e73e5a	炸毀、引爆	model:claude-opus-5-6	draft
 explode	verb	dc1cdc7cba15	爆發、發火、大發雷霆	model:claude-opus-5-6	draft
 immediate	adj	ed0694f321d6	直接、緊鄰	model:claude-opus-5-6	draft
@@ -6987,6 +7008,7 @@ rear	verb	50e8f03d9402	飼養、畜養	model:claude-opus-5-6	draft
 rear	verb	b3340c76992e	直立	model:claude-opus-5-6	draft
 banana	noun	6c9e9fda0c21	香蕉	model:claude-opus-5-6	draft
 banana	noun	5d18da4db1ca	香蕉	model:claude-opus-5-6	draft
+banana	noun	16d61d4004e3	香蕉	model:claude-opus-5-6	draft
 chap	noun	9ba6db0ccb7c	小孩、孩子	model:claude-opus-5-6	draft
 chap	verb	9a7486b94340	皸裂、龜裂	model:claude-opus-5-6	draft
 dated	adj	c64dff07c64a	過時、陳舊	model:claude-opus-5-6	draft
@@ -7041,6 +7063,7 @@ aircraft	noun	3377ef1834c3	飛機	model:claude-opus-5-6	draft
 hon	noun	a78441224702	親愛的、寶貝	model:claude-opus-5-6	draft
 hon	noun	9a7d13b107c6	親愛的	model:claude-opus-5-6	draft
 hon	intj	9727b2a54c70	齁齁	model:claude-opus-5-6	draft
+Hon	adj	1ec18160be30	可敬	model:claude-opus-5-6	draft
 aggressive	adj	f56cc15763d6	好鬥、咄咄逼人	model:claude-opus-5-6	draft
 aggressive	adj	9acb7fd61db1	積極、激進	model:claude-opus-5-6	draft
 pale	adj	9e6d804b634d	蒼白、慘白	model:claude-opus-5-6	draft
@@ -7275,11 +7298,13 @@ accidentally	adv	90fbfbae2551	意外、不小心	model:claude-opus-5-6	draft
 accidentally	adv	f07d97395ccf	不小心	model:claude-opus-5-6	draft
 importance	noun	0ba8b61c0a63	地位、身分	model:claude-opus-5-6	draft
 sweep	verb	e444ab6adeab	搜索、搜查	model:claude-opus-5-6	draft
+blackmail	noun	df73c90c0525	把柄	model:claude-opus-5-6	draft
 pacific	adj	f131aa45a407	平靜、寧靜	model:claude-opus-5-6	draft
 Pacific	adj	bd7ea0d0dc27	太平洋	model:claude-opus-5-6	draft
 risky	adj	adf735c84eb9	危險、冒險	model:claude-opus-5-6	draft
 glorious	adj	2c4cbd784df4	美妙	model:claude-opus-5-6	draft
 glorious	adj	88f1452c602b	燦爛、輝煌	model:claude-opus-5-6	draft
+poz	verb	cc4476def7ac	稱讚、誇獎	model:claude-opus-5-6	draft
 possessive	adj	7959d47934c4	所有權、占有	model:claude-opus-5-6	draft
 possessive	adj	9c2e1ef67dd2	所有格	model:claude-opus-5-6	draft
 po	noun	1b5229be9846	尿壺、夜壺	model:claude-opus-5-6	draft
@@ -7315,6 +7340,7 @@ genuine	adj	36a5340a1a3c	純種、原生	model:claude-opus-5-6	draft
 ned	noun	acd09da8c0e3	不良少年	model:claude-opus-5-6	draft
 judging	noun	b793062a32fc	判斷、評判	model:claude-opus-5-6	draft
 warden	noun	03adcaad5d16	管理員	model:claude-opus-5-6	draft
+warden	noun	997a004356d1	院長	model:claude-opus-5-6	draft
 ceiling	noun	a05f747075d3	天花板	model:claude-opus-5-6	draft
 practicing	adj	21c5ef67a8dd	執業、開業	model:claude-opus-5-6	draft
 practicing	adj	78d00981db8b	虔誠	model:claude-opus-5-6	draft
@@ -7323,6 +7349,7 @@ somewhat	adv	00cc019cb0f8	相當、頗	model:claude-opus-5-6	draft
 somewhat	noun	a759b25781c4	些許	model:claude-opus-5-6	draft
 established	adj	f16ccbd5eacc	既有、公認	model:claude-opus-5-6	draft
 established	adj	52b27f49ed6b	知名	model:claude-opus-5-6	draft
+established	adj	f5477bbc6bee	國教	model:claude-opus-5-6	draft
 attempted	adj	f86ec8b3586b	未遂、企圖	model:claude-opus-5-6	draft
 zombie	noun	4b0dfb65de89	行屍走肉	model:claude-opus-5-6	draft
 gathering	noun	00860c4714d8	聚會、集會	model:claude-opus-5-6	draft
@@ -7458,6 +7485,7 @@ element	noun	251b82da3e01	元素、化學元素	model:claude-opus-5-6	draft
 broadcast	adj	b57c6311d84d	撒播、散布	model:claude-opus-5-6	draft
 broadcast	adj	55b221b25c00	廣播、播送	model:claude-opus-5-6	draft
 broadcast	adj	623f30a5acbd	廣播	model:claude-opus-5-6	draft
+spray	noun	31db7cd76d3c	水花	model:claude-opus-5-6	draft
 spray	noun	7ecac607f72d	一陣	model:claude-opus-5-6	draft
 ninja	noun	ba2bf74b2dcf	高手、忍者	model:claude-opus-5-6	draft
 ninja	noun	9d457dd61f69	忍者	model:claude-opus-5-6	draft
@@ -7943,6 +7971,7 @@ ruled	adj	ceee56be7d01	劃線	model:claude-opus-5-6	draft
 ruled	adj	c7146b934f37	直紋	model:claude-opus-5-6	draft
 disguise	noun	ae3133a644a5	偽裝、喬裝	model:claude-opus-5-6	draft
 bicycle	noun	68146d637d7e	腳踏車、自行車	model:claude-opus-5-6	draft
+bicycle	noun	b8f9b3f6a9fa	腳踏車	model:claude-opus-5-6	draft
 inviting	adj	ee10007610e8	誘人	model:claude-opus-5-6	draft
 inviting	noun	644f578c8f61	邀請	model:claude-opus-5-6	draft
 pregnancy	noun	b031d5d5abd6	懷孕、妊娠	model:claude-opus-5-6	draft
@@ -8397,6 +8426,7 @@ conquer	verb	ffbaba427f23	征服、攻克、攻占	model:claude-opus-5-6	draft
 unpleasant	adj	67018c16d13c	討厭、不舒服	model:claude-opus-5-6	draft
 jealousy	noun	bb6f739461de	嫉妒、妒忌、吃醋	model:claude-opus-5-6	draft
 lifted	adj	9907d1c3f9f3	抬高	model:claude-opus-5-6	draft
+lifted	adj	b2f8f2a9f91b	失竊	model:claude-opus-5-6	draft
 toxic	adj	d9c9436b903f	病危、病重	model:claude-opus-5-6	draft
 toxic	adj	22279d60731e	有害、惡劣	model:claude-opus-5-6	draft
 broadway	noun	0020c156284b	大順	model:claude-opus-5-6	draft
@@ -8516,6 +8546,7 @@ condom	noun	1add030b77ef	保險套	model:claude-opus-5-6	draft
 invention	noun	03fd90381708	發明	model:claude-opus-5-6	draft
 invention	noun	a374ac4886c1	創造力	model:claude-opus-5-6	draft
 explaining	noun	aa774b4a916b	解釋、說明	model:claude-opus-5-6	draft
+replacement	noun	5357cb19f320	替代品	model:claude-opus-5-6	draft
 replacement	noun	2b859235e20f	更換、替換	model:claude-opus-5-6	draft
 bombing	noun	7fbfe53c9c3e	轟炸	model:claude-opus-5-6	draft
 kicks	noun	e25f84e73e6f	鞋子、球鞋	model:claude-opus-5-6	draft
@@ -8833,6 +8864,8 @@ accusing	noun	6e3ac44cb67b	指責、指控	model:claude-opus-5-6	draft
 weekends	adv	b0e0c408e424	週末	model:claude-opus-5-6	draft
 humiliated	adj	392c24f29ed2	受辱、蒙羞、丟臉	model:claude-opus-5-6	draft
 serene	adj	3b316d4652c6	平靜、安詳、寧靜	model:claude-opus-5-6	draft
+serene	adj	2fd612448cc9	尊貴	model:claude-opus-5-6	draft
+submit	verb	e05a9e6efbac	交出	model:claude-opus-5-6	draft
 supervisor	noun	1b1b17181f43	主管、督導	model:claude-opus-5-6	draft
 sniffing	noun	c71ddfeddabf	嗅	model:claude-opus-5-6	draft
 tearing	adj	117767dd67d4	巨大	model:claude-opus-5-6	draft
@@ -8862,6 +8895,7 @@ shan	adj	86b1d970b7e4	苛刻	model:claude-opus-5-6	draft
 shan	adj	99205e93c0f9	差勁、劣質	model:claude-opus-5-6	draft
 Shan	adj	9aa48cf4b66b	撣族	model:claude-opus-5-6	draft
 globe	noun	df289495abec	眼球	model:claude-opus-5-6	draft
+globe	noun	29a20c0f1b66	燈罩	model:claude-opus-5-6	draft
 peak	noun	a4c12352da0f	尖端、頂端、帽簷	model:claude-opus-5-6	draft
 peak	noun	6843f08510ac	高峰、頂點	model:claude-opus-5-6	draft
 peak	noun	b9c05e29a8d0	山頂、山峰、頂峰	model:claude-opus-5-6	draft
@@ -9034,6 +9068,7 @@ cardinal	adj	81070e631d92	基數	model:claude-opus-5-6	draft
 altar	noun	a693867a2c36	祭壇	model:claude-opus-5-6	draft
 conviction	noun	c160a5c173a0	定罪	model:claude-opus-5-6	draft
 conviction	noun	ceee1cbf3fff	確信、信念、堅信	model:claude-opus-5-6	draft
+jelly	noun	7c022d1e2eae	果醬	model:claude-opus-5-6	draft
 thrill	verb	6505dcab14dd	激動、興奮	model:claude-opus-5-6	draft
 thrill	verb	d0e50f158c91	顫抖、顫動	model:claude-opus-5-6	draft
 thrill	noun	2f0aeb5c627d	顫慄、戰慄、激動	model:claude-opus-5-6	draft
@@ -9042,6 +9077,7 @@ lounge	noun	5cc695f8524a	慵懶	model:claude-opus-5-6	draft
 zip	noun	8a4d74fee6d8	活力、精力、幹勁	model:claude-opus-5-6	draft
 zip	noun	4e8d8bcfd880	拉鍊	model:claude-opus-5-6	draft
 dimension	noun	ce2cb5602c76	面向、層面	model:claude-opus-5-6	draft
+choke	verb	36351e1b1851	勒住	model:claude-opus-5-6	draft
 choke	verb	b6aa1613d017	堵塞、阻塞	model:claude-opus-5-6	draft
 backing	noun	3419fa3a33db	支持、資助、贊助	model:claude-opus-5-6	draft
 backing	noun	5e387e5392d6	背襯	model:claude-opus-5-6	draft
@@ -9313,6 +9349,7 @@ panicked	adj	119f711e04a1	驚慌、恐慌、慌張	model:claude-opus-5-6	draft
 diving	noun	a9ecb5569512	跳水、俯衝	model:claude-opus-5-6	draft
 diving	noun	83f5ae075904	潛水	model:claude-opus-5-6	draft
 generator	noun	67421d0f4324	基音	model:claude-opus-5-6	draft
+federation	noun	233bbd6f5610	聯合	model:claude-opus-5-6	draft
 federation	noun	dff29982f18f	聯盟、協會	model:claude-opus-5-6	draft
 arresting	adj	b8ab904d185d	引人注目、扣人心弦	model:claude-opus-5-6	draft
 printed	adj	75f34a9471f1	印刷、列印	model:claude-opus-5-6	draft
@@ -9415,6 +9452,7 @@ publish	verb	c3b631dfc5e6	出版、發行、刊登	model:claude-opus-5-6	draft
 publish	verb	75dac888aea3	公布、發布、發表	model:claude-opus-5-6	draft
 publish	verb	ecc725da4514	出版、發行	model:claude-opus-5-6	draft
 cheeks	noun	39036caee7d5	屁股	model:claude-opus-5-6	draft
+predict	verb	739080b865c2	預測	model:claude-opus-5-6	draft
 predict	verb	a3a9eb32ccc8	預測、預言	model:claude-opus-5-6	draft
 confront	verb	16fec16475a5	面對、對峙、對抗	model:claude-opus-5-6	draft
 confront	verb	701628fdb36d	面對、處理、正視	model:claude-opus-5-6	draft
@@ -9632,6 +9670,7 @@ shovel	noun	a44f851249ee	鏟子、鐵鍬、鍬	model:claude-opus-5-6	draft
 artistic	adj	c14c6aacc84b	藝術	model:claude-opus-5-6	draft
 artistic	adj	d17e65d89c07	美觀、優美	model:claude-opus-5-6	draft
 ferry	verb	4ad340294fe8	運送、載運	model:claude-opus-5-6	draft
+ferry	verb	23a5b735ab44	搬運	model:claude-opus-5-6	draft
 ferry	verb	38dee60b9f89	擺渡、渡	model:claude-opus-5-6	draft
 portal	noun	96fa35f7d772	入口、大門、門戶	model:claude-opus-5-6	draft
 atomic	adj	82c9bab3eaff	原子	model:claude-opus-5-6	draft
@@ -9640,6 +9679,7 @@ atomic	adj	302137b73433	猛烈	model:claude-opus-5-6	draft
 claiming	noun	6f5e64285523	主張、聲稱、索取	model:claude-opus-5-6	draft
 defensive	adj	7c178528bab2	防禦、防衛	model:claude-opus-5-6	draft
 defensive	adj	6698a5b29464	防禦	model:claude-opus-5-6	draft
+defensive	adj	e49799afacc6	防禦、謹慎	model:claude-opus-5-6	draft
 sensation	noun	12bbaf33e31e	感覺、知覺	model:claude-opus-5-6	draft
 fugitive	adj	a5d0034e5363	逃亡、在逃	model:claude-opus-5-6	draft
 fugitive	adj	3b906265fe42	短暫	model:claude-opus-5-6	draft
@@ -9691,6 +9731,7 @@ cosmic	adj	6e0a3b578b40	宇宙	model:claude-opus-5-6	draft
 cosmic	adj	37b71c7905d1	浩瀚、無垠	model:claude-opus-5-6	draft
 cosmic	adj	c536b104e6ee	玄妙、超自然	model:claude-opus-5-6	draft
 intellectual	adj	fe4efda704c2	智力、智能	model:claude-opus-5-6	draft
+intellectual	adj	c3363b886795	聰慧	model:claude-opus-5-6	draft
 intellectual	adj	a8b7ae0c98b2	知性	model:claude-opus-5-6	draft
 vomit	verb	3a4a0df58242	嘔吐	model:claude-opus-5-6	draft
 vomit	verb	968f283a489d	噴發、傾吐	model:claude-opus-5-6	draft
@@ -9698,6 +9739,7 @@ warmth	noun	e2c7bdfae983	溫暖、暖意	model:claude-opus-5-6	draft
 warmth	noun	7a3d3b4ce6bb	熱情、親切、溫情	model:claude-opus-5-6	draft
 warmth	noun	a04f9048baa9	熱烈、熱忱	model:claude-opus-5-6	draft
 associated	adj	9db8f4986121	相關	model:claude-opus-5-6	draft
+associated	adj	f39a80f32667	關聯、聯營	model:claude-opus-5-6	draft
 overwhelming	adj	d570435e7936	勢不可當、壓倒性	model:claude-opus-5-6	draft
 overwhelming	adj	06f709375d3f	強烈、巨大	model:claude-opus-5-6	draft
 overwhelming	adj	c1c67619bb80	極度、極端	model:claude-opus-5-6	draft
@@ -9958,6 +10000,7 @@ surgical	adj	7a1a7c5ff199	拖沓	model:claude-opus-5-6	draft
 purely	adv	772e3f7a1c00	完全、真正	model:claude-opus-5-6	draft
 purely	adv	a8dbf3e0d837	純粹、單純、僅僅	model:claude-opus-5-6	draft
 purely	adv	9feb881a181b	純潔、清白	model:claude-opus-5-6	draft
+temptation	noun	651d811fe888	誘惑	model:claude-opus-5-6	draft
 temptation	noun	5337a3e7bdff	誘惑	model:claude-opus-5-6	draft
 elderly	adj	31e25c34720a	老舊、陳舊	model:claude-opus-5-6	draft
 elderly	noun	f4b5c27f3b36	老年人、長者、老人	model:claude-opus-5-6	draft
@@ -10036,6 +10079,7 @@ Scottish	adj	1ffd80f31b2a	蘇格蘭	model:claude-opus-5-6	draft
 cunning	adj	5e2722b8921e	可愛	model:claude-opus-5-6	draft
 cunning	noun	01bd4de5271c	技巧、巧妙、熟練	model:claude-opus-5-6	draft
 knot	noun	a3c395e22158	結、繩結	model:claude-opus-5-6	draft
+knot	noun	3d1d0509be9c	糾結	model:claude-opus-5-6	draft
 granddad	noun	2e775fbff9f0	爺爺、阿公、外公	model:claude-opus-5-6	draft
 granddad	noun	1a2ddb0728ae	老頭、老頭子、老爺爺	model:claude-opus-5-6	draft
 massacre	noun	f9bd411ac37d	慘敗、大敗	model:claude-opus-5-6	draft
@@ -10200,6 +10244,7 @@ transform	verb	cd1d32839dc5	改變、轉變、改造	model:claude-opus-5-6	draft
 transform	verb	18ce4af08b7d	變換、轉換	model:claude-opus-5-6	draft
 hospitality	noun	b48d1780bffb	招待、款待	model:claude-opus-5-6	draft
 survey	noun	974466302598	概觀、審視	model:claude-opus-5-6	draft
+hunted	adj	fa67793b358d	驚惶	model:claude-opus-5-6	draft
 cosy	adj	db5dadadf63f	舒適、溫暖	model:claude-opus-5-6	draft
 cosie	adj	44cf1509088c	舒適、溫暖	model:claude-opus-5-6	draft
 gender	noun	97702f6432f3	性別	model:claude-opus-5-6	draft
@@ -10429,6 +10474,7 @@ vile	adj	ab899e0b9442	噁心、可憎	model:claude-opus-5-6	draft
 imaginary	adj	dd3235606813	想像、虛構、假想	model:claude-opus-5-6	draft
 imaginary	adj	ca7c78f54cd0	虛數	model:claude-opus-5-6	draft
 artillery	noun	8975aeb057d2	砲兵	model:claude-opus-5-6	draft
+ping	noun	e312f787eb16	叮、乒	model:claude-opus-5-6	draft
 cereal	noun	0f9781939725	麥片	model:claude-opus-5-6	draft
 zoom	noun	cf063af115da	激增、暴增	model:claude-opus-5-6	draft
 Zoom	verb	c3ce4bfad9eb	視訊	model:claude-opus-5-6	draft
@@ -10659,6 +10705,7 @@ paddy	noun	5acdf3b80387	發脾氣、發火	model:claude-opus-5-6	draft
 retarded	adj	546b73372e11	遲緩	model:claude-opus-5-6	draft
 retarded	adj	f2d2b54c0d93	弱智	model:claude-opus-5-6	draft
 memo	noun	531e5e70f676	備忘錄	model:claude-opus-5-6	draft
+memo	verb	9b90698a1a78	記錄	model:claude-opus-5-6	draft
 driveway	noun	fdb93031d5bc	車道	model:claude-opus-5-6	draft
 funky	adj	bd04852c4f28	另類、古怪、標新立異	model:claude-opus-5-6	draft
 funky	adj	e01b510393f4	不對勁	model:claude-opus-5-6	draft
@@ -10769,6 +10816,7 @@ vanilla	noun	cc45d7ec21dd	香草精、香草	model:claude-opus-5-6	draft
 grape	noun	f46c5ffa9d8a	葡萄	model:claude-opus-5-6	draft
 beacon	noun	489a9ac65724	烽火、狼煙	model:claude-opus-5-6	draft
 beacon	noun	bf45b0e98fc5	航標	model:claude-opus-5-6	draft
+beacon	noun	ef27737fd1a0	地標	model:claude-opus-5-6	draft
 handkerchief	noun	2bd125863b40	領巾	model:claude-opus-5-6	draft
 lighten	verb	cc325fdf7761	照亮	model:claude-opus-5-6	draft
 lighten	verb	da3e096e86d1	發亮	model:claude-opus-5-6	draft
@@ -11060,6 +11108,7 @@ soaked	adj	b5fe0904d887	爛醉、喝醉	model:claude-opus-5-6	draft
 soaked	adj	39626acc2c1b	挨揍	model:claude-opus-5-6	draft
 printing	noun	c557e0029283	印刷	model:claude-opus-5-6	draft
 printing	noun	422630e9f419	印刷品	model:claude-opus-5-6	draft
+printing	noun	27821f84046f	印次	model:claude-opus-5-6	draft
 yuck	noun	d36658023d17	討厭鬼	model:claude-opus-5-6	draft
 shorty	noun	ab8aaa885580	小不點	model:claude-opus-5-6	draft
 shorty	noun	63789386a90a	小孩、小鬼	model:claude-opus-5-6	draft
@@ -11201,6 +11250,7 @@ farming	adj	7e8cf90aadae	農業、農耕	model:claude-opus-5-6	draft
 genuinely	adv	fcbf70cca000	真正、真誠、確實	model:claude-opus-5-6	draft
 rumour	noun	db2b0fe08711	謠言、傳聞、流言	model:claude-opus-5-6	draft
 rumour	verb	1abc24efa046	謠傳、傳說	model:claude-opus-5-6	draft
+kite	noun	e9782b08cbf0	鳶	model:claude-opus-5-6	draft
 kite	noun	962db883f7e2	鳶、老鷹	model:claude-opus-5-6	draft
 rhyme	noun	228ba3816918	韻文	model:claude-opus-5-6	draft
 rhyme	noun	4bb7a41aaa1a	詩、詩歌、詩篇	model:claude-opus-5-6	draft
@@ -11434,6 +11484,7 @@ hostess	noun	648c14a41959	空姐、空中小姐	model:claude-opus-5-6	draft
 sneaky	adj	e0fb3a6a374d	狡猾、滑溜	model:claude-opus-5-6	draft
 sneaky	adj	f2c1dd6c2990	卑鄙、奸詐、狡詐	model:claude-opus-5-6	draft
 sneaky	noun	ae69bc2f4319	竊聽器	model:claude-opus-5-6	draft
+mixture	noun	4ed3a9964063	混合物	model:claude-opus-5-6	draft
 diagnose	verb	af6752e9210b	診斷	model:claude-opus-5-6	draft
 ri	noun	5184febb176b	里	model:claude-opus-5-6	draft
 liberation	noun	7fac7b790177	解放、占領	model:claude-opus-5-6	draft
@@ -12434,6 +12485,7 @@ pry	noun	4495d9705815	窺探、窺視	model:claude-opus-5-6	draft
 sexuality	noun	866fee3a4536	性徵、性	model:claude-opus-5-6	draft
 Br	noun	8ac6fc23a6ee	白俄羅斯人	model:claude-opus-5-6	draft
 considerate	adj	9230f9e7d4d0	深思熟慮、審慎	model:claude-opus-5-6	draft
+sovereign	adj	893ec892e88e	主權	model:claude-opus-5-6	draft
 sovereign	adj	d495ca053ef8	至高無上、獨立自主	model:claude-opus-5-6	draft
 sovereign	adj	6f3fbe51e856	卓越、出類拔萃	model:claude-opus-5-6	draft
 Sovereign	noun	134aa0f5beb9	陛下、君主	model:claude-opus-5-6	draft
@@ -12481,6 +12533,8 @@ departed	adj	14b6e7e6bfa3	已故、去世	model:claude-opus-5-6	draft
 departed	noun	30941d839358	死者	model:claude-opus-5-6	draft
 user	noun	ba046cf455a9	毒蟲	model:claude-opus-5-6	draft
 user	noun	19efea4f9308	用戶	model:claude-opus-5-6	draft
+hu	pron	2339cf1a7d2c	他	model:claude-opus-5-6	draft
+hu	pron	83d9a7a7cb7e	他	model:claude-opus-5-6	draft
 undoubtedly	adv	76906e2111f5	無疑、必定	model:claude-opus-5-6	draft
 Mozart	noun	e20036b54c7b	大師、天才	model:claude-opus-5-6	draft
 dent	noun	447ace7c1090	凹陷	model:claude-opus-5-6	draft
@@ -12540,6 +12594,7 @@ congregation	noun	d61ab6909d60	聚集、集合	model:claude-opus-5-6	draft
 coco	noun	46c420104cfd	椰子	model:claude-opus-5-6	draft
 crisp	adj	8390b3cfdc5e	捲曲、鬈	model:claude-opus-5-6	draft
 crisp	adj	119b88ef57d1	鬆脆	model:claude-opus-5-6	draft
+crisp	adj	47016709ab86	爽脆、硬挺	model:claude-opus-5-6	draft
 flexible	adj	69df9693cfd7	柔順、好說話	model:claude-opus-5-6	draft
 flexible	adj	0f73901ff07e	靈活	model:claude-opus-5-6	draft
 goo	noun	49a65549d89c	肉麻、濫情	model:claude-opus-5-6	draft
@@ -12583,6 +12638,7 @@ seldom	adv	868fb95d80b9	難得	model:claude-opus-5-6	draft
 poetic	adj	a9a2b3c0cb12	詩、詩歌	model:claude-opus-5-6	draft
 poetic	adj	8d6ddd5f9679	浪漫	model:claude-opus-5-6	draft
 poetic	adj	0e23f2afed94	扣人心弦	model:claude-opus-5-6	draft
+hacking	adj	fee7c5e73ef6	斷斷續續	model:claude-opus-5-6	draft
 contaminated	adj	a9e0e81722c7	摻假	model:claude-opus-5-6	draft
 duct	noun	3f01f9256941	管道、導管	model:claude-opus-5-6	draft
 duct	noun	1caa86f83e53	管、導管	model:claude-opus-5-6	draft
@@ -12686,6 +12742,7 @@ meditation	noun	759f21852e89	冥想、打坐、靜坐	model:claude-opus-5-6	draf
 bulk	noun	01cce5980e81	體積、大小	model:claude-opus-5-6	draft
 bulk	noun	5573ef49d7df	龐然大物	model:claude-opus-5-6	draft
 bulk	noun	c77539cd09fa	大部分、大半	model:claude-opus-5-6	draft
+prosecute	verb	33f8157adf3d	起訴、控告	model:claude-opus-5-6	draft
 prosecute	verb	416b99d11a11	訴請	model:claude-opus-5-6	draft
 defined	adj	8f4ee26f975a	明確、清楚	model:claude-opus-5-6	draft
 paw	noun	c002be9c1bf3	手、爪子	model:claude-opus-5-6	draft
@@ -13016,6 +13073,7 @@ hallucination	noun	888c3a8f0166	幻覺、錯覺	model:claude-opus-5-6	draft
 hallucination	noun	477e5dd67db1	幻覺	model:claude-opus-5-6	draft
 golly	intj	2ae66c94c3d5	哎呀	model:claude-opus-5-6	draft
 dandy	noun	088d34f22dcb	極品	model:claude-opus-5-6	draft
+detour	noun	2e1a2dc9aa12	便道	model:claude-opus-5-6	draft
 desperation	noun	67addbc6f3a5	孤注一擲、狗急跳牆	model:claude-opus-5-6	draft
 wrestle	verb	95d4a915d04f	摔角、角力	model:claude-opus-5-6	draft
 wrestle	verb	7b23550e8c29	摔倒、制伏	model:claude-opus-5-6	draft
@@ -13608,6 +13666,7 @@ decay	noun	390c4895a52b	衰敗、衰退、沒落	model:claude-opus-5-6	draft
 decay	noun	d5ab2b5e158d	蛻變	model:claude-opus-5-6	draft
 nightfall	noun	0175535a0650	遺精、夢遺	model:claude-opus-5-6	draft
 miniature	noun	e3a0ce7541f5	縮小	model:claude-opus-5-6	draft
+miniature	noun	ae5ab1186501	模型	model:claude-opus-5-6	draft
 miniature	noun	8fa8c091dbef	細密畫	model:claude-opus-5-6	draft
 omen	noun	21d6aa9e38c3	預兆、徵兆、兆頭	model:claude-opus-5-6	draft
 omen	verb	efaba1707e58	預告	model:claude-opus-5-6	draft
@@ -13638,6 +13697,7 @@ windshield	noun	c82b3494be20	風帽	model:claude-opus-5-6	draft
 maintaining	noun	099290a6e25b	維修、保養、維護	model:claude-opus-5-6	draft
 plantation	noun	d5bcede0579f	殖民	model:claude-opus-5-6	draft
 antenna	noun	3eed0a5b567e	天線	model:claude-opus-5-6	draft
+antenna	noun	ff5ebaf8790f	直覺	model:claude-opus-5-6	draft
 edit	noun	e64ec64d0c73	編輯、修改	model:claude-opus-5-6	draft
 superficial	adj	5ec65c944948	表面、表層	model:claude-opus-5-6	draft
 superficial	adj	1efd5b9fcaf3	表面上、浮面	model:claude-opus-5-6	draft
@@ -13764,6 +13824,7 @@ corrupted	adj	7ae0c3e121fc	毀損、損壞	model:claude-opus-5-6	draft
 budge	verb	090310883b2c	移動、動彈	model:claude-opus-5-6	draft
 budge	verb	055d8b4372d7	挪動、移動	model:claude-opus-5-6	draft
 budge	verb	57235f7a8fa9	讓步、鬆口、妥協	model:claude-opus-5-6	draft
+afar	adv	b356071a0c9d	遠遠	model:claude-opus-5-6	draft
 measurement	noun	6fa589b9f99c	測量、量測、丈量	model:claude-opus-5-6	draft
 certified	adj	92f8cbd7c604	合格	model:claude-opus-5-6	draft
 dusk	adj	4f7dbf2fdfba	昏暗、幽暗	model:claude-opus-5-6	draft
@@ -14076,6 +14137,7 @@ kiss ass	verb	de89d0e24bf9	拍馬屁	model:claude-opus-5-6	draft
 coming of age	noun	693044382314	成熟	model:claude-opus-5-6	draft
 new age	adj	3730c5784102	新時代、新紀元	model:claude-opus-5-6	draft
 of age	prep_phrase	0b50c72f03c8	成年	model:claude-opus-5-6	draft
+of age	prep_phrase	8832b217a424	歲	model:claude-opus-5-6	draft
 old age	noun	3fc98fe9bbc4	年老、衰老、老死	model:claude-opus-5-6	draft
 mother ship	noun	44b0a7cbe8c6	母體、大本營、靠山	model:claude-opus-5-6	draft
 mother ship	noun	6260022ec28b	母艦	model:claude-opus-5-6	draft
@@ -14097,6 +14159,7 @@ heart attack	noun	2a488fd8d87c	猝死、暴斃	model:claude-opus-5-6	draft
 round off	verb	81ed9bd8ce12	完成、收尾	model:claude-opus-5-6	draft
 blue blood	noun	494d301c30b0	貴族	model:claude-opus-5-6	draft
 light blue	noun	210718c3d515	天藍色	model:claude-opus-5-6	draft
+take seriously	verb	d28b7fee1f40	重視	model:claude-opus-5-6	draft
 best friend forever	noun	7798e027cbc3	死黨	model:claude-opus-5-6	draft
 put food on the table	verb	912fca038f78	養家活口、糊口	model:claude-opus-5-6	draft
 round table	noun	6b05a699f588	座談	model:claude-opus-5-6	draft
