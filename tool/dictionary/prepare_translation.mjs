@@ -32,7 +32,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { buildScriptCharSets, checkEquivalent, readTaiwanTerms } from './lib/english_translation_checks.mjs';
+import { buildScriptCharSets, isHantWordAccepted, readTaiwanTerms } from './lib/english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './lib/english_translations.mjs';
 import { buildReverseHints, buildWorklist, pickHeadwords, SENSES_PER_WORD, toGlossKey } from './lib/english_worklist.mjs';
 import { loadEnglishWordsAsync, PHRASE_WORD_RANK, readFrequency } from './lib/english_worklist_inputs.mjs';
@@ -80,7 +80,6 @@ const writeOutput = (pair, mode, items, context) => {
         hantOnly: [...context.charSets.hantOnly],
         hansOnly: [...context.charSets.hansOnly],
         taiwanTerms: context.taiwanTerms,
-        moeWords: [...context.moeWords],
     })}\n`);
     console.error(`${pair} ${mode}: ${items.length} items → ${outDir}`);
 };
@@ -103,7 +102,7 @@ const prepareMoeAsync = async (pair, mode, count) => {
             ownRows: readMoeTranslationFile(pair),
             posRows: readMoeTranslationFile(MOE_POS_PAIR),
         });
-    const context = { charSets: buildScriptCharSets(cedict), taiwanTerms: readTaiwanTerms(), moeWords: new Set() };
+    const context = { charSets: buildScriptCharSets(cedict), taiwanTerms: readTaiwanTerms() };
     writeOutput(pair, mode, items, context);
 };
 
@@ -124,11 +123,11 @@ const main = async () => {
     const context = {
         charSets: buildScriptCharSets(cedict),
         taiwanTerms: readTaiwanTerms(),
-        moeWords: pair === 'en-zh-Hant' ? await loadMoeWordsAsync() : new Set(),
     };
     // The build shows a 繁 equivalent Wiktionary does not tag as Taiwan's only
     // when it passes the checks; the worklist and the reference follow it.
-    const isHantAccepted = (word) => checkEquivalent('en-zh-Hant', word, context, false).length === 0;
+    const moeWords = pair === 'en-zh-Hant' ? await loadMoeWordsAsync() : new Set();
+    const isHantAccepted = (word) => isHantWordAccepted(word, moeWords, context);
 
     const { wordsByHeadword, lemmaOf } = await loadEnglishWordsAsync(WORK_DIR);
     const frequency = readFrequency(WORK_DIR);

@@ -12,9 +12,8 @@ import {
 
 const CONTEXT = readCheckContext({
     hantOnly: ['貓', '軟'],
-    hansOnly: ['猫', '软'],
+    hansOnly: ['猫', '软', '质'],
     taiwanTerms: [{ mainland: '质量', taiwan: '品質', exceptions: [] }],
-    moeWords: ['貓', '貓咪', '品質'],
 });
 
 const item = (id, extra = {}) => ({
@@ -245,23 +244,14 @@ describe('translation_run, blind test', () => {
         assert.equal(report['claude-opus-5-5'].passed, true);
     });
 
-    it('drops unlisted 繁 words before scoring, and an answer left with none is no answer', () => {
+    it('sends the judge a whole answer, with the 繁 words no reference lists', () => {
         const state = createRunState({
-            pair: 'en-zh-Hant', mode: 'blindtest',
-            items: [item('1', { reference: ['貓'] }), item('2', { reference: ['貓'] })],
-            writeModels: ['claude-sonnet-5-5'],
+            pair: 'en-zh-Hant', mode: 'blindtest', items: [item('1', { reference: ['貓'] })], writeModels: ['claude-sonnet-5-5'],
         });
-        const planned = planStage(state);
-        finishStage(state, planned, answersOf(planned, [
-            { 1: { equivalents: ['貓', '喵星人'] }, 2: { equivalents: ['喵星人'] } },
-        ]), CONTEXT);
-        assert.deepEqual(state.blind['claude-sonnet-5-5']['1'], {
-            equivalents: ['貓'], dropped: ['喵星人'], verdict: 'match', problem: '',
-        });
-        const judged = summarizeBlindTest(state)['claude-sonnet-5-5'].judged;
-        assert.deepEqual(judged.map((j) => [j.headword, j.equivalents, j.dropped, j.verdict]), [
-            ['word2', [], ['喵星人'], 'noAnswer'],
-        ]);
+        let planned = planStage(state);
+        finishStage(state, planned, answersOf(planned, [{ 1: { equivalents: ['喵星人'] } }]), CONTEXT);
+        planned = planStage(state);
+        assert.deepEqual(planned[0].chunks.flat().map((it) => it.equivalents), [['喵星人']]);
     });
 
     it('counts a judge that gives no answer as wrong', () => {
