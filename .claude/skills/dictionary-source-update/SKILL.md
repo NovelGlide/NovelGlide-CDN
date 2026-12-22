@@ -51,6 +51,11 @@ date and sha256.
    text: `node tool/dictionary/update_hans_glosses.mjs` (rewrites the committed
    `tool/dictionary/data/zh_wiktionary_hans.tsv`; it reuses the cached
    Wiktionary dump unless given `--refresh`). Commit that file with the pins.
+   A release that adds or changes senses also needs rows for them in
+   `tool/dictionary/data/translations/zh-Hans.tsv`: write them with
+   `node tool/dictionary/write_hans_senses.mjs` (README, "Simplified Chinese
+   senses"). `build_packs.mjs` logs how many senses are missing, and leaves our
+   rows out of the 简 packs until there are none.
 4. Rebuild everything: `node tool/dictionary/build_packs.mjs` (packs in
    `.build/dictionary/dist`), and the reading map with
    `node tool/dictionary/reading-map/build_taiwan_reading_map.mjs --out <dir>`.
