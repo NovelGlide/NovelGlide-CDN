@@ -48,8 +48,11 @@ const SOURCES = new Map([
     ['zh-Hant-zh-Hant', [MOE]],
     ['zh-Hant-en', [MOE, CC_CEDICT]],
     ['zh-Hant-ja', [MOE]],
-    ['zh-Hans-en', [CC_CEDICT]],
-    ['zh-Hans-zh-Hans', [WIKTIONARY, CC_CEDICT]],
+    // Our own text (hans_senses.mjs), then what fills the words it lacks, and
+    // the readings. 教育部 gives only the split into senses, no text.
+    ['zh-Hans-en', [NOVELGLIDE, CC_CEDICT]],
+    ['zh-Hans-zh-Hans', [NOVELGLIDE, WIKTIONARY, CC_CEDICT]],
+    ['zh-Hans-ja', [NOVELGLIDE, CC_CEDICT]],
     ['ja-en', [JMDICT]],
     ['en-en', [WIKTIONARY, CMUDICT]],
 ]);
