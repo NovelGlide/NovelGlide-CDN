@@ -441,6 +441,8 @@ const main = async () => {
             words,
             // The spellings of a Japanese word are words of their own.
             sharesSenses: sourceLang === 'ja',
+            // 日→英 is mostly English, which UTF-16 would make larger.
+            isCjkText: sourceLang === 'ja' && glossLang !== 'en',
         });
 
         const rows = countPackRows(dbPath).words;

@@ -36,9 +36,11 @@
 // `sharesSenses`, `senses` is a view instead: the text of a sense that several
 // words show (a word JMdict spells in five ways is five words) is stored once,
 // in sense_texts, and word_senses names it for each of them. A reader asks both
-// kinds of pack the same questions. Rollback journal,
-// not WAL: a pack is opened read-only as one file, so it must not need
-// -wal/-shm sidecars the download never ships.
+// kinds of pack the same questions. A pack with `isCjkText` is stored as UTF-16,
+// where kana and Chinese characters take two bytes instead of three; SQLite
+// converts it, so a reader sees no difference. Rollback journal, not WAL: a
+// pack is opened read-only as one file, so it must not need -wal/-shm sidecars
+// the download never ships.
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { rmSync, writeFileSync } from 'node:fs';
@@ -121,8 +123,9 @@ const toWordStatements = (sharesSenses) => (sharesSenses ? {
 // text }], senses: [{ pos, definition, examples, key, translation }] }; ids
 // are given here, in order, from 1. A reading with an unknown kind or no text
 // throws: the app shows only the kinds it knows. `sharesSenses` is for a pack
-// whose words often have the same senses; it only makes the file smaller.
-export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sharesSenses = false }) => {
+// whose words often have the same senses, `isCjkText` for one whose text is
+// mostly kana and Chinese characters; both only make the file smaller.
+export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sharesSenses = false, isCjkText = false }) => {
     rmSync(dbPath, { force: true });
     for (const word of words) {
         for (const { kind, text } of word.readings) {
@@ -146,6 +149,8 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sh
     const importIf = (name) => (tables[name].length === 0 ? '' : `.import "${files[name]}" ${name}`);
     const wordStatements = toWordStatements(sharesSenses);
     const script = [
+        // Fixed by the first table, so it comes before everything.
+        ...(isCjkText ? ["PRAGMA encoding='UTF-16le';"] : []),
         'PRAGMA synchronous=OFF;',
         'PRAGMA journal_mode=DELETE;',
         'CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);',
