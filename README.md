@@ -38,7 +38,8 @@ is one manifest item with a `shard` field naming its key prefix; the rule is in
 holds the cases the app checks its own copy of the rule against.
 
 Every manifest item also carries `sources`: the name, licence and licence
-page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`).
+page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`),
+plus an `id` for a source whose name the app translates.
 The app shows them with the dictionary, so a pack's attribution travels with
 the pack.
 
