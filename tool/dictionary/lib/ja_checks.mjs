@@ -23,6 +23,7 @@ export const MAX_CHINESE_DEFINITION_CHARS = 120;
 const KANA = /[\p{Script=Hiragana}\p{Script=Katakana}]/u;
 const HAN = /\p{Script=Han}/u;
 const TRAILING_HIRAGANA = /\p{Script=Hiragana}+$/u;
+const IRREGULAR_VERB = /(?:する|くる)$/u;
 const SENTENCE_END = /[。！？」』…]$/u;
 const QUOTED = /[「『“][^」』”]*[」』”]/gu;
 const JOINING_MARK = /[、，,;；/／|]/u;
@@ -34,8 +35,12 @@ const countChars = (text) => [...text].length;
 const toHiragana = (text) => text.replace(/[ァ-ヶ]/gu, (c) => String.fromCodePoint(c.codePointAt(0) - 0x60));
 
 // The part of a written form that stays when it is conjugated: 食べる → 食,
-// くださる → くださ. A form of one character stays whole.
+// くださる → くださ, ようにする → ように. A form of one character stays whole,
+// and する or くる alone leaves nothing, so any example passes.
 const toStem = (form) => {
+    if (IRREGULAR_VERB.test(form)) {
+        return form.replace(IRREGULAR_VERB, '');
+    }
     const stem = form.replace(TRAILING_HIRAGANA, '');
     return stem !== '' ? stem : [...form].slice(0, Math.max(1, countChars(form) - 1)).join('');
 };
