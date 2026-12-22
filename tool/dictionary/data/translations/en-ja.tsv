@@ -250,6 +250,7 @@ never	adv	0047a8e78a0a	一度も〜ない、決して〜ない	model:claude-opus
 never	adv	78486bdf5913	〜しなかった、絶対に〜していない	model:claude-opus-5-6	draft
 only	adj	7d0dcd4c66f5	唯一の、ただ一人の、ただ一つの	model:claude-opus-5-6	draft
 only	adj	b4f7a2fa838c	最高の、ピカイチの、随一の	model:claude-opus-5-6	draft
+only	adj	59af2b355e84	たった一人の	model:claude-opus-5-6	draft
 people	noun	601635647a93	部下、スタッフ、うちの者	model:claude-opus-5-6	draft
 over	adj	63adde3689d2	終わった、済んだ	model:claude-opus-5-6	draft
 over	adj	fbdb2e07c97b	しおれた、枯れかけた	model:claude-opus-5-6	draft
@@ -299,6 +300,7 @@ first	adj	1058e8932616	大統領一家の、ファーストファミリーの	mo
 into	prep	81755d08a371	〜の中へ、〜の中に	model:claude-opus-5-6	draft
 into	prep	5ec8a94919cf	〜の方へ、〜へ	model:claude-opus-5-6	draft
 into	prep	c7e6d06998d8	〜の状態に、〜に	model:claude-opus-5-6	draft
+anything	pron	a6ab058c0317	少しでも、多少なりとも	model:claude-opus-5-6	draft
 still	adj	8a5ef08a13e8	炭酸の入っていない、無炭酸の	model:claude-opus-5-6	draft
 still	adj	e6d16239367e	静かな、黙った、音のしない	model:claude-opus-5-6	draft
 find	verb	cc7508bc9996	見つける、見つけ出す、発見する	model:claude-opus-5-6	draft
@@ -18141,6 +18143,7 @@ last-minute	adj	c86af7607672	間一髪の、土壇場の	model:claude-opus-5-6	d
 last-minute	adj	7caa26344fed	直前の、ぎりぎりの	model:claude-opus-5-6	draft
 toto	noun	48ee2abd2af6	全体	model:claude-opus-5-6	draft
 toto	noun	d5affd4aa38e	全天	model:claude-opus-5-6	draft
+toto	noun	0ee12df9f5d9	全面的に、全く	model:claude-opus-5-6	draft
 Toto	noun	10f628bac48a	トト族	model:claude-opus-5-6	draft
 geography	noun	733910acfad9	地形、地勢	model:claude-opus-5-6	draft
 geography	noun	462e8ce5121a	地理的分布	model:claude-opus-5-6	draft
@@ -20196,6 +20199,7 @@ kick ass	verb	2365d1ec839d	圧勝する、楽勝する	model:claude-opus-5-6	dra
 kick ass	verb	092e71df3176	ぶちのめす、ぼこぼこにする	model:claude-opus-5-6	draft
 kick out	verb	107853bb1f2d	急に止まる、突然切れる	model:claude-opus-5-6	draft
 kick out	verb	866f5889b9c2	キックアウトする	model:claude-opus-5-6	draft
+kick someone when they are down	verb	e3f717500d14	追い打ちをかける	model:claude-opus-5-6	draft
 kick start	noun	984e088e7e0d	キックペダル、キックスターター	model:claude-opus-5-6	draft
 kick start	noun	594f7defdd1f	キックスタート、キック始動	model:claude-opus-5-6	draft
 kick start	noun	04256a38a3d8	弾み、好調な滑り出し	model:claude-opus-5-6	draft
@@ -21577,6 +21581,7 @@ saw	verb	b025ac41f55e	のこぎりを引くように動く、前後に動く	mod
 family	adj	456f45e2af9c	家族向けの、ファミリー向けの	model:claude-opus-5-6	draft
 family	adj	3b5a7c2c7cc0	同性愛の、お仲間の	model:claude-opus-5-6	draft
 real	adv	847901516fa4	本当に、すごく、とても	model:claude-opus-5-6	draft
+real	noun	82e30f13d194	無生物性	model:claude-opus-5-6	draft
 real	noun	4d404d5b6aa6	実数	model:claude-opus-5-6	draft
 without	prep	3b22bfdc442d	〜せずに、〜しないで	model:claude-opus-5-6	draft
 without	noun	477d97b4c0b6	欠けている人、持たざる者	model:claude-opus-5-6	draft
@@ -30546,6 +30551,7 @@ viva	noun	086481aabe25	口頭試問、口述試験	model:claude-opus-5-6	draft
 viva	verb	5022548dbd67	口頭試問をする	model:claude-opus-5-6	draft
 intensive	noun	f9ec4f2948e7	強意語、強調形	model:claude-opus-5-6	draft
 intensive	noun	3a353db2d549	集中講座、集中コース	model:claude-opus-5-6	draft
+that's	det	eb2a79ea385a	その	model:claude-opus-5-6	draft
 backward	adv	fc418b64284c	後方へ、後ろの方に	model:claude-opus-5-6	draft
 backward	adv	04cd1f95d238	後ろに、後ろへ	model:claude-opus-5-6	draft
 backward	adv	18d21430fe52	逆向きに、逆方向に	model:claude-opus-5-6	draft
@@ -30941,6 +30947,7 @@ to	prep	2abe7101ca4b	〜どおりに、〜に従って	model:claude-opus-5-6	dra
 to	prep	a4dfcc9a4dcb	〜に、〜で	model:claude-opus-5-6	draft
 to	prep	91ce8e987bdb	〜に、〜へ	model:claude-opus-5-6	draft
 to	particle	fd82dcb4068e	まあ、その	model:claude-opus-5-6	draft
+a	article	fc0531b19ddd	およそ、約	model:claude-opus-5-6	draft
 a	article	6f50333d58e1	ある程度の	model:claude-opus-5-6	draft
 a	article	088202e88e00	同じ、同一の	model:claude-opus-5-6	draft
 a	article	b14e828291c7	どんな〜も、いかなる	model:claude-opus-5-6	draft
@@ -46204,6 +46211,7 @@ ability	noun	a6e0e1dac8d7	能力、知力	model:claude-opus-5-6	draft
 tiger	noun	1f286c790eef	フクロオオカミ、タスマニアタイガー	model:claude-opus-5-6	draft
 tiger	noun	c16fd57eca2b	ヒトリガ	model:claude-opus-5-6	draft
 tiger	noun	07728f26b38c	ハンミョウ	model:claude-opus-5-6	draft
+tiger	noun	1a6269f985f1	タイワンウチワヤンマの仲間	model:claude-opus-5-6	draft
 tiger	noun	226bdb28771a	マダラチョウ	model:claude-opus-5-6	draft
 tiger	noun	2fe4e488e1ca	タイガー、虎に似た怪獣	model:claude-opus-5-6	draft
 tiger	noun	8b9b2336837b	ヒョウ	model:claude-opus-5-6	draft

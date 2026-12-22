@@ -10,6 +10,7 @@ I	pron	8d3deeec7db8	我	model:claude-opus-5-6	draft
 I	pron	70ac54cd02f6	我	model:claude-opus-5-6	draft
 I	noun	c97db435763d	自我	model:claude-opus-5-6	draft
 the	article	84e669aeaf7a	这、那	model:claude-opus-5-6	draft
+the	article	fbd576d00d98	用于独一无二的事物前	model:claude-opus-5-6	draft
 the	article	ae116d3bbb7a	这、那	model:claude-opus-5-6	draft
 to	particle	05d12712b0dc	去、来	model:claude-opus-5-6	draft
 to	particle	e4750d0a5d73	去、这样做	model:claude-opus-5-6	draft
@@ -37,6 +38,7 @@ It	noun	b4fcc44dbe8c	本我、它	model:claude-opus-5-6	draft
 It	noun	3adc7688e2b1	本我	model:claude-opus-5-6	draft
 and	conj	c32ae56044a9	而、并且	model:claude-opus-5-6	draft
 and	conj	201334f40662	然后、于是	model:claude-opus-5-6	draft
+that	conj	928be0ee245a	引导宾语从句	model:claude-opus-5-6	draft
 that	conj	de14d4bfcbf1	这件事	model:claude-opus-5-6	draft
 that	conj	7c486ff3d255	这件事	model:claude-opus-5-6	draft
 of	prep	ee9c2a767037	自从、从	model:claude-opus-5-6	draft
@@ -2404,6 +2406,7 @@ m	num	2691ac64f882	第十三	model:claude-opus-5-6	draft
 M	character	4f5009944e37	英语字母表第十三个字母	model:claude-opus-5-6	draft
 M	num	0fafdba08fc3	第十三	model:claude-opus-5-6	draft
 M	noun	ca777cf6104c	M级影片	model:claude-opus-5-6	draft
+final	noun	06b3b1f1ca65	毕业考试	model:claude-opus-5-6	draft
 summer	noun	bbd5e3a887f7	夏天、夏季	model:claude-opus-5-6	draft
 summer	noun	f2524aa1ea54	岁、年	model:claude-opus-5-6	draft
 summer	noun	bfac75019ada	黄金时期、全盛期	model:claude-opus-5-6	draft
@@ -3836,6 +3839,7 @@ mat	noun	af98cb1fe4f3	垫子、体操垫	model:claude-opus-5-6	draft
 matte	noun	5ce44c21c6f0	衬边、装裱卡纸	model:claude-opus-5-6	draft
 matte	noun	53a6a648fe91	绘景、遮片背景	model:claude-opus-5-6	draft
 matte	noun	b83cdc2a5e25	锍、冰铜	model:claude-opus-5-6	draft
+bike	noun	3dae29ff8c5a	类似自行车的车	model:claude-opus-5-6	draft
 bike	verb	3492dd59735d	骑自行车、骑车	model:claude-opus-5-6	draft
 bike	verb	55e5b7e70add	骑车去、骑自行车前往	model:claude-opus-5-6	draft
 ate	noun	d3a23b523932	姐姐	model:claude-opus-5-6	draft
@@ -4164,6 +4168,7 @@ drove	noun	8e2f86216f18	人群、成群结队	model:claude-opus-5-6	draft
 drove	noun	4aa7477c8cec	一群、兽群	model:claude-opus-5-6	draft
 yourselves	pron	b12238d82c04	你们自己、你们亲自	model:claude-opus-5-6	draft
 headed	adj	305856ab52b0	印有抬头	model:claude-opus-5-6	draft
+headed	adj	2792d7787679	……头	model:claude-opus-5-6	draft
 headed	adj	a9ea191e1cb8	长着某色头发	model:claude-opus-5-6	draft
 yellow	noun	1713df9eaeda	黄灯	model:claude-opus-5-6	draft
 yellow	noun	7a1ad052f2c4	黄球	model:claude-opus-5-6	draft
@@ -5831,6 +5836,7 @@ for it	prep_phrase	8ce6ed3f564b	因此、相应	model:claude-opus-5-6	draft
 what for	adv	9daf05141721	为什么、干什么用	model:claude-opus-5-6	draft
 what for	noun	32b0a1ce76b3	一顿臭骂、一顿教训	model:claude-opus-5-6	draft
 do in	verb	1705d1db90b0	弄伤、损伤	model:claude-opus-5-6	draft
+I do	phrase	80f5bf3862d3	我做	model:claude-opus-5-6	draft
 what was that	phrase	cc4f58bb5d3b	那是什么、刚才那是什么	model:claude-opus-5-6	draft
 you know	intj	431d640a12c8	你懂的、你知道的	model:claude-opus-5-6	draft
 you know	intj	bb81c895a56a	你说是吧、对吧、你知道吗	model:claude-opus-5-6	draft
@@ -7458,6 +7464,7 @@ elephant	noun	4220b463987b	庞然大物	model:claude-opus-5-6	draft
 elephant	noun	db795072b233	象纸	model:claude-opus-5-6	draft
 core	noun	880432e9faba	核心、中心部分、芯	model:claude-opus-5-6	draft
 serial	adj	e6c6243afe8e	连续、系列	model:claude-opus-5-6	draft
+serial	adj	0af66ef8c130	连环、连续、惯常	model:claude-opus-5-6	draft
 serial	adj	bb8541973700	连载、分期	model:claude-opus-5-6	draft
 painted	adj	cad8f5ea3e0e	涂了漆、上了漆	model:claude-opus-5-6	draft
 painted	adj	15bc7f466730	画出来	model:claude-opus-5-6	draft
@@ -14060,6 +14067,7 @@ overhear	verb	c5245add69fd	无意中听到、偶然听到	model:claude-opus-5-6	
 breeding	noun	185550dd2af0	繁殖、生育	model:claude-opus-5-6	draft
 breeding	noun	988f2902edd1	配种、授精	model:claude-opus-5-6	draft
 breeding	noun	9d9edd369068	交配	model:claude-opus-5-6	draft
+barge	noun	74383419f8ec	礼仪彩船	model:claude-opus-5-6	draft
 barge	noun	9b806d868ffa	平底帆船、泰晤士帆船	model:claude-opus-5-6	draft
 refugee	noun	6c99f7a9416d	逃犯、在逃者	model:claude-opus-5-6	draft
 refugee	verb	699918b019d8	把…转移至后方	model:claude-opus-5-6	draft
@@ -14834,6 +14842,7 @@ exercises	noun	c8ba9b86fb2a	典礼、仪式	model:claude-opus-5-6	draft
 testament	noun	0172f9779f62	证明、见证	model:claude-opus-5-6	draft
 apocalypse	noun	e310cb30c0dd	启示、天启	model:claude-opus-5-6	draft
 phew	intj	b442052b6a46	呼、哎哟	model:claude-opus-5-6	draft
+phew	intj	230b3281d248	噫、哎哟	model:claude-opus-5-6	draft
 paralyzed	adj	68e7ee9634d3	瘫痪、麻痹	model:claude-opus-5-6	draft
 paralyzed	adj	0c9fdf8ef73f	动弹不得、瘫痪、吓呆	model:claude-opus-5-6	draft
 headline	noun	f929b5b2f37b	船首缆、首缆	model:claude-opus-5-6	draft
@@ -17909,6 +17918,7 @@ ave	noun	4aab28518882	万福玛利亚、圣母经	model:claude-opus-5-6	draft
 ave	intj	e81fccf7119f	万福、致敬	model:claude-opus-5-6	draft
 Ave	noun	186b4febf1cb	万福玛利亚、圣母经	model:claude-opus-5-6	draft
 that's	contraction	206df6ddad78	那是、那就是	model:claude-opus-5-6	draft
+that's	contraction	784c876aa633	已经、一直	model:claude-opus-5-6	draft
 that's	contraction	bfac7f22d408	那时是	model:claude-opus-5-6	draft
 backward	adj	02388a2f916b	后部、后面	model:claude-opus-5-6	draft
 backward	adj	155d961b11ad	向后	model:claude-opus-5-6	draft
@@ -24470,6 +24480,7 @@ neighbour	verb	b0f7e6a45fc4	近乎、近似于	model:claude-opus-5-6	draft
 neighbour	verb	b366be48c566	与……亲近、与……交好	model:claude-opus-5-6	draft
 aboard	prep	f6339c57ff09	骑上、在马背上	model:claude-opus-5-6	draft
 sweat	verb	8ff88aa202d4	出汗、流汗	model:claude-opus-5-6	draft
+sweat	verb	96f3f18fa709	使出汗	model:claude-opus-5-6	draft
 sweat	verb	cceab5960bf4	使出汗、使发汗	model:claude-opus-5-6	draft
 bust	noun	b46ebadd3acd	逮捕、搜捕	model:claude-opus-5-6	draft
 bust	noun	e51bc33efe2c	警方突袭、捣毁行动	model:claude-opus-5-6	draft
@@ -30212,6 +30223,7 @@ a	article	8c58d2ae892f	一个都、一点也	model:claude-opus-5-6	draft
 a	article	30a1e98c27a7	整整、足足	model:claude-opus-5-6	draft
 a	article	ce373dfe4519	一位、某位、一个叫	model:claude-opus-5-6	draft
 a	article	1359fc0d7600	一个、一脸	model:claude-opus-5-6	draft
+a	article	a6bc21df98cf	类似……、……般	model:claude-opus-5-6	draft
 a	symbol	65127b847f3c	隐性等位基因	model:claude-opus-5-6	draft
 A	symbol	7068b18f8b20	A大调、A大三和弦	model:claude-opus-5-6	draft
 A	symbol	99d00c62bdf2	A型、A型血	model:claude-opus-5-6	draft
@@ -30271,6 +30283,7 @@ and	conj	896c976957d4	也有、和	model:claude-opus-5-6	draft
 and	conj	e23fab008342	加	model:claude-opus-5-6	draft
 and	conj	7ceb50d04428	且、与	model:claude-opus-5-6	draft
 that	conj	3049488f7e4e	必须、要	model:claude-opus-5-6	draft
+that	conj	84bdf2a856b6	引导从句	model:claude-opus-5-6	draft
 that	conj	32dd3d6aba71	因为、由于	model:claude-opus-5-6	draft
 that	conj	a68a10d429c6	据、就	model:claude-opus-5-6	draft
 that	conj	0717dc8d32ce	说是、即	model:claude-opus-5-6	draft
@@ -32978,6 +32991,7 @@ play	verb	6fe5334831f4	来回移动、往复运动	model:claude-opus-5-6	draft
 play	verb	05dbfc2a76b5	施展、使出、打出	model:claude-opus-5-6	draft
 play	verb	68ca42ce7636	处理、应对	model:claude-opus-5-6	draft
 play	verb	d7216ae7d464	炒、玩转、利用	model:claude-opus-5-6	draft
+play	verb	c74371fb7b71	反响、被接受	model:claude-opus-5-6	draft
 play	verb	723f99271fa8	赌、赌博	model:claude-opus-5-6	draft
 play	verb	a5f81205c075	遛	model:claude-opus-5-6	draft
 play	verb	30aed304d435	耍、玩弄、骗	model:claude-opus-5-6	draft
@@ -34998,6 +35012,7 @@ living	adj	02808d94ba61	狠狠、简直	model:claude-opus-5-6	draft
 living	noun	9e5e5d24092d	活着的人、生者	model:claude-opus-5-6	draft
 living	noun	5211e80206e4	圣俸、有俸圣职	model:claude-opus-5-6	draft
 cause	noun	a9f783fe8c4d	诉讼、案件、诉因	model:claude-opus-5-6	draft
+ahead	adv	366cc3dcdd51	往后、向后	model:claude-opus-5-6	draft
 ahead	adv	ca7328487087	提前、预先、事先	model:claude-opus-5-6	draft
 ahead	adv	4425326cb28a	提前、往前	model:claude-opus-5-6	draft
 lose	verb	6d6ed141f24a	丧失、失去、痛失	model:claude-opus-5-6	draft
@@ -35115,6 +35130,7 @@ white	adj	f8ca03cb5848	空白、留白	model:claude-opus-5-6	draft
 white	adj	2f5b4fdcbfe4	空心、白	model:claude-opus-5-6	draft
 white	adj	ae9cd09f9dbb	有雪、银装素裹、白色	model:claude-opus-5-6	draft
 white	adj	0107a838443c	全身白甲、亮甲	model:claude-opus-5-6	draft
+white	noun	4f35a6ceb556	白葡萄酒	model:claude-opus-5-6	draft
 white	noun	c0aa2de95842	加奶咖啡、白咖啡	model:claude-opus-5-6	draft
 white	noun	2d1dd94c0ede	蛋清、蛋白	model:claude-opus-5-6	draft
 white	noun	9514a0c9cc6f	眼白、巩膜	model:claude-opus-5-6	draft
@@ -36077,6 +36093,7 @@ step	noun	3d3b1b0ea316	折梯、活动梯、人字梯	model:claude-opus-5-6	draf
 step	noun	e6f8341ac098	桅座、桅杆座	model:claude-opus-5-6	draft
 step	noun	0834d7570754	级、阶梯状部分	model:claude-opus-5-6	draft
 step	noun	16555b1af707	立轴承、止推轴承	model:claude-opus-5-6	draft
+step	noun	d438f7c1be76	二度音程	model:claude-opus-5-6	draft
 step	noun	876d1e8c0cf8	平移	model:claude-opus-5-6	draft
 step	noun	c35318e0a46b	步长	model:claude-opus-5-6	draft
 step	noun	111899fe125f	滑板车	model:claude-opus-5-6	draft
@@ -44432,6 +44449,7 @@ load	noun	c8fb79ade33c	荷载、载荷	model:claude-opus-5-6	draft
 load	noun	13eef57c2118	负载、负荷	model:claude-opus-5-6	draft
 load	noun	49e6fa053ccd	负载、用电器	model:claude-opus-5-6	draft
 load	noun	a55e3c8295e4	担、驮、车	model:claude-opus-5-6	draft
+load	noun	899f1a84a4dc	恶作剧小炸药	model:claude-opus-5-6	draft
 load	noun	95b2f4c05bc3	装药量、一发弹药	model:claude-opus-5-6	draft
 load	noun	803e71304f97	一泡屎、大便	model:claude-opus-5-6	draft
 load	noun	665738c7d533	一发精液、精液	model:claude-opus-5-6	draft
@@ -47344,6 +47362,7 @@ cap	verb	db8239469fde	投降、使投降	model:claude-opus-5-6	draft
 bible	noun	99016e9650bb	历年题库、往年试题集	model:claude-opus-5-6	draft
 bible	noun	59e16ce19920	重瓣胃、百叶	model:claude-opus-5-6	draft
 bible	noun	4d90d9e37308	锁芯上座、弹子仓	model:claude-opus-5-6	draft
+practically	adv	9dca8cf222a3	切实、实际	model:claude-opus-5-6	draft
 steel	noun	41d8468168d7	铠甲、盔甲	model:claude-opus-5-6	draft
 steel	noun	6ee45c5b6c72	磨刀棒	model:claude-opus-5-6	draft
 steel	noun	fc9fc15bbe29	钢撑条、钢骨	model:claude-opus-5-6	draft
@@ -49035,6 +49054,7 @@ host	noun	a8479b4c235c	大量、许多、一大批	model:claude-opus-5-6	draft
 patrol	noun	2292e628fa80	巡逻部门、巡警队	model:claude-opus-5-6	draft
 patrol	noun	f01b38dbeab6	小队	model:claude-opus-5-6	draft
 circus	noun	2f0ede1b0a20	差事、安排	model:claude-opus-5-6	draft
+circus	noun	f57376bac67c	战车竞技场、竞技场	model:claude-opus-5-6	draft
 circus	noun	20bd15135148	马戏团行动、诱敌轰炸行动	model:claude-opus-5-6	draft
 mud	noun	c2cbb39946a7	污蔑、脏水、诽谤	model:claude-opus-5-6	draft
 mud	noun	e39bfb4055ad	黑钱、钱	model:claude-opus-5-6	draft
@@ -60409,6 +60429,7 @@ eminence	noun	6692ba0375a6	深紫色	model:claude-opus-5-6	draft
 speculation	noun	b418b8c52745	投机、投机买卖	model:claude-opus-5-6	draft
 speculation	noun	c61ac529315f	投机牌戏	model:claude-opus-5-6	draft
 speculation	noun	bc3e6e059301	推测执行	model:claude-opus-5-6	draft
+cheeky	adj	1f5dcebcbaaf	解馋、放纵一下	model:claude-opus-5-6	draft
 external	adj	2fcacbc384da	表面、外表	model:claude-opus-5-6	draft
 external	adj	09ed0f3c013b	非本质、外在	model:claude-opus-5-6	draft
 external	adj	f6b77f7b6f13	外部、外来	model:claude-opus-5-6	draft
