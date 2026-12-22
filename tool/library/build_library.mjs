@@ -93,6 +93,7 @@ class LibraryBuild {
             identifier: `urn:novelglide:library:${language}:${book.id}`,
             title: edition.title,
             author: edition.author.displayName,
+            translators: edition.translators,
             language,
             published: book.published,
             modified,

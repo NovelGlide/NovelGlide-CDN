@@ -12,7 +12,12 @@
 //      or it is a Japanese or Chinese work whose author died in 1945 or
 //      earlier (already public domain at home in 1996, so the URAA did not
 //      restore its US copyright), and
-//   3. no translations (a translator would have to pass rule 1 too).
+//   3. a translation passes only when every translator passes rules 1 and 2
+//      too, with the year the translation was published.
+//
+// When nobody knows the year a person died, "died" is null. Their work then
+// passes only if it was published in 1905 or earlier: 120 years on, the author
+// is presumed to have died long enough ago (17 U.S.C. 302(e)).
 //
 // A book that fails any of them fails the build.
 import { readFileSync } from 'node:fs';
@@ -25,6 +30,7 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const LAST_DEATH_YEAR = 1955;
 const LAST_US_PUBLICATION_YEAR = 1930;
 const LAST_URAA_SAFE_DEATH_YEAR = 1945;
+const LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH = 1905;
 const URAA_SAFE_COUNTRIES = Object.freeze(['JP', 'CN', 'TW']);
 const LANGUAGE_STRINGS = Object.freeze(['title', 'subtitle', 'all', 'starter', 'categoryGroup', 'authorGroup', 'searchTitle']);
 
@@ -110,8 +116,8 @@ export class LibraryCatalog {
         if (!ID.test(id)) {
             report('id is malformed');
         }
-        if (!Number.isInteger(author.died)) {
-            report('"died" must be a year');
+        if (author.died !== null && !Number.isInteger(author.died)) {
+            report('"died" must be a year, or null when nobody knows it');
         }
         if (typeof author.country !== 'string' || !/^[A-Z]{2}$/.test(author.country)) {
             report('"country" must be an ISO 3166 code');
@@ -126,9 +132,7 @@ export class LibraryCatalog {
         const author = catalog.authors?.[book.author];
         this.checkBookAuthor(book, author, report);
         this.checkBookCategories(book, categoryIds, report);
-        if ('translator' in book) {
-            report('translations are not accepted (rule 3)');
-        }
+        this.checkBookTranslators(catalog, book, report);
         if (!Number.isInteger(book.published)) {
             report('"published" must be a year');
         }
@@ -164,6 +168,41 @@ export class LibraryCatalog {
         }
     }
 
+    // `translators` lists ids from "authors"; `published` is then the year of the
+    // translation.
+    checkBookTranslators(catalog, book, report) {
+        if ('translator' in book) {
+            report('"translator" is not a field: list the ids in "translators"');
+        }
+        if (!('translators' in book)) {
+            return;
+        }
+        if (!Array.isArray(book.translators) || book.translators.length === 0) {
+            report('"translators" must list at least one id');
+            return;
+        }
+        for (const id of book.translators) {
+            this.checkBookTranslator(catalog, book, id, report);
+        }
+    }
+
+    checkBookTranslator(catalog, book, id, report) {
+        const translator = catalog.authors?.[id];
+        if (!translator) {
+            report(`translator "${id}" is not in "authors"`);
+            return;
+        }
+        for (const language of this.listBookLanguages(book)) {
+            if (!translator.name?.[language]) {
+                report(`translator "${id}" has no ${language} name`);
+            }
+        }
+        const reason = this.findCopyrightProblem(book, translator);
+        if (reason) {
+            report(`translator "${id}" (rule 3): ${reason}`);
+        }
+    }
+
     checkBookCategories(book, categoryIds, report) {
         for (const category of book.categories ?? []) {
             if (!categoryIds.has(category)) {
@@ -178,6 +217,11 @@ export class LibraryCatalog {
     // Returns why the book may still be under copyright somewhere we serve it,
     // or null when it passes the rule in the header.
     findCopyrightProblem(book, author) {
+        if (author.died === null) {
+            return book.published <= LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH
+                ? null
+                : `published in ${book.published} by an author whose death year is unknown, after ${LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH} (rule 1)`;
+        }
         if (author.died > LAST_DEATH_YEAR) {
             return `author died in ${author.died}, after ${LAST_DEATH_YEAR} (rule 1)`;
         }
@@ -203,6 +247,7 @@ export class LibraryCatalog {
                 language,
                 title: book.title[language],
                 author: { id: book.author, ...catalog.authors[book.author], displayName: catalog.authors[book.author].name[language] },
+                translators: (book.translators ?? []).map((id) => catalog.authors[id].name[language]),
             }));
     }
 }

@@ -18,6 +18,9 @@ import { xhtmlWriter } from '../xhtml.mjs';
 
 const API = 'https://zh.wikisource.org/w/api.php';
 const FURNITURE = [
+    // The contents box MediaWiki adds to a page with several headings; its own
+    // heading (目录) would start a chapter.
+    '#toc',
     '#headerContainer',
     '.ws-noexport',
     '.noprint',
@@ -28,6 +31,11 @@ const FURNITURE = [
     '.ws-header',
     '.mw-empty-elt',
     '.metadata',
+    // "See … for other versions of this work", above the text.
+    '.hatnote',
+    // The other reading of a word that differs between editions (一作「跌」),
+    // shown on hover on the site.
+    '.variant-tooltip',
     'table.ambox',
     'table.messagebox',
     'style',
@@ -50,8 +58,10 @@ const COLOPHON = {
     },
 };
 
-// A 回目 line: 第一回, 第二十三回 (in the header box or the text).
-const CHAPTER_LINE = /^第[一二三四五六七八九十百零〇两兩]+回/;
+// A chapter line: 第一回, 第二十三回, 第三則, 第五章 (in the header box or the text).
+const CHAPTER_LINE = /^第[一二三四五六七八九十百零〇两兩]+[回則章]/;
+// How Wikisource's small-note template opens: a 〈 that only a copy shows.
+const SMALL_NOTE_MARK = '〈';
 const CHAPTER_LINKS = /^(?:上一回|下一回|回目[录錄])+$/;
 
 export class WikisourceSource {
@@ -65,16 +75,7 @@ export class WikisourceSource {
             used.push({ title: parsed.title, revision: parsed.revision });
             const root = this.cleanPage(parsed.html);
             this.cutEditorNotes(root, page);
-            if (single) {
-                for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', edition.title)) {
-                    for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
-                        chapters.push({ title, body: this.writeNodes(root, part), continued: index > 0 });
-                    }
-                }
-            } else {
-                const title = this.findChapterTitle(parsed, page, root);
-                chapters.push({ title, body: this.writeHeading(root, title) + xhtmlWriter.toXhtml(root) });
-            }
+            chapters.push(...this.readChapters(parsed, page, root, single ? edition.title : null));
         }
         const language = edition.language;
         return {
@@ -88,9 +89,28 @@ export class WikisourceSource {
         };
     }
 
+    // The chapters on one page: one for each h2 of a book kept on a single page
+    // (`bookTitle` is then its title) or of a page marked `split`, else the
+    // whole page.
+    readChapters(parsed, page, root, bookTitle) {
+        if (bookTitle === null && !page.split) {
+            const title = this.findChapterTitle(parsed, page, root);
+            return [{ title, body: this.writeHeading(root, title) + xhtmlWriter.toXhtml(root) }];
+        }
+        const opening = bookTitle ?? this.findChapterTitle(parsed, page, root);
+        const chapters = [];
+        for (const { title, nodes } of chapterSplitter.splitAtHeadings(root, 'h2', opening)) {
+            for (const [index, part] of chapterSplitter.splitIntoParts(nodes).entries()) {
+                chapters.push({ title, body: this.writeNodes(root, part), continued: index > 0 });
+            }
+        }
+        return chapters;
+    }
+
     // The pages of a book, in reading order: either the list in the catalog, or
     // the subpages of one page whose remainder matches `pattern` (第001回…),
-    // ordered by the number in it.
+    // ordered by the number in it. `options` holds what one of those subpages
+    // needs besides its title (a `revision` and the notes to cut), by its name.
     async listPagesAsync(source, downloader) {
         if (Array.isArray(source.pages)) {
             return source.pages;
@@ -102,7 +122,12 @@ export class WikisourceSource {
             .map(({ title }) => ({ title, rest: title.slice(source.subpagesOf.length + 1) }))
             .filter(({ rest }) => pattern.test(rest))
             .sort((a, b) => Number(a.rest.match(/\d+/)?.[0] ?? 0) - Number(b.rest.match(/\d+/)?.[0] ?? 0))
-            .map(({ title }) => ({ title, isSubpage: true }));
+            .map(({ title, rest }) => ({ title, isSubpage: true, ...source.options?.[rest] }));
+        for (const name of Object.keys(source.options ?? {})) {
+            if (!pages.some(({ title }) => title === `${source.subpagesOf}/${name}`)) {
+                throw new LibraryBuildError(`${source.subpagesOf}: "options" names "${name}", which is not one of its pages`);
+            }
+        }
         if (pages.length === 0) {
             throw new LibraryBuildError(`${source.subpagesOf}: no subpage matches ${source.pattern}`);
         }
@@ -149,12 +174,13 @@ export class WikisourceSource {
     // A modern edition's notes that Wikisource copied into the text are not
     // part of the public-domain work, so a page can list what to take out:
     // `cut` (exact text, such as "(林瑞明註：不行)"), `cutSections` (an h2 and
-    // everything up to the next one) and `cutFootnotes` (every footnote).
+    // everything up to the next one), `cutFootnotes` (every footnote) and
+    // `cutSmallNotes` (every note set in small type inside the text).
     // Each is pinned to the page's revision and fails the build when it no
     // longer matches, so a later edit on Wikisource can't slip a note back in.
     cutEditorNotes(root, page) {
-        const { cut = [], cutSections = [], cutFootnotes = false } = page;
-        if (cut.length === 0 && cutSections.length === 0 && !cutFootnotes) {
+        const { cut = [], cutSections = [], cutFootnotes = false, cutSmallNotes = false } = page;
+        if (cut.length === 0 && cutSections.length === 0 && !cutFootnotes && !cutSmallNotes) {
             return;
         }
         if (!page.revision) {
@@ -162,6 +188,9 @@ export class WikisourceSource {
         }
         if (cutFootnotes) {
             this.cutFootnotes(root, page.title);
+        }
+        if (cutSmallNotes) {
+            this.cutSmallNotes(root, page.title);
         }
         for (const text of cut) {
             this.cutText(root, page.title, text);
@@ -204,6 +233,16 @@ export class WikisourceSource {
             throw new LibraryBuildError(`${title}: no footnotes to cut`);
         }
         for (const node of [...marks, ...lists]) {
+            node.remove();
+        }
+    }
+
+    cutSmallNotes(root, title) {
+        const notes = [...root.querySelectorAll('small')].filter((node) => node.textContent.trim().startsWith(SMALL_NOTE_MARK));
+        if (notes.length === 0) {
+            throw new LibraryBuildError(`${title}: no small notes to cut`);
+        }
+        for (const node of notes) {
             node.remove();
         }
     }

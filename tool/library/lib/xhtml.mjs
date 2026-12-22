@@ -82,8 +82,10 @@ const DROPPED = new Set([
     'svg',
     'math',
 ]);
+const INDENT_BLOCKS = Object.freeze({ dl: '<div class="indent-group">', dd: '<div class="indent">', dt: '<div>' });
 const VOID = new Set(['br', 'hr', 'img']);
 const BLOCKS = 'blockquote, div, dl, figure, h1, h2, h3, h4, h5, h6, hr, ol, p, pre, section, table, ul';
+const INLINES = new Set(['abbr', 'b', 'cite', 'code', 'em', 'i', 'q', 's', 'small', 'span', 'strong', 'sub', 'sup', 'u']);
 const ATTRIBUTES = new Set(['class', 'id', 'lang', 'dir', 'colspan', 'rowspan', 'alt', 'title']);
 
 // Inline style is kept only for these properties; the physical margins and
@@ -146,9 +148,9 @@ export class XhtmlWriter {
         } else if (this.isUnwrapped(node, tag)) {
             this.writeChildren(node, out, context);
         } else if (this.isIndentNode(node, tag)) {
-            // Wikisource indents verse with <dl><dd> and no <dt>, which XHTML
-            // does not allow: write it as indented blocks instead.
-            out.push(`<div class="${tag === 'dl' ? 'indent-group' : 'indent'}">`);
+            // Wikisource sets verse with a <dl> that holds only <dd> or only
+            // <dt>, which XHTML does not allow: write it as blocks instead.
+            out.push(INDENT_BLOCKS[tag]);
             this.writeChildren(node, out, context);
             out.push('</div>');
         } else if (!DROPPED.has(tag)) {
@@ -167,9 +169,10 @@ export class XhtmlWriter {
     }
 
     writeElement(node, tag, out, context) {
-        // A span holding block content (Wikisource puts lists inside a
-        // footnote's span) is not valid XHTML; it is written as a div.
-        const written = tag === 'span' && node.querySelector(BLOCKS) ? 'div' : tag;
+        // An inline element holding block content is not valid XHTML
+        // (Wikisource puts lists inside a footnote's span, and a right-aligned
+        // date inside <small>); it is written as a div.
+        const written = INLINES.has(tag) && node.querySelector(BLOCKS) ? 'div' : tag;
         out.push(`<${written}${this.writeAttributes(node, tag, context)}`);
         if (VOID.has(tag)) {
             out.push('/>');
@@ -181,11 +184,15 @@ export class XhtmlWriter {
     }
 
     isIndentNode(node, tag) {
-        return this.isIndentList(node) || (tag === 'dd' && this.isIndentList(node.parentNode));
+        return this.isIndentList(node) || ((tag === 'dd' || tag === 'dt') && this.isIndentList(node.parentNode));
     }
 
+    // A list of terms and descriptions starts with a <dt> and ends with a <dd>.
     isIndentList(node) {
-        return node?.localName?.toLowerCase() === 'dl' && ![...node.children].some((child) => child.localName.toLowerCase() === 'dt');
+        if (node?.localName?.toLowerCase() !== 'dl') {
+            return false;
+        }
+        return node.firstElementChild?.localName.toLowerCase() !== 'dt' || node.lastElementChild.localName.toLowerCase() !== 'dd';
     }
 
     writeChildren(node, out, context) {

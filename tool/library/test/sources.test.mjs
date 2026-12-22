@@ -135,6 +135,47 @@ describe('wikisource', () => {
         assert.equal(root.textContent, '正文');
     });
 
+    it('cuts the notes set in small type, and keeps other small text', () => {
+        const root = wikisourceSource.cleanPage('<p>甲<small><span>〈</span>〔評〕乙<span>〉</span></small>丙<small>丁</small></p>');
+        wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cutSmallNotes: true });
+        assert.equal(root.textContent, '甲丙丁');
+        assert.throws(() => wikisourceSource.cutEditorNotes(root, { title: '甲', revision: 1, cutSmallNotes: true }), LibraryBuildError);
+    });
+
+    it('drops the pointer to other versions of the work', () => {
+        const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div class="hatnote">可參見伊索寓言。</div><h2>序</h2><p>文</p></div>');
+        const chapters = wikisourceSource.readChapters({ title: '書', header: [] }, {}, root, '書');
+        assert.deepEqual(chapters.map((chapter) => chapter.title), ['序']);
+    });
+
+    it('drops the contents box, whose heading would start a chapter', () => {
+        const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div id="toc" class="toc"><h2>目录</h2><ul><li>甲</li></ul></div><h2>甲</h2><p>文</p></div>');
+        assert.equal(root.textContent, '甲文');
+    });
+
+    it('drops the other reading shown on hover', () => {
+        const root = wikisourceSource.cleanPage('<p><span class="variant-text">趺<span class="variant-tooltip">一作「跌」</span></span>坐</p>');
+        assert.equal(root.textContent, '趺坐');
+    });
+
+    it('titles a case or a chapter from its header line', () => {
+        const root = wikisourceSource.cleanPage('<p>文</p>');
+        function title(line) {
+            return wikisourceSource.findChapterTitle({ title: '書/001', header: ['書', line] }, { title: '書/001', isSubpage: true }, root);
+        }
+        assert.equal(title('第一則　阿彌陀佛講和'), '第一則　阿彌陀佛講和');
+        assert.equal(title('第一章'), '第一章');
+    });
+
+    it('starts a chapter at each heading of a page marked "split"', () => {
+        function readTitles(page) {
+            const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><h2>鍾山</h2><p>甲</p><h2>報恩塔</h2><p>乙</p></div>');
+            return wikisourceSource.readChapters({ title: '書/卷一', header: [] }, page, root, null).map((chapter) => chapter.title);
+        }
+        assert.deepEqual(readTitles({ title: '書/卷一', split: true }), ['鍾山', '報恩塔']);
+        assert.deepEqual(readTitles({ title: '書/卷一' }), ['卷一']);
+    });
+
     it('unwraps the text of a transcluded scan', () => {
         const root = wikisourceSource.cleanPage('<div class="mw-parser-output"><div class="prp-pages-output"><h2>第一章</h2><p>甲</p><h2>第二章</h2><p>乙</p></div></div>');
         assert.equal(root.querySelectorAll('h2').length, 2);
@@ -175,6 +216,10 @@ describe('wikisource', () => {
             pages.map((p) => p.title),
             ['書/第001回', '書/第002回', '書/第010回'],
         );
+        const options = { 第002回: { revision: 7, cut: ['註'] } };
+        const pinned = await wikisourceSource.listPagesAsync({ subpagesOf: '書', pattern: '^第\\d+回$', options }, downloader);
+        assert.deepEqual(pinned[1], { title: '書/第002回', isSubpage: true, revision: 7, cut: ['註'] });
+        await assert.rejects(wikisourceSource.listPagesAsync({ subpagesOf: '書', pattern: '^第\\d+回$', options: { 第003回: {} } }, downloader), /第003回/);
     });
 });
 

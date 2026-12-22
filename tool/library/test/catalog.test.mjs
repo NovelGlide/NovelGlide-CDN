@@ -43,10 +43,30 @@ describe('catalog', () => {
         );
     });
 
-    it('refuses translations', () => {
+    function translated(died, published, translators = ['yosano']) {
+        const catalog = minimal();
+        catalog.authors.yosano = { name: { ja: '与謝野晶子' }, country: 'JP', died };
+        Object.assign(catalog.books[0], { translators, published });
+        return catalog;
+    }
+
+    it('accepts a translation whose translator passes the rule, and names the translator', () => {
+        const catalog = translated(1942, 1938);
+        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
+        assert.deepEqual(libraryCatalog.listEditions(catalog, 'ja')[0].translators, ['与謝野晶子']);
+    });
+
+    it('refuses a translation whose translator fails the rule or is unknown', () => {
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1965, 1920)), /translator "yosano" \(rule 3\): .*rule 1/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1950, 1938)), /translator "yosano" \(rule 3\): .*rule 2/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1942, 1938, ['nobody'])), /translator "nobody" is not in "authors"/);
+        assert.throws(() => libraryCatalog.checkCatalog(translated(1942, 1938, [])), /at least one id/);
+    });
+
+    it('refuses the singular "translator", which would skip the check', () => {
         const catalog = minimal();
         catalog.books[0].translator = 'someone';
-        assert.throws(() => libraryCatalog.checkCatalog(catalog), /translations/);
+        assert.throws(() => libraryCatalog.checkCatalog(catalog), /"translator" is not a field/);
     });
 });
 
@@ -58,6 +78,20 @@ describe('copyright rule', () => {
     it('rule 1: the author died in 1955 or earlier', () => {
         assert.match(libraryCatalog.findCopyrightProblem({ published: 1920 }, author('JP', 1956)), /rule 1/);
         assert.equal(libraryCatalog.findCopyrightProblem({ published: 1920 }, author('JP', 1955)), null);
+    });
+
+    it('rule 1: an unknown death year passes only for a work published in 1905 or earlier', () => {
+        assert.equal(libraryCatalog.findCopyrightProblem({ published: 1905 }, author('CN', null)), null);
+        assert.match(libraryCatalog.findCopyrightProblem({ published: 1906 }, author('CN', null)), /death year is unknown/);
+    });
+
+    it('needs "died" to be written out, even when it is unknown', () => {
+        const catalog = minimal();
+        catalog.authors.soseki.died = null;
+        catalog.books[0].published = 1905;
+        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
+        delete catalog.authors.soseki.died;
+        assert.throws(() => libraryCatalog.checkCatalog(catalog), /"died" must be a year/);
     });
 
     it('rule 2: published in 1930 or earlier', () => {

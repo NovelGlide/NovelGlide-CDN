@@ -23,7 +23,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # A run with no cached sources (the first after a large addition) downloads
+    # every book at one request a second.
+    timeout-minutes: 180
     steps:
       # SHA-pinned (not a mutable tag), same pins as the other workflows.
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5

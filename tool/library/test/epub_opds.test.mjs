@@ -47,6 +47,13 @@ describe('buildEpub', () => {
         assert.doesNotMatch(new TextDecoder().decode(files['OEBPS/style.css']), /vertical-rl/);
     });
 
+    it('credits the translators on the title page and in the metadata', () => {
+        const files = unzipSync(epubBuilder.buildEpub({ ...book('ja'), translators: ['与謝野晶子'] }));
+        assert.match(new TextDecoder().decode(files['OEBPS/text/title.xhtml']), /<p>与謝野晶子　訳<\/p>/);
+        const opf = new TextDecoder().decode(files['OEBPS/content.opf']);
+        assert.match(opf, /<dc:contributor id="translator-1">与謝野晶子<\/dc:contributor>\n<meta refines="#translator-1" property="role" scheme="marc:relators">trl<\/meta>/);
+    });
+
     it('is the same bytes for the same input', () => {
         assert.deepEqual(epubBuilder.buildEpub(book('ja')), epubBuilder.buildEpub(book('ja')));
     });

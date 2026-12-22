@@ -35,12 +35,20 @@ Add an entry to `books` in `library/catalog.json`, with its author in
 2. the work was published in 1930 or earlier, or it is a Japanese or Chinese
    work whose author died in 1945 or earlier (its home copyright had ended by
    1996, so the URAA did not restore a US copyright);
-3. no translations.
+3. a translation only when every translator passes 1 and 2 too. List their ids
+   in `translators`, and let `published` be the year of the translation.
+
+When the author is unknown, use the author `anonymous-zh` (佚名); its `died` is
+the year its latest book here was published.
+
+When nobody knows the year a person died, set `died` to `null`. Their work then
+passes only if it was published in 1905 or earlier (120 years on, the author is
+presumed dead; 17 U.S.C. 302(e)).
 
 | `source.type` | Fields | What the build does |
 |---|---|---|
 | `aozora` | `files`: the XHTML file URLs from the book's 図書カード | Keeps ruby, emphasis marks and indents; cuts chapters at 大見出し / 中見出し; keeps each file's 底本・入力・校正 record in the colophon. Vertical, right to left. |
-| `wikisource` | `pages` ([{ `title`, `revision`?, `section`?, `name`?, `cut`?, `cutSections`?, `cutFootnotes`? }]) or `subpagesOf` + `pattern` | Removes the site's header and navigation; replaces old printed glyphs; builds a zh-Hant (opencc t2tw) and a zh-Hans (t2s) edition; names every page and revision in the colophon under CC BY-SA 4.0. `cut` (exact text), `cutSections` (h2 headings) and `cutFootnotes` take out notes a modern edition added, which aren't public domain; they need a `revision` and fail the build when they no longer match. |
+| `wikisource` | `pages` ([{ `title`, `revision`?, `section`?, `name`?, `split`?, `cut`?, `cutSections`?, `cutFootnotes`?, `cutSmallNotes`? }]) or `subpagesOf` + `pattern` + `options`? | Removes the site's header and navigation; replaces old printed glyphs; builds a zh-Hant (opencc t2tw) and a zh-Hans (t2s) edition; names every page and revision in the colophon under CC BY-SA 4.0. `split` starts a chapter at each h2 of a page that holds a whole volume. `cut` (exact text), `cutSections` (h2 headings), `cutFootnotes` and `cutSmallNotes` (notes in small type inside the text) take out what later editors added; they need a `revision` and fail the build when they no longer match. `options` gives these fields to single subpages, by subpage name. Pin a `revision` for every page you list, and read the end of each one: anyone can edit them. |
 | `standard-ebooks` | `repository`, `commit` (40 hex) | Packages the repository's EPUB source at that commit unchanged, except that large SVG illustrations become JPEGs. |
 | `gutenberg` | `ebook` (number) | Only for an English book Standard Ebooks lacks. Removes Gutenberg's header, footer and licence, and fails if the name is still in the text. |
 

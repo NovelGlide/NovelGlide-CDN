@@ -99,6 +99,20 @@
     "yokomitsu-riichi": { "name": { "ja": "横光利一" }, "reading": "よこみつりいち", "country": "JP", "died": 1947 },
     "yagi-jukichi": { "name": { "ja": "八木重吉" }, "reading": "やぎじゅうきち", "country": "JP", "died": 1927 },
     "ito-sachio": { "name": { "ja": "伊藤左千夫" }, "reading": "いとうさちお", "country": "JP", "died": 1913 },
+    "kuroiwa-ruiko": { "name": { "ja": "黒岩涙香" }, "reading": "くろいわるいこう", "country": "JP", "died": 1920 },
+    "koga-saburo": { "name": { "ja": "甲賀三郎" }, "reading": "こうがさぶろう", "country": "JP", "died": 1945 },
+    "hirabayashi-hatsunosuke": { "name": { "ja": "平林初之輔" }, "reading": "ひらばやしはつのすけ", "country": "JP", "died": 1931 },
+    "hamao-shiro": { "name": { "ja": "浜尾四郎" }, "reading": "はまおしろう", "country": "JP", "died": 1935 },
+    "osaka-keikichi": { "name": { "ja": "大阪圭吉" }, "reading": "おおさかけいきち", "country": "JP", "died": 1945 },
+    "terada-torahiko": { "name": { "ja": "寺田寅彦" }, "reading": "てらだとらひこ", "country": "JP", "died": 1935 },
+    "uchimura-kanzo": { "name": { "ja": "内村鑑三" }, "reading": "うちむらかんぞう", "country": "JP", "died": 1930 },
+    "masaoka-shiki": { "name": { "ja": "正岡子規" }, "reading": "まさおかしき", "country": "JP", "died": 1902 },
+    "yosano-akiko": { "name": { "ja": "与謝野晶子" }, "reading": "よさのあきこ", "country": "JP", "died": 1942 },
+    "kitahara-hakushu": { "name": { "ja": "北原白秋" }, "reading": "きたはらはくしゅう", "country": "JP", "died": 1942 },
+    "taneda-santoka": { "name": { "ja": "種田山頭火" }, "reading": "たねださんとうか", "country": "JP", "died": 1940 },
+    "suzuki-miekichi": { "name": { "ja": "鈴木三重吉" }, "reading": "すずきみえきち", "country": "JP", "died": 1936 },
+    "chiri-yukie": { "name": { "ja": "知里幸恵" }, "reading": "ちりゆきえ", "country": "JP", "died": 1922 },
+    "murasaki-shikibu": { "name": { "ja": "紫式部" }, "reading": "むらさきしきぶ", "country": "JP", "died": 1014 },
     "lu-xun": { "name": { "zh-Hant": "魯迅", "zh-Hans": "鲁迅" }, "reading": "luxun", "country": "CN", "died": 1936 },
     "zhu-ziqing": { "name": { "zh-Hant": "朱自清", "zh-Hans": "朱自清" }, "reading": "zhuziqing", "country": "CN", "died": 1948 },
     "lai-he": { "name": { "zh-Hant": "賴和", "zh-Hans": "赖和" }, "reading": "laihe", "country": "TW", "died": 1943 },
@@ -107,6 +121,28 @@
     "luo-guanzhong": { "name": { "zh-Hant": "羅貫中", "zh-Hans": "罗贯中" }, "reading": "luoguanzhong", "country": "CN", "died": 1400 },
     "shi-naian": { "name": { "zh-Hant": "施耐庵", "zh-Hans": "施耐庵" }, "reading": "shinaian", "country": "CN", "died": 1370 },
     "cao-xueqin": { "name": { "zh-Hant": "曹雪芹", "zh-Hans": "曹雪芹" }, "reading": "caoxueqin", "country": "CN", "died": 1763 },
+    "wu-jianren": { "name": { "zh-Hant": "吳趼人", "zh-Hans": "吴趼人" }, "reading": "wujianren", "country": "CN", "died": 1910 },
+    "shi-yukun": { "name": { "zh-Hant": "石玉崑", "zh-Hans": "石玉昆" }, "reading": "shiyukun", "country": "CN", "died": 1871 },
+    "anonymous-zh": { "name": { "zh-Hant": "佚名", "zh-Hans": "佚名" }, "reading": "yiming", "country": "CN", "died": 1890 },
+    "xu-zhimo": { "name": { "zh-Hant": "徐志摩", "zh-Hans": "徐志摩" }, "reading": "xuzhimo", "country": "CN", "died": 1931 },
+    "shen-fu": { "name": { "zh-Hant": "沈復", "zh-Hans": "沈复" }, "reading": "shenfu", "country": "CN", "died": 1832 },
+    "zhang-dai": { "name": { "zh-Hant": "張岱", "zh-Hans": "张岱" }, "reading": "zhangdai", "country": "CN", "died": 1684 },
+    "zhu-xiaozang": { "name": { "zh-Hant": "朱孝臧", "zh-Hans": "朱孝臧" }, "reading": "zhuxiaozang", "country": "CN", "died": 1931 },
+    "yu-dafu": { "name": { "zh-Hant": "郁達夫", "zh-Hans": "郁达夫" }, "reading": "yudafu", "country": "CN", "died": 1945 },
+    "xu-dishan": { "name": { "zh-Hant": "許地山", "zh-Hans": "许地山" }, "reading": "xudishan", "country": "CN", "died": 1941 },
+    "xiao-hong": { "name": { "zh-Hant": "蕭紅", "zh-Hans": "萧红" }, "reading": "xiaohong", "country": "CN", "died": 1942 },
+    "wu-jingzi": { "name": { "zh-Hant": "吳敬梓", "zh-Hans": "吴敬梓" }, "reading": "wujingzi", "country": "CN", "died": 1754 },
+    "liu-e": { "name": { "zh-Hant": "劉鶚", "zh-Hans": "刘鹗" }, "reading": "liue", "country": "CN", "died": 1909 },
+    "li-ruzhen": { "name": { "zh-Hant": "李汝珍", "zh-Hans": "李汝珍" }, "reading": "liruzhen", "country": "CN", "died": 1830 },
+    "xu-zhonglin": { "name": { "zh-Hant": "許仲琳", "zh-Hans": "许仲琳" }, "reading": "xuzhonglin", "country": "CN", "died": 1620 },
+    "pu-songling": { "name": { "zh-Hant": "蒲松齡", "zh-Hans": "蒲松龄" }, "reading": "pusongling", "country": "CN", "died": 1715 },
+    "charles-perrault": { "name": { "zh-Hant": "佩羅", "zh-Hans": "佩罗" }, "reading": "peiluo", "country": "FR", "died": 1703 },
+    "friedrich-de-la-motte-fouque": { "name": { "zh-Hant": "福溝", "zh-Hans": "福沟" }, "reading": "fugou", "country": "DE", "died": 1843 },
+    "dai-wangshu": { "name": { "zh-Hant": "戴望舒", "zh-Hans": "戴望舒" }, "reading": "daiwangshu", "country": "CN", "died": 1950 },
+    "aesop": { "name": { "zh-Hant": "伊索", "zh-Hans": "伊索" }, "reading": "yisuo", "country": "GR", "died": -564 },
+    "lin-shu": { "name": { "zh-Hant": "林紓", "zh-Hans": "林纾" }, "reading": "linshu", "country": "CN", "died": 1924 },
+    "yan-peinan": { "name": { "zh-Hant": "嚴培南", "zh-Hans": "严培南" }, "reading": "yanpeinan", "country": "CN", "died": null },
+    "yan-qu": { "name": { "zh-Hant": "嚴璩", "zh-Hans": "严璩" }, "reading": "yanqu", "country": "CN", "died": 1942 },
     "arthur-conan-doyle": { "name": { "en": "Arthur Conan Doyle" }, "country": "GB", "died": 1930 },
     "lewis-carroll": { "name": { "en": "Lewis Carroll" }, "country": "GB", "died": 1898 },
     "o-henry": { "name": { "en": "O. Henry" }, "country": "US", "died": 1910 },
@@ -156,7 +192,24 @@
     "john-keats": { "name": { "en": "John Keats" }, "country": "GB", "died": 1821 },
     "walt-whitman": { "name": { "en": "Walt Whitman" }, "country": "US", "died": 1892 },
     "henry-david-thoreau": { "name": { "en": "Henry David Thoreau" }, "country": "US", "died": 1862 },
-    "ralph-waldo-emerson": { "name": { "en": "Ralph Waldo Emerson" }, "country": "US", "died": 1882 }
+    "ralph-waldo-emerson": { "name": { "en": "Ralph Waldo Emerson" }, "country": "US", "died": 1882 },
+    "anna-katharine-green": { "name": { "en": "Anna Katharine Green" }, "country": "US", "died": 1935 },
+    "e-w-hornung": { "name": { "en": "E. W. Hornung" }, "country": "GB", "died": 1921 },
+    "edgar-wallace": { "name": { "en": "Edgar Wallace" }, "country": "GB", "died": 1932 },
+    "okakura-kakuzo": { "name": { "en": "Okakura Kakuzō" }, "country": "JP", "died": 1913 },
+    "frederick-douglass": { "name": { "en": "Frederick Douglass" }, "country": "US", "died": 1895 },
+    "booker-t-washington": { "name": { "en": "Booker T. Washington" }, "country": "US", "died": 1915 },
+    "john-muir": { "name": { "en": "John Muir" }, "country": "US", "died": 1914 },
+    "charles-darwin": { "name": { "en": "Charles Darwin" }, "country": "GB", "died": 1882 },
+    "ernest-shackleton": { "name": { "en": "Ernest Shackleton" }, "country": "GB", "died": 1922 },
+    "edgar-lee-masters": { "name": { "en": "Edgar Lee Masters" }, "country": "US", "died": 1950 },
+    "kahlil-gibran": { "name": { "en": "Kahlil Gibran" }, "country": "LB", "died": 1931 },
+    "rabindranath-tagore": { "name": { "en": "Rabindranath Tagore" }, "country": "IN", "died": 1941 },
+    "wilfred-owen": { "name": { "en": "Wilfred Owen" }, "country": "GB", "died": 1918 },
+    "alfred-lord-tennyson": { "name": { "en": "Alfred, Lord Tennyson" }, "country": "GB", "died": 1892 },
+    "george-bernard-shaw": { "name": { "en": "George Bernard Shaw" }, "country": "IE", "died": 1950 },
+    "geoffrey-chaucer": { "name": { "en": "Geoffrey Chaucer" }, "country": "GB", "died": 1400 },
+    "john-milton": { "name": { "en": "John Milton" }, "country": "GB", "died": 1674 }
   },
   "books": [
     {
@@ -817,6 +870,328 @@
       "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000155/files/832_16016.html"] }
     },
     {
+      "id": "muzan",
+      "title": { "ja": "無惨" },
+      "reading": "むざん",
+      "author": "kuroiwa-ruiko",
+      "published": 1889,
+      "categories": ["mystery"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000179/files/1415_21458.html"] }
+    },
+    {
+      "id": "kohaku-no-paipu",
+      "title": { "ja": "琥珀のパイプ" },
+      "reading": "こはくのぱいぷ",
+      "author": "koga-saburo",
+      "published": 1924,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000260/files/1429_20127.html"] }
+    },
+    {
+      "id": "yoshin-chosho",
+      "title": { "ja": "予審調書" },
+      "reading": "よしんちょうしょ",
+      "author": "hirabayashi-hatsunosuke",
+      "published": 1926,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000221/files/46612_27973.html"] }
+    },
+    {
+      "id": "korosareta-tenichibo",
+      "title": { "ja": "殺された天一坊" },
+      "reading": "ころされたてんいちぼう",
+      "author": "hamao-shiro",
+      "published": 1929,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000289/files/1796_22485.html"] }
+    },
+    {
+      "id": "tomurai-kikansha",
+      "title": { "ja": "とむらい機関車" },
+      "reading": "とむらいきかんしゃ",
+      "author": "osaka-keikichi",
+      "published": 1934,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000236/files/1264_33432.html"] }
+    },
+    {
+      "id": "ginza-yurei",
+      "title": { "ja": "銀座幽霊" },
+      "reading": "ぎんざゆうれい",
+      "author": "osaka-keikichi",
+      "published": 1936,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000236/files/1269_28162.html"] }
+    },
+    {
+      "id": "garasudo-no-uchi",
+      "title": { "ja": "硝子戸の中" },
+      "reading": "がらすどのうち",
+      "author": "natsume-soseki",
+      "published": 1915,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/760_14940.html"] }
+    },
+    {
+      "id": "eijitsu-shohin",
+      "title": { "ja": "永日小品" },
+      "reading": "えいじつしょうひん",
+      "author": "natsume-soseki",
+      "published": 1909,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000148/files/758_14936.html"] }
+    },
+    {
+      "id": "kaki-no-tane",
+      "title": { "ja": "柿の種" },
+      "reading": "かきのたね",
+      "author": "terada-torahiko",
+      "published": 1933,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000042/files/1684_11274.html"] }
+    },
+    {
+      "id": "kosei-e-no-saidai-ibutsu",
+      "title": { "ja": "後世への最大遺物" },
+      "reading": "こうせいへのさいだいいぶつ",
+      "author": "uchimura-kanzo",
+      "published": 1894,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000034/files/519_43561.html"] }
+    },
+    {
+      "id": "fukuo-jiden",
+      "title": { "ja": "福翁自伝" },
+      "reading": "ふくおうじでん",
+      "author": "fukuzawa-yukichi",
+      "published": 1898,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000296/files/1864_61590.html"] }
+    },
+    {
+      "id": "chikumagawa-no-sketch",
+      "title": { "ja": "千曲川のスケッチ" },
+      "reading": "ちくまがわのすけっち",
+      "author": "shimazaki-toson",
+      "published": 1912,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000158/files/1503_14594.html"] }
+    },
+    {
+      "id": "byosho-rokushaku",
+      "title": { "ja": "病牀六尺" },
+      "reading": "びょうしょうろくしゃく",
+      "author": "masaoka-shiki",
+      "published": 1902,
+      "categories": ["essays"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000305/files/43537_41508.html"] }
+    },
+    {
+      "id": "arishi-hi-no-uta",
+      "title": { "ja": "在りし日の歌" },
+      "reading": "ありしひのうた",
+      "author": "nakahara-chuya",
+      "published": 1938,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000026/files/219_33152.html"] }
+    },
+    {
+      "id": "midaregami",
+      "title": { "ja": "みだれ髪" },
+      "reading": "みだれがみ",
+      "author": "yosano-akiko",
+      "published": 1901,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000885/files/51307_47033.html"] }
+    },
+    {
+      "id": "kanashiki-gangu",
+      "title": { "ja": "悲しき玩具" },
+      "reading": "かなしきがんぐ",
+      "author": "ishikawa-takuboku",
+      "published": 1912,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000153/files/815_20544.html"] }
+    },
+    {
+      "id": "jashumon",
+      "title": { "ja": "邪宗門" },
+      "reading": "じゃしゅうもん",
+      "author": "kitahara-hakushu",
+      "published": 1909,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000106/files/4850_13918.html"] }
+    },
+    {
+      "id": "somokuto",
+      "title": { "ja": "草木塔" },
+      "reading": "そうもくとう",
+      "author": "taneda-santoka",
+      "published": 1940,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000146/files/749_34457.html"] }
+    },
+    {
+      "id": "mazushiki-shinto",
+      "title": { "ja": "貧しき信徒" },
+      "reading": "まずしきしんと",
+      "author": "yagi-jukichi",
+      "published": 1928,
+      "categories": ["poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000013/files/542_42320.html"] }
+    },
+    {
+      "id": "momotaro",
+      "title": { "ja": "桃太郎" },
+      "reading": "ももたろう",
+      "author": "akutagawa-ryunosuke",
+      "published": 1924,
+      "categories": ["childrens", "short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000879/files/100_15253.html"] }
+    },
+    {
+      "id": "donguri-to-yamaneko",
+      "title": { "ja": "どんぐりと山猫" },
+      "reading": "どんぐりとやまねこ",
+      "author": "miyazawa-kenji",
+      "published": 1924,
+      "categories": ["childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/43752_17657.html"] }
+    },
+    {
+      "id": "yukiwatari",
+      "title": { "ja": "雪渡り" },
+      "reading": "ゆきわたり",
+      "author": "miyazawa-kenji",
+      "published": 1921,
+      "categories": ["childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000081/files/45679_22349.html"] }
+    },
+    {
+      "id": "ushi-wo-tsunaida-tsubaki-no-ki",
+      "title": { "ja": "牛をつないだ椿の木" },
+      "reading": "うしをつないだつばきのき",
+      "author": "niimi-nankichi",
+      "published": 1943,
+      "categories": ["childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000121/files/638_34289.html"] }
+    },
+    {
+      "id": "hana-no-ki-mura-to-nusubito-tachi",
+      "title": { "ja": "花のき村と盗人たち" },
+      "reading": "はなのきむらとぬすびとたち",
+      "author": "niimi-nankichi",
+      "published": 1943,
+      "categories": ["childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000121/files/630_21624.html"] }
+    },
+    {
+      "id": "kaji-to-pochi",
+      "title": { "ja": "火事とポチ" },
+      "reading": "かじとぽち",
+      "author": "arishima-takeo",
+      "published": 1922,
+      "categories": ["childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000025/files/212_19527.html"] }
+    },
+    {
+      "id": "kojiki-monogatari",
+      "title": { "ja": "古事記物語" },
+      "reading": "こじきものがたり",
+      "author": "suzuki-miekichi",
+      "published": 1920,
+      "categories": ["classics", "childrens"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000107/files/1530_54106.html"] }
+    },
+    {
+      "id": "ainu-shinyoshu",
+      "title": { "ja": "アイヌ神謡集" },
+      "reading": "あいぬしんようしゅう",
+      "author": "chiri-yukie",
+      "published": 1923,
+      "categories": ["classics", "poetry"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/001529/files/44909_29558.html"] }
+    },
+    {
+      "id": "genji-monogatari",
+      "title": { "ja": "源氏物語" },
+      "reading": "げんじものがたり",
+      "author": "murasaki-shikibu",
+      "translators": ["yosano-akiko"],
+      "published": 1938,
+      "categories": ["classics", "novels"],
+      "source": {
+        "type": "aozora",
+        "files": [
+          "https://www.aozora.gr.jp/cards/000052/files/5016_9758.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5017_9759.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5018_9760.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5019_9762.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5020_11254.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5021_11107.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5022_11633.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5023_10175.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5024_11085.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5025_11636.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5026_11638.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5027_11270.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5028_11650.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5029_10177.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5030_10219.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5031_10221.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5032_10223.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5033_11020.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5034_11648.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5035_11652.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5036_11906.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5037_11910.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5038_10199.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5039_11657.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5040_11669.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5041_12171.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5042_11844.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5043_10262.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5044_10287.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5045_11024.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5046_12198.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5047_12202.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5048_12252.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5049_14830.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5050_14552.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5051_14567.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5052_13280.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5053_12173.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5054_10249.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5055_10251.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5056_13291.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5057_14554.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5058_14558.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5059_11969.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5060_15278.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5061_15280.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5062_15326.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5063_15328.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5064_15564.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5065_15348.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5066_16261.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5067_16265.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5068_17944.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5069_16428.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5070_16484.html",
+          "https://www.aozora.gr.jp/cards/000052/files/5071_15350.html"
+        ]
+      }
+    },
+    {
+      "id": "seiado-kidan",
+      "title": { "ja": "青蛙堂鬼談" },
+      "reading": "せいあどうきだん",
+      "author": "okamoto-kido",
+      "published": 1924,
+      "categories": ["short-stories"],
+      "source": { "type": "aozora", "files": ["https://www.aozora.gr.jp/cards/000082/files/1307_20001.html"] }
+    },
+    {
       "id": "beiying",
       "title": { "zh-Hant": "背影", "zh-Hans": "背影" },
       "reading": "beiying",
@@ -1035,6 +1410,499 @@
       "published": 1791,
       "categories": ["classics", "novels"],
       "source": { "type": "wikisource", "subpagesOf": "紅樓夢", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "di-gong-zhuan",
+      "title": { "zh-Hant": "狄公傳", "zh-Hans": "狄公传" },
+      "reading": "digongzhuan",
+      "author": "anonymous-zh",
+      "published": 1890,
+      "categories": ["mystery", "classics"],
+      "source": { "type": "wikisource", "subpagesOf": "狄公傳", "pattern": "^\\d+$" }
+    },
+    {
+      "id": "jiuming-qiyuan",
+      "title": { "zh-Hant": "九命奇冤", "zh-Hans": "九命奇冤" },
+      "reading": "jiumingqiyuan",
+      "author": "wu-jianren",
+      "published": 1903,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "九命奇冤", "pattern": "^\\d+$" }
+    },
+    {
+      "id": "baogong-an",
+      "title": { "zh-Hant": "包公案", "zh-Hans": "包公案" },
+      "reading": "baogongan",
+      "author": "anonymous-zh",
+      "published": 1620,
+      "categories": ["mystery", "classics"],
+      "source": { "type": "wikisource", "subpagesOf": "包公案", "pattern": "^\\d+$" }
+    },
+    {
+      "id": "sanxia-wuyi",
+      "title": { "zh-Hant": "三俠五義", "zh-Hans": "三侠五义" },
+      "reading": "sanxiawuyi",
+      "author": "shi-yukun",
+      "published": 1879,
+      "categories": ["mystery", "classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "三俠五義", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "e-mama-de-gushi",
+      "title": { "zh-Hant": "鵝媽媽的故事", "zh-Hans": "鹅妈妈的故事" },
+      "reading": "emamadegushi",
+      "author": "charles-perrault",
+      "translators": ["dai-wangshu"],
+      "published": 1928,
+      "categories": ["childrens"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "鵝媽媽的故事 (戴望舒譯)", "name": "序引", "revision": 2562824 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/林中睡美人", "revision": 2563346 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/小紅帽", "revision": 2562439 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/藍鬚", "revision": 2562816 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/穿靴的貓", "revision": 2562817 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/仙女", "revision": 2562818 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/灰姑娘", "revision": 2563299 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/生角的呂蓋", "revision": 2563301 },
+          { "title": "鵝媽媽的故事 (戴望舒譯)/小姆指", "revision": 2565084 }
+        ]
+      }
+    },
+    {
+      "id": "wodi-hai",
+      "title": { "zh-Hant": "渦堤孩", "zh-Hans": "涡堤孩" },
+      "reading": "wodihai",
+      "author": "friedrich-de-la-motte-fouque",
+      "translators": ["xu-zhimo"],
+      "published": 1923,
+      "categories": ["childrens"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "渦堤孩/引子", "revision": 1998936 },
+          { "title": "渦堤孩/第一章", "name": "第一章　騎士來漁翁家情形", "revision": 1998673 },
+          { "title": "渦堤孩/第二章", "name": "第二章　渦堤孩到漁人家裡的情形", "revision": 1998674 },
+          { "title": "渦堤孩/第三章", "name": "第三章　他們找到渦堤孩的情形", "revision": 1998675 },
+          { "title": "渦堤孩/第四章", "name": "第四章　騎士在林中經過的情形", "revision": 1998678 },
+          { "title": "渦堤孩/第五章", "name": "第五章　騎士住在湖邊情形", "revision": 1998679 },
+          { "title": "渦堤孩/第六章", "name": "第六章　結婚", "revision": 1998680 },
+          { "title": "渦堤孩/第七章", "name": "第七章　結婚以後當晚的情形", "revision": 1998681 },
+          { "title": "渦堤孩/第八章", "name": "第八章　結婚次日", "revision": 1998682 },
+          { "title": "渦堤孩/第九章", "name": "第九章　騎士偕其妻同歸", "revision": 1998683 },
+          { "title": "渦堤孩/第十章", "name": "第十章　他們在城中居住情形", "revision": 1998685 },
+          { "title": "渦堤孩/第十一章", "name": "第十一章　培托兒達的生日", "revision": 1998686 },
+          { "title": "渦堤孩/第十二章", "name": "第十二章　他們從皇城動身旅行", "revision": 1998687 },
+          { "title": "渦堤孩/第十三章", "name": "第十三章　他們居住在林司推頓城堡時情形", "revision": 1998688 },
+          { "title": "渦堤孩/第十四章", "name": "第十四章　培托兒達偕騎士回家情形", "revision": 1998690 },
+          { "title": "渦堤孩/第十五章", "name": "第十五章　維也納旅行", "revision": 1998691 },
+          { "title": "渦堤孩/第十六章", "name": "第十六章　黑爾勃郎此後所遭逢的情形", "revision": 1998692 },
+          { "title": "渦堤孩/第十七章", "name": "第十七章　騎士的夢", "revision": 1998693 },
+          { "title": "渦堤孩/第十八章", "name": "第十八章　黑爾勃郎舉行婚禮情形", "revision": 1998694 },
+          { "title": "渦堤孩/第十九章", "name": "第十九章　騎士黑爾勃郎埋葬情形", "revision": 1998783 }
+        ]
+      }
+    },
+    {
+      "id": "yisuo-yuyan",
+      "title": { "zh-Hant": "伊索寓言", "zh-Hans": "伊索寓言" },
+      "reading": "yisuoyuyan",
+      "author": "aesop",
+      "translators": ["lin-shu", "yan-peinan", "yan-qu"],
+      "published": 1903,
+      "categories": ["childrens"],
+      "source": {
+        "type": "wikisource",
+        "pages": [{ "title": "伊索寓言 (林紓)", "revision": 2516645 }]
+      }
+    },
+    {
+      "id": "zhu-ziqing-sanwenxuan",
+      "title": { "zh-Hant": "朱自清散文選", "zh-Hans": "朱自清散文选" },
+      "reading": "zhuziqingsanwenxuan",
+      "author": "zhu-ziqing",
+      "published": 1924,
+      "categories": ["essays"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "歌聲", "revision": 2570953 },
+          { "title": "匆匆", "revision": 2570968 },
+          { "title": "槳聲燈影裏的秦淮河", "revision": 2371866 },
+          { "title": "溫州的蹤跡", "revision": 2588575 },
+          { "title": "航船中的文明", "revision": 2551015 },
+          { "title": "旅行雜記", "revision": 2571722 },
+          { "title": "女人", "revision": 8732413 },
+          { "title": "白種人——上帝的驕子", "revision": 2551024 },
+          { "title": "背影", "revision": 2570094 },
+          { "title": "阿河", "revision": 2634172 },
+          { "title": "哀韋杰三君", "revision": 2556100 },
+          { "title": "白采", "revision": 2570935 },
+          { "title": "海行雜記", "revision": 2551022 },
+          { "title": "荷塘月色", "revision": 2570152 },
+          { "title": "一封信 (朱自清)", "name": "一封信", "revision": 14189745 },
+          { "title": "儿女", "name": "兒女", "revision": 2571645 }
+        ]
+      }
+    },
+    {
+      "id": "xu-zhimo-sanwenxuan",
+      "title": { "zh-Hant": "徐志摩散文選", "zh-Hans": "徐志摩散文选" },
+      "reading": "xuzhimosanwenxuan",
+      "author": "xu-zhimo",
+      "published": 1925,
+      "categories": ["essays"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "翡冷翠山居閒話", "revision": 9459099 },
+          { "title": "我的彼得", "revision": 2595917 },
+          { "title": "想飛", "revision": 2528758 },
+          { "title": "巴黎的麟爪", "name": "巴黎的鱗爪", "revision": 1429923 },
+          { "title": "我所知道的康橋", "revision": 3268294 },
+          { "title": "自剖", "revision": 2588568 },
+          { "title": "天目山中筆記", "revision": 830610 },
+          { "title": "北戴河海濱的幻想", "revision": 2371871 },
+          { "title": "迎上前去", "revision": 830601 },
+          { "title": "我的祖母之死", "revision": 2370174, "cut": ["註釋"], "cutFootnotes": true }
+        ]
+      }
+    },
+    {
+      "id": "yecao",
+      "title": { "zh-Hant": "野草", "zh-Hans": "野草" },
+      "reading": "yecao",
+      "author": "lu-xun",
+      "published": 1927,
+      "categories": ["essays", "poetry"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "野艸", "revision": 2572040, "section": "《野草》題辭" },
+          { "title": "秋夜 (魯迅)", "name": "秋夜", "revision": 2490052 },
+          { "title": "影的告别", "name": "影的告別", "revision": 2677779 },
+          { "title": "求乞者", "revision": 2677768 },
+          { "title": "我的失戀", "revision": 1953467 },
+          { "title": "復讎", "revision": 2677754 },
+          { "title": "復讎（其二）", "revision": 2677747 },
+          { "title": "希望", "revision": 2677960 },
+          { "title": "雪 (鲁迅)", "name": "雪", "revision": 2677737 },
+          { "title": "風箏", "revision": 2629511 },
+          { "title": "好的故事", "revision": 2677024 },
+          { "title": "過客", "revision": 2677015 },
+          { "title": "死火", "revision": 2676988 },
+          { "title": "狗的駁詰", "revision": 2677959 },
+          { "title": "失掉的好地獄", "revision": 2642255 },
+          { "title": "墓碣文", "revision": 2676903 },
+          { "title": "頹敗線的顫動", "revision": 2676895 },
+          { "title": "立論", "revision": 2673500 },
+          { "title": "死後", "revision": 2673400 },
+          { "title": "這樣的戰士", "revision": 2673345 },
+          { "title": "聰明人和儍子和奴才", "revision": 2676560 },
+          { "title": "臘葉", "revision": 2673306 },
+          { "title": "淡淡的血痕中", "revision": 2676539 },
+          { "title": "一覺", "revision": 2301768 }
+        ]
+      }
+    },
+    {
+      "id": "fusheng-liuji",
+      "title": { "zh-Hant": "浮生六記", "zh-Hans": "浮生六记" },
+      "reading": "fushengliuji",
+      "author": "shen-fu",
+      "published": 1878,
+      "categories": ["essays", "classics"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "浮生六記/卷一 閨房記樂", "revision": 2111430 },
+          { "title": "浮生六記/卷二 閑情記趣", "revision": 14197382 },
+          { "title": "浮生六記/卷三 坎坷記愁", "revision": 1560954 },
+          { "title": "浮生六記/卷四 浪遊記快", "revision": 2155592 }
+        ]
+      }
+    },
+    {
+      "id": "taoan-mengyi",
+      "title": { "zh-Hant": "陶庵夢憶", "zh-Hans": "陶庵梦忆" },
+      "reading": "taoanmengyi",
+      "author": "zhang-dai",
+      "published": 1775,
+      "categories": ["essays"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "陶庵夢憶/夢憶序", "revision": 1750089 },
+          { "title": "陶庵夢憶/卷01", "revision": 2703861, "split": true },
+          { "title": "陶庵夢憶/卷02", "revision": 2703865, "split": true },
+          { "title": "陶庵夢憶/卷03", "revision": 2703867, "split": true },
+          { "title": "陶庵夢憶/卷04", "revision": 2703868, "split": true },
+          { "title": "陶庵夢憶/卷05", "revision": 2703763, "split": true },
+          { "title": "陶庵夢憶/卷06", "revision": 2703797, "split": true },
+          { "title": "陶庵夢憶/卷07", "revision": 2703674, "split": true },
+          { "title": "陶庵夢憶/卷08", "revision": 2703810, "split": true },
+          { "title": "陶庵夢憶/陶庵夢憶補", "revision": 2703811, "split": true }
+        ]
+      }
+    },
+    {
+      "id": "songci-sanbai-shou",
+      "title": { "zh-Hant": "宋詞三百首", "zh-Hans": "宋词三百首" },
+      "reading": "songcisanbaishou",
+      "author": "zhu-xiaozang",
+      "published": 1924,
+      "categories": ["poetry"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "宋詞三百首", "revision": 12827569 }
+        ]
+      }
+    },
+    {
+      "id": "xu-zhimo-shixuan",
+      "title": { "zh-Hant": "徐志摩詩選", "zh-Hans": "徐志摩诗选" },
+      "reading": "xuzhimoshixuan",
+      "author": "xu-zhimo",
+      "published": 1925,
+      "categories": ["poetry"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "雪花的快樂", "revision": 2633985 },
+          { "title": "沙揚娜拉", "revision": 824501 },
+          { "title": "滬杭車中", "revision": 824497 },
+          { "title": "月下雷峰影片", "revision": 166548 },
+          { "title": "破廟", "revision": 824498 },
+          { "title": "一個祈禱", "revision": 166552 },
+          { "title": "為誰", "revision": 824502 },
+          { "title": "落葉小唱", "revision": 166556 },
+          { "title": "這是一個懦怯的世界", "revision": 166558 },
+          { "title": "我有一個戀愛", "revision": 1650528 },
+          { "title": "殘詩", "revision": 166557 },
+          { "title": "翡冷翠的一夜", "revision": 2138526 },
+          { "title": "偶然", "revision": 1500600 },
+          { "title": "蘇蘇", "revision": 824513 },
+          { "title": "起造一座牆", "revision": 1650535 },
+          { "title": "決斷", "revision": 824506 },
+          { "title": "半夜深巷琵琶", "revision": 1473832 },
+          { "title": "珊瑚", "revision": 824511 },
+          { "title": "我不知道風是在那一個方向吹", "revision": 2142532 },
+          { "title": "他眼裏有你", "revision": 824517 },
+          { "title": "再別康橋", "revision": 10034898 },
+          { "title": "拜獻", "revision": 824515 },
+          { "title": "黃鸝", "revision": 824516 },
+          { "title": "渺小", "revision": 824518 },
+          { "title": "闊的海", "revision": 2411126 },
+          { "title": "兩個月亮", "revision": 824519 },
+          { "title": "別擰我，疼", "revision": 824522 },
+          { "title": "雲遊", "revision": 14161755 }
+        ]
+      }
+    },
+    {
+      "id": "panghuang",
+      "title": { "zh-Hant": "彷徨", "zh-Hans": "彷徨" },
+      "reading": "panghuang",
+      "author": "lu-xun",
+      "published": 1926,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "祝福", "revision": 2523954 },
+          { "title": "在酒樓上", "revision": 1753950 },
+          { "title": "幸福的家庭", "revision": 5977071 },
+          { "title": "肥皂", "revision": 2636152 },
+          { "title": "長明燈", "revision": 5977072 },
+          { "title": "示衆", "revision": 842882 },
+          { "title": "高老夫子", "revision": 2256875 },
+          { "title": "孤獨者", "revision": 2943737 },
+          { "title": "傷逝 (魯迅)", "name": "傷逝", "revision": 5977070 },
+          { "title": "弟兄", "revision": 1999326 },
+          { "title": "離婚", "revision": 842850 }
+        ]
+      }
+    },
+    {
+      "id": "gushi-xinbian",
+      "title": { "zh-Hant": "故事新編", "zh-Hans": "故事新编" },
+      "reading": "gushixinbian",
+      "author": "lu-xun",
+      "published": 1936,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "故事新編/序言", "revision": 2346899 },
+          { "title": "補天", "revision": 2634049 },
+          { "title": "奔月", "revision": 2634711 },
+          { "title": "理水", "revision": 8739518 },
+          { "title": "采薇 (鲁迅)", "name": "采薇", "revision": 2631392 },
+          { "title": "鑄劍", "revision": 2069843 },
+          { "title": "出關", "revision": 12925412 },
+          { "title": "非攻", "revision": 2605433 },
+          { "title": "起死", "revision": 2346791 }
+        ]
+      }
+    },
+    {
+      "id": "yu-dafu-xiaoshuoxuan",
+      "title": { "zh-Hant": "郁達夫小說選", "zh-Hans": "郁达夫小说选" },
+      "reading": "yudafuxiaoshuoxuan",
+      "author": "yu-dafu",
+      "published": 1921,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "沉淪 (郁達夫)", "name": "沉淪", "revision": 14197693, "cutFootnotes": true, "cutSections": ["校註"] },
+          { "title": "采石磯 (郁達夫)", "name": "采石磯", "revision": 11125754 },
+          { "title": "蔦蘿行 (郁達夫)", "name": "蔦蘿行", "revision": 2368214 },
+          { "title": "春風沉醉的晚上", "revision": 2393206 },
+          { "title": "薄奠 (郁達夫)", "name": "薄奠", "revision": 11125755 },
+          { "title": "過去 (郁達夫)", "name": "過去", "revision": 2588753 }
+        ]
+      }
+    },
+    {
+      "id": "xu-dishan-xiaoshuoxuan",
+      "title": { "zh-Hant": "許地山小說選", "zh-Hans": "许地山小说选" },
+      "reading": "xudishanxiaoshuoxuan",
+      "author": "xu-dishan",
+      "published": 1921,
+      "categories": ["short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "命命鳥", "revision": 2112309 },
+          { "title": "商人婦 (許地山)", "name": "商人婦", "revision": 2112595 },
+          { "title": "春桃", "revision": 2605395, "cut": ["她翻了个身，褥子底下沙沙作响，像是藏了半把干豆秸。李茂把帽子搁在纺车旁，手指蹭过檐角垂下的蛛网，忽听见东屋咳嗽声碾着月光爬过来。 третього дня помер староста —— 隔壁传来克里奥语混着咳痰的咕哝，他攥紧席沿没应声。银簪子早当了换米，今夜倒好，连梦都硌得人疼。"] }
+        ]
+      }
+    },
+    {
+      "id": "hulanhe-zhuan",
+      "title": { "zh-Hant": "呼蘭河傳", "zh-Hans": "呼兰河传" },
+      "reading": "hulanhezhuan",
+      "author": "xiao-hong",
+      "published": 1940,
+      "categories": ["novels"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "呼蘭河傳/第一章", "revision": 8118956 },
+          { "title": "呼蘭河傳/第二章", "revision": 1501669 },
+          { "title": "呼蘭河傳/第三章", "revision": 1501670 },
+          { "title": "呼蘭河傳/第四章", "revision": 1501671 },
+          { "title": "呼蘭河傳/第五章", "revision": 1501672 },
+          { "title": "呼蘭河傳/第六章", "revision": 1501673 },
+          { "title": "呼蘭河傳/第七章", "revision": 1501674 },
+          { "title": "呼蘭河傳/尾聲", "revision": 1501675 }
+        ]
+      }
+    },
+    {
+      "id": "shengsi-chang",
+      "title": { "zh-Hant": "生死場", "zh-Hans": "生死场" },
+      "reading": "shengsichang",
+      "author": "xiao-hong",
+      "published": 1935,
+      "categories": ["novels"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "生死場/序", "name": "魯迅序", "revision": 2512491 },
+          { "title": "生死場/一", "name": "一　麥場", "revision": 353755 },
+          { "title": "生死場/二", "name": "二　菜圃", "revision": 353756 },
+          { "title": "生死場/三", "name": "三　老馬走進屠場", "revision": 353757 },
+          { "title": "生死場/四", "name": "四  荒山", "revision": 353821 },
+          { "title": "生死場/五", "name": "五 羊群", "revision": 353822 },
+          { "title": "生死場/六", "name": "六　刑罰的日子", "revision": 353823 },
+          { "title": "生死場/七", "name": "七　罪惡的五月節", "revision": 353824 },
+          { "title": "生死場/八", "name": "八　蚊蟲繁忙著", "revision": 353831 },
+          { "title": "生死場/九", "name": "九　傳染病", "revision": 353839 },
+          { "title": "生死場/十", "name": "十　十年", "revision": 353848 },
+          { "title": "生死場/十一", "name": "十一　年輪轉動了", "revision": 353850 },
+          { "title": "生死場/十二", "name": "十二　黑色的舌頭", "revision": 353852 },
+          { "title": "生死場/十三", "name": "十三　你要死滅嗎？", "revision": 353853 },
+          { "title": "生死場/十四", "name": "十四　到都市裡去", "revision": 353855 },
+          { "title": "生死場/十五", "name": "十五　失敗的黃色藥包", "revision": 353856 },
+          { "title": "生死場/十六", "name": "十六　尼姑", "revision": 353857 },
+          { "title": "生死場/十七", "name": "十七　不健全的腿", "revision": 353859 }
+        ]
+      }
+    },
+    {
+      "id": "rulin-waishi",
+      "title": { "zh-Hant": "儒林外史", "zh-Hans": "儒林外史" },
+      "reading": "rulinwaishi",
+      "author": "wu-jingzi",
+      "published": 1803,
+      "categories": ["classics", "novels"],
+      "source": {
+        "type": "wikisource",
+        "subpagesOf": "儒林外史",
+        "pattern": "^第\\d+回$",
+        "options": {
+          "第01回": { "revision": 2648156, "cutSmallNotes": true },
+          "第55回": { "revision": 1565106, "cut": ["看官！難道自今以後，就沒一個賢人君子可以入得《儒林外史》的麼？詞曰：記得當時，我愛秦淮，偶離故鄉。向梅根冶後，幾番嘯傲﹔杏花村裏，幾度徜徉。鳳止高梧，蟲吟小榭﹔也共時人較短長。今已矣！把衣冠蟬蛻，濯足滄浪。無聊且酌霞觴，喚幾個新知醉一場。共百年易過，底須愁悶﹔千秋事大，也費商量！江左煙霞，淮南耆舊，寫入殘編總斷腸。從今後，伴藥爐經卷，自禮空王。", "Discuss"], "cutSmallNotes": true }
+        }
+      }
+    },
+    {
+      "id": "laocan-youji",
+      "title": { "zh-Hant": "老殘遊記", "zh-Hans": "老残游记" },
+      "reading": "laocanyouji",
+      "author": "liu-e",
+      "published": 1907,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "老殘遊記", "pattern": "^(?:自敘|第\\d+回)$" }
+    },
+    {
+      "id": "jinghua-yuan",
+      "title": { "zh-Hant": "鏡花緣", "zh-Hans": "镜花缘" },
+      "reading": "jinghuayuan",
+      "author": "li-ruzhen",
+      "published": 1818,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "鏡花緣", "pattern": "^第\\d+回$" }
+    },
+    {
+      "id": "fengshen-yanyi",
+      "title": { "zh-Hant": "封神演義", "zh-Hans": "封神演义" },
+      "reading": "fengshenyanyi",
+      "author": "xu-zhonglin",
+      "published": 1620,
+      "categories": ["classics", "novels"],
+      "source": { "type": "wikisource", "subpagesOf": "封神演義", "pattern": "^卷\\d{3}$" }
+    },
+    {
+      "id": "liaozhai-zhiyi",
+      "title": { "zh-Hant": "聊齋志異", "zh-Hans": "聊斋志异" },
+      "reading": "liaozhaizhiyi",
+      "author": "pu-songling",
+      "published": 1766,
+      "categories": ["classics", "short-stories"],
+      "source": {
+        "type": "wikisource",
+        "pages": [
+          { "title": "聊齋志異/作者自志", "revision": 2346917 },
+          { "title": "聊齋志異/第01卷", "revision": 7908703, "split": true, "cutFootnotes": true, "cutSections": ["註釋"], "cutSmallNotes": true },
+          { "title": "聊齋志異/第02卷", "revision": 11941595, "split": true, "cutSmallNotes": true },
+          { "title": "聊齋志異/第03卷", "revision": 11946663, "split": true },
+          { "title": "聊齋志異/第04卷", "revision": 12090910, "split": true },
+          { "title": "聊齋志異/第05卷", "revision": 7906134, "split": true },
+          { "title": "聊齋志異/第06卷", "revision": 99749, "split": true },
+          { "title": "聊齋志異/第07卷", "revision": 2080369, "split": true },
+          { "title": "聊齋志異/第08卷", "revision": 2343752, "split": true },
+          { "title": "聊齋志異/第09卷", "revision": 2037147, "split": true },
+          { "title": "聊齋志異/第10卷", "revision": 2643945, "split": true },
+          { "title": "聊齋志異/第11卷", "revision": 2059960, "split": true },
+          { "title": "聊齋志異/第12卷", "revision": 1120733, "split": true }
+        ]
+      }
     },
     {
       "id": "the-adventures-of-sherlock-holmes",
@@ -1702,6 +2570,182 @@
       "published": 1895,
       "categories": ["classics"],
       "source": { "type": "standard-ebooks", "repository": "oscar-wilde_the-importance-of-being-earnest", "commit": "4be5d9a1ff2fb28166a2e48fa06e06f855f91cd2" }
+    },
+    {
+      "id": "the-leavenworth-case",
+      "title": { "en": "The Leavenworth Case" },
+      "author": "anna-katharine-green",
+      "published": 1878,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "anna-katharine-green_the-leavenworth-case", "commit": "55222a828b54f308113036dd3a50bfbb1d884104" }
+    },
+    {
+      "id": "the-amateur-cracksman",
+      "title": { "en": "The Amateur Cracksman" },
+      "author": "e-w-hornung",
+      "published": 1899,
+      "categories": ["mystery", "short-stories"],
+      "source": { "type": "standard-ebooks", "repository": "e-w-hornung_the-amateur-cracksman", "commit": "3f47a9002c5f289c63ceb7ff4eac4dc170b68f3c" }
+    },
+    {
+      "id": "the-four-just-men",
+      "title": { "en": "The Four Just Men" },
+      "author": "edgar-wallace",
+      "published": 1905,
+      "categories": ["mystery", "novels"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-wallace_the-four-just-men", "commit": "206a6077e772cf62842781c341942ad653e85481" }
+    },
+    {
+      "id": "the-book-of-tea",
+      "title": { "en": "The Book of Tea" },
+      "author": "okakura-kakuzo",
+      "published": 1906,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "okakura-kakuzo_the-book-of-tea", "commit": "a2a51f4e4d7c50a5ab5c3988dbeb18cd7d3423c2" }
+    },
+    {
+      "id": "narrative-of-the-life-of-frederick-douglass",
+      "title": { "en": "Narrative of the Life of Frederick Douglass" },
+      "author": "frederick-douglass",
+      "published": 1845,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "frederick-douglass_narrative-of-the-life-of-frederick-douglass", "commit": "c6d67391bc74e7d685d346da5289221f22dc1da2" }
+    },
+    {
+      "id": "up-from-slavery",
+      "title": { "en": "Up from Slavery" },
+      "author": "booker-t-washington",
+      "published": 1901,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "booker-t-washington_up-from-slavery", "commit": "8c2a43f371e9ebff52aaed0bfc6b7fbbbb84950c" }
+    },
+    {
+      "id": "my-first-summer-in-the-sierra",
+      "title": { "en": "My First Summer in the Sierra" },
+      "author": "john-muir",
+      "published": 1911,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "john-muir_my-first-summer-in-the-sierra", "commit": "4904158044f6a3890a67dae46c544ada7a734d2c" }
+    },
+    {
+      "id": "the-voyage-of-the-beagle",
+      "title": { "en": "The Voyage of the Beagle" },
+      "author": "charles-darwin",
+      "published": 1839,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "charles-darwin_the-voyage-of-the-beagle", "commit": "c475474cf0a2820b0a1de19b7256e8221b0406fe" }
+    },
+    {
+      "id": "south",
+      "title": { "en": "South!" },
+      "author": "ernest-shackleton",
+      "published": 1919,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "ernest-shackleton_south", "commit": "8640f4276b52e91e35e695641be3f196e7eb4f06" }
+    },
+    {
+      "id": "the-innocents-abroad",
+      "title": { "en": "The Innocents Abroad" },
+      "author": "mark-twain",
+      "published": 1869,
+      "categories": ["essays"],
+      "source": { "type": "standard-ebooks", "repository": "mark-twain_the-innocents-abroad", "commit": "185c0bc2fc39b712dbff061cefed297f213bd09f" }
+    },
+    {
+      "id": "spoon-river-anthology",
+      "title": { "en": "Spoon River Anthology" },
+      "author": "edgar-lee-masters",
+      "published": 1915,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "edgar-lee-masters_spoon-river-anthology", "commit": "1d97be7c13e82c6603c361cb0832c31c989c5703" }
+    },
+    {
+      "id": "the-prophet",
+      "title": { "en": "The Prophet" },
+      "author": "kahlil-gibran",
+      "published": 1923,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "kahlil-gibran_the-prophet", "commit": "1d1bc8dbc46bab77eb2e743ce461c4af2d521a38" }
+    },
+    {
+      "id": "gitanjali",
+      "title": { "en": "Gitanjali" },
+      "author": "rabindranath-tagore",
+      "published": 1912,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "rabindranath-tagore_gitanjali", "commit": "80b306501856ce52d340ac4823c5a72d74f568a3" }
+    },
+    {
+      "id": "wilfred-owen-poetry",
+      "title": { "en": "Poetry" },
+      "author": "wilfred-owen",
+      "published": 1920,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "wilfred-owen_poetry", "commit": "00cbe37becb6504e677de6c33766a566f6eeec2a" }
+    },
+    {
+      "id": "idylls-of-the-king",
+      "title": { "en": "Idylls of the King" },
+      "author": "alfred-lord-tennyson",
+      "published": 1859,
+      "categories": ["poetry"],
+      "source": { "type": "standard-ebooks", "repository": "alfred-lord-tennyson_idylls-of-the-king", "commit": "d376d09ac1ecea968f525d2394dc36cf1df3aff1" }
+    },
+    {
+      "id": "a-midsummer-nights-dream",
+      "title": { "en": "A Midsummer Night’s Dream" },
+      "author": "william-shakespeare",
+      "published": 1600,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_a-midsummer-nights-dream", "commit": "05c031cce6cab5c7dd3d8ab8a96837eb06f5370d" }
+    },
+    {
+      "id": "king-lear",
+      "title": { "en": "King Lear" },
+      "author": "william-shakespeare",
+      "published": 1608,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_king-lear", "commit": "76a580883e288fc0fe17b3e5cc50e75a2155a00a" }
+    },
+    {
+      "id": "othello",
+      "title": { "en": "Othello" },
+      "author": "william-shakespeare",
+      "published": 1622,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_othello", "commit": "1024c71bae082474064f693a9a7d6af0545da5a6" }
+    },
+    {
+      "id": "the-tempest",
+      "title": { "en": "The Tempest" },
+      "author": "william-shakespeare",
+      "published": 1623,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "william-shakespeare_the-tempest", "commit": "62be1fb91c422361b116e6aa199d86483da0b3fc" }
+    },
+    {
+      "id": "pygmalion",
+      "title": { "en": "Pygmalion" },
+      "author": "george-bernard-shaw",
+      "published": 1913,
+      "categories": ["classics"],
+      "source": { "type": "standard-ebooks", "repository": "george-bernard-shaw_pygmalion", "commit": "761c7069c8caaa93be4463feb82c9f5caab64208" }
+    },
+    {
+      "id": "the-canterbury-tales",
+      "title": { "en": "The Canterbury Tales" },
+      "author": "geoffrey-chaucer",
+      "published": 1400,
+      "categories": ["classics", "poetry"],
+      "source": { "type": "standard-ebooks", "repository": "geoffrey-chaucer_the-canterbury-tales", "commit": "c334d0908567d7b90b767ba21fb222c28a45d306" }
+    },
+    {
+      "id": "paradise-lost",
+      "title": { "en": "Paradise Lost" },
+      "author": "john-milton",
+      "published": 1667,
+      "categories": ["classics", "poetry"],
+      "source": { "type": "standard-ebooks", "repository": "john-milton_paradise-lost", "commit": "e69643a53b454045149962fcccfa272c73efc093" }
     }
   ]
 }
