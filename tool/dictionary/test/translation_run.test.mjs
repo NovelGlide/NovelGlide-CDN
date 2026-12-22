@@ -35,6 +35,13 @@ describe('translation_batch', () => {
         assert.deepEqual(chunkItems([], 2), []);
     });
 
+    it('closes a chunk before it carries too much Chinese, but never leaves an item out', () => {
+        const long = (id) => ({ id, definition: '釋'.repeat(10), allusion: '典'.repeat(30) });
+        const chunks = chunkItems([long('1'), long('2'), long('3'), long('4')], 25, 100);
+        assert.deepEqual(chunks.map((c) => c.map((it) => it.id)), [['1', '2'], ['3', '4']]);
+        assert.deepEqual(chunkItems([long('1')], 25, 10).map((c) => c.length), [1]);
+    });
+
     it('builds a write request with the schema, the rules and a rejected answer', () => {
         const params = buildWriteParams('en-zh-Hant', 'claude-sonnet-5-5', [
             item('1', { hints: ['貓'], rejected: { equivalents: ['猫'], problem: 'Simplified' } }),
@@ -330,6 +337,40 @@ describe('translation_run, a 教育部 pair', () => {
         const [jaParams] = toBatchParams(ja, planStage(ja)[0]);
         assert.match(jaParams.system, /return it unchanged/);
         assert.doesNotMatch(jaParams.system, /plainly does not fit/);
+    });
+
+    it('asks an idiom for its allusion, checks it, has it reviewed and writes it apart', () => {
+        const idiom = (id, allusion) => ({ ...moeItem(id), allusion });
+        const state = start([idiom('1', '莊子的寓言。'), idiom('2', '列子的故事。'), moeItem('3')]);
+        let planned = planStage(state);
+        const [params] = toBatchParams(state, planned[0]);
+        assert.match(params.system, /allusion/);
+        assert.match(params.messages[0].content, /莊子的寓言/);
+        finishStage(state, planned, answersOf(planned, [{
+            1: { pos: '形', equivalents: ['fickle'], definition: 'Changeable.', allusion: ' A fable of\nZhuangzi. ' },
+            2: { pos: '形', equivalents: ['fickle'], definition: 'Changeable.', allusion: '' },
+            3: { pos: '名', equivalents: ['word'], definition: 'A word.', allusion: 'Made up.' },
+        }]), CONTEXT);
+        assert.equal(state.results['1'].allusion, 'A fable of Zhuangzi.');
+        assert.equal(state.results['2'].problem, 'no translated allusion');
+        assert.equal(state.results['3'].allusion, '', 'an item with no allusion keeps none');
+
+        planned = planStage(state);
+        const reviewed = planned[0].chunks.flat();
+        assert.equal(reviewed[0].translatedAllusion, 'A fable of Zhuangzi.');
+        const [review] = toBatchParams(state, planned[0]);
+        assert.match(review.messages[0].content, /A fable of Zhuangzi/);
+        assert.match(review.system, /allusion/);
+        finishStage(state, planned, answersOf(planned, [{ 1: { ok: true }, 3: { ok: true } }]), CONTEXT);
+
+        planned = planStage(state);
+        assert.equal(planned[0].chunks.flat()[0].rejected.problem, 'no translated allusion');
+        finishStage(state, planned, answersOf(planned, [{}]), CONTEXT);
+
+        const summary = summarizeWrite(state);
+        assert.equal(summary.lines.length, 2);
+        assert.deepEqual(summary.allusionLines, ['000000000001\tA fable of Zhuangzi.']);
+        assert.equal(summary.accepted[0].translatedAllusion, 'A fable of Zhuangzi.');
     });
 
     it('builds a write request that asks for the part of speech and the definition', () => {

@@ -52,3 +52,11 @@ test('blind test: one-sense words with one CC-CEDICT entry, its glosses the refe
     const items = buildMoeBlindTestItems({ words: WORDS, cedictByTrad: CEDICT, count: 10 });
     assert.deepEqual(items.map((i) => [i.headword, i.reference]), [['貓', ['cat']]]);
 });
+
+test('an idiom\'s item carries its allusion for the model to translate', () => {
+    const idiom = { headword: '朝三暮四', zhuyin: 'ㄓㄠ', senses: [{ ...sense('dddddddddddd'), allusion: '莊子的寓言。' }] };
+    const [item] = buildMoeItems({
+        pair: 'zh-Hant-en', words: [idiom], ownRows: new Map(), posRows: new Map(), cedictByTrad: CEDICT, count: 10,
+    });
+    assert.equal(item.allusion, '莊子的寓言。');
+});

@@ -110,3 +110,50 @@ export const toMoeTranslationLine = (item, { equivalents, definition, pos }, mod
     `model:${model}`,
     'draft',
 ].join('\t');
+
+// The translated allusions of the 成語典 idioms (spec 字典.md 「成語典的成語」),
+// in their own file, <pair>.allusions.tsv, one row per sense that has one:
+//   key  allusion
+// The sense's row in <pair>.tsv carries its source and status; the
+// allusion has no length limit but MAX_ALLUSION_CHARS, which only stops an
+// answer that runs on (the longest 典故說明 is 1,122 characters).
+export const MOE_ALLUSION_HEADER = Object.freeze(['key', 'allusion']);
+export const MAX_ALLUSION_CHARS = 8000;
+
+// Parses one allusion file. Throws on a bad header or row, as
+// parseMoeTranslationFile does.
+export const parseMoeAllusionFile = (text, name) => {
+    const lines = text.split('\n').filter((line) => line !== '' && !line.startsWith('#'));
+    if (lines.length === 0 || lines[0] !== MOE_ALLUSION_HEADER.join('\t')) {
+        throw new Error(`${name}: the first line must be the header ${MOE_ALLUSION_HEADER.join(' ')}`);
+    }
+    const allusions = new Map();
+    for (const [index, line] of lines.slice(1).entries()) {
+        const where = `${name} row ${index + 1}`;
+        const cells = line.split('\t');
+        if (cells.length !== MOE_ALLUSION_HEADER.length) {
+            throw new Error(`${where}: ${cells.length} cells, want ${MOE_ALLUSION_HEADER.length}`);
+        }
+        const [key, allusion] = cells.map((c) => c.trim());
+        if (!/^[0-9a-f]{12}$/.test(key)) {
+            throw new Error(`${where}: key "${key}" is not 12 hex digits`);
+        }
+        if (allusion === '' || [...allusion].length > MAX_ALLUSION_CHARS) {
+            throw new Error(`${where}: the allusion must have 1 to ${MAX_ALLUSION_CHARS} characters`);
+        }
+        if (allusions.has(key)) {
+            throw new Error(`${where}: key ${key} is given twice`);
+        }
+        allusions.set(key, allusion);
+    }
+    return allusions;
+};
+
+// The allusion file of `pair`; an absent file is an empty one.
+export const readMoeAllusionFile = (pair) => {
+    const path = resolve(TRANSLATIONS_DIR, `${pair}.allusions.tsv`);
+    return existsSync(path) ? parseMoeAllusionFile(readFileSync(path, 'utf8'), `${pair}.allusions.tsv`) : new Map();
+};
+
+// An allusion-file line for one written item.
+export const toMoeAllusionLine = (item, allusion) => [item.key, allusion].join('\t');

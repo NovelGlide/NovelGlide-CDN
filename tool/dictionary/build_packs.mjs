@@ -53,9 +53,10 @@ import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
+import { toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
-import { MOE_POS_PAIR, readMoeTranslationFile } from './lib/moe_translations.mjs';
+import { MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile } from './lib/moe_translations.mjs';
 import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
@@ -113,9 +114,6 @@ const mergeGlosses = (glossStrings) => {
 
 // ── pack assembly ─────────────────────────────────────────────────────────────
 
-// The 繁 gloss cell for one idiom: its labeled segments joined verbatim.
-const idiomGloss = (idiom) => idiom.glossSegments.join(DICT_GS);
-
 // The 简→简 rows: one per Simplified surface and reading, every Wiktionary
 // definition of that surface in the gloss cell. The reading is CC-CEDICT's for
 // the lines pairing this surface with one of the sense's Traditional forms (any
@@ -153,29 +151,50 @@ const assembleHansGlossRecords = (hansGlosses, cedict) => {
     return records;
 };
 
-// The 教育部 senses of the 繁 packs (spec 字典.md 「綜合字典」): the 簡編本
-// words by headword, and each translated pair's rows when they cover every
-// sense (a pair with gaps keeps its old source, or is not built).
-const loadMoeSenses = async () => {
-    const words = readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson()));
+const indexByHeadword = (words) => {
     const byHeadword = new Map();
     for (const word of words) {
         const list = byHeadword.get(word.headword) ?? [];
         list.push(word);
         byHeadword.set(word.headword, list);
     }
-    const posRows = readMoeTranslationFile(MOE_POS_PAIR);
+    return byHeadword;
+};
+
+// The gloss languages whose rows translate every sense of `words`, named
+// `what` in the log: Map(glossLang → { rows, allusions }).
+const findCompleteLanguages = (words, what, posRows) => {
     const complete = new Map();
+    const senses = words.reduce((n, word) => n + word.senses.length, 0);
     for (const glossLang of ['en', 'ja']) {
-        const rows = glossLang === 'en' ? posRows : readMoeTranslationFile(`zh-Hant-${glossLang}`);
-        const missing = findMissingSenses(words, rows).length;
-        const senses = words.reduce((n, word) => n + word.senses.length, 0);
-        log(`    zh-Hant-${glossLang}: ${senses - missing} of ${senses} 教育部 senses translated`);
+        const pair = `zh-Hant-${glossLang}`;
+        const rows = glossLang === 'en' ? posRows : readMoeTranslationFile(pair);
+        const allusions = readMoeAllusionFile(pair);
+        const missing = findMissingSenses(words, rows, allusions).length;
+        log(`    ${pair}: ${senses - missing} of ${senses} ${what} senses translated`);
         if (missing === 0) {
-            complete.set(glossLang, rows);
+            complete.set(glossLang, { rows, allusions });
         }
     }
-    return { byHeadword, posRows, complete };
+    return complete;
+};
+
+// The 教育部 senses of the 繁 packs (spec 字典.md 「綜合字典」 and 「成語典的
+// 成語」): the 簡編本 words and the 成語典 idioms by headword, and each
+// translated pair's rows when they cover every sense of the group (a pair
+// with gaps keeps its old source, or is not built). The two groups are
+// counted apart, so the 簡編本 words do not wait for the idioms.
+const loadMoeSenses = async (idioms) => {
+    const words = readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson()));
+    const idiomWords = toIdiomWords(idioms);
+    const posRows = readMoeTranslationFile(MOE_POS_PAIR);
+    return {
+        byHeadword: indexByHeadword(words),
+        idiomsByHeadword: indexByHeadword(idiomWords),
+        posRows,
+        complete: findCompleteLanguages(words, '簡編本', posRows),
+        idiomComplete: findCompleteLanguages(idiomWords, '成語典', posRows),
+    };
 };
 
 // Build every CJK pack's words from the parsed sources. Returns
@@ -194,8 +213,12 @@ const assemblePacks = (moedict, moe, idioms, cedict, jmdict, hansGlosses) => {
     const add = (sourceLang, glossLang, record) => addWords(
         sourceLang, glossLang, toCjkPackWords(sourceLang, glossLang, [record]),
     );
-    const addMoe = (glossLang, words) => addWords('zh-Hant', glossLang, toMoePackWords({
-        words, glossLang, posRows: moe.posRows, rows: moe.complete.get(glossLang) ?? new Map(),
+    const addMoe = (glossLang, words, complete = moe.complete) => addWords('zh-Hant', glossLang, toMoePackWords({
+        words,
+        glossLang,
+        posRows: moe.posRows,
+        rows: complete.get(glossLang)?.rows ?? new Map(),
+        allusions: complete.get(glossLang)?.allusions ?? new Map(),
     }));
 
     // 繁 head → its CC-CEDICT English glosses (the 繁→英 join).
@@ -213,10 +236,15 @@ const assemblePacks = (moedict, moe, idioms, cedict, jmdict, hansGlosses) => {
         const enGloss = mergeGlosses((cedictByTrad.get(surface) ?? []).map((e) => e.glosses));
         const idiom = idioms.get(surface);
 
-        // 成語典 wins: one row/pack — its 本調 reading + labeled content blob.
+        // 成語典 wins (spec 「成語典的成語」): one sense, its 本調 reading. 繁→英
+        // keeps CC-CEDICT until every idiom is translated.
         if (idiom !== undefined) {
-            add('zh-Hant', 'zh-Hant', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: idiomGloss(idiom) });
-            if (enGloss !== '') {
+            const idiomWords = moe.idiomsByHeadword.get(surface);
+            addMoe('zh-Hant', idiomWords, moe.idiomComplete);
+            for (const glossLang of moe.idiomComplete.keys()) {
+                addMoe(glossLang, idiomWords, moe.idiomComplete);
+            }
+            if (!moe.idiomComplete.has('en') && enGloss !== '') {
                 add('zh-Hant', 'en', { surface, readingZhuyin: idiom.zhuyin, readingPinyin: idiom.pinyin, glosses: enGloss });
             }
             continue;
@@ -273,9 +301,6 @@ const main = async () => {
     const moedict = await loadMoedict();
     log(`    ${moedict.stats.surfaces} surfaces, ${moedict.stats.kept} entries`);
 
-    log('--- 教育部 簡編本 senses (綜合字典)');
-    const moe = await loadMoeSenses();
-
     log('--- 教育部《成語典》');
     const { idioms, stats: idiomStats } = await loadIdioms();
     const blankRate = idiomStats.candidates === 0 ? 0 : idiomStats.blanked / idiomStats.candidates;
@@ -283,6 +308,9 @@ const main = async () => {
     if (blankRate > MAX_READING_BLANK_RATE) {
         throw new Error(`成語典 reading blank-rate ${(blankRate * 100).toFixed(1)}% > ${MAX_READING_BLANK_RATE * 100}% — 注音 column shape likely drifted`);
     }
+
+    log('--- 教育部 簡編本 and 成語典 senses (綜合字典)');
+    const moe = await loadMoeSenses(idioms);
 
     log('--- CC-CEDICT');
     const cedict = loadCedict();
@@ -328,7 +356,7 @@ const main = async () => {
             sourceLang,
             glossLang,
             sources: findPackSources(key, sourceLang === 'zh-Hant' && moe.complete.has(glossLang)
-                ? [...new Set([...moe.complete.get(glossLang).values()].map((row) => row.source))]
+                ? [...new Set([...moe.complete.get(glossLang).rows.values()].map((row) => row.source))]
                 : []),
         });
         log(`    ${key}: ${rows} rows, ${(sizeBytes / 1024 / 1024).toFixed(1)} MB`);

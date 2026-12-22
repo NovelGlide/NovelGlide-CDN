@@ -26,9 +26,11 @@
 // =============================================================================
 
 import { keepListedEquivalents } from './english_translation_checks.mjs';
-import { isMoePair, MAX_DEFINITION_CHARS, toMoeTranslationLine } from './moe_translations.mjs';
 import {
-    buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, isReferenceMatch, readDefinition, readEquivalents,
+    isMoePair, MAX_ALLUSION_CHARS, MAX_DEFINITION_CHARS, toMoeAllusionLine, toMoeTranslationLine,
+} from './moe_translations.mjs';
+import {
+    buildJudgeParams, buildReviewParams, buildWriteParams, chunkItems, isReferenceMatch, readAllusion, readDefinition, readEquivalents,
     readPos, toTranslationLine,
 } from './translation_batch.mjs';
 
@@ -95,6 +97,7 @@ export const planStage = (state) => {
             ...item,
             equivalents: state.results[item.id].equivalents,
             translatedDefinition: state.results[item.id].definition,
+            translatedAllusion: state.results[item.id].allusion,
             writtenPos: state.results[item.id].pos,
         }));
         return items.length ? [{ model: state.reviewModel, kind: 'review', chunks: chunkItems(items) }] : [];
@@ -146,14 +149,19 @@ const checkAnswer = (pair, written, context) => {
 const HAN = /\p{Script=Han}/u;
 
 // What is wrong with the rest of a 教育部 sense's answer: its translated
-// definition and part of speech, and Chinese characters in an English
-// equivalent. '' when nothing is.
-const checkMoeAnswer = (pair, { equivalents, definition, pos }) => {
+// definition, allusion (for an idiom that has one) and part of speech, and
+// Chinese characters in an English equivalent. '' when nothing is.
+const checkMoeAnswer = (pair, item, { equivalents, definition, allusion, pos }) => {
     const problems = [];
     if (definition === '') {
         problems.push('no translated definition');
     } else if ([...definition].length > MAX_DEFINITION_CHARS) {
         problems.push(`definition longer than ${MAX_DEFINITION_CHARS} characters`);
+    }
+    if (item.allusion && allusion === '') {
+        problems.push('no translated allusion');
+    } else if ([...allusion].length > MAX_ALLUSION_CHARS) {
+        problems.push(`allusion longer than ${MAX_ALLUSION_CHARS} characters`);
     }
     if (pos === '') {
         problems.push('no part of speech');
@@ -175,9 +183,11 @@ const takeWriteAnswers = (state, answers, context, final) => {
         const checked = checkAnswer(state.pair, readEquivalents(entry), context);
         const result = { equivalents: checked.equivalents, problem: checked.problem };
         if (isMoe) {
+            const item = state.items.find((it) => it.id === id);
             result.definition = readDefinition(entry);
-            result.pos = readPos(state.pair, state.items.find((item) => item.id === id), entry);
-            const more = entry ? checkMoeAnswer(state.pair, result) : '';
+            result.allusion = item.allusion ? readAllusion(entry) : '';
+            result.pos = readPos(state.pair, item, entry);
+            const more = entry ? checkMoeAnswer(state.pair, item, result) : '';
             result.problem = [result.problem, more].filter((p) => p !== '').join('; ');
         }
         let outcome = 'checked';
@@ -269,11 +279,13 @@ export const addUsage = (state, model, usage) => {
 };
 
 // What a finished write run gives: the data-file lines of the accepted items
-// (and the items themselves, for the sample a person reviews), what the
-// review still rejects, and what was not written and why.
+// and the allusion-file lines of those that have an allusion (and the items
+// themselves, for the sample a person reviews), what the review still
+// rejects, and what was not written and why.
 export const summarizeWrite = (state) => {
     const [writeModel] = state.writeModels;
     const lines = [];
+    const allusionLines = [];
     const accepted = [];
     const forKai = [];
     const unwritten = [];
@@ -283,11 +295,15 @@ export const summarizeWrite = (state) => {
             headword: item.headword, pos: result?.pos || item.pos, key: item.key, definition: item.definition,
             equivalents: result?.equivalents ?? [], problem: result?.problem ?? NO_ANSWER,
             ...(result?.definition ? { translatedDefinition: result.definition } : {}),
+            ...(result?.allusion ? { translatedAllusion: result.allusion } : {}),
         };
         if (result?.outcome === 'accepted') {
             lines.push(isMoePair(state.pair)
                 ? toMoeTranslationLine(item, result, writeModel)
                 : toTranslationLine(item, result.equivalents, writeModel));
+            if (result.allusion) {
+                allusionLines.push(toMoeAllusionLine(item, result.allusion));
+            }
             accepted.push(row);
         } else if (result?.outcome === 'forKai') {
             forKai.push(row);
@@ -295,7 +311,7 @@ export const summarizeWrite = (state) => {
             unwritten.push(row);
         }
     }
-    return { lines, accepted, forKai, unwritten };
+    return { lines, allusionLines, accepted, forKai, unwritten };
 };
 
 // What a finished blind test gives, per model: the counts, the rate, and

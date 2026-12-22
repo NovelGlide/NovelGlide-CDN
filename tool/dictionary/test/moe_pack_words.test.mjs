@@ -46,3 +46,38 @@ test('a translated pack needs every sense\'s row', () => {
     assert.deepEqual(findMissingSenses(WORDS, EN_ROWS), []);
     assert.throws(() => toMoePackWords({ words: WORDS, glossLang: 'ja', posRows: EN_ROWS, rows: partial }), /bbbbbbbbbbbb/);
 });
+
+const IDIOM = [{
+    headword: '朝三暮四', zhuyin: 'ㄓㄠ ㄙㄢ ㄇㄨˋ ㄙˋ', pinyin: 'zhāo sān mù sì',
+    senses: [{ key: 'cccccccccccc', pos: '', definition: '比喻反覆無常。', allusion: '莊子的寓言。', examples: ['他老是朝三暮四。'] }],
+}];
+const IDIOM_ROWS = new Map([['cccccccccccc', { pos: '形', equivalents: ['fickle'], definition: 'Changeable.' }]]);
+
+test('an idiom\'s allusion follows its definition as a paragraph headed in the gloss language', () => {
+    const [zh] = toMoePackWords({ words: IDIOM, glossLang: 'zh-Hant', posRows: IDIOM_ROWS, rows: new Map() });
+    assert.equal(zh.senses[0].definition, '比喻反覆無常。\n\n典故：莊子的寓言。');
+    assert.equal(zh.senses[0].pos, '形容詞');
+    const allusions = new Map([['cccccccccccc', 'A fable of Zhuangzi.']]);
+    const [en] = toMoePackWords({ words: IDIOM, glossLang: 'en', posRows: IDIOM_ROWS, rows: IDIOM_ROWS, allusions });
+    assert.equal(en.senses[0].definition, 'Changeable.\n\nOrigin: A fable of Zhuangzi.');
+    assert.deepEqual(en.senses[0].examples, ['他老是朝三暮四。']);
+    const [ja] = toMoePackWords({
+        words: IDIOM, glossLang: 'ja', posRows: IDIOM_ROWS, rows: IDIOM_ROWS, allusions: new Map([['cccccccccccc', '荘子の寓話。']]),
+    });
+    assert.equal(ja.senses[0].definition, 'Changeable.\n\n由来：荘子の寓話。');
+});
+
+test('an idiom with no allusion shows its definition alone', () => {
+    const words = [{ ...IDIOM[0], senses: [{ ...IDIOM[0].senses[0], allusion: '' }] }];
+    const [en] = toMoePackWords({ words, glossLang: 'en', posRows: IDIOM_ROWS, rows: IDIOM_ROWS });
+    assert.equal(en.senses[0].definition, 'Changeable.');
+});
+
+test('a translated pack refuses an idiom whose allusion has no translation', () => {
+    assert.throws(
+        () => toMoePackWords({ words: IDIOM, glossLang: 'en', posRows: IDIOM_ROWS, rows: IDIOM_ROWS }),
+        /no translated allusion of 朝三暮四/,
+    );
+    assert.deepEqual(findMissingSenses(IDIOM, IDIOM_ROWS), [{ headword: '朝三暮四', key: 'cccccccccccc' }]);
+    assert.deepEqual(findMissingSenses(IDIOM, IDIOM_ROWS, new Map([['cccccccccccc', 'A fable.']])), []);
+});

@@ -141,6 +141,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
           git add -- "tool/dictionary/data/translations/$PAIR.tsv"
+          # A 成語典 idiom's translated allusion has its own file.
+          if [ -f "tool/dictionary/data/translations/$PAIR.allusions.tsv" ]; then
+            git add -- "tool/dictionary/data/translations/$PAIR.allusions.tsv"
+          fi
           git commit -m "Add model-written $PAIR equivalents (draft)"
           git push origin "$branch"
           {

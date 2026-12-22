@@ -115,9 +115,6 @@ export const loadMoedict = async () => parseMoedict(await readCsldRows());
 
 // Per-idiom display content labels (the release-approved subset: 釋義 + 典故說明
 // + 用法說明-例句; the scholarly 典源 / 注解 / 書證 / 辨識 columns are excluded).
-const IDIOM_LABEL_DEFINITION = '【釋義】';
-const IDIOM_LABEL_ALLUSION = '【典故】';
-const IDIOM_LABEL_EXAMPLES = '【例句】';
 // 教育部 cells carry literal Excel escapes (_x000D_ = CR, _x000A_ = LF) between
 // senses; the 用法說明-例句 cell also uses _x000D_ to SEPARATE its examples.
 const IDIOM_CELL_ESCAPE = /_x00(?:0d|0a)_/gi;
@@ -130,7 +127,9 @@ const cleanIdiomCell = (raw) => String(raw ?? '')
     .trim();
 
 // Parse 成語典 rows (raw array-of-arrays incl. header) into the DICTIONARY shape:
-// surface → { zhuyin, pinyin, glossSegments }. Distinct from the reading-map's
+// surface → { zhuyin, pinyin, definition, allusion, examples } (the 釋義 and
+// 典故說明 cells, one line each, and the 用法說明 example cells; moe_idioms.mjs
+// makes the sense of them). Distinct from the reading-map's
 // parseIdioms (which extracts only 本調/變調 readings for the FMM) — here we also
 // pull the display content (釋義 / 典故說明 / 用法說明-例句) and keep only the 本調
 // reading (the citation form before 「（變）」). Columns are looked up BY NAME (the
@@ -155,7 +154,7 @@ export const parseIdiomsDict = (rows) => {
     const iAllusion = col('典故說明');
     const iExamples = col('用法說明-例句');
 
-    const idioms = new Map(); // surface -> { zhuyin, pinyin, glossSegments }
+    const idioms = new Map(); // surface -> { zhuyin, pinyin, definition, allusion, examples }
     let candidates = 0;
     let blanked = 0;
 
@@ -180,23 +179,11 @@ export const parseIdiomsDict = (rows) => {
             blanked += 1;
         }
 
-        // Content segments (each becomes one DICT_GS unit → one display line):
-        // 【釋義】…, 【典故】…, then a bare 【例句】 label + one 「・」 bullet per example.
-        const glossSegments = [`${IDIOM_LABEL_DEFINITION}${definition}`];
         const allusion = cleanIdiomCell(rows[r][iAllusion]);
-        if (allusion !== '') {
-            glossSegments.push(`${IDIOM_LABEL_ALLUSION}${allusion}`);
-        }
         const examples = String(rows[r][iExamples] ?? '')
             .split(IDIOM_CELL_ESCAPE)
             .map((e) => e.replace(/\s+/g, ' ').trim())
             .filter((e) => e !== '');
-        if (examples.length > 0) {
-            glossSegments.push(IDIOM_LABEL_EXAMPLES);
-            for (const example of examples) {
-                glossSegments.push(`・${example}`);
-            }
-        }
 
         // Fail closed on a duplicate headword rather than silently dropping the
         // earlier sense's content (a plain Map.set overwrite has no counter/check).
@@ -206,7 +193,7 @@ export const parseIdiomsDict = (rows) => {
         if (idioms.has(surface)) {
             throw new Error(`成語典 duplicate headword: "${surface}" — parseIdiomsDict keeps one sense per surface; a multi-sense re-pin needs aggregation (see parseMoedict's 多音 handling)`);
         }
-        idioms.set(surface, { zhuyin, pinyin, glossSegments });
+        idioms.set(surface, { zhuyin, pinyin, definition, allusion, examples });
     }
 
     return { idioms, stats: { candidates, blanked } };
