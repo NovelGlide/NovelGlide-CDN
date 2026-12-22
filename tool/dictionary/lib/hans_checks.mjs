@@ -75,6 +75,12 @@ const HOMOGRAPH_READINGS = new Map([
     ['应付', 'ying1 fu4'],
     ['应选', 'ying1 xuan3'],
     ['难兄难弟', 'nan2 xiong1 nan2 di4'],
+    ['重犯', 'chong2 fan4'],
+    ['睡觉', 'shui4 jue2'],
+    ['哀乐', 'ai1 le4'],
+    ['一行', 'yi1 hang2'],
+    ['出处', 'chu1 chu3'],
+    ['疑难', 'yi2 nan4'],
 ]);
 
 // The reading to store for `headword`, given the one written. CC-CEDICT's

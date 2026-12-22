@@ -4,7 +4,7 @@
 # lib/hans_checks.mjs, the mirror of taiwan_terms.tsv. Only terms the mainland
 # does not use in any sense go here: one that is fine in some senses (资料,
 # 影片, 品质) would block a right sentence, so those are left to the review.
-软体	软件	软体动物、软体家具
+软体	软件	软体动物、软体家具、柔软体操
 硬体	硬件	坚硬体
 韧体	固件
 网路	网络	电网路
@@ -41,7 +41,6 @@
 太空梭	航天飞机
 太空人	宇航员
 行动电话	手机
-程式	程序	方程式、程式化、一级方程、公文程式
 电晶体	晶体管
 矽	硅
 台湾话	闽南话
