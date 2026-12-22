@@ -3,7 +3,6 @@ import { describe, it } from 'node:test';
 
 import { BookRoute } from '../src/book_route.ts';
 import { FileRoute } from '../src/file_route.ts';
-import { PopularRoute } from '../src/popular_route.ts';
 import { RouteKind } from '../src/route_kind.ts';
 import { routeFinder } from '../src/routes.ts';
 import { SearchRoute } from '../src/search_route.ts';
@@ -34,12 +33,6 @@ describe('findRoute', () => {
         const route = routeFinder.findRoute('/opds/zh-Hant/search');
         assert.ok(route instanceof SearchRoute);
         assert.equal(route.language, 'zh-Hant');
-    });
-
-    it('routes the popular books by language, not to a file', () => {
-        const route = routeFinder.findRoute('/opds/zh-Hans/popular.xml');
-        assert.ok(route instanceof PopularRoute);
-        assert.equal(route.language, 'zh-Hans');
     });
 
     it('refuses everything else', () => {

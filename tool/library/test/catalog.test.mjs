@@ -10,7 +10,7 @@ function minimal() {
         languages: Object.fromEntries(
             ['ja', 'zh-Hant', 'zh-Hans', 'en'].map((language) => [
                 language,
-                { title: 't', subtitle: 's', all: 'a', starter: 'st', popular: 'p', categoryGroup: 'c', authorGroup: 'au', searchTitle: 'r' },
+                { title: 't', subtitle: 's', all: 'a', starter: 'st', categoryGroup: 'c', authorGroup: 'au', searchTitle: 'r' },
             ]),
         ),
         categories: [{ id: 'novels', label: { ja: '長編', 'zh-Hant': '長篇', 'zh-Hans': '长篇', en: 'Novels' } }],
@@ -41,23 +41,6 @@ describe('catalog', () => {
             () => libraryCatalog.checkCatalog(catalog),
             (error) => /duplicate id/.test(error.message) && /category "poetry"/.test(error.message) && /source type/.test(error.message),
         );
-    });
-
-    it('refuses a popular list with an unknown, repeated or other-language book, or too many', () => {
-        const catalog = minimal();
-        catalog.popular = { ja: ['kokoro'] };
-        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
-        for (const [popular, message] of [
-            [{ ja: ['nothing'] }, /popular\.ja: no ja book "nothing"/],
-            [{ en: ['kokoro'] }, /popular\.en: no en book "kokoro"/],
-            [{ ja: ['kokoro', 'kokoro'] }, /popular\.ja: repeats a book/],
-            [{ ja: Array(21).fill('kokoro') }, /popular\.ja: has 21 books, more than 20/],
-            [{ fr: [] }, /popular\.fr: must be a list/],
-            [{ ja: 'kokoro' }, /popular\.ja: must be a list/],
-        ]) {
-            catalog.popular = popular;
-            assert.throws(() => libraryCatalog.checkCatalog(catalog), message);
-        }
     });
 
     function translated(died, published, translators = ['yosano']) {

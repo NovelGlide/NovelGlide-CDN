@@ -17,14 +17,6 @@ const index = SearchIndex.fromJson({
     ],
 });
 
-describe('SearchIndex', () => {
-    it('refuses a malformed popular list', () => {
-        const json = { language: 'ja', title: 't', updated: 'u', books: [] };
-        assert.throws(() => SearchIndex.fromJson({ ...json, popular: null }), /popular/);
-        assert.throws(() => SearchIndex.fromJson({ ...json, popular: { title: 't', ids: [1] } }), /popular/);
-    });
-});
-
 describe('search', () => {
     it('folds width, case, katakana and punctuation', () => {
         assert.equal(textFolder.foldText('ＡＢＣ　ラショウモン・「羅生門」'), 'abcらしょうもん羅生門');

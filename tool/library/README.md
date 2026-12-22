@@ -55,10 +55,6 @@ presumed dead; 17 U.S.C. 302(e)).
 A book with `"starter": true` is listed first and in `opds/<lang>/starter.xml`.
 `categories` are OPDS facets; their labels are in `categories`.
 
-`popular` lists up to 20 book ids per language, the most popular first. The
-language's index links to them by `rel="http://opds-spec.org/sort/popular"`, and
-the Worker writes that feed. A language without a list has no link.
-
 ## Output
 
 ```
@@ -69,7 +65,7 @@ dist/opds/<lang>/category/<id>.xml   one list per category (facet)
 dist/opds/<lang>/author/<id>.xml     one list per author (facet)
 dist/books/<lang>/<id>.epub
 dist/covers/<lang>/<id>.jpg
-dist/search/<lang>.json              what the Worker searches, and the popular list
+dist/search/<lang>.json              what the Worker searches
 dist/library.json                    build report (not uploaded)
 ```
 
@@ -88,8 +84,7 @@ The Worker counts each EPUB it serves in a Workers Analytics Engine dataset:
 the language and the book id, nothing about the reader. Cloudflare deletes the
 points after three months. Once a day (the cron trigger in `wrangler.jsonc`) the
 Worker writes each language's last 30 days to `stats/popular-<lang>.json` in the
-bucket. No feed uses these counts yet: the popular feed shows the list in
-`catalog.json`. The sync below leaves `stats/` alone.
+bucket. No feed uses these counts yet. The sync below leaves `stats/` alone.
 
 To set this up once, with an account login:
 

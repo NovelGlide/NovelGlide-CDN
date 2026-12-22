@@ -3,7 +3,6 @@
 import { BookRoute } from './book_route.ts';
 import { FileRoute } from './file_route.ts';
 import { Language } from './language.ts';
-import { PopularRoute } from './popular_route.ts';
 import { RouteKind } from './route_kind.ts';
 import { SearchRoute } from './search_route.ts';
 
@@ -11,7 +10,7 @@ import { SearchRoute } from './search_route.ts';
 // tool/library/lib/opds.mjs); replaced with the request's origin.
 export const BASE_PLACEHOLDER = '{{LIBRARY_BASE}}';
 
-export type Route = FileRoute | SearchRoute | PopularRoute;
+export type Route = FileRoute | SearchRoute;
 
 const LANGUAGES = Object.values(Language);
 const LANGUAGE_PATTERN = LANGUAGES.join('|');
@@ -19,24 +18,18 @@ const FEED = new RegExp(`^opds/(?:index|(?:${LANGUAGE_PATTERN})/(?:[a-z0-9]+(?:-
 const BOOK = new RegExp(`^books/(${LANGUAGE_PATTERN})/([a-z0-9]+(?:-[a-z0-9]+)*)\\.epub$`);
 const COVER = new RegExp(`^covers/(?:${LANGUAGE_PATTERN})/[a-z0-9]+(?:-[a-z0-9]+)*\\.jpg$`);
 const SEARCH = new RegExp(`^opds/(${LANGUAGE_PATTERN})/search$`);
-const POPULAR = new RegExp(`^opds/(${LANGUAGE_PATTERN})/popular\\.xml$`);
 
 const FEED_TYPE = 'application/atom+xml;profile=opds-catalog;charset=utf-8';
 // Feeds change when the library is rebuilt; books and covers rarely do.
 const FEED_MAX_AGE = 10 * 60;
 const FILE_MAX_AGE = 24 * 60 * 60;
 
-// The feeds the Worker writes itself: a search and the popular books.
-export const WRITTEN_FEED_TYPE = FEED_TYPE;
-export const WRITTEN_FEED_MAX_AGE = FEED_MAX_AGE;
+export const SEARCH_TYPE = FEED_TYPE;
+export const SEARCH_MAX_AGE = FEED_MAX_AGE;
 
 export class RouteFinder {
     findRoute(pathname: string): Route | null {
         const path = pathname.replace(/^\//, '');
-        const popular = POPULAR.exec(path);
-        if (popular) {
-            return new PopularRoute(this.findLanguage(popular[1]));
-        }
         if (FEED.test(path)) {
             return new FileRoute(RouteKind.Feed, path, FEED_TYPE, FEED_MAX_AGE);
         }

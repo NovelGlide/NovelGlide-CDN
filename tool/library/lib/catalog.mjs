@@ -26,15 +26,13 @@ import { LibraryBuildError } from './library_build_error.mjs';
 export const LANGUAGES = Object.freeze(['ja', 'zh-Hant', 'zh-Hans', 'en']);
 
 const SOURCE_TYPES = Object.freeze(['aozora', 'wikisource', 'standard-ebooks', 'gutenberg']);
-// The most books a language's popular list holds.
-const MAX_POPULAR = 20;
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const LAST_DEATH_YEAR = 1955;
 const LAST_US_PUBLICATION_YEAR = 1930;
 const LAST_URAA_SAFE_DEATH_YEAR = 1945;
 const LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH = 1905;
 const URAA_SAFE_COUNTRIES = Object.freeze(['JP', 'CN', 'TW']);
-const LANGUAGE_STRINGS = Object.freeze(['title', 'subtitle', 'all', 'starter', 'popular', 'categoryGroup', 'authorGroup', 'searchTitle']);
+const LANGUAGE_STRINGS = Object.freeze(['title', 'subtitle', 'all', 'starter', 'categoryGroup', 'authorGroup', 'searchTitle']);
 
 export class LibraryCatalog {
     readCatalog(path) {
@@ -62,35 +60,8 @@ export class LibraryCatalog {
             this.checkBookId(book, seen, reportBook);
             this.checkBook(catalog, book, categoryIds, reportBook);
         }
-        this.checkPopular(catalog, report);
         if (problems.length > 0) {
             throw new LibraryBuildError(`library/catalog.json:\n  - ${problems.join('\n  - ')}`);
-        }
-    }
-
-    // `popular` lists book ids per language, the most popular first.
-    checkPopular(catalog, report) {
-        for (const [language, ids] of Object.entries(catalog.popular ?? {})) {
-            if (!LANGUAGES.includes(language) || !Array.isArray(ids)) {
-                report(`popular.${language}: must be a list of ids under one of ${LANGUAGES.join(', ')}`);
-                continue;
-            }
-            this.checkPopularList(catalog, language, ids, (message) => report(`popular.${language}: ${message}`));
-        }
-    }
-
-    checkPopularList(catalog, language, ids, report) {
-        if (ids.length > MAX_POPULAR) {
-            report(`has ${ids.length} books, more than ${MAX_POPULAR}`);
-        }
-        if (new Set(ids).size !== ids.length) {
-            report('repeats a book');
-        }
-        for (const id of ids) {
-            const book = (catalog.books ?? []).find((candidate) => candidate?.id === id);
-            if (!book || !this.listBookLanguages(book).includes(language)) {
-                report(`no ${language} book "${id}"`);
-            }
         }
     }
 

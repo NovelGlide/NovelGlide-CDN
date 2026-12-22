@@ -1,7 +1,7 @@
 // Answers one request to the library: checks the route, checks App Check
 // (logged only, until APP_CHECK_MODE is "enforce"), then serves the file from
-// the private bucket, a search or the popular books. Each EPUB served is
-// counted (DownloadRecorder).
+// the private bucket or a search. Each EPUB served is counted
+// (DownloadRecorder).
 //
 // Nothing is kept in Cloudflare's cache: the Worker answers on its workers.dev
 // address, where the Cache API does nothing, so every request reads R2 (or the
@@ -9,12 +9,10 @@
 import { APP_CHECK_HEADER, type AppCheckVerifier } from '../../shared/src/app_check.ts';
 import { BookRoute } from './book_route.ts';
 import type { DownloadRecorder } from './download_recorder.ts';
-import { feedWriter } from './feed_writer.ts';
 import type { FileRoute } from './file_route.ts';
 import type { Language } from './language.ts';
-import { PopularRoute } from './popular_route.ts';
 import { RouteKind } from './route_kind.ts';
-import { BASE_PLACEHOLDER, type Route, routeFinder, WRITTEN_FEED_MAX_AGE, WRITTEN_FEED_TYPE } from './routes.ts';
+import { BASE_PLACEHOLDER, type Route, routeFinder, SEARCH_MAX_AGE, SEARCH_TYPE } from './routes.ts';
 import { librarySearch } from './search.ts';
 import { SearchIndex } from './search_index.ts';
 import { SearchRoute } from './search_route.ts';
@@ -78,10 +76,7 @@ export class LibraryHandler {
     // The answers are `private`: shared caches must not keep what App Check
     // gated, while the app may keep its own copy for max-age.
     private serveAsync(route: Route, url: URL): Promise<Response> {
-        if (route instanceof SearchRoute) {
-            return this.searchAsync(route, url);
-        }
-        return route instanceof PopularRoute ? this.listPopularAsync(route, url.origin) : this.readFileAsync(route, url.origin);
+        return route instanceof SearchRoute ? this.searchAsync(route, url) : this.readFileAsync(route, url.origin);
     }
 
     private async readFileAsync(route: FileRoute, origin: string): Promise<Response> {
@@ -106,21 +101,9 @@ export class LibraryHandler {
             return this.answer(404, 'Not found');
         }
         const query = url.searchParams.get('q') ?? '';
-        return this.answerFeed(librarySearch.writeResultsFeed(index, query, librarySearch.findBooks(index, query)), url.origin);
-    }
-
-    private async listPopularAsync(route: PopularRoute, origin: string): Promise<Response> {
-        const index = await this.loadIndexAsync(route.language);
-        if (!index?.popular) {
-            return this.answer(404, 'Not found');
-        }
-        const feed = { name: 'popular', title: index.popular.title, self: 'popular.xml', books: index.listPopularBooks() };
-        return this.answerFeed(feedWriter.writeFeed(index, feed), origin);
-    }
-
-    private answerFeed(feed: string, origin: string): Response {
-        return new Response(feed.replaceAll(BASE_PLACEHOLDER, origin), {
-            headers: { 'content-type': WRITTEN_FEED_TYPE, 'cache-control': `private, max-age=${WRITTEN_FEED_MAX_AGE}` },
+        const feed = librarySearch.writeResultsFeed(index, query, librarySearch.findBooks(index, query)).replaceAll(BASE_PLACEHOLDER, url.origin);
+        return new Response(feed, {
+            headers: { 'content-type': SEARCH_TYPE, 'cache-control': `private, max-age=${SEARCH_MAX_AGE}` },
         });
     }
 

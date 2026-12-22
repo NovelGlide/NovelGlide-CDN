@@ -26,10 +26,8 @@ const FILES = {
         language: 'ja',
         title: '検索結果',
         updated: '2026-12-14T00:00:00Z',
-        popular: { title: '人気の本', ids: ['kokoro', 'gone', 'rashomon'] },
-        books: [{ id: 'rashomon', text: '羅生門 らしょうもん 芥川龍之介', entry: '<entry><id>urn:x:rashomon</id><link href="{{LIBRARY_BASE}}/books/ja/rashomon.epub"/></entry>' }, { id: 'kokoro', text: 'こころ', entry: '<entry><id>urn:x:kokoro</id></entry>' }],
+        books: [{ id: 'rashomon', text: '羅生門 らしょうもん 芥川龍之介', entry: '<entry><id>urn:x:rashomon</id><link href="{{LIBRARY_BASE}}/books/ja/rashomon.epub"/></entry>' }],
     }),
-    'search/en.json': JSON.stringify({ version: 1, language: 'en', title: 'Search results', updated: '2026-12-14T00:00:00Z', books: [] }),
 };
 
 describe('LibraryHandler', () => {
@@ -70,22 +68,6 @@ describe('LibraryHandler', () => {
         assert.match(feed, /https:\/\/library\.example\/books\/ja\/rashomon\.epub/);
         const none = await (await handler().handleAsync(new Request('https://library.example/opds/ja/search?q=zzz'))).text();
         assert.doesNotMatch(none, /urn:x:rashomon/);
-    });
-
-    it('lists the popular books in their order, without one the library no longer has', async () => {
-        const response = await handler().handleAsync(new Request('https://library.example/opds/ja/popular.xml'));
-        const feed = await response.text();
-        assert.equal(response.status, 200);
-        assert.match(response.headers.get('content-type')!, /^application\/atom\+xml/);
-        assert.match(feed, /<title>人気の本<\/title>/);
-        assert.match(feed, /rel="self" href="https:\/\/library\.example\/opds\/ja\/popular\.xml"/);
-        assert.deepEqual(feed.match(/urn:x:[a-z]+/g), ['urn:x:kokoro', 'urn:x:rashomon']);
-        assert.match(feed, /https:\/\/library\.example\/books\/ja\/rashomon\.epub/);
-    });
-
-    it('404s the popular books of a language with no list or no index', async () => {
-        assert.equal((await handler().handleAsync(new Request('https://library.example/opds/en/popular.xml'))).status, 404);
-        assert.equal((await handler().handleAsync(new Request('https://library.example/opds/zh-Hant/popular.xml'))).status, 404);
     });
 
     it('counts each EPUB served, by language and id only', async () => {

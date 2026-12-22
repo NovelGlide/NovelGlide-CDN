@@ -17,9 +17,7 @@
 //
 // Links are absolute but written against BASE, a placeholder the Worker
 // replaces with the origin a request came to, so the files name no host.
-// Two feeds are the Worker's, written from search/<lang>.json: a search
-// (opds/<lang>/search?q=…) and the popular books (opds/<lang>/popular.xml,
-// linked from the language's index by rel sort/popular).
+// Search is the Worker's (opds/<lang>/search?q=…), from search/<lang>.json.
 // =============================================================================
 import { xhtmlWriter } from './xhtml.mjs';
 
@@ -108,10 +106,9 @@ export class OpdsWriter {
         const categories = catalog.categories.filter((category) => editions.some(({ book }) => book.categories.includes(category.id)));
         const authors = [...new Map(editions.map(({ author }) => [author.id, author])).values()];
         const searchLink = this.writeLink('search', `${this.toUrl(`opds/${language}/search`)}?q={searchTerms}`, 'application/atom+xml');
-        const popular = this.listPopularIds({ catalog, language, editions });
         const scope = { language, strings, editions, entries, updated, files, categories, authors, searchLink };
 
-        this.writeList(scope, { name: 'index', title: strings.title, list: ordered, active: 'all', featured: starters.length > 0, popular: popular.length > 0 });
+        this.writeList(scope, { name: 'index', title: strings.title, list: ordered, active: 'all', featured: starters.length > 0 });
         if (starters.length > 0) {
             this.writeList(scope, { name: 'starter', title: strings.starter, list: starters, active: null });
         }
@@ -132,11 +129,6 @@ export class OpdsWriter {
             });
         }
         return files;
-    }
-
-    // The language's popular list, without books this build leaves out (--only).
-    listPopularIds({ catalog, language, editions }) {
-        return (catalog.popular?.[language] ?? []).filter((id) => editions.some(({ book }) => book.id === id));
     }
 
     // The facet links of one feed of a language's catalog, `active` naming
@@ -166,7 +158,7 @@ export class OpdsWriter {
     }
 
     // Writes one list as feeds of PAGE_SIZE entries, linked by rel="next".
-    writeList(scope, { name, title, list, active, featured, popular }) {
+    writeList(scope, { name, title, list, active, featured }) {
         const { language, strings, entries, updated, files, searchLink } = scope;
         const pages = this.paginate(list);
         pages.forEach((page, index) => {
@@ -183,16 +175,6 @@ export class OpdsWriter {
                               this.toUrl(this.toFeedPath(language, 'starter')),
                               ACQUISITION,
                               ` title="${xhtmlWriter.escapeAttribute(strings.starter)}"`,
-                          ),
-                      ]
-                    : []),
-                ...(popular
-                    ? [
-                          this.writeLink(
-                              'http://opds-spec.org/sort/popular',
-                              this.toUrl(this.toFeedPath(language, 'popular')),
-                              ACQUISITION,
-                              ` title="${xhtmlWriter.escapeAttribute(strings.popular)}"`,
                           ),
                       ]
                     : []),
@@ -248,8 +230,8 @@ export class OpdsWriter {
         });
     }
 
-    // What the Worker needs to answer a search in one language and to write its
-    // popular feed: the feeds' titles, the popular list, and each book's <entry> with the text a query is matched against
+    // What the Worker needs to answer a search in one language: the feed's
+    // title, and each book's <entry> with the text a query is matched against
     // (titles and author names in every script the catalog has, readings, and
     // the translators).
     writeSearchIndex({ catalog, language, editions, entries, updated }) {
@@ -258,7 +240,6 @@ export class OpdsWriter {
             language,
             title: catalog.languages[language].searchTitle,
             updated,
-            popular: { title: catalog.languages[language].popular, ids: this.listPopularIds({ catalog, language, editions }) },
             books: editions.map((edition) => ({
                 id: edition.book.id,
                 text: [...Object.values(edition.book.title), edition.book.reading ?? '', ...Object.values(edition.author.name), edition.author.reading ?? '', ...edition.translators]

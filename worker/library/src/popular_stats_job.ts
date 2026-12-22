@@ -1,8 +1,8 @@
 // The daily job: ranks each language's books by their downloads in the last 30
 // days and writes the counts to stats/popular-<lang>.json in the bucket.
 //
-// Nothing serves these files yet: the popular feed shows the list in
-// library/catalog.json until there are enough downloads to rank by.
+// Nothing serves these files yet: they show when there are enough downloads to
+// list popular books by.
 import type { BookDownloads } from './book_downloads.ts';
 import type { DownloadStatsSource } from './download_stats_source.ts';
 import { Language } from './language.ts';
