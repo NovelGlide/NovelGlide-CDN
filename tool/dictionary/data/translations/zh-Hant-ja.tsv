@@ -3188,3 +3188,1997 @@ headword	reading	pos	key	translation	definition	source	status
 同樂	ㄊㄨㄥˊ ㄌㄜˋ	動	0cd000d22996	共に楽しむ、一緒に楽しむ	一緒に楽しみを味わう。	model:claude-opus-5-5	draft
 癲狂	ㄉㄧㄢ ㄎㄨㄤˊ	形	0cd16d122bd1	軽はずみな、軽薄な、不謹慎な	軽々しく浮ついていて、まじめさがない。	model:claude-opus-5-5	draft
 請假	ㄑㄧㄥˇ ㄐㄧㄚˋ	動	0cd23b2bd04d	休暇を取る、休みを願い出る、欠勤届を出す	休暇を願い出る。公務、病気または私用のために休みをもらうことをいう。	model:claude-opus-5-5	draft
+莒光	ㄐㄩˇ ㄍㄨㄤ	形	0573c2c366e9	失地回復の、復国精神の	田単が莒城を奪還して国を回復した精神に倣う。	model:claude-opus-5-5	draft
+東施捧心	ㄉㄨㄥ ㄕ ㄆㄥˇ ㄒㄧㄣ	名	058dd4a6ffc3	顰みに倣う、猿真似	「東施效顰」に同じ。「東施效顰」の項を参照。	model:claude-opus-5-5	draft
+糰	ㄊㄨㄢˊ	名	09744aba2bc8	団子、丸めた食品	米・麦や小麦粉などで作った球形の食品。	model:claude-opus-5-5	draft
+鋙	ㄨˊ	名	0bd0a6c75dc1	錕鋙	「錕鋙」を参照。	model:claude-opus-5-5	draft
+原籍	ㄩㄢˊ ㄐㄧˊ	名	0c0a2983e4cb	原籍、本籍	父系における本来の本籍地。	model:claude-opus-5-5	draft
+溜	ㄌㄧㄡ	副	0c1fca57bb5b	非常に、すっかり	程度が甚だしいことを表す形容詞の接尾語。	model:claude-opus-5-5	draft
+丑	ㄔㄡˇ	名	0cd51b9d590a	丑、うし	十二支の第二番目。	model:claude-opus-5-5	draft
+信賴	ㄒㄧㄣˋ ㄌㄞˋ	動	0cd7122bfa38	信頼する、頼りにする	信用して頼ること。	model:claude-opus-5-5	draft
+霸道橫行	ㄅㄚˋ ㄉㄠˋ ㄏㄥˊ ㄒㄧㄥˊ	動	0cd8c24730dd	横暴に振る舞う、のさばる、我が物顔に振る舞う	「橫行霸道」に同じ。「橫行霸道」の項を参照。	model:claude-opus-5-5	draft
+茫然	ㄇㄤˊ ㄖㄢˊ	形	0cd96fc51e67	呆然とした、茫然とした、途方に暮れた	気落ちして、何かを失ったようにぼんやりしているさま。	model:claude-opus-5-5	draft
+探	ㄊㄢˋ	動	0cdb17b446d4	訪ねる、見舞う	人を訪ねて様子を見る。	model:claude-opus-5-5	draft
+硬	ㄧㄥˋ	形	0cdb5c6a6114	不自然な、ぎこちない、硬い	自然でないさま。	model:claude-opus-5-5	draft
+挪移	ㄋㄨㄛˊ ㄧˊ	動	0cdbb139dca4	流用する、融通する、使い込む	借りて他の用途に回すこと。多く金銭や財物についていう。	model:claude-opus-5-5	draft
+賣命	ㄇㄞˋ ㄇㄧㄥˋ	動	0cdc889de74f	身を粉にして働く、がむしゃらに働く、命懸けで働く	仕事に非常に必死になって打ち込むことのたとえ。	model:claude-opus-5-5	draft
+頸	ㄍㄥˇ	名	0cdd20b9cc6f	うなじ、首筋、襟首	首の後ろの部分。	model:claude-opus-5-5	draft
+鏇	ㄒㄩㄢˋ	動	0cdd6de47e29	旋削する、回して削る	機械や刃物で、回転させながら削り切る。	model:claude-opus-5-5	draft
+心臟病	ㄒㄧㄣ ㄗㄤˋ ㄅㄧㄥˋ	名	0cdfba7c4045	心臓病、心疾患	各種の心臓疾患の総称。種類は多く、多くは心臓そのものの性質や機能の異常によって引き起こされ、どの年齢でも起こりうる。予防法としては、適度な運動、喫煙や飲酒を控えること、正常な体重の維持、定期的な健康診断がある。	model:claude-opus-5-5	draft
+少來	ㄕㄠˇ ㄌㄞˊ	動	0ce1830bf53d	あまり来ない、来るのを控える	来る回数を減らす。	model:claude-opus-5-5	draft
+傍晚	ㄅㄤ ㄨㄢˇ	名	0ce3191abdee	夕方、夕暮れ、日暮れ	たそがれ時。	model:claude-opus-5-5	draft
+黯	ㄢˋ	形	0ce442f4a50e	薄暗い、暗い	光が弱いさま。	model:claude-opus-5-5	draft
+過境	ㄍㄨㄛˋ ㄐㄧㄥˋ	動	0ce459d2a276	トランジットする、乗り継ぐ、通過する	ある国の国境を経由するが入国手続きはせず、他の国へ乗り継ぐのを待つことを「過境」という。	model:claude-opus-5-5	draft
+素淨	ㄙㄨˋ ㄐㄧㄥˋ	形	0ce589fa9d73	地味な、落ち着いた、清楚な	色や装飾が質素で、派手でないさま。	model:claude-opus-5-5	draft
+資	ㄗ	名	0ce5c169402a	費用、代金、料金	費用。	model:claude-opus-5-5	draft
+老天爺	ㄌㄠˇ ㄊㄧㄢ ㄧㄝˊ	歎	0ce69c915963	なんてこった、ああ神様、おやまあ	驚嘆を表すときに発する言葉。	model:claude-opus-5-5	draft
+棉被	ㄇㄧㄢˊ ㄅㄟˋ	名	0cebbb499482	綿布団、掛け布団	綿を詰め物にした掛け布団。	model:claude-opus-5-5	draft
+背	ㄅㄟˋ	動	0cecb8051637	背く、違反する、裏切る	違反する。	model:claude-opus-5-5	draft
+進退失據	ㄐㄧㄣˋ ㄊㄨㄟˋ ㄕ ㄐㄩˋ	形	0ceefbea6b2d	進退窮まった、うろたえた、拠り所を失った	物事を行うのに従うべき拠り所を失うこと、または事に臨んで慌てふためくことのたとえ。	model:claude-opus-5-5	draft
+滔	ㄊㄠ	形	0cef17acd389	滔々とした	「滔滔」を参照。	model:claude-opus-5-5	draft
+幼	ㄧㄡˋ	形	0cf245e4e63f	幼い、生まれたばかりの、若い	生まれて間もない、年が小さい。	model:claude-opus-5-5	draft
+學	ㄒㄩㄝˊ	動	0cf24e628a11	真似る、見習う、倣う	模倣する、手本とする。	model:claude-opus-5-5	draft
+檔	ㄉㄤˇ	名	0cf3034c2c48	ギア、変速機	自動車やオートバイの変速装置。	model:claude-opus-5-5	draft
+精	ㄐㄧㄥ	名	0cf3f2eda18c	精神、気力、心	心、意志。	model:claude-opus-5-5	draft
+針線	ㄓㄣ ㄒㄧㄢˋ	名	0cf42a8ec69e	針と糸、針糸	針と糸。	model:claude-opus-5-5	draft
+四	ㄙˋ	名	0cf4daa9e1d6	四、よん、し	三と五の間の自然数。大字では「肆」、アラビア数字では「4」と書く。	model:claude-opus-5-5	draft
+平裝書	ㄆㄧㄥˊ ㄓㄨㄤ ㄕㄨ	名	0cf6cb9caaf9	並製本、ペーパーバック、ソフトカバー	一枚の紙を表紙にした廉価な本。上製本（ハードカバー）に対していう。	model:claude-opus-5-5	draft
+同房	ㄊㄨㄥˊ ㄈㄤˊ	動	0cf74146c500	相部屋になる、同室する、同じ部屋に住む	一つの部屋を共同で使う。	model:claude-opus-5-5	draft
+沒有	ㄇㄟˊ ㄧㄡˇ	動	0cf7b5292541	ない、持っていない、いない	所有や存在を否定することを表す。	model:claude-opus-5-5	draft
+名噪一時	ㄇㄧㄥˊ ㄗㄠˋ ㄧ ㄕˊ	形	0cf8a844eb9e	一世を風靡した、一時名を馳せた、一躍有名になった	ある時期に非常に有名である。	model:claude-opus-5-5	draft
+連忙	ㄌㄧㄢˊ ㄇㄤˊ	副	0cf8f1ff81aa	急いで、慌てて、すぐさま	急いで、慌ただしく。	model:claude-opus-5-5	draft
+趁便	ㄔㄣˋ ㄅㄧㄢˋ	副	0cfa74ae8e13	ついでに、その機会に	ついでに。	model:claude-opus-5-5	draft
+濘	ㄋㄧㄥˋ	名	0cfa9fd0403d	ぬかるみ、泥	道にたまった汚水と泥。	model:claude-opus-5-5	draft
+主張	ㄓㄨˇ ㄓㄤ	動	0cfb19fa88b7	主張する、考える、唱える	物事に対してある見方や意見を持つ。	model:claude-opus-5-5	draft
+通行	ㄊㄨㄥ ㄒㄧㄥˊ	動	0cfb970a91ee	通行する、通り抜ける、通過する	通り抜ける、通過する。	model:claude-opus-5-5	draft
+飯廳	ㄈㄢˋ ㄊㄧㄥ	名	0cff767d0711	食堂、ダイニング	家庭や公的・私的な機関の中で、食事専用に設けられた場所。	model:claude-opus-5-5	draft
+天高地厚	ㄊㄧㄢ ㄍㄠ ㄉㄧˋ ㄏㄡˋ	名	0d00c25897b1	物事の軽重、事の重大さ、身の程	物事の状況の軽重や高低。	model:claude-opus-5-5	draft
+位	ㄨㄟˋ	名	0d00f7cc6caa	場所、位置、席	存在する場所。	model:claude-opus-5-5	draft
+立	ㄌㄧˋ	動	0d021f775b91	定める、制定する、立てる	制定する、取り決める。	model:claude-opus-5-5	draft
+圍住	ㄨㄟˊ ㄓㄨˋ	動	0d0322bd5f0d	取り囲む、包囲する	包囲する。	model:claude-opus-5-5	draft
+氈子	ㄓㄢ ˙ㄗ	名	0d060af836e5	毛氈、フェルト	羊毛で作られた敷物状のもの。	model:claude-opus-5-5	draft
+畎	ㄑㄩㄢˇ	名	0d0625fae9e2	田の溝、用水溝	田畑の間にある水路。	model:claude-opus-5-5	draft
+秀氣	ㄒㄧㄡˋ ㄑㄧˋ	形	0d072a5cc610	見目麗しい、清楚な、整った顔立ちの	顔立ちがすっきりとして美しいさま。	model:claude-opus-5-5	draft
+寒	ㄏㄢˊ	動	0d099581b538	震え上がる、恐れる、ぞっとする	おののく、恐れる。	model:claude-opus-5-5	draft
+諾言	ㄋㄨㄛˋ ㄧㄢˊ	名	0d09ed796cdb	約束、承諾の言葉	他人に承諾した言葉。	model:claude-opus-5-5	draft
+落湯雞	ㄌㄨㄛˋ ㄊㄤ ㄐㄧ	名	0d0e707549e0	濡れ鼠、ずぶ濡れ	人が全身ずぶ濡れになり、非常にみじめなさまをいう。	model:claude-opus-5-5	draft
+駑	ㄋㄨˊ	名	0d109d44af30	駄馬、鈍馬	劣った馬、能力の低い馬。	model:claude-opus-5-5	draft
+翹楚	ㄑㄧㄠˊ ㄔㄨˇ	名	0d11ab5adb2d	白眉、傑出した人物、第一人者	本来はいばらの茂みの中で最も高く抜きん出た木を指す。転じて、傑出した人材のたとえ。『詩経』周南・漢広の語に基づく。	model:claude-opus-5-5	draft
+鈺	ㄩˋ	名	0d1270e6d1dd	宝物、珍宝	貴重な宝物。	model:claude-opus-5-5	draft
+愍	ㄇㄧㄣˇ	名	0d13d978acc5	憂い、悲しみ	憂い悲しむこと。	model:claude-opus-5-5	draft
+摳	ㄎㄡ	動	0d15f2cd1f59	ほじる、ほじくる、掻き出す	指や爪でほじって取り出す。	model:claude-opus-5-5	draft
+回聲	ㄏㄨㄟˊ ㄕㄥ	名	0d16812368b3	反応、応答の声、返事	応答する声。	model:claude-opus-5-5	draft
+側	ㄘㄜˋ	名	0d18d44e0ca2	傍ら、側、横	そば、わき。	model:claude-opus-5-5	draft
+單刀直入	ㄉㄢ ㄉㄠ ㄓˊ ㄖㄨˋ	動	0d1949f6bc11	単刀直入に言う、ずばりと切り込む、率直に言う	一本の刀でまっすぐ目標に向かって突きかかること。勇猛に突き進むことのたとえ。語はおそらく『景德傳燈錄』巻十二・廬州澄心院旻德和尚に出る。のちに「單刀直入」で、遠回しにせず端的で率直であることのたとえとする。	model:claude-opus-5-5	draft
+柄	ㄅㄧㄥˇ	名	0d19d33076bb	権力、権柄	権力。	model:claude-opus-5-5	draft
+代	ㄉㄞˋ	動	0d1ac309cdf5	代わる、代理する、取って代わる	代わる、取り替える。	model:claude-opus-5-5	draft
+芭蕉	ㄅㄚ ㄐㄧㄠ	名	0d1ad9cf873b	芭蕉、バショウ	植物の名。バショウ科バショウ属の多年草。亜熱帯地方に産する。葉は大きく、長楕円形。夏に淡黄色の花を咲かせる。果実も「芭蕉」と呼ばれ、果肉は厚く、香りが良く甘く、熱帯産のバナナと形が似ている。	model:claude-opus-5-5	draft
+三教九流	ㄙㄢ ㄐㄧㄠˋ ㄐㄧㄡˇ ㄌㄧㄡˊ	名	0d1be936c780	諸宗教と諸学派、あらゆる職業の人々、種々雑多な人々	「三教」は儒教・仏教・道教を指す。語はおそらく『周書』巻五・武帝紀上に出る。「九流」は先秦から漢初にかけての儒家・道家・陰陽家・法家・名家・墨家・縦横家・雑家・農家の九大学派を指す。語は『漢書』巻一〇〇・敘傳下に出る。「三教九流」は宗教や学術の様々な流派を指す。また、社会の様々な職業や、いろいろな人物を指すのにも用いる。	model:claude-opus-5-5	draft
+少林拳	ㄕㄠˋ ㄌㄧㄣˊ ㄑㄩㄢˊ	名	0d1c1277669f	少林拳	拳法の一つ。唐代に嵩山少林寺の僧、曇宗らによって創始された。王世充の乱の平定を助けた功により、曇宗は大将軍に任じられ、それ以来僧たちは常に武芸を習うようになり、今日まで伝わっている。	model:claude-opus-5-5	draft
+簡潔	ㄐㄧㄢˇ ㄐㄧㄝˊ	形	0d1c2c13e9e7	簡潔な、すっきりした	要点を押さえてわかりやすく、煩雑で乱れていないさま。	model:claude-opus-5-5	draft
+平步青雲	ㄆㄧㄥˊ ㄅㄨˋ ㄑㄧㄥ ㄩㄣˊ	動	0d1ef03f910f	とんとん拍子に出世する、一躍高位に就く	「平步」は普段どおりに足を踏み出すことで、平坦で順調であることのたとえ。語は唐の白居易の詩〈潯陽歲晚寄元八郎中庾三十二員外〉に出る。「青雲」は空の雲で、非常に高い地位のたとえ。語は『史記』巻七九・范雎蔡澤列傳・范雎に出る。「平步青雲」は、普段どおりに足を踏み出すだけで、たやすく青雲の上に上れるということで、順調に重要な高い地位へ昇進することのたとえ。	model:claude-opus-5-5	draft
+滴管	ㄉㄧ ㄍㄨㄢˇ	名	0d1f5671ec08	スポイト、ピペット	化学や医学で用いる器具。通常はガラス製の中空の管で、一端にゴムのキャップが付いており、液体を押し出して、調節機能のないもう一端の細い口から一回に一滴ずつ滴らせ、一定量の液体を量り取るのに用いる。	model:claude-opus-5-5	draft
+牛山濯濯	ㄋㄧㄡˊ ㄕㄢ ㄓㄨㄛˊ ㄓㄨㄛˊ	名	0d1f5baa5fcb	はげ山、木のない山	山に樹木がないこと。『孟子』告子上の語に基づく。	model:claude-opus-5-5	draft
+薜荔	ㄅㄧˋ ㄌㄧˋ	名	0d1fbc1afedd	オオイタビ	植物の名。クワ科イチジク属の常緑のつる性低木。葉は楕円形で、花は小さく花托の中に隠れている。果実から浸出させた粘液で涼粉（ゼリー状の食品）や清涼飲料を作ることができる。薬用にもなる。また、葉に白い縁のある斑入りの品種もあり、「雪荔」とも呼ばれる。	model:claude-opus-5-5	draft
+瑕疵	ㄒㄧㄚˊ ㄘ	名	0d1fe56c5509	瑕疵、傷、欠陥	小さな欠点や過失。	model:claude-opus-5-5	draft
+南越	ㄋㄢˊ ㄩㄝˋ	名	0d20ea46a49a	南越、南越国	漢代、中国の東南にあった国。漢の高祖劉邦は趙佗を越南王に立て、今の広東・広西の地を領有させた。その後三代を経て王興の代に至ると、丞相の呂嘉が大臣らと反乱を起こしたため、漢の武帝は路博徳・楊僕を派遣してこれを平定し、南越は滅んだ。存続は通算九十三年であった。	model:claude-opus-5-5	draft
+挑戰	ㄊㄧㄠˇ ㄓㄢˋ	動	0d21a8961fc2	挑戦する、立ち向かう	試練に向き合い、困難を克服する。	model:claude-opus-5-5	draft
+精衛塞海	ㄐㄧㄥ ㄨㄟˋ ㄙㄜˋ ㄏㄞˇ	動	0d226128f658	徒労を厭わず挑む、執念深く恨みを晴らす、不屈の意志を貫く	「精衛填海」に同じ。「精衛填海」の項を参照。	model:claude-opus-5-5	draft
+陰錯陽差	ㄧㄣ ㄘㄨㄛˋ ㄧㄤˊ ㄔㄚ	副	0d228a3f9441	何かの手違いで、偶然が重なって、ひょんなことから	様々な偶然の要因が重なって、誤解や誤りが生じることのたとえ。	model:claude-opus-5-5	draft
+外出	ㄨㄞˋ ㄔㄨ	動	0d23932860b8	外出する、出かける	外へ出かける。	model:claude-opus-5-5	draft
+照射	ㄓㄠˋ ㄕㄜˋ	動	0d2504b36ac9	照らす、照射する、当たる	光線が物体を照らし、投げかけられる。	model:claude-opus-5-5	draft
+抗氧化劑	ㄎㄤˋ ㄧㄤˇ ㄏㄨㄚˋ ㄐㄧˋ	名	0d29d70e3204	酸化防止剤、抗酸化剤	物質が酸化によって性質や構造を変えるのを抑えることのできる安定剤。食品に添加して保存期間を延ばしたり、ゴムや石油製品に添加して劣化を防いだりする。種類は多く、よく見られるものにゴム製品に添加される芳香族アミン系酸化防止剤がある。	model:claude-opus-5-5	draft
+櫥窗	ㄔㄨˊ ㄔㄨㄤ	名	0d2b37d57b94	ショーウインドー、陳列窓	商品や情報などを展示・陳列し、人に見せるためのガラスのケース。	model:claude-opus-5-5	draft
+油漆匠	ㄧㄡˊ ㄑㄧ ㄐㄧㄤˋ	名	0d2b40463d6b	ペンキ屋、塗装工	ペンキ塗りを生業とする職人。	model:claude-opus-5-5	draft
+登陸	ㄉㄥ ㄌㄨˋ	動	0d2b99d7ec41	上陸する	海上から陸地へ進む。	model:claude-opus-5-5	draft
+抽成	ㄔㄡ ㄔㄥˊ	動	0d2c8e35d8b8	歩合を取る、手数料を取る	総額のうち一定の割合を取る。	model:claude-opus-5-5	draft
+友	ㄧㄡˇ	形	0d2f0c3ead6d	友好的な、友好関係にある	友好関係にある。	model:claude-opus-5-5	draft
+聖母	ㄕㄥˋ ㄇㄨˇ	名	0d3195105d86	聖母、聖母マリア	カトリック教徒がイエスの母マリアを呼ぶ称。十字軍や騎士修道会の守護聖人でもある。	model:claude-opus-5-5	draft
+汽車旅館	ㄑㄧˋ ㄔㄜ ㄌㄩˇ ㄍㄨㄢˇ	名	0d33b62ad113	モーテル	一般に郊外の幹線道路沿いや高速道路の近くに建てられ、車を駐車でき、車で旅行する人が泊まりやすい宿泊施設。	model:claude-opus-5-5	draft
+啞	ㄧㄚˇ	形	0d35d700d521	声を出さない、無言の、音のない	話をしない、音のない。	model:claude-opus-5-5	draft
+磨	ㄇㄛˊ	名	0d360c1c45df	苦難、障害、困難	困難、妨げ。	model:claude-opus-5-5	draft
+日上三竿	ㄖˋ ㄕㄤˋ ㄙㄢ ㄍㄢ	形	0d3661843710	日が高く昇った、日が高くなった	太陽がすでに竹竿を三本つないだほどの高さまで昇っている。もう時刻が遅いことを表す。	model:claude-opus-5-5	draft
+作奸犯科	ㄗㄨㄛˋ ㄐㄧㄢ ㄈㄢˋ ㄎㄜ	動	0d39446153cf	悪事を働く、法を犯す	「作姦犯科」に同じ。「作姦犯科」の項を参照。	model:claude-opus-5-5	draft
+杜	ㄉㄨˋ	動	0d3bb8522013	でっち上げる、捏造する	「杜撰」を参照。	model:claude-opus-5-5	draft
+閃耀	ㄕㄢˇ ㄧㄠˋ	動	0d3ddffc61a4	きらめく、輝く、光り輝く	光がまばゆく輝く。	model:claude-opus-5-5	draft
+戲謔	ㄒㄧˋ ㄋㄩㄝˋ	動	0d3e11e2b59a	冗談を言う、からかう、おどける	冗談を言う。	model:claude-opus-5-5	draft
+地盤	ㄉㄧˋ ㄆㄢˊ	名	0d3f1d3794ef	縄張り、勢力範囲、地盤	勢力の及ぶ範囲、活動の範囲。	model:claude-opus-5-5	draft
+荒唐	ㄏㄨㄤ ㄊㄤˊ	形	0d4036289b2e	でたらめな、常軌を逸した、ふしだらな	言動が道理に背き、礼儀や規範に合わないさま。	model:claude-opus-5-5	draft
+處女	ㄔㄨˇ ㄋㄩˇ	名	0d407435327f	処女、生娘	もとは未婚の女性を指したが、今ではもっぱら性行為の経験のない女性を指す。	model:claude-opus-5-5	draft
+砂岩	ㄕㄚ ㄧㄢˊ	名	0d40e4865ba5	砂岩	砂が固結してできた堆積岩。	model:claude-opus-5-5	draft
+國軍	ㄍㄨㄛˊ ㄐㄩㄣ	名	0d421af488e6	国軍、国の軍隊	国家の軍隊。	model:claude-opus-5-5	draft
+綁住	ㄅㄤˇ ㄓㄨˋ	動	0d42b13a5d08	縛られる、束縛する、縛る	牽制を受けて、自由がきかない。	model:claude-opus-5-5	draft
+領	ㄌㄧㄥˇ	名	0d42b6a337d6	要点、大綱、要領	大綱、要点。	model:claude-opus-5-5	draft
+姑息惠奸	ㄍㄨ ㄒㄧˊ ㄏㄨㄟˋ ㄐㄧㄢ	動	0d43c73587b8	悪人を甘やかしてのさばらせる	「姑息養奸」と同じ。「姑息養奸」の項を参照。	model:claude-opus-5-5	draft
+盼	ㄆㄢˋ	動	0d4424ac98a1	待ち望む、望む、願う	希望する。	model:claude-opus-5-5	draft
+原文	ㄩㄢˊ ㄨㄣˊ	名	0d4778d2b943	原文	引用・転載・翻訳などのもとになる元の文章。	model:claude-opus-5-5	draft
+仿	ㄈㄤˇ	動	0d479db61744	似る、似通う	似ている、同じようである。	model:claude-opus-5-5	draft
+嗔怒	ㄔㄣ ㄋㄨˋ	動	0d47b15e7c88	怒る、腹を立てる	怒りを発する。	model:claude-opus-5-5	draft
+指頭畫	ㄓˇ ˙ㄊㄡ ㄏㄨㄚˋ	名	0d4946b7cc01	指頭画、指画	絵画の技法の一つ。指先・爪・手のひらに墨や顔料をつけて絵を描く。近代の潘天寿は晩年この画を得意とした。	model:claude-opus-5-5	draft
+清	ㄑㄧㄥ	動	0d4b220b2061	一掃する、片付ける、清める	きれいにする、整える。	model:claude-opus-5-5	draft
+解毒	ㄐㄧㄝˇ ㄉㄨˊ	動	0d4b8e83b33d	解毒する	毒素を取り除く。	model:claude-opus-5-5	draft
+感嘆	ㄍㄢˇ ㄊㄢˋ	動	0d4cabde3fab	嘆く、慨嘆する、感慨にふける	心に感じるところがあって嘆く。	model:claude-opus-5-5	draft
+軍權	ㄐㄩㄣ ㄑㄩㄢˊ	名	0d4d9806117d	軍の統帥権、兵権	軍隊を統率し指揮する権力。	model:claude-opus-5-5	draft
+違背	ㄨㄟˊ ㄅㄟˋ	動	0d4dde70b9b3	背く、違反する、違える	違反する、守らない。	model:claude-opus-5-5	draft
+星象	ㄒㄧㄥ ㄒㄧㄤˋ	名	0d4f687919d7	星の様子、天象	星の明暗・光の薄れ・食などの現象。昔の人はしばしばこれによって人の世の吉凶や禍福を推し量った。	model:claude-opus-5-5	draft
+旁	ㄆㄤˊ	形	0d50434f0abd	邪道の、よこしまな、正統でない	正しくない、偏っていて邪である。	model:claude-opus-5-5	draft
+研析	ㄧㄢˊ ㄒㄧ	動	0d505ac92b74	研究分析する、分析する	研究し分析する。	model:claude-opus-5-5	draft
+管弦樂	ㄍㄨㄢˇ ㄒㄧㄢˊ ㄩㄝˋ	名	0d50dfb9baba	管弦楽、オーケストラ曲	多種の管楽器と弦楽器を合わせて共に演奏する合奏曲。	model:claude-opus-5-5	draft
+懷念	ㄏㄨㄞˊ ㄋㄧㄢˋ	動	0d51104c9a45	懐かしむ、偲ぶ、懐かしく思う	思い起こして懐かしむ。	model:claude-opus-5-5	draft
+汙穢	ㄨ ㄏㄨㄟˋ	形	0d527ae22e47	汚い、汚れた、不潔な	汚れている、不潔である。	model:claude-opus-5-5	draft
+窘	ㄐㄩㄥˇ	形	0d52e1c8be43	気まずい、困った、窮した	きまりが悪い、困り果てている。	model:claude-opus-5-5	draft
+訂定	ㄉㄧㄥˋ ㄉㄧㄥˋ	動	0d5317fbef02	定める、制定する、取り決める	制定する。	model:claude-opus-5-5	draft
+看樣子	ㄎㄢˋ ㄧㄤˋ ˙ㄗ	副	0d536788962a	どうやら、見たところ、様子からすると	外に現れた様子から大まかに判断して。	model:claude-opus-5-5	draft
+憑	ㄆㄧㄥˊ	名	0d53ae17a95f	証拠、証し、よりどころ	証拠。	model:claude-opus-5-5	draft
+隆重	ㄌㄨㄥˊ ㄓㄨㄥˋ	形	0d53cb5e5720	盛大で厳かな、厳粛な、盛大な	盛大で、しかも厳かである。	model:claude-opus-5-5	draft
+轟炸	ㄏㄨㄥ ㄓㄚˋ	動	0d5be8646721	攻め立てる、浴びせかける、しつこく責め立てる	絶え間なく妨害し続ける。	model:claude-opus-5-5	draft
+炎涼世態	ㄧㄢˊ ㄌㄧㄤˊ ㄕˋ ㄊㄞˋ	名	0d5c7362dca2	世の中の薄情さ、人情の移ろいやすさ、世態炎涼	「世態炎涼」と同じ。「世態炎涼」の項を参照。	model:claude-opus-5-5	draft
+冰袋	ㄅㄧㄥ ㄉㄞˋ	名	0d5e2c7e1557	氷嚢、氷枕	氷を入れるためのゴム製の袋。病人の体が発熱したとき、温度を下げるのに用いる。	model:claude-opus-5-5	draft
+龍肝鳳髓	ㄌㄨㄥˊ ㄍㄢ ㄈㄥˋ ㄙㄨㄟˇ	名	0d5e615177ea	山海の珍味、珍味佳肴	竜の肝臓と鳳凰の脳髄で、いずれもめったに見られない希少な珍品。きわめて得がたい貴重な食べ物のたとえ。	model:claude-opus-5-5	draft
+根深柢固	ㄍㄣ ㄕㄣ ㄉㄧˇ ㄍㄨˋ	形	0d5e977d30a1	根強い、根深い、揺るぎない	基礎が堅固で、しっかりしていて抜きがたいことのたとえ。	model:claude-opus-5-5	draft
+銜	ㄒㄧㄢˊ	動	0d5f768010fc	くわえる、口に含む	口で物をくわえる。「啣」に同じ。	model:claude-opus-5-5	draft
+玻璃帷幕	ㄅㄛ ㄌㄧˊ ㄨㄟˊ ㄇㄨˋ	名	0d60a827e52b	ガラスカーテンウォール、ガラス張りの外壁	強化ガラスで造ったビルの外壁。	model:claude-opus-5-5	draft
+恫嚇	ㄉㄨㄥˋ ㄏㄜˋ	動	0d60ad4a3d18	脅す、恫喝する、威嚇する	虚勢を張って他人を脅す。	model:claude-opus-5-5	draft
+大滷麵	ㄉㄚˋ ㄌㄨˇ ㄇㄧㄢˋ	名	0d60c02986a1	あんかけ麺、打滷麺	麺にキクラゲ・干し豆腐・細切り肉など多種の材料を加え、とろみをつけて煮て作る中国北方の麺料理。	model:claude-opus-5-5	draft
+纍纍	ㄌㄟˊ ㄌㄟˊ	形	0d61cab48734	しょんぼりした、落ちぶれた、失意の	失意のうちにあって志を得ないさま。	model:claude-opus-5-5	draft
+煩悶	ㄈㄢˊ ㄇㄣˋ	形	0d638339df19	悶々とした、うっとうしい、気が晴れない	心がふさいで楽しくない。	model:claude-opus-5-5	draft
+赭	ㄓㄜˇ	名	0d6415ac6457	赤褐色、赭色、代赭色	赤褐色。	model:claude-opus-5-5	draft
+成	ㄔㄥˊ	名	0d654ec3515b	成	姓の一つ。	model:claude-opus-5-5	draft
+陽	ㄧㄤˊ	形	0d6605277f35	浮き彫りの、凸の	盛り上がって出っ張っている。	model:claude-opus-5-5	draft
+巫婆	ㄨ ㄆㄛˊ	名	0d671124403e	巫女、女祈祷師	鬼神と通じることによって、人のために福を祈り災いを払い、占いや病気の治療などを行う女性。	model:claude-opus-5-5	draft
+街坊	ㄐㄧㄝ ㄈㄤ	名	0d6711ed5f3a	隣近所、近所の人	隣人。	model:claude-opus-5-5	draft
+村野	ㄘㄨㄣ ㄧㄝˇ	名	0d68f751fc75	田舎、村里、田園	村と田野。	model:claude-opus-5-5	draft
+紈褲子弟	ㄨㄢˊ ㄎㄨˋ ㄗˇ ㄉㄧˋ	名	0d692e0d11f1	放蕩息子、道楽息子、お坊ちゃん	振る舞いに慎みがなく、遊び楽しむことばかりで向上心のない、裕福な家の子弟を指す。	model:claude-opus-5-5	draft
+農會	ㄋㄨㄥˊ ㄏㄨㄟˋ	名	0d69af4fe385	農会、農業協同組合、農協	農民団体の一つ。農民の権益の保障、農民の技能の向上、農業の近代化の促進、農民の生活の改善、農村経済の発展を目的とする。	model:claude-opus-5-5	draft
+雙軌	ㄕㄨㄤ ㄍㄨㄟˇ	名	0d69ca77597c	複線、二本の軌道	二本の線路が並行していること。	model:claude-opus-5-5	draft
+異鄉	ㄧˋ ㄒㄧㄤ	名	0d6a46a987e4	異郷、他郷、よその土地	よその土地、故郷以外の地。	model:claude-opus-5-5	draft
+經營	ㄐㄧㄥ ㄧㄥˊ	動	0d6a9b533675	築く、計画して整える、切り盛りする	計画し、手配する。	model:claude-opus-5-5	draft
+大好	ㄉㄚˋ ㄏㄠˇ	形	0d6cb8b6934d	またとない、素晴らしい、すばらしく良い	とても良い、美しく素晴らしい。	model:claude-opus-5-5	draft
+火	ㄏㄨㄛˇ	副	0d6d3a5c7452	大至急、急いで、至急	きわめて速く、差し迫って。	model:claude-opus-5-5	draft
+檔案室	ㄉㄤˇ ㄢˋ ㄕˋ	名	0d6d5ee289bc	資料室、書庫、文書保管室	記録文書を保管する部屋。	model:claude-opus-5-5	draft
+淪	ㄌㄨㄣˊ	動	0d6ff55f79e6	沈む、没する、沈没する	沈む、姿が隠れて見えなくなる。	model:claude-opus-5-5	draft
+空手而回	ㄎㄨㄥ ㄕㄡˇ ㄦˊ ㄏㄨㄟˊ	動	0d716d19bac2	手ぶらで帰る、収穫なしに終わる	両手に何も持たずに帰る。何一つ得るものがないことのたとえ。	model:claude-opus-5-5	draft
+日誌	ㄖˋ ㄓˋ	名	0d717d1263c7	日誌、日記、記録	日記、毎日の記録。	model:claude-opus-5-5	draft
+欞	ㄌㄧㄥˊ	名	0d71ed6feefd	格子、連子	「櫺」に同じ。	model:claude-opus-5-5	draft
+婪	ㄌㄢˊ	動	0d72d7578155	むさぼる、欲張る	欲深く執着する。	model:claude-opus-5-5	draft
+地方	ㄉㄧˋ ㄈㄤ	名	0d73873d8a9c	地方、地方自治体	省・県などの自治単位。国家や中央政府に対していう。	model:claude-opus-5-5	draft
+傻人有傻福	ㄕㄚˇ ㄖㄣˊ ㄧㄡˇ ㄕㄚˇ ㄈㄨˊ	名	0d73881df961	正直者に福あり、愚直な人には福がある	素朴で正直な人には、おのずとその人なりの幸運や福がある。	model:claude-opus-5-5	draft
+亂成一團	ㄌㄨㄢˋ ㄔㄥˊ ㄧ ㄊㄨㄢˊ	動	0d73a134acfb	大混乱に陥る、てんやわんやになる、収拾がつかなくなる	その場がきわめて混乱しているさまをいう。	model:claude-opus-5-5	draft
+厲	ㄌㄧˋ	形	0d7418ba3269	厳しい、厳格な、厳しくいかめしい	厳粛である、厳格である。	model:claude-opus-5-5	draft
+次	ㄘˋ	名	0d741bbb0132	順序、順位、席次	等級、順序。	model:claude-opus-5-5	draft
+服務處	ㄈㄨˊ ㄨˋ ㄔㄨˋ	名	0d74d10a922e	事務所、サービスセンター、窓口	特定の人や物事のためにサービスを提供する場所。	model:claude-opus-5-5	draft
+索賄	ㄙㄨㄛˇ ㄏㄨㄟˋ	動	0d74ff469c1e	賄賂を要求する、賄賂を求める	賄賂を要求する。	model:claude-opus-5-5	draft
+仞	ㄖㄣˋ	量	0d755ad88a4e	仞、じん	量詞。古代の長さを数える単位。八尺を一仞とし、一説には七尺を一仞とする。	model:claude-opus-5-5	draft
+造就	ㄗㄠˋ ㄐㄧㄡˋ	動	0d761b2c97b0	育成する、育て上げる、養成する	育て、教え導いて成就させる。	model:claude-opus-5-5	draft
+放心	ㄈㄤˋ ㄒㄧㄣ	動	0d7650108341	安心する、心配しない	心が安らかである、気にかける必要がない。	model:claude-opus-5-5	draft
+腐	ㄈㄨˇ	名	0d782b247240	豆腐	「豆腐」を参照。	model:claude-opus-5-5	draft
+轎	ㄐㄧㄠˋ	名	0d79a40a3e31	駕籠、輿	人が前後で担いで進む乗り物の一種。	model:claude-opus-5-5	draft
+從兄弟	ㄗㄨㄥˋ ㄒㄩㄥ ㄉㄧˋ	名	0d7a14b6698c	父方のいとこ、従兄弟	「堂兄弟」（父の兄弟の息子）に同じ。	model:claude-opus-5-5	draft
+孰	ㄕㄨˊ	代	0d7ae933f314	何、何事	何。なに。	model:claude-opus-5-5	draft
+謄錄	ㄊㄥˊ ㄌㄨˋ	動	0d7bc25464f6	書き写す、転写する、清書する	書き写して記録する。	model:claude-opus-5-5	draft
+意思	ㄧˋ ˙ㄙ	名	0d7c1bd0d90d	面白み、趣、興趣	趣、面白み。	model:claude-opus-5-5	draft
+葵	ㄎㄨㄟˊ	名	0d7d2e9e6bfd	ヒマワリ	「向日葵」を参照。	model:claude-opus-5-5	draft
+迭	ㄉㄧㄝˊ	副	0d7dfafa6104	たびたび、相次いで、続けざまに	何度も、続けざまに。	model:claude-opus-5-5	draft
+嚎	ㄏㄠˊ	動	0d7e29f0d77a	泣き叫ぶ、号泣する、わめく	大声で泣き叫ぶ。	model:claude-opus-5-5	draft
+指證	ㄓˇ ㄓㄥˋ	動	0d7e78071037	指摘して証言する、名指しで証言する	指し示して確認し、証明する。	model:claude-opus-5-5	draft
+銀兩	ㄧㄣˊ ㄌㄧㄤˇ	名	0d7ea0df0ecd	銀子、銀貨、金銭	銀、銀銭。昔は銀を「両」で数えたことから、金銭を「銀両」という。	model:claude-opus-5-5	draft
+訪察	ㄈㄤˇ ㄔㄚˊ	動	0d7fe368ebb0	視察する、訪問調査する	訪ね歩いて視察する。	model:claude-opus-5-5	draft
+鼻	ㄅㄧˊ	名	0d803ae2b66b	鼻	動物の呼吸器官の一つで、嗅覚器官でもある。	model:claude-opus-5-5	draft
+淵	ㄩㄢ	形	0d81154936c4	深い、奥深い、精通した	深い、精しい。	model:claude-opus-5-5	draft
+牝雞司旦	ㄆㄧㄣˋ ㄐㄧ ㄙ ㄉㄢˋ	動	0d81fdcc8ea7	女が権力を握る、雌鶏が時を告げる	「牝雞司晨」と同じ。「牝雞司晨」の項を参照。	model:claude-opus-5-5	draft
+痰盂	ㄊㄢˊ ㄩˊ	名	0d8486a2dc25	痰壺	痰を吐くための容器。	model:claude-opus-5-5	draft
+等式	ㄉㄥˇ ㄕˋ	名	0d84dc714ea6	等式	等号で結んで等しいとした二つの代数式。例えば5X－2＝4X＋1。	model:claude-opus-5-5	draft
+布匹	ㄅㄨˋ ㄆㄧˇ	名	0d858c95e48c	布地、反物、織物	布帛の総称。布は「匹」を単位として数えるので「布匹」という。	model:claude-opus-5-5	draft
+論功行賞	ㄌㄨㄣˋ ㄍㄨㄥ ㄒㄧㄥˊ ㄕㄤˇ	動	0d85efced4ea	論功行賞する、功に応じて賞を与える	功績の大小に応じて、褒美を与える。	model:claude-opus-5-5	draft
+回條	ㄏㄨㄟˊ ㄊㄧㄠˊ	名	0d88d9118384	返信用紙、回答票、返事のメモ	相手に返答するための書き付け。	model:claude-opus-5-5	draft
+聚眾	ㄐㄩˋ ㄓㄨㄥˋ	動	0d89f6122ea0	群衆を集める、人を集める	大勢の人を集める。	model:claude-opus-5-5	draft
+追隨	ㄓㄨㄟ ㄙㄨㄟˊ	動	0d8a96aad8bb	見習う、後に続く、倣う	先人に倣う。	model:claude-opus-5-5	draft
+起先	ㄑㄧˇ ㄒㄧㄢ	副	0d8bd5eadd5b	最初は、初めのうちは、当初	最初、始めたばかりのころ。	model:claude-opus-5-5	draft
+範例	ㄈㄢˋ ㄌㄧˋ	名	0d8c0b55b237	模範例、手本、好例	模範とすることのできる事例。	model:claude-opus-5-5	draft
+啟用	ㄑㄧˇ ㄩㄥˋ	動	0d8cfd1744a4	使用を開始する、供用を開始する、運用を始める	使い始める。	model:claude-opus-5-5	draft
+調	ㄉㄧㄠˋ	動	0d8d7c7990e7	派遣する、配置する、差し向ける	派遣する、手配する。	model:claude-opus-5-5	draft
+惺惺作態	ㄒㄧㄥ ㄒㄧㄥ ㄗㄨㄛˋ ㄊㄞˋ	動	0d8f8f309037	上辺を取り繕う、わざとらしく振る舞う、猫をかぶる	心にもない情を装い、わざともったいぶった振る舞いをする。	model:claude-opus-5-5	draft
+了	ㄌㄧㄠˇ	副	0d91cb2b73e5	〜しきれる、〜し終える	完了を表す。「得」「不」などと組み合わせて、やり遂げられること、またはやり遂げられないことを表す。	model:claude-opus-5-5	draft
+做	ㄗㄨㄛˋ	動	0d9237cdc1f5	務める、なる、担当する	〜になる、〜を担当する。	model:claude-opus-5-5	draft
+小腿	ㄒㄧㄠˇ ㄊㄨㄟˇ	名	0d92c2257eea	すね、ふくらはぎ、下腿	人体の下肢の一部で、上は太ももに続き、下は足部につながる。	model:claude-opus-5-5	draft
+婁	ㄌㄩˇ	副	0d92dbc86fa0	しばしば、たびたび	「屢」に通じる。	model:claude-opus-5-5	draft
+漏電	ㄌㄡˋ ㄉㄧㄢˋ	名	0d937ad52421	漏電	電線を覆う絶縁体が破れたり、電線が断裂したりして、電気エネルギーが外へ漏れ出す現象。	model:claude-opus-5-5	draft
+膽戰心驚	ㄉㄢˇ ㄓㄢˋ ㄒㄧㄣ ㄐㄧㄥ	形	0d9452f52c09	震え上がる、肝を冷やす、戦々恐々とした	「心驚膽戰」と同じ。「心驚膽戰」の項を参照。	model:claude-opus-5-5	draft
+邊界	ㄅㄧㄢ ㄐㄧㄝˋ	名	0d95f836b82d	境界線、サイドライン、ライン	球技の競技範囲を区切る境界線。	model:claude-opus-5-5	draft
+平定	ㄆㄧㄥˊ ㄉㄧㄥˋ	形	0d985606bfe4	落ち着いた、穏やかな、平静な	穏やかで安定している。	model:claude-opus-5-5	draft
+何種	ㄏㄜˊ ㄓㄨㄥˇ	代	0d9a8ce5aa43	どの種類、どんな	どの種類。	model:claude-opus-5-5	draft
+結	ㄐㄧㄝ	形	0d9ac3ae007f	どもりがちな、丈夫な	「結巴」、「結實」(二)を参照。	model:claude-opus-5-5	draft
+蝙	ㄅㄧㄢ	名	0da12fe09970	コウモリ	「蝙蝠」を参照。	model:claude-opus-5-5	draft
+大礙	ㄉㄚˋ ㄞˋ	名	0da17c2905e2	大きな支障、差し障り	重大な妨げや影響。	model:claude-opus-5-5	draft
+解救	ㄐㄧㄝˇ ㄐㄧㄡˋ	動	0da1cb7d3220	救出する、救う	危険や苦境から抜け出させる。	model:claude-opus-5-5	draft
+應召女郎	ㄧㄥˋ ㄓㄠˋ ㄋㄩˇ ㄌㄤˊ	名	0da201ef2d96	コールガール、売春婦	仲介を通すか個人的に連絡を取る方法で、性的な取引を行う女性を指す。	model:claude-opus-5-5	draft
+辯才無礙	ㄅㄧㄢˋ ㄘㄞˊ ㄨˊ ㄞˋ	形	0da22920fabc	弁舌さわやかな、能弁な、弁が立つ	話が巧みで、言葉も筋道もよどみなく通っていることをいう。	model:claude-opus-5-5	draft
+鐵板	ㄊㄧㄝˇ ㄅㄢˇ	名	0da389d1d7f9	難題、手ごわい相手	厄介な問題や、対処しにくい人物のたとえ。	model:claude-opus-5-5	draft
+渾	ㄏㄨㄣˊ	形	0da39e164104	濁った、にごった	汚れて濁り、澄んでいない。	model:claude-opus-5-5	draft
+耕地	ㄍㄥ ㄉㄧˋ	名	0da3fe30bbe6	耕地、農地	農作物を植えることのできる土地。	model:claude-opus-5-5	draft
+龍珠	ㄌㄨㄥˊ ㄓㄨ	名	0da47a63f7ca	ハダカホオズキ	植物の名。ナス科ハダカホオズキ属の多年草。中国、韓国、日本で多く栽培される。楕円形の葉は葉柄が短く互生し、夏に淡黄色の花を咲かせる。果実は液果で、赤く毒がある。茎と葉は薬用になる。	model:claude-opus-5-5	draft
+牙醫	ㄧㄚˊ ㄧ	名	0da82c151bac	歯医者、歯科医	歯の病気を専門に治療する医者。	model:claude-opus-5-5	draft
+放	ㄈㄤˋ	動	0da82ce24b50	解散する、引ける、終わる	解散する。	model:claude-opus-5-5	draft
+咩	ㄇㄧㄝ	擬	0daaae3eecf3	メエメエ、メー	擬声語。羊の鳴き声を表す。	model:claude-opus-5-5	draft
+厲害	ㄌㄧˋ ㄏㄞˋ	形	0dab23f79dbf	すごい、強い、腕が立つ	（腕前などが）優れていて強い。	model:claude-opus-5-5	draft
+首惡	ㄕㄡˇ ㄜˋ	名	0dad6324a1a0	首謀者、元凶、張本人	罪の首謀者。罪の元凶。	model:claude-opus-5-5	draft
+風格	ㄈㄥ ㄍㄜˊ	名	0dad6baa4474	スタイル、持ち味、作風	広く物事の格調や特色を指す。	model:claude-opus-5-5	draft
+籲地呼天	ㄩˋ ㄉㄧˋ ㄏㄨ ㄊㄧㄢ	動	0daea90445ac	天を仰いで泣き叫ぶ、泣き叫ぶ	籲は叫ぶの意。「籲地呼天」は「呼天搶地」と同じである。「呼天搶地」の項を参照。	model:claude-opus-5-5	draft
+徑	ㄐㄧㄥˋ	名	0daf525eac36	道筋、方法、手立て	目的を達するための方法や過程のたとえ。	model:claude-opus-5-5	draft
+超導體	ㄔㄠ ㄉㄠˇ ㄊㄧˇ	名	0daf937b3d36	超伝導体、超電導体	極低温で電気抵抗がなくなる一部の金属、合金、金属化合物などを指す。電流が超伝導体を流れるとき、電流は消費されない。また磁場の中に置くと、その内部にはまったく磁場が存在しない。	model:claude-opus-5-5	draft
+怎麼	ㄗㄣˇ ˙ㄇㄜ	副	0dafb7c1502a	どう、どのように、どうやって	どのように。	model:claude-opus-5-5	draft
+嚴寒	ㄧㄢˊ ㄏㄢˊ	形	0dafbc31f337	極寒の、厳しく寒い、ひどく寒い	非常に寒い。	model:claude-opus-5-5	draft
+本	ㄅㄣˇ	形	0db15e619be9	主要な、中心の、本	主要な。中心となる。	model:claude-opus-5-5	draft
+高深	ㄍㄠ ㄕㄣ	形	0db17e44578d	深遠な、高度な、造詣が深い	高くかつ深い。人の学識が広く深いこと、または内面の修養が深いことを形容するのによく用いる。	model:claude-opus-5-5	draft
+陋	ㄌㄡˋ	形	0db18b05e5e0	粗悪な、悪い、粗末な	粗悪である。よくない。	model:claude-opus-5-5	draft
+挺	ㄊㄧㄥˇ	動	0db53d0b626b	まっすぐ伸ばす、ぴんと張る、張る	まっすぐに伸ばす。	model:claude-opus-5-5	draft
+工藝	ㄍㄨㄥ ㄧˋ	名	0db6d6a772d7	加工技術、製造技術	原料や半製品から完成品に至るまでの加工の過程または技術。工業における加工方法の一つである。	model:claude-opus-5-5	draft
+初露鋒芒	ㄔㄨ ㄌㄨˋ ㄈㄥ ㄇㄤˊ	動	0db6dbdcb44c	頭角を現し始める、才能の片鱗を見せる	鋒芒は刀剣の切っ先。「初露鋒芒」は、才能や力を初めて表に現し始めることのたとえ。	model:claude-opus-5-5	draft
+網路卡	ㄨㄤˇ ㄌㄨˋ ㄎㄚˇ	名	0db778e6ca92	ネットワークカード、LANカード	コンピューター間の伝送回線を提供するハードウェア装置。	model:claude-opus-5-5	draft
+濃豔	ㄋㄨㄥˊ ㄧㄢˋ	形	0db8e911af1e	艶やかな、派手な、華やかな	華麗で色鮮やかである。	model:claude-opus-5-5	draft
+望聞問切	ㄨㄤˋ ㄨㄣˊ ㄨㄣˋ ㄑㄧㄝˋ	名	0db96676d1be	望聞問切、四診	望は顔色を観察すること、聞は声や息づかいを聞くこと、問は症状を尋ねること、切は脈を診ること。望聞問切は中国医学で病気を診断する四つの方法である。	model:claude-opus-5-5	draft
+醫師	ㄧ ㄕ	名	0db9f5cfc726	医師、医者	政府の関係機関の認可を受け、人の病気を治療する者。	model:claude-opus-5-5	draft
+趁人之危	ㄔㄣˋ ㄖㄣˊ ㄓ ㄨㄟˊ	動	0dbcfc2a10cd	人の弱みにつけ込む、火事場泥棒を働く	他人が危難に陥っているときに、その人に危害を加えたり、自分に有利なことをしたりする。	model:claude-opus-5-5	draft
+挺胸	ㄊㄧㄥˇ ㄒㄩㄥ	動	0dbddfb08a55	胸を張る	胸を張る。	model:claude-opus-5-5	draft
+種子網路	ㄓㄨㄥˇ ㄗˇ ㄨㄤˇ ㄌㄨˋ	名	0dc02be592a6	シードネット、SEEDNET	経済部の科学技術プロジェクト計画が主導し、産業界・官界・学界を結んで構築した産業情報サービスネットワーク。製品、メーカー、市場、技術などに関する質の高い産業情報を提供することを主な目的とする。（英語 SEEDNET）	model:claude-opus-5-5	draft
+談	ㄊㄢˊ	名	0dc17782a1bd	話、言葉、談	話された言葉。	model:claude-opus-5-5	draft
+首尾	ㄕㄡˇ ㄨㄟˇ	名	0dc274050553	始めと終わり、首尾、一部始終	物事の始めと終わり。前後。	model:claude-opus-5-5	draft
+和藹	ㄏㄜˊ ㄞˇ	形	0dc2a0f5717d	穏やかな、優しい、柔和な	穏やかで優しいさま。	model:claude-opus-5-5	draft
+禿鷹	ㄊㄨ ㄧㄥ	名	0dc35c24ad75	ハゲワシ、クロハゲワシ	「禿鷲」を参照。	model:claude-opus-5-5	draft
+負責人	ㄈㄨˋ ㄗㄜˊ ㄖㄣˊ	名	0dc3cdbe66db	責任者、主催者	機関や団体、または各種の活動を取り仕切る人。	model:claude-opus-5-5	draft
+勞燕分飛	ㄌㄠˊ ㄧㄢˋ ㄈㄣ ㄈㄟ	動	0dc419c64926	離れ離れになる、別れ別れになる	モズとツバメが別々に飛び去る。古楽府の「東飛伯労歌」に基づく。別離のたとえで、多く夫婦や恋人の間について用いる。	model:claude-opus-5-5	draft
+偏頗	ㄆㄧㄢ ㄆㄛˇ	形	0dc4bf0ddb40	偏った、不公平な	一方に偏り、公正さを欠いている。	model:claude-opus-5-5	draft
+他人	ㄊㄚ ㄖㄣˊ	名	0dc4f889a156	他人、ほかの人	ほかの人。	model:claude-opus-5-5	draft
+公園	ㄍㄨㄥ ㄩㄢˊ	名	0dc71cd4a290	公園	造園の手を加えるか自然の状態のまま保存して、公衆が野外でのレクリエーションや自然を楽しむための特定の場所としたもの。	model:claude-opus-5-5	draft
+顆粒	ㄎㄜ ㄌㄧˋ	名	0dc7b70e029a	粒、顆粒	体積が小さく、粒状をした物体。	model:claude-opus-5-5	draft
+成全	ㄔㄥˊ ㄑㄩㄢˊ	動	0dc81725d34b	願いをかなえてやる、力添えする	他人が願いを果たすのを助ける。	model:claude-opus-5-5	draft
+婆娑	ㄆㄛˊ ㄙㄨㄛ	形	0dc962a34a1a	ゆらゆらとした、そよそよとした	枝葉が生い茂り、風に揺れ動くさま。	model:claude-opus-5-5	draft
+搞飛機	ㄍㄠˇ ㄈㄟ ㄐㄧ	動	0dc9a5163b9e	ふざける、面倒を起こす、でたらめをする	でたらめなことをする。面倒を引き起こす。	model:claude-opus-5-5	draft
+瑕不自揜	ㄒㄧㄚˊ ㄅㄨˋ ㄗˋ ㄧㄢˇ	動	0dc9e82a2693	欠点を隠さない	自分の欠点を隠し立てしないことのたとえ。「瑕瑜互見」の項を参照。	model:claude-opus-5-5	draft
+光頭	ㄍㄨㄤ ㄊㄡˊ	名	0dc9fae929f1	坊主頭、はげ頭、スキンヘッド	毛髪のない頭。	model:claude-opus-5-5	draft
+姚	ㄧㄠˊ	形	0dca1eb6c7cd	美しい、麗しい	美しくよい。「窕」に通じる。	model:claude-opus-5-5	draft
+老粗	ㄌㄠˇ ㄘㄨ	名	0dca36959f47	無骨者、無学な男、粗野な男	教養がなく、言動が粗野で無作法な男性。謙遜の言葉としてもよく用いる。	model:claude-opus-5-5	draft
+一邊	ㄧ ㄅㄧㄢ	副	0dcaeba562c2	…しながら、一方で	「一面」に同じ。ある動作と別の動作が同時に進行することを表す。	model:claude-opus-5-5	draft
+劬	ㄑㄩˊ	動	0dcb09969387	苦労する、骨を折る	精を出して働き、苦労する。	model:claude-opus-5-5	draft
+放炮	ㄈㄤˋ ㄆㄠˋ	動	0dcbe3cabe7a	発砲する、砲撃する、爆破する	砲弾を発射する、または火薬に点火して爆発させる。	model:claude-opus-5-5	draft
+幽蘭	ㄧㄡ ㄌㄢˊ	名	0dccd2d8de55	谷間の蘭、幽谷の蘭	奥深い谷に生える蘭。	model:claude-opus-5-5	draft
+昧心	ㄇㄟˋ ㄒㄧㄣ	動	0dcd5d89675c	良心に背く、良心を欺く	自分の心を欺く。良心に背く。	model:claude-opus-5-5	draft
+匕首	ㄅㄧˇ ㄕㄡˇ	名	0dcd6e8e9d59	短剣、匕首	短い剣。	model:claude-opus-5-5	draft
+應酬	ㄧㄥˋ ㄔㄡˊ	名	0dcd841706ca	付き合い、交際	人と人との交際や行き来。	model:claude-opus-5-5	draft
+盛飯	ㄔㄥˊ ㄈㄢˋ	動	0dcf31e63a10	ご飯をよそう、ご飯を盛る	ご飯を茶碗に盛る。	model:claude-opus-5-5	draft
+久遠	ㄐㄧㄡˇ ㄩㄢˇ	形	0dd074e9ebe6	遠い昔の、久しい	今から遠く隔たった時間である。	model:claude-opus-5-5	draft
+掐	ㄑㄧㄚ	動	0dd1c3307210	指を折って数える	親指で他の四本の指に触れて、数を数えたり考えたりする。	model:claude-opus-5-5	draft
+凱	ㄎㄞˇ	名	0dd1ce725f40	凱歌、凱楽	軍隊が戦いに勝ったときに演奏する楽曲。	model:claude-opus-5-5	draft
+不自在	ㄅㄨˋ ㄗˋ ㄗㄞˋ	形	0dd407fedbc7	落ち着かない、気詰まりな、居心地が悪い	そわそわして落ち着かない。	model:claude-opus-5-5	draft
+儀態	ㄧˊ ㄊㄞˋ	名	0dd4b2800d34	物腰、身のこなし、容姿	風采と姿勢。	model:claude-opus-5-5	draft
+闢	ㄆㄧˋ	動	0dd694293b7a	開墾する、切り開く	開墾する。	model:claude-opus-5-5	draft
+泊	ㄅㄛˊ	形	0dd74afa249b	淡泊な、静かな、無欲な	静かで落ち着いており、物事に淡々としている。	model:claude-opus-5-5	draft
+公共政策	ㄍㄨㄥ ㄍㄨㄥˋ ㄓㄥˋ ㄘㄜˋ	名	0dd79402ae89	公共政策	政府の関係機関が、ある公共の問題を解決したり、ある需要を満たしたりするために行う決定および関連する活動。	model:claude-opus-5-5	draft
+農技團	ㄋㄨㄥˊ ㄐㄧˋ ㄊㄨㄢˊ	名	0dd913d740f8	農業技術団、農業技術援助団	農業技術サービス団のこと。我が国（台湾）が海外の友好国に派遣し、その国の農業技術の改良を支援する組織。業務の重点は農作物の生産技術の移転にある。	model:claude-opus-5-5	draft
+搖曳	ㄧㄠˊ ㄧˋ	動	0dd9273fde8b	揺れる、揺らめく、なびく	揺れ動く。揺れる。	model:claude-opus-5-5	draft
+載重	ㄗㄞˋ ㄓㄨㄥˋ	名	0dd9dd42dd98	積載量、載荷重量	積んだり支えたりすることのできる重量。	model:claude-opus-5-5	draft
+雪茄	ㄒㄩㄝˇ ㄐㄧㄚ	名	0dda1e74062d	葉巻、シガー	タバコの葉を長い棒状に巻いたタバコ製品。（英語 cigar）	model:claude-opus-5-5	draft
+毫不遜色	ㄏㄠˊ ㄅㄨˋ ㄒㄩㄣˋ ㄙㄜˋ	動	0dda26f545ad	少しも引けを取らない、遜色がない	比べてみて、少しも劣るところがない。	model:claude-opus-5-5	draft
+淪喪	ㄌㄨㄣˊ ㄙㄤˋ	動	0dda76b325b3	地に落ちる、失われる、失墜する	落ちぶれて失われる。	model:claude-opus-5-5	draft
+電話機	ㄉㄧㄢˋ ㄏㄨㄚˋ ㄐㄧ	名	0ddb84c28768	電話機、電話	「電話」を参照。	model:claude-opus-5-5	draft
+悲憐	ㄅㄟ ㄌㄧㄢˊ	動	0ddbf783d836	哀れむ、同情する、憐れむ	悲しみ、同情する。	model:claude-opus-5-5	draft
+檔期	ㄉㄤˇ ㄑㄧˊ	名	0ddbfba4981d	上映期間、公演期間、スケジュール	映画や演劇の上映期間、または芸能人が出演する期間や時間帯。	model:claude-opus-5-5	draft
+盆栽	ㄆㄣˊ ㄗㄞ	名	0ddcd78f048d	鉢植え、盆栽	鉢に植えた草花や樹木で、飾りとして置くことができるもの。	model:claude-opus-5-5	draft
+落日	ㄌㄨㄛˋ ㄖˋ	名	0ddeb459e00c	夕日、落日、入り日	夕日。	model:claude-opus-5-5	draft
+薄	ㄅㄛˊ	形	0de2bc4c4b9c	軽薄な、軽々しい、浮ついた	慎みがない。	model:claude-opus-5-5	draft
+遏阻	ㄜˋ ㄗㄨˇ	動	0de57053ca49	阻止する、食い止める、抑止する	押しとどめる。	model:claude-opus-5-5	draft
+細雨	ㄒㄧˋ ㄩˇ	名	0de80a7451ab	小雨、霧雨、細雨	小雨。	model:claude-opus-5-5	draft
+狂犬病	ㄎㄨㄤˊ ㄑㄩㄢˇ ㄅㄧㄥˋ	名	0deb2818934c	狂犬病	ろ過性ウイルスによって引き起こされる急性感染症。猫、犬、牛、羊などの家畜によく見られ、病気の家畜にかまれて感染した人や家畜にも起こる。ウイルスが動物の体内に入ると、4～6週間潜伏することがある。発病すると食欲不振、発熱、頭痛、激しくほえるなどの症状が現れ、水を飲もうとすると喉の筋肉がけいれんする現象が起こり、最後にはウイルスが脳と脊髄を破壊し、全身が麻痺して死に至る。感染後3日以内であれば、血清を注射して治療することができる。	model:claude-opus-5-5	draft
+耳順之年	ㄦˇ ㄕㄨㄣˋ ㄓ ㄋㄧㄢˊ	名	0deba8321c4d	六十歳、耳順	六十歳を指す。	model:claude-opus-5-5	draft
+瞵視昂藏	ㄌㄧㄣˊ ㄕˋ ㄤˊ ㄘㄤˊ	形	0dee0ded7563	威風堂々とした、意気揚々とした	瞵は目をみはって見ること、昂藏は姿が雄々しく堂々としていること。「瞵視昂藏」は、あたりを見回し、生気にあふれて輝いているさまを形容する。	model:claude-opus-5-5	draft
+下注	ㄒㄧㄚˋ ㄓㄨˋ	動	0dee7631c871	賭ける、金を張る	金を出して勝ち負けを賭ける。	model:claude-opus-5-5	draft
+保險費	ㄅㄠˇ ㄒㄧㄢˇ ㄈㄟˋ	名	0df0c003b7eb	保険料	被保険者が定期的に保険機関に支払う費用。	model:claude-opus-5-5	draft
+歸	ㄍㄨㄟ	動	0df349703e8e	集まる、帰する、帰着する	ある一か所に向かう、または集中する。	model:claude-opus-5-5	draft
+說笑	ㄕㄨㄛ ㄒㄧㄠˋ	動	0df3e2c25665	談笑する、笑いながら話す	話しながら笑う。	model:claude-opus-5-5	draft
+震顫	ㄓㄣˋ ㄓㄢˋ	名	0df44e8b520c	震え、振戦	筋肉の不随意な震えで、老人や病人に多く見られる。健康な人でも、病気、恐怖、不安、緊張、興奮、寒さなどのときに一時的に起こることがある。	model:claude-opus-5-5	draft
+象	ㄒㄧㄤˋ	動	0df5184965e1	かたどる、模する、まねる	まねて形づくる。	model:claude-opus-5-5	draft
+一口氣	ㄧ ㄎㄡˇ ㄑㄧˋ	名	0df708683bb9	ひと息、一息	ひと呼吸分の息。	model:claude-opus-5-5	draft
+善意	ㄕㄢˋ ㄧˋ	名	0df8a12ec52b	好意、善意	好意。	model:claude-opus-5-5	draft
+熙熙攘攘	ㄒㄧ ㄒㄧ ㄖㄤˊ ㄖㄤˊ	形	0df8ce49ed9b	混雑した、人でごった返す、にぎやかな	人が行き交い、にぎやかに混み合うさまを形容する。	model:claude-opus-5-5	draft
+俛	ㄇㄧㄢˇ	形	0df933ab258f	勤勉な、努め励む	「僶俛」を参照。	model:claude-opus-5-5	draft
+剪紙	ㄐㄧㄢˇ ㄓˇ	名	0dfa25b7941a	切り紙、切り絵、剪紙	台湾の伝統的な民間芸術の一つ。さまざまな切り貼りや折りたたみの方法を用いて、多様な模様を切り出す。多く祝い事の飾りや窓飾り、灯籠の飾りなどに用いられ、現代では装飾品としても用いられる。	model:claude-opus-5-5	draft
+實在	ㄕˊ ㄗㄞˋ	副	0dfa3e08ba95	本当に、実に、まったく	確かに。	model:claude-opus-5-5	draft
+勦	ㄐㄧㄠˇ	動	0dfa63cfb498	討伐する、掃討する、殲滅する	討伐し、滅ぼす。「剿」に通じる。	model:claude-opus-5-5	draft
+軌跡	ㄍㄨㄟˇ ㄐㄧ	名	0dfa9e9b9da2	わだち、車輪の跡	車輪が通った跡。	model:claude-opus-5-5	draft
+迎神賽會	ㄧㄥˊ ㄕㄣˊ ㄙㄞˋ ㄏㄨㄟˋ	名	0dfaac6433c3	神迎えの祭り、迎神祭	民間で、信仰する神の誕生日に、道中で銅鑼や太鼓を鳴らし、さまざまな仮装の演芸を披露したり、廟の前で芝居を上演したり、曲芸を演じたりして、神像を迎え送る風習を指す。	model:claude-opus-5-5	draft
+反抗	ㄈㄢˇ ㄎㄤˋ	動	0dfab3eb5d0d	反抗する、逆らう、抵抗する	不満があったり服従したくなかったりして抵抗すること。	model:claude-opus-5-5	draft
+睦	ㄇㄨˋ	形	0dfc452ee859	むつまじい、和やかだ	穏やかで仲がよいさま。和やかで素直なさま。	model:claude-opus-5-5	draft
+賀儀	ㄏㄜˋ ㄧˊ	名	0dfe986afce3	祝いの品、祝儀、お祝い	祝いの贈り物。他人の慶事を祝う際に贈る品物や金銭を指す。	model:claude-opus-5-5	draft
+澹	ㄉㄢˋ	形	0dfea6f50566	恬淡とした、無欲な、淡泊な	心が静かで欲が少ないさま。	model:claude-opus-5-5	draft
+童軍	ㄊㄨㄥˊ ㄐㄩㄣ	名	0e02602254fd	ボーイスカウト、少年団	「童子軍」を参照。	model:claude-opus-5-5	draft
+齊心協力	ㄑㄧˊ ㄒㄧㄣ ㄒㄧㄝˊ ㄌㄧˋ	動	0e02eb594f9c	一致協力する、力を合わせる、心を一つにする	心と力を一つに合わせること。	model:claude-opus-5-5	draft
+賀電	ㄏㄜˋ ㄉㄧㄢˋ	名	0e0308bdac98	祝電	祝いの電報。	model:claude-opus-5-5	draft
+帛	ㄅㄛˊ	名	0e031576edda	絹織物、絹、帛	絹織物の総称。	model:claude-opus-5-5	draft
+臭	ㄒㄧㄡˋ	動	0e039116a99e	嗅ぐ、においを嗅ぐ	においを嗅ぐこと。「嗅」に通じる。	model:claude-opus-5-5	draft
+寒氣	ㄏㄢˊ ㄑㄧˋ	名	0e04fd865d04	冷え、寒邪	中国医学で、体内にたまった一種の冷たいエネルギーまたは体の気を指す。	model:claude-opus-5-5	draft
+枉轡學步	ㄨㄤˇ ㄆㄟˋ ㄒㄩㄝˊ ㄅㄨˋ	動	0e054a5f1cd3	邯鄲の歩み、人まねして自分を失う	「邯鄲学歩」に同じ。「邯鄲学歩」の項を参照。	model:claude-opus-5-5	draft
+氣氛	ㄑㄧˋ ㄈㄣ	名	0e059e04732d	雰囲気、ムード、空気	特定の環境の中で生まれる、感じ取ることのできる様子や情調。	model:claude-opus-5-5	draft
+速寫	ㄙㄨˋ ㄒㄧㄝˇ	名	0e05cb7fdb2b	スケッチ、クロッキー、素描	短時間で簡単な線を用い、物の形や姿勢、表情を要領よく表す絵画の方法。	model:claude-opus-5-5	draft
+觸目	ㄔㄨˋ ㄇㄨˋ	名	0e068f183dd2	目に入るもの、目に触れるもの、視界	視線の及ぶところ。ひと目で見えるもの。	model:claude-opus-5-5	draft
+越級	ㄩㄝˋ ㄐㄧˊ	動	0e06e4d29e1e	飛び級する、等級を飛び越える、段階を飛ばす	等級を飛び越える。飛び級する。	model:claude-opus-5-5	draft
+匐	ㄈㄨˊ	動	0e0aef928bb2	腹ばいになる、這う	「匍匐」を参照。	model:claude-opus-5-5	draft
+參議	ㄘㄢ ㄧˋ	名	0e0cb9d4f43a	参議、顧問官	現在、総統府や行政院などに置かれている官職。多くは古参の職員を異動させたり、余剰の人材を処遇したりするために設けられ、諮問や顧問の役を務め、時には実務の処理を補佐することもある。	model:claude-opus-5-5	draft
+絕情	ㄐㄩㄝˊ ㄑㄧㄥˊ	形	0e0de97bd663	薄情な、非情な、冷淡な	情けがないさま。	model:claude-opus-5-5	draft
+刑案	ㄒㄧㄥˊ ㄢˋ	名	0e0ebdd9a9ff	刑事事件	刑事事件。	model:claude-opus-5-5	draft
+反胃	ㄈㄢˇ ㄨㄟˋ	動	0e10887e4f0e	むかつく、吐き気がする、胸がむかむかする	胃の具合が悪く、吐き気がしたり、ひどいときは嘔吐したりする症状を「反胃」という。	model:claude-opus-5-5	draft
+取消	ㄑㄩˇ ㄒㄧㄠ	動	0e108c865448	取り消す、中止する、キャンセルする	撤回したり取りやめたりすること。	model:claude-opus-5-5	draft
+大夜班	ㄉㄚˋ ㄧㄝˋ ㄅㄢ	名	0e10d4122698	深夜勤、夜勤	勤務時間が夜の十一時から翌朝七時ちょうどまでのものを「大夜班」という。	model:claude-opus-5-5	draft
+金石	ㄐㄧㄣ ㄕˊ	名	0e12c905a103	金石、金石文	古代に文字を刻み、功績をたたえ事績を記した鐘・鼎・石碑などの類を指す。	model:claude-opus-5-5	draft
+忍	ㄖㄣˇ	形	0e12dc09b3ca	むごい、冷酷な、無慈悲な	非情で慈悲心がないさま。	model:claude-opus-5-5	draft
+推愛屋烏	ㄊㄨㄟ ㄞˋ ㄨ ㄨ	動	0e133bf4312f	愛屋烏に及ぶ、屋烏の愛	「愛屋及烏」に同じ。「愛屋及烏」の項を参照。	model:claude-opus-5-5	draft
+移植	ㄧˊ ㄓˊ	動	0e137566a8bd	移植する、植え替える、移し植える	植物をもともと生えていた場所から別の場所へ移して植えること。	model:claude-opus-5-5	draft
+融為一體	ㄖㄨㄥˊ ㄨㄟˊ ㄧ ㄊㄧˇ	動	0e1685cedf1a	一体となる、溶け合う、渾然一体となる	合わさって一つのものになること。	model:claude-opus-5-5	draft
+護衛	ㄏㄨˋ ㄨㄟˋ	名	0e16cb5d2905	護衛、ボディーガード、警護員	派遣されて要人に付き添ったり要人を守ったりする人員や衛兵隊。	model:claude-opus-5-5	draft
+姐妹	ㄐㄧㄝˇ ㄇㄟˋ	名	0e1b5fe36f18	姉妹	姉と妹。	model:claude-opus-5-5	draft
+獲取	ㄏㄨㄛˋ ㄑㄩˇ	動	0e1da269b8b6	得る、獲得する、手に入れる	手に入れること。	model:claude-opus-5-5	draft
+疔	ㄉㄧㄥ	名	0e1eddc1b8cc	疔、疔瘡、できもの	表皮内の毛包や汗腺などにできる悪性のできもの。形はエンドウ豆に似る。できはじめは粟粒のようで、上に白い膿の頭があり、腫れて硬く激しく痛み、患者はしばしば悪寒や発熱を起こす。	model:claude-opus-5-5	draft
+保殘守缺	ㄅㄠˇ ㄘㄢˊ ㄕㄡˇ ㄑㄩㄝ	動	0e1fd29ab225	旧習に固執する、古いものにしがみつく	「抱残守缺」に同じ。「抱残守缺」の項を参照。	model:claude-opus-5-5	draft
+發財	ㄈㄚ ㄘㄞˊ	動	0e21862e786d	金持ちになる、財を成す、もうける	多くの金銭を得ること。	model:claude-opus-5-5	draft
+空頭支票	ㄎㄨㄥˋ ㄊㄡˊ ㄓ ㄆㄧㄠˋ	名	0e26392a2e98	空約束、空手形	実現できない言葉のたとえ。	model:claude-opus-5-5	draft
+濟	ㄐㄧˋ	動	0e26534b3a99	川を渡る、渡る	川を渡ること。	model:claude-opus-5-5	draft
+她	ㄊㄚ	代	0e274953bd59	彼女	女性を指す三人称代名詞。	model:claude-opus-5-5	draft
+各千秋	ㄍㄜˋ ㄑㄧㄢ ㄑㄧㄡ	動	0e2790318f6d	それぞれに長所がある、甲乙つけがたい	「各有千秋」に同じ。「各有千秋」の項を参照。	model:claude-opus-5-5	draft
+觀念	ㄍㄨㄢ ㄋㄧㄢˋ	名	0e28d4ad5212	観念、考え方、価値観	文化的背景や生活経験によって形成された、人や物事などに対する認識や見方。	model:claude-opus-5-5	draft
+造句	ㄗㄠˋ ㄐㄩˋ	動	0e29e3b8518e	文を作る、短文を作る	字や語をつなげて完全な文にする。	model:claude-opus-5-5	draft
+嘲笑	ㄔㄠˊ ㄒㄧㄠˋ	動	0e2aa036a36d	あざ笑う、嘲笑する、ばかにする	皮肉ってあざけり笑うこと。	model:claude-opus-5-5	draft
+員警	ㄩㄢˊ ㄐㄧㄥˇ	名	0e2c19b9c459	警察官、警官	警察官。	model:claude-opus-5-5	draft
+安分守己	ㄢ ㄈㄣˋ ㄕㄡˇ ㄐㄧˇ	形	0e2e29a66f87	分をわきまえた、身の程を知る、おとなしい	自分の本分に満足し、身を慎むさま。宋の袁文『甕牖閑評』巻八に由来する。	model:claude-opus-5-5	draft
+同位素	ㄊㄨㄥˊ ㄨㄟˋ ㄙㄨˋ	名	0e2e4db216d5	同位体、アイソトープ	化学元素の周期表で同じ位置を占める元素。原子番号と陽子の数は同じだが、原子核に含まれる中性子の数が異なるため、原子量と放射性が異なる。一般に医学の治療や診断に応用され、生物実験の追跡剤（トレーサー）や地質年代の測定などにも用いられる。	model:claude-opus-5-5	draft
+中隊	ㄓㄨㄥ ㄉㄨㄟˋ	名	0e2f229ee934	中隊	隊の編制の一つ。いくつかの小隊や分隊からなり、大隊の管轄に属する。	model:claude-opus-5-5	draft
+千慮一失	ㄑㄧㄢ ㄌㄩˋ ㄧ ㄕ	名	0e2f5f06f2a5	千慮の一失、弘法にも筆の誤り、猿も木から落ちる	周到に考えていても、思わぬ失敗をするところがあるのは避けられないこと。『晏子春秋・内篇・雑下』に基づく。	model:claude-opus-5-5	draft
+飛行器	ㄈㄟ ㄒㄧㄥˊ ㄑㄧˋ	名	0e316e75f320	飛行体、航空機	動力によって推進されて飛行する機体。飛行機やヘリコプターなど。	model:claude-opus-5-5	draft
+裁撤	ㄘㄞˊ ㄔㄜˋ	動	0e3211b667db	廃止する、撤廃する、取りつぶす	取り消したり撤去したりすること。	model:claude-opus-5-5	draft
+誤事	ㄨˋ ㄕˋ	動	0e3376016843	事をしくじる、支障をきたす、手遅れになる	物事を遅らせて台無しにすること。	model:claude-opus-5-5	draft
+未曾	ㄨㄟˋ ㄘㄥˊ	副	0e33f82575a4	かつて…ない、一度も…ない、いまだ…ない	…したことがない。「曾経」と対をなす。	model:claude-opus-5-5	draft
+嗣承	ㄙˋ ㄔㄥˊ	動	0e34ef86fbc9	継承する、受け継ぐ、継ぐ	受け継ぐこと。	model:claude-opus-5-5	draft
+蛇信	ㄕㄜˊ ㄒㄧㄣˋ	名	0e34fd0d0be0	蛇の舌	蛇の舌。	model:claude-opus-5-5	draft
+乾耗	ㄍㄢ ㄏㄠˋ	動	0e351c95abb5	いたずらに時間を費やす、ずるずる引き延ばす、空費する	むだに時間を引き延ばすこと。	model:claude-opus-5-5	draft
+民代	ㄇㄧㄣˊ ㄉㄞˋ	名	0e353f56efac	民意代表、議員、公選議員	「民意代表」を参照。	model:claude-opus-5-5	draft
+園子	ㄩㄢˊ ˙ㄗ	名	0e35d818fc23	園、畑、庭園	野菜や花、果樹、樹木などを植える場所を指し、多くは垣根や塀で囲まれている。	model:claude-opus-5-5	draft
+研商	ㄧㄢˊ ㄕㄤ	動	0e36abed175d	協議する、検討する、話し合う	研究し相談すること。	model:claude-opus-5-5	draft
+貳	ㄦˋ	動	0e371ca1d97f	繰り返す、重ねる	繰り返すこと。	model:claude-opus-5-5	draft
+真摯	ㄓㄣ ㄓˋ	形	0e38773fbd6c	真摯な、誠実な、心からの	偽りがなく誠実であるさま。	model:claude-opus-5-5	draft
+洗刷	ㄒㄧˇ ㄕㄨㄚ	動	0e3ab83a939d	洗い流す、洗う、磨き洗いする	洗ってこすり、きれいにすること。	model:claude-opus-5-5	draft
+仁厚	ㄖㄣˊ ㄏㄡˋ	形	0e3c06b0ccbd	慈悲深い、情け深い、温厚な	思いやりがあり寛大であるさま。	model:claude-opus-5-5	draft
+軍容	ㄐㄩㄣ ㄖㄨㄥˊ	名	0e3c69ecec38	軍容、軍の威容、軍威	軍隊が示す気勢や威儀。	model:claude-opus-5-5	draft
+戰區	ㄓㄢˋ ㄑㄩ	名	0e3d31395b9e	戦域、作戦地域	交戦する双方が作戦を準備し遂行する地帯。	model:claude-opus-5-5	draft
+襲	ㄒㄧˊ	動	0e3d5d9b7b33	受け継ぐ、継ぐ、襲う	継承すること。受け入れること。	model:claude-opus-5-5	draft
+自立	ㄗˋ ㄌㄧˋ	動	0e3f24af79d7	自ら即位する、自ら王位に就く	自分で自分を君主の位に立てる。	model:claude-opus-5-5	draft
+室	ㄕˋ	名	0e3fbcfea065	王朝、朝廷	朝廷。王朝。	model:claude-opus-5-5	draft
+典章	ㄉㄧㄢˇ ㄓㄤ	名	0e41bd33db1c	典章、法令制度、制度	法令や制度。	model:claude-opus-5-5	draft
+的	ㄉㄧˊ	副	0e41dc921132	確かに、本当に、実に	本当に。まことに。	model:claude-opus-5-5	draft
+焉有是理	ㄧㄢ ㄧㄡˇ ㄕˋ ㄌㄧˇ	歎	0e432338be49	とんでもない、そんなばかな、けしからん	「豈有此理」に同じ。「豈有此理」の項を参照。	model:claude-opus-5-5	draft
+銀耳	ㄧㄣˊ ㄦˇ	名	0e433c4eaddc	白キクラゲ、銀耳	「白木耳」を参照。	model:claude-opus-5-5	draft
+萬人空巷	ㄨㄢˋ ㄖㄣˊ ㄎㄨㄥ ㄒㄧㄤˋ	形	0e4379297487	町中が沸き返る、大にぎわいの、黒山の人だかりの	すべての人が一か所に集まり、そのため街や路地に人影がまったくなくなるさま。ある出来事のために世間が沸き立ち、にぎわう盛況を形容する。	model:claude-opus-5-5	draft
+硯	ㄧㄢˋ	形	0e443089755b	同窓の、学友の	同じ学び舎で学んだ友情があるさま。	model:claude-opus-5-5	draft
+自嘆不如	ㄗˋ ㄊㄢˋ ㄅㄨˋ ㄖㄨˊ	動	0e46f756aedd	かなわないと認める、脱帽する、足元にも及ばない	自分は及ばないと認めること。	model:claude-opus-5-5	draft
+黃暈	ㄏㄨㄤˊ ㄩㄣˋ	名	0e475037bef4	黄色い光の輪、ほの黄色い光	ぼんやりとした黄色い光の暈（かさ）。	model:claude-opus-5-5	draft
+卡	ㄎㄚˇ	名	0e47c2017389	カロリー	カロリー（卡路里）の略称。	model:claude-opus-5-5	draft
+開數	ㄎㄞ ㄕㄨˋ	名	0e49292a8b0f	判型、紙の取り数	紙の大きさを数える呼び名。全紙を一定の方法でいくつかに等分に裁断したときの、その等分の数を「開数」という。たとえば全紙の四分の一は「四開」である。	model:claude-opus-5-5	draft
+不可抗力	ㄅㄨˋ ㄎㄜˇ ㄎㄤˋ ㄌㄧˋ	名	0e4938aeaf77	不可抗力	自然や人の行為によって生じ、人が抵抗することのできない強制的な力。天災、地殻変動、戦争など。	model:claude-opus-5-5	draft
+豐富	ㄈㄥ ㄈㄨˋ	形	0e499ef66552	豊富な、豊かな、十分な	豊かで十分であるさま。	model:claude-opus-5-5	draft
+柴	ㄔㄞˊ	名	0e49aef0ffe2	薪、柴、たきぎ	燃料にする小さな木や枯れ枝。	model:claude-opus-5-5	draft
+土人	ㄊㄨˇ ㄖㄣˊ	名	0e4a6ee4e530	土着民、原住民、先住民	代々その土地に住んでいる人。その文化は通常、比較的原始的な段階にある。	model:claude-opus-5-5	draft
+尊崇	ㄗㄨㄣ ㄔㄨㄥˊ	動	0e4bd2936138	尊敬する、崇拝する、あがめる	尊敬して高く評価すること。	model:claude-opus-5-5	draft
+始終	ㄕˇ ㄓㄨㄥ	副	0e4bead16797	終始、一貫して、ずっと	始めから終わりまで。	model:claude-opus-5-5	draft
+裝置	ㄓㄨㄤ ㄓˋ	名	0e4c422d7e81	装置、デバイス、機器	ある独立した機能をもつ設備や部品。	model:claude-opus-5-5	draft
+做官	ㄗㄨㄛˋ ㄍㄨㄢ	動	0e4d3277af54	役人になる、官職に就く、仕官する	官職を務めること。	model:claude-opus-5-5	draft
+師	ㄕ	名	0e4df472c29e	手本、教訓、鑑	模範。戒めとすべき前例。	model:claude-opus-5-5	draft
+題外生枝	ㄊㄧˊ ㄨㄞˋ ㄕㄥ ㄓ	動	0e4f054df9a8	新たな問題を起こす、話をややこしくする、面倒を引き起こす	「節外生枝」に同じ。「節外生枝」の項を参照。	model:claude-opus-5-5	draft
+賤	ㄐㄧㄢˋ	動	0e50aa494483	軽んじる、見下す、さげすむ	軽視すること。見下すこと。	model:claude-opus-5-5	draft
+紗布	ㄕㄚ ㄅㄨˋ	名	0e52d5496c60	ガーゼ	紗で織った薄い布。消毒したものは、外傷を包むのに用いる。	model:claude-opus-5-5	draft
+刊行	ㄎㄢ ㄒㄧㄥˊ	動	0e532d5be2c7	刊行する、発行する、出版する	組版して印刷に付したのち発行すること。	model:claude-opus-5-5	draft
+濡溼	ㄖㄨˊ ㄕ	動	0e5452c6998c	濡れる、潤む、湿る	濡れること。湿ること。	model:claude-opus-5-5	draft
+晌午	ㄕㄤˇ ˙ㄏㄨㄛ	名	0e54eae3a53b	正午、昼、真昼	昼。正午ごろ。	model:claude-opus-5-5	draft
+現役	ㄒㄧㄢˋ ㄧˋ	形	0e5713a07271	現役の	現在兵役に服しているさま。	model:claude-opus-5-5	draft
+城	ㄔㄥˊ	名	0e581396de73	都市、町、都会	都市。	model:claude-opus-5-5	draft
+皇太子	ㄏㄨㄤˊ ㄊㄞˋ ㄗˇ	名	0e5843d9ee45	皇太子	皇帝の嫡長子、または皇位継承者。	model:claude-opus-5-5	draft
+于	ㄩˊ	名	0e58ab38f609	于	姓の一つ。	model:claude-opus-5-5	draft
+下垂	ㄒㄧㄚˋ ㄔㄨㄟˊ	動	0e594112e37b	垂れ下がる、垂れる、下垂する	物体の一端が下に垂れること。	model:claude-opus-5-5	draft
+相	ㄒㄧㄤˋ	動	0e59eb449370	人相を見る、占う、相を見る	容貌などを観察して吉凶を判断すること。	model:claude-opus-5-5	draft
+刪改	ㄕㄢ ㄍㄞˇ	動	0e5a87239384	添削する、手直しする、修正する	削ったり改めたりすること。	model:claude-opus-5-5	draft
+擺布	ㄅㄞˇ ㄅㄨˋ	動	0e5c2055737c	操る、思いのままにする、牛耳る	操ること。支配すること。	model:claude-opus-5-5	draft
+推舉	ㄊㄨㄟ ㄐㄩˇ	動	0e5cc16a3ed0	押し上げる、差し上げる	押して持ち上げること。たとえば重量挙げの競技で、選手が両足を固定したまま、しゃがんだ姿勢からバーベルを押し上げて直立の姿勢になること。	model:claude-opus-5-5	draft
+下賤	ㄒㄧㄚˋ ㄐㄧㄢˋ	形	0e5de4fcec7b	卑しい、下劣な、下品な	卑劣で下品なさま。	model:claude-opus-5-5	draft
+心寒	ㄒㄧㄣ ㄏㄢˊ	動	0e5e4d576ec5	失望する、がっかりする、幻滅する	失望して気持ちが冷めてしまう。	model:claude-opus-5-5	draft
+葡	ㄆㄨˊ	名	0e5fd471f483	ブドウ、葡萄	「葡萄」を参照。	model:claude-opus-5-5	draft
+丈二金剛	ㄓㄤˋ ㄦˋ ㄐㄧㄣ ㄍㄤ	形	0e62050650bf	さっぱりわけがわからない、見当がつかない、ちんぷんかんぷん	（歇後語）わけがわからない。状況や内情、原因がはっきりわからないことをいう。	model:claude-opus-5-5	draft
+萍水相逢	ㄆㄧㄥˊ ㄕㄨㄟˇ ㄒㄧㄤ ㄈㄥˊ	動	0e623d29e76c	偶然に出会う、ゆきずりに知り合う、たまたま知り合う	浮き草が水面を漂い、集まったり散ったりして定まらないこと。もともと互いに知らない二人が、巡り合わせによって偶然出会うことのたとえ。また、交わりがまだ浅いことも指す。唐の王勃「秋日登洪府滕王閣餞別序」に由来する。	model:claude-opus-5-5	draft
+核仁	ㄏㄜˊ ㄖㄣˊ	名	0e630c05760c	核小体、仁	細胞核の中にある網状質の球状体。細胞分裂の際に消失し、新しい細胞が形成された後に再び現れる。各細胞核には一個あるいは数個以上の核小体がある。	model:claude-opus-5-5	draft
+樂極悲生	ㄌㄜˋ ㄐㄧˊ ㄅㄟ ㄕㄥ	名	0e635b241913	楽しみ極まって悲しみ生ず、楽あれば苦あり	「樂極生悲」と同じ。「樂極生悲」の項を参照。	model:claude-opus-5-5	draft
+唐	ㄊㄤˊ	形	0e67862ffd8a	でたらめな、荒唐無稽な	「荒唐」を参照。	model:claude-opus-5-5	draft
+理論	ㄌㄧˇ ㄌㄨㄣˋ	動	0e68e301aed9	談判する、理非を論じる、筋を通して掛け合う	道理に基づいて言い争うこと。道理を説いて掛け合うこと。	model:claude-opus-5-5	draft
+士林	ㄕˋ ㄌㄧㄣˊ	名	0e6b0ffc8324	学界、学者の世界	広く学界を指す。	model:claude-opus-5-5	draft
+球	ㄑㄧㄡˊ	名	0e6c5b3e23cf	地球	特に地球を指す。	model:claude-opus-5-5	draft
+練	ㄌㄧㄢˋ	名	0e6d714c3cc9	練	姓。	model:claude-opus-5-5	draft
+事實	ㄕˋ ㄕˊ	名	0e6de250a5db	事実、真相、実情	物事の本当の状況。	model:claude-opus-5-5	draft
+陽光	ㄧㄤˊ ㄍㄨㄤ	名	0e6df3a1b274	日光、陽光、日差し	太陽の光線。	model:claude-opus-5-5	draft
+拉	ㄌㄚ	動	0e705a79ed20	呼び込む、集める、誘う	招く、誘う、探して引き入れる。	model:claude-opus-5-5	draft
+弔膀子	ㄉㄧㄠˋ ㄅㄤˋ ˙ㄗ	動	0e70c8f57819	誘惑し合う、色目を使う	昔、男女が互いに誘惑し合うことをいった。	model:claude-opus-5-5	draft
+疆埸	ㄐㄧㄤ ㄧˋ	名	0e70ce76035b	国境、辺境	国境、辺境。	model:claude-opus-5-5	draft
+薰然	ㄒㄩㄣ ㄖㄢˊ	形	0e7154ff6ceb	温和な、穏やかな、柔和な	温和で柔順なさま。	model:claude-opus-5-5	draft
+偉人	ㄨㄟˇ ㄖㄣˊ	名	0e72835d574e	偉人	品格が優れている、あるいは功績が並外れている人。	model:claude-opus-5-5	draft
+客人	ㄎㄜˋ ㄖㄣˊ	名	0e744c321587	客、お客さん、顧客	顧客。	model:claude-opus-5-5	draft
+盜壘	ㄉㄠˋ ㄌㄟˇ	動	0e7699aba414	盗塁する	野球で、走者が相手の守備の隙をついて次の塁へ進む行為。	model:claude-opus-5-5	draft
+他殺	ㄊㄚ ㄕㄚ	名	0e76ccfaf1c6	他殺	他人に殺されること。	model:claude-opus-5-5	draft
+鳥巢	ㄋㄧㄠˇ ㄔㄠˊ	名	0e78f833a877	鳥の巣、巣	鳥の巣。	model:claude-opus-5-5	draft
+張	ㄓㄤ	量	0e7911fc51c9	張、枚、脚	助数詞。(1) 張り広げることのできる物を数える単位。(2) 平らな物を数える単位。	model:claude-opus-5-5	draft
+季節	ㄐㄧˋ ㄐㄧㄝˊ	名	0e79603500cd	季節、時季、シーズン	一年のうち、気候や活動の傾向に何らかの特徴があることによって区分される時期。	model:claude-opus-5-5	draft
+垃圾焚化爐	ㄌㄜˋ ㄙㄜˋ ㄈㄣˊ ㄏㄨㄚˋ ㄌㄨˊ	名	0e79dbe6d1af	ごみ焼却炉、焼却炉	焼却によってごみを処理する、高温に耐える炉。	model:claude-opus-5-5	draft
+本市	ㄅㄣˇ ㄕˋ	名	0e7a176aa076	本市、当市	ある市に住む人が、その市を「本市」と呼ぶ。	model:claude-opus-5-5	draft
+龍套	ㄌㄨㄥˊ ㄊㄠˋ	名	0e7a281fe4cd	端役、脇役、下っ端	重要でない、雑用をこなす手伝いの人のたとえ。	model:claude-opus-5-5	draft
+故友	ㄍㄨˋ ㄧㄡˇ	名	0e7a52775cec	亡き友、故人となった友	亡くなった友人。	model:claude-opus-5-5	draft
+餵養	ㄨㄟˋ ㄧㄤˇ	動	0e7a6df49532	育てる、飼育する、養う	乳幼児や家畜に食べ物を与え、養い世話をして成長させること。	model:claude-opus-5-5	draft
+朋比為奸	ㄆㄥˊ ㄅㄧˋ ㄨㄟˊ ㄐㄧㄢ	動	0e7a77388879	結託して悪事を働く、ぐるになる、徒党を組む	互いに結託して悪事を働くこと。『新唐書』巻一五二「李絳列伝」に基づく。	model:claude-opus-5-5	draft
+食	ㄧˋ	名	0e7da706d41e	食	人名に用いる字。例えば漢代の酈食其（れきいき）がそうである。	model:claude-opus-5-5	draft
+興奮劑	ㄒㄧㄥ ㄈㄣˋ ㄐㄧˋ	名	0e7e78eb01ec	興奮剤、刺激薬	人体の機能を奮い立たせる薬物。一般にいうのは中枢神経興奮剤で、二種類に分けられる。一つは覚醒作用を持ち、情緒には副次的な影響しか及ぼさないもの、もう一つは情緒を高揚させるもので、「抗うつ薬」と呼ばれる。	model:claude-opus-5-5	draft
+美	ㄇㄟˇ	名	0e81be64f70b	アメリカ大陸、米	アメリカ大陸（南北アメリカ）の略称。	model:claude-opus-5-5	draft
+充實	ㄔㄨㄥ ㄕˊ	形	0e81f3adfdbe	充実した、豊かな、満ち足りた	豊かで十分であること。	model:claude-opus-5-5	draft
+凝思	ㄋㄧㄥˊ ㄙ	動	0e83a6f75ca9	熟考する、思いを凝らす、沈思する	精神を集中して考えること。	model:claude-opus-5-5	draft
+重視	ㄓㄨㄥˋ ㄕˋ	動	0e83a96f1c42	重視する、重んじる	特に注意を払い、大切に考えること。	model:claude-opus-5-5	draft
+防制	ㄈㄤˊ ㄓˋ	動	0e8441b2f7ce	防止する、防ぎ止める、抑止する	備えて防ぎ、食い止めること。	model:claude-opus-5-5	draft
+白手空拳	ㄅㄞˊ ㄕㄡˇ ㄎㄨㄥ ㄑㄩㄢˊ	形	0e86241ec1e3	素手の、徒手空拳の、無一物の	「赤手空拳」と同じ。「赤手空拳」の項を参照。	model:claude-opus-5-5	draft
+三餐	ㄙㄢ ㄘㄢ	名	0e8777ea04b9	三食、三度の食事	毎日の三度の食事。すなわち朝食、昼食、夕食。	model:claude-opus-5-5	draft
+大發脾氣	ㄉㄚˋ ㄈㄚ ㄆㄧˊ ㄑㄧˋ	動	0e8779273e14	かんしゃくを起こす、激怒する、かっとなる	ひどく怒ること。	model:claude-opus-5-5	draft
+累卵之危	ㄌㄟˇ ㄌㄨㄢˇ ㄓ ㄨㄟˊ	名	0e87e403c3f5	累卵の危うき、危機一髪	「危如累卵」と同じ。「危如累卵」の項を参照。	model:claude-opus-5-5	draft
+箭靶	ㄐㄧㄢˋ ㄅㄚˇ	名	0e88923d9a84	的、標的、矢面	弓を射るときの目標物。攻撃される対象のたとえ。	model:claude-opus-5-5	draft
+北二高	ㄅㄟˇ ㄦˋ ㄍㄠ	名	0e88ff5d7226	北部第二高速道路	北部第二高速道路の略称。本線は北は汐止で中山高速道路から分岐し、南は新竹サイエンスパークの南で再び中山高速道路に合流する。全長約九十キロメートル。ほかに内環線、台北連絡線がある。民国七十六年七月に着工し、民国八十二年八月二十八日に中和～新竹間が開通した。	model:claude-opus-5-5	draft
+早點兒	ㄗㄠˇ ㄉㄧㄢˇㄦ	副	0e8a49bdd817	早めに、少し早く	時間を少し早めて。	model:claude-opus-5-5	draft
+往者	ㄨㄤˇ ㄓㄜˇ	名	0e8a76e8bdb5	過去、過ぎ去ったこと、既往	過ぎ去ったもの。	model:claude-opus-5-5	draft
+樹	ㄕㄨˋ	名	0e8b91d13b89	木、樹木	木本植物の総称。	model:claude-opus-5-5	draft
+闢	ㄆㄧˋ	動	0e8fa490de0b	退ける、打ち消す、論駁する	反駁して退けること。排除すること。	model:claude-opus-5-5	draft
+老頑固	ㄌㄠˇ ㄨㄢˊ ㄍㄨˋ	名	0e90f6176a08	頑固じじい、石頭、頑固者	考え方が古く、頑固で融通の利かない人。	model:claude-opus-5-5	draft
+鬨	ㄏㄨㄥˋ	動	0e92b7524c4e	騒ぎ立てる、はやし立てる	大勢の人が一緒になって騒ぐこと。	model:claude-opus-5-5	draft
+班	ㄅㄢ	名	0e92f12dbce0	班	姓。	model:claude-opus-5-5	draft
+豬頭肥	ㄓㄨ ㄊㄡˊ ㄈㄟˊ	名	0e93f0d8caef	おたふく風邪、流行性耳下腺炎	「腮腺炎」を参照。	model:claude-opus-5-5	draft
+毒	ㄉㄨˊ	形	0e946d551fbb	有毒の、有害な、毒のある	健康や生命に害を及ぼす。	model:claude-opus-5-5	draft
+噫	ㄧˋ	動	0e96fbe22b53	げっぷをする、おくびが出る	胃の中の気体が食べ物に押されて上がり、音を立てて出ること。	model:claude-opus-5-5	draft
+欺世盜名	ㄑㄧ ㄕˋ ㄉㄠˋ ㄇㄧㄥˊ	動	0e9795fe846e	世を欺き名を盗む、名声を詐取する	「欺世」は世の人を欺くこと。語はあるいは『韓非子』「詭使」篇に基づく。「盜名」は名誉を盗み取ること。語は『荀子』「不苟」篇に出る。「欺世盜名」は、世の人を欺き、名誉を盗み取ることのたとえ。	model:claude-opus-5-5	draft
+肆	ㄙˋ	名	0e979c54374a	肆	「四」の大字。	model:claude-opus-5-5	draft
+刪減	ㄕㄢ ㄐㄧㄢˇ	動	0e9997df37a6	削減する、削る、カットする	削除し、削り減らすこと。	model:claude-opus-5-5	draft
+碳化物	ㄊㄢˋ ㄏㄨㄚˋ ㄨˋ	名	0e99bd28b583	炭化物、カーバイド	炭素がほかの金属または非金属元素と形成する化合物。通常は高温で加熱することによって生じる。例えば炭化水素、炭化カルシウムなど。	model:claude-opus-5-5	draft
+缺	ㄑㄩㄝ	名	0e99ccdf176f	欠員、空きポスト、空席	職位の空き。	model:claude-opus-5-5	draft
+拉線	ㄌㄚ ㄒㄧㄢˋ	動	0e9a2f4c09e6	仲を取り持つ、橋渡しをする、引き合わせる	「牽線」に同じ。仲立ちをする、取り持つことのたとえ。	model:claude-opus-5-5	draft
+欖仁樹	ㄌㄢˇ ㄖㄣˊ ㄕㄨˋ	名	0e9a923c3605	モモタマナ、コバテイシ	植物名。シクンシ科モモタマナ属の落葉高木。老木の根元には板根が生じる。葉は短い柄があり、倒卵形で、枝先に群がってつき、秋に落葉する前にはしばしば紫紅色に変わる。核果は扁平な楕円形で、果皮は繊維に富み、種子は油分に富む。	model:claude-opus-5-5	draft
+娶	ㄑㄩˇ	動	0e9ae0ef7f30	娶る、妻を迎える、嫁をもらう	男子が結婚すること。	model:claude-opus-5-5	draft
+舞樂	ㄨˇ ㄩㄝˋ	名	0e9ca6141e31	舞曲、ダンス音楽、舞踊音楽	はっきりした律動とリズムを持ち、舞踊のために特に作られた音楽。	model:claude-opus-5-5	draft
+不由自主	ㄅㄨˋ ㄧㄡˊ ㄗˋ ㄓㄨˇ	副	0e9e421715b6	思わず、我知らず、われ知らず	自分を抑えることができず、自分の意志ではどうにもならないさま。	model:claude-opus-5-5	draft
+富有	ㄈㄨˋ ㄧㄡˇ	形	0e9f5325aff3	裕福な、金持ちの、富裕な	金銭や財産が多い。	model:claude-opus-5-5	draft
+扭轉乾坤	ㄋㄧㄡˇ ㄓㄨㄢˇ ㄑㄧㄢˊ ㄎㄨㄣ	動	0e9f769e1bca	形勢を一変させる、局面を挽回する、起死回生を図る	局面を全体的に転換させることのたとえ。通常は劣勢から優勢へ転じることを指す。	model:claude-opus-5-5	draft
+一頭	ㄧ ㄊㄡˊ	副	0ea0369a6839	頭から、まっさかさまに	頭が急に下に突っ込む、あるいは下に倒れる動作。	model:claude-opus-5-5	draft
+要命	ㄧㄠˋ ㄇㄧㄥˋ	副	0ea104addebe	ひどく、死ぬほど、たまらなく	非常に。程度がはなはだしいことを形容する。	model:claude-opus-5-5	draft
+旅行	ㄌㄩˇ ㄒㄧㄥˊ	動	0ea1b8149598	旅行する、旅をする	外へ出かけて旅をすること。	model:claude-opus-5-5	draft
+封	ㄈㄥ	動	0ea2a9b95f86	閉じこもる、制限する、限る	制限すること。	model:claude-opus-5-5	draft
+草廬三顧	ㄘㄠˇ ㄌㄨˊ ㄙㄢ ㄍㄨˋ	名	0ea39f2c5b9d	三顧の礼	「三顧茅廬」と同じ。「三顧茅廬」の項を参照。	model:claude-opus-5-5	draft
+卷	ㄐㄩㄢˇ	量	0ea5c583e595	巻、本、ロール	助数詞。巻いてある物を数える単位。	model:claude-opus-5-5	draft
+英文	ㄧㄥ ㄨㄣˊ	名	0ea63323e869	英語、英文	イギリスの言語と文字。	model:claude-opus-5-5	draft
+埋設	ㄇㄞˊ ㄕㄜˋ	動	0ea765091927	埋設する、埋め込む	埋めて敷設すること。	model:claude-opus-5-5	draft
+盲人瞎馬	ㄇㄤˊ ㄖㄣˊ ㄒㄧㄚ ㄇㄚˇ	名	0ea7905063a0	盲人瞎馬、盲蛇に怖じず、危険極まりない状況	盲人が目の見えない馬に乗って危険な場所に踏み込むこと。南朝宋の劉義慶『世説新語』「排調」篇に基づく。後に「盲人瞎馬」で、極めて危険な状況にあることにまったく気づかないことのたとえとする。	model:claude-opus-5-5	draft
+層	ㄘㄥˊ	量	0ea84232eeab	階、層、段	助数詞。重なったり積み重なったりした物を数える単位。	model:claude-opus-5-5	draft
+而	ㄦˊ	連	0ea869fc48c8	そして、しかし、それなのに	接続詞。(1) 並列を表す。(2) 順接（前を受けて後に続けること）を表す。(3) 仮定を表す。(4) 因果を表す。(5) 逆接を表す。	model:claude-opus-5-5	draft
+霜淇淋	ㄕㄨㄤ ㄑㄧˊ ㄌㄧㄣˊ	名	0ea9efed9b34	ソフトクリーム	アイスクリームよりも柔らかくきめの細かい冷菓の一種。成分はアイスクリームと同じだが、凍らせる過程で、まだ固まりきらないうちに取り出したものである。	model:claude-opus-5-5	draft
+讚揚	ㄗㄢˋ ㄧㄤˊ	動	0eab2325cd78	称賛する、褒めたたえる、賛美する	他人の行いや長所を褒めたたえ、広く知らせること。	model:claude-opus-5-5	draft
+廣袤	ㄍㄨㄤˇ ㄇㄠˋ	名	0eb01c74e283	広さ、面積、広袤	土地の面積。東西の方向を「広」、南北の方向を「袤」という。	model:claude-opus-5-5	draft
+投資額	ㄊㄡˊ ㄗ ㄜˊ	名	0eb1a92762a8	投資額	投資の金額。	model:claude-opus-5-5	draft
+一路	ㄧ ㄌㄨˋ	名	0eb1fc55c14e	同類、同じたぐい、同じ種類	同類。	model:claude-opus-5-5	draft
+愁容	ㄔㄡˊ ㄖㄨㄥˊ	名	0eb632eb0d0d	憂い顔、浮かない顔、愁い顔	愁いに沈んだ苦しげな顔つき。	model:claude-opus-5-5	draft
+茂林	ㄇㄠˋ ㄌㄧㄣˊ	名	0eb683f9235e	茂った林、密林、森	木々の生い茂った林。	model:claude-opus-5-5	draft
+爵士樂	ㄐㄩㄝˊ ㄕˋ ㄩㄝˋ	名	0eb737490935	ジャズ	アフリカ系アメリカ人が演奏した音楽に起源を持つ音楽。多くは即興演奏で、決まった楽譜がなく、リズムの変化に富み、音色は鮮明かつ強烈で、情熱的で刺激に富んだ趣を持つ。（英語 jazz）	model:claude-opus-5-5	draft
+稍占上風	ㄕㄠ ㄓㄢˋ ㄕㄤˋ ㄈㄥ	動	0eb92ebae662	やや優勢に立つ、少しリードする	わずかに先行する立場にあること。	model:claude-opus-5-5	draft
+利器	ㄌㄧˋ ㄑㄧˋ	名	0eb9e14aefda	凶器、鋭利な武器、刃物	鋭い武器。	model:claude-opus-5-5	draft
+澤	ㄗㄜˊ	名	0ebc831d0251	つや、光沢	輝き。つや。	model:claude-opus-5-5	draft
+徑	ㄐㄧㄥˋ	名	0ebcbcd82375	小道、小径、道	小道。また、広く道路を指す。	model:claude-opus-5-5	draft
+坐	ㄗㄨㄛˋ	動	0ebdf7b60dc6	罪に問う、処罰する、罪に坐する	判決を下すこと。罪を定めること。	model:claude-opus-5-5	draft
+濫	ㄌㄢˋ	動	0ec106e5d1a9	あふれる、氾濫する	水がいっぱいになりすぎてあふれ出ること。	model:claude-opus-5-5	draft
+瑕	ㄒㄧㄚˊ	名	0ec33ffbe32e	きず、瑕、斑点	玉（ぎょく）にある斑点。	model:claude-opus-5-5	draft
+夯	ㄏㄤ	動	0ec4b5ba9952	担ぐ、肩に担ぐ	中国北方の方言。力を込めて物を肩に担ぐことを指す。	model:claude-opus-5-5	draft
+陪	ㄆㄟˊ	動	0ec5f7ec8519	補佐する、補助する、陪席する	補助すること。	model:claude-opus-5-5	draft
+預知	ㄩˋ ㄓ	動	0ec8265edca9	予知する、前もって知る	事前に知ること。	model:claude-opus-5-5	draft
+連綴	ㄌㄧㄢˊ ㄓㄨㄟˋ	動	0ec861074497	連ねる、つなぎ合わせる、連なる	互いに続いて途切れないこと。	model:claude-opus-5-5	draft
+攀談	ㄆㄢ ㄊㄢˊ	動	0ec949ffdc49	話しかける、言葉を交わす、近づいて話をする	機会を見つけて人に近づき、言葉を交わすこと。	model:claude-opus-5-5	draft
+愛情	ㄞˋ ㄑㄧㄥˊ	名	0ecb4b97c38e	愛、恋愛、愛情	互いに愛し合う感情。多くは男女間の恋愛感情を指す。	model:claude-opus-5-5	draft
+公共場所	ㄍㄨㄥ ㄍㄨㄥˋ ㄔㄤˇ ㄙㄨㄛˇ	名	0ecb865a05cd	公共の場、公共施設	一般の人々が自由に出入りできる場所。例えば公園、劇場、観光地など。	model:claude-opus-5-5	draft
+棄權	ㄑㄧˋ ㄑㄩㄢˊ	動	0ecc7df7da62	棄権する、権利を放棄する	権利を放棄すること。	model:claude-opus-5-5	draft
+禽獸	ㄑㄧㄣˊ ㄕㄡˋ	名	0ecd234f59ab	人でなし、けだもの、畜生	行いがよこしまで、性格の卑劣な人のたとえ。	model:claude-opus-5-5	draft
+稀	ㄒㄧ	形	0ecdf6134ed4	まれな、少ない、乏しい	少ない。多くない。	model:claude-opus-5-5	draft
+角	ㄐㄩㄝˊ	名	0ece8932d789	角、五音の一つ	五音の一つ。	model:claude-opus-5-5	draft
+不遺寸草	ㄅㄨˋ ㄧˊ ㄘㄨㄣˋ ㄘㄠˇ	動	0ed31b91a0a9	草一本残さない、根こそぎにする、跡形もなく滅ぼす	遺は「残す」の意。「不遺寸草」は「寸草不留」と同じ。「寸草不留」の項を参照。	model:claude-opus-5-5	draft
+撞破	ㄓㄨㄤˋ ㄆㄛˋ	動	0ed54c5e096e	見つける、見破る、暴く	暴く。見破る。	model:claude-opus-5-5	draft
+晶	ㄐㄧㄥ	形	0ed6b4729017	きらきらした、明るい、澄んだ	澄んで明るい。	model:claude-opus-5-5	draft
+話柄	ㄏㄨㄚˋ ㄅㄧㄥˇ	名	0ed70cc18f52	話の種、笑い草、語り草	他人の話題や笑いの種にされる言論や行為。	model:claude-opus-5-5	draft
+透支	ㄊㄡˋ ㄓ	動	0ed7c52ab5ed	限界を超える、使い果たす、無理をする	費やした金銭や心力が、負担できる限度を超える。	model:claude-opus-5-5	draft
+橫掃	ㄏㄥˊ ㄙㄠˇ	動	0eda08a42f99	襲う、吹き荒れる、なぎ払う	素早く激しく通り過ぎる。	model:claude-opus-5-5	draft
+墓地	ㄇㄨˋ ㄉㄧˋ	名	0edac6e9b673	墓地、墓場、霊園	死者を葬る場所。	model:claude-opus-5-5	draft
+望眼欲穿	ㄨㄤˋ ㄧㄢˇ ㄩˋ ㄔㄨㄢ	動	0edb42987606	首を長くして待つ、待ちわびる、待ち焦がれる	眺めすぎて目に穴があきそうになる意で、待ち望む気持ちが極めて切実であることを形容する。語はあるいは唐の杜甫の詩「寄岳州賈司馬六丈巴州厳八使君両閣老五十韻」に基づく。	model:claude-opus-5-5	draft
+驃	ㄆㄧㄠˋ	形	0edd44b775f5	駿足の、足の速い	馬が非常に速く走るさま。	model:claude-opus-5-5	draft
+協力同心	ㄒㄧㄝˊ ㄌㄧˋ ㄊㄨㄥˊ ㄒㄧㄣ	動	0edf1f666a91	心を合わせて協力する、一致協力する、一致団結する	「同心協力」に同じ。「同心協力」の項を参照。	model:claude-opus-5-5	draft
+郎	ㄌㄤˊ	名	0edf619411df	女性、娘	女性もまた「郎」と呼ばれる。	model:claude-opus-5-5	draft
+蒐證	ㄙㄡ ㄓㄥˋ	動	0ee047037aba	証拠を集める、証拠を収集する	証拠を収集する。	model:claude-opus-5-5	draft
+酒鬼	ㄐㄧㄡˇ ㄍㄨㄟˇ	名	0ee062ca27c8	飲んだくれ、大酒飲み、酒飲み	酒を好み、大酒を飲む人をいう。軽蔑し罵る意を含む。	model:claude-opus-5-5	draft
+對折	ㄉㄨㄟˋ ㄓㄜˊ	名	0ee14b8d7cd7	半額、五割引き	価格を半分にする割引。	model:claude-opus-5-5	draft
+轉診	ㄓㄨㄢˇ ㄓㄣˇ	動	0ee1b4f04a7d	転院させる、他院に紹介する	病院が、病状が特殊または重い患者を、設備のより整った病院へ移して診療を受けさせる。	model:claude-opus-5-5	draft
+修文偃武	ㄒㄧㄡ ㄨㄣˊ ㄧㄢˇ ㄨˇ	動	0ee294dba916	軍備をやめて文教を興す、武を収め文を修める	「偃武修文」に同じ。「偃武修文」の項を参照。	model:claude-opus-5-5	draft
+番	ㄈㄢ	名	0ee37e88e35b	蕃、異民族、夷狄	昔、辺境の少数民族や外国を指した呼び名。	model:claude-opus-5-5	draft
+美術	ㄇㄟˇ ㄕㄨˋ	名	0ee3f066d7f1	芸術	創造を通じて美的経験を引き起こす活動の総称。建築・彫刻・絵画・詩歌・音楽などを含む。	model:claude-opus-5-5	draft
+出狀況	ㄔㄨ ㄓㄨㄤˋ ㄎㄨㄤˋ	動	0ee4189a942d	トラブルが起こる、故障する、問題が生じる	思わぬ事故が起きて、物事がうまく運ばなくなる。	model:claude-opus-5-5	draft
+利息收入	ㄌㄧˋ ㄒㄧˊ ㄕㄡ ㄖㄨˋ	名	0ee4f80f701d	利息収入、受取利息	預金・貸付・債券・投資などによって受け取る利息。	model:claude-opus-5-5	draft
+昌隆	ㄔㄤ ㄌㄨㄥˊ	形	0ee6827ba102	隆盛な、繁栄した、盛んな	盛んで栄えている。	model:claude-opus-5-5	draft
+緘	ㄐㄧㄢ	動	0ee6ff8fe981	閉じる、封じる、閉ざす	閉じる。封じる。	model:claude-opus-5-5	draft
+足食豐衣	ㄗㄨˊ ㄕˊ ㄈㄥ ㄧ	動	0ee75b046158	衣食が満ち足りる、豊かに暮らす	「豐衣足食」に同じ。「豐衣足食」の項を参照。	model:claude-opus-5-5	draft
+腹心相照	ㄈㄨˋ ㄒㄧㄣ ㄒㄧㄤ ㄓㄠˋ	動	0ee8ad125bdb	肝胆相照らす、腹を割って付き合う	「肝膽相照」とほぼ同じ。「肝膽相照」の項を参照。	model:claude-opus-5-5	draft
+練達	ㄌㄧㄢˋ ㄉㄚˊ	形	0ee935ef9437	世慣れた、老練な、熟達した	熟練して物事に通じている。多くは人の経験が広く、人情や世事に通じていることをいう。	model:claude-opus-5-5	draft
+牽腸惹肚	ㄑㄧㄢ ㄔㄤˊ ㄖㄜˇ ㄉㄨˋ	動	0ee9e33a944b	気にかかる、心配でたまらない、気をもむ	「牽腸掛肚」とほぼ同じ。「牽腸掛肚」の項を参照。	model:claude-opus-5-5	draft
+藩	ㄈㄢˊ	名	0eeabd7fc590	垣根、まがき	垣根。	model:claude-opus-5-5	draft
+整夜	ㄓㄥˇ ㄧㄝˋ	名	0eeae58ad634	一晩中、夜通し、終夜	一晩じゅう。	model:claude-opus-5-5	draft
+雌黃	ㄘ ㄏㄨㄤˊ	動	0eeba6ef09bb	文字を書き改める、改竄する	文字を改める。昔の人は黄色い紙に字を書くとき、誤ったところに雌黄を塗って書き直すことが多かった。その働きは今日の修正液に似ている。	model:claude-opus-5-5	draft
+嶙峋	ㄌㄧㄣˊ ㄒㄩㄣˊ	形	0eebdc10e918	やせこけた、骨ばった、骨と皮ばかりの	人がやせて骨が浮き出ているさま。	model:claude-opus-5-5	draft
+社論	ㄕㄜˋ ㄌㄨㄣˋ	名	0eed337b79d1	社説、論説	新聞や雑誌が時事について行う論評。解説や批判のほか、主張を示すこともある。	model:claude-opus-5-5	draft
+聘用	ㄆㄧㄥˋ ㄩㄥˋ	動	0eeeeb1ff935	採用する、雇用する、招聘する	招いて任用する。	model:claude-opus-5-5	draft
+鹿茸	ㄌㄨˋ ㄖㄨㄥˊ	名	0eef22ea4931	鹿茸、袋角	生えたばかりの鹿の角。鹿の角は発育しきる前は比較的柔らかく、血管が密に分布した皮膚に覆われ、ビロードのような細かい毛が生えているので「鹿茸」という。貴重な漢方薬材の一つで、漢方では滋養強壮剤として用いられ、虚弱体質や神経衰弱などに効き目がある。	model:claude-opus-5-5	draft
+豁	ㄏㄨㄛˋ	副	0ef062a2a88d	さっと、ぱっと、一気に	非常に速く。一瞬で。	model:claude-opus-5-5	draft
+吐絲自縛	ㄊㄨˇ ㄙ ㄗˋ ㄈㄨˊ	動	0ef0f1b8f31f	自縄自縛、自ら墓穴を掘る	「作繭自縛」に同じ。「作繭自縛」の項を参照。	model:claude-opus-5-5	draft
+理會	ㄌㄧˇ ㄏㄨㄟˋ	動	0ef1026aeae7	相手にする、気にかける、構う	相手にする。気にかける。	model:claude-opus-5-5	draft
+齎	ㄐㄧ	動	0ef15a10817c	贈る、与える	贈る。	model:claude-opus-5-5	draft
+博	ㄅㄛˊ	動	0ef27fa242d0	得る、博する、勝ち取る	獲得する。	model:claude-opus-5-5	draft
+燙	ㄊㄤˋ	動	0ef3439241ed	アイロンをかける、熱を加える	高温を利用して物を熱し、変化を生じさせる。	model:claude-opus-5-5	draft
+崆	ㄎㄨㄥ	名	0ef40b89c947	崆峒山	「崆峒山」を参照。	model:claude-opus-5-5	draft
+天真爛熳	ㄊㄧㄢ ㄓㄣ ㄌㄢˋ ㄇㄢˋ	形	0ef6501cdd45	天真爛漫な、無邪気な	「天真爛漫」に同じ。「天真爛漫」の項を参照。	model:claude-opus-5-5	draft
+嚇阻	ㄏㄜˋ ㄗㄨˇ	動	0ef7c7c6b258	抑止する、威嚇して阻止する、脅して思いとどまらせる	手段を用いて人を恐れさせ、ある行為をやめさせる。	model:claude-opus-5-5	draft
+消遣	ㄒㄧㄠ ㄑㄧㄢˇ	動	0ef915d21c18	気晴らしをする、楽しむ、暇つぶしをする	娯楽を楽しむ。	model:claude-opus-5-5	draft
+聯招	ㄌㄧㄢˊ ㄓㄠ	名	0ef983205305	統一入試、合同採用試験	学生や職員を合同で募集する試験。	model:claude-opus-5-5	draft
+參半	ㄘㄢ ㄅㄢˋ	動	0ef9edf52969	相半ばする、半々である	それぞれが半数ずつを占める。	model:claude-opus-5-5	draft
+調攝	ㄊㄧㄠˊ ㄕㄜˋ	動	0efd3059f399	養生する、静養する	養生する。	model:claude-opus-5-5	draft
+世紀	ㄕˋ ㄐㄧˋ	名	0efd5e738a23	世紀	年代を数える単位。西洋諸国ではイエスが誕生した年を紀元とし、百年を経るごとに一世紀とする。	model:claude-opus-5-5	draft
+看	ㄎㄢ	動	0efe42effd5d	番をする、見張る、守る	守る。見守る。	model:claude-opus-5-5	draft
+某人	ㄇㄡˇ ㄖㄣˊ	代	0f00069fb155	ある人、誰それ、某	特定しないでその人を指す。	model:claude-opus-5-5	draft
+堅忍不拔	ㄐㄧㄢ ㄖㄣˇ ㄅㄨˋ ㄅㄚˊ	形	0f010ecd3e1a	不屈の、意志の堅い、堅忍不抜な	意志が堅く、揺るがないさま。	model:claude-opus-5-5	draft
+黃鼠狼	ㄏㄨㄤˊ ㄕㄨˇ ㄌㄤˊ	名	0f011a9fc0b6	イタチ	「鼬鼠」を参照。	model:claude-opus-5-5	draft
+皮囊	ㄆㄧˊ ㄋㄤˊ	名	0f021be0ec22	革袋、皮袋	皮で作った袋。	model:claude-opus-5-5	draft
+順應	ㄕㄨㄣˋ ㄧㄥˋ	動	0f02f3afbfe2	順応する、適応する、対応する	環境の変化に適応するために、ある対策をとる。	model:claude-opus-5-5	draft
+固然	ㄍㄨˋ ㄖㄢˊ	形	0f034cf602e5	当然の、もとよりの、当たり前の	もともとそうである。	model:claude-opus-5-5	draft
+罕用	ㄏㄢˇ ㄩㄥˋ	形	0f098bad8a9b	まれにしか使われない、あまり使われない	使うことが少ない。あまり使われない。	model:claude-opus-5-5	draft
+頭	ㄊㄡˊ	名	0f0a239217a1	先端、先頭、始まり	物の起点、または頂上や前端。「尾」に対する。	model:claude-opus-5-5	draft
+夾縫	ㄐㄧㄚˊ ㄈㄥˋ	名	0f0a25ee3350	すき間、狭間	隣り合う二つの物の間の狭いすき間。	model:claude-opus-5-5	draft
+酒精	ㄐㄧㄡˇ ㄐㄧㄥ	名	0f0a51084233	アルコール、エタノール	化学的な有機化合物の一つ。エタノールの通称。無色で燃えやすく、特有のにおいがある液体で、水に溶ける。発酵によって、またはエチレンに硫酸と水を反応させて得られる。石油工業の重要な製品で、用途は広く、燃料・消毒・溶剤として用いられるほか、酒類の基本成分でもある。	model:claude-opus-5-5	draft
+停歇	ㄊㄧㄥˊ ㄒㄧㄝ	動	0f0a549ad3ca	やむ、止まる、休む	止まる。休む。	model:claude-opus-5-5	draft
+一木難扶	ㄧ ㄇㄨˋ ㄋㄢˊ ㄈㄨˊ	動	0f0aac154147	一人の力では支えきれない、独りでは支えられない	「獨木難支」に同じ。「獨木難支」の項を参照。	model:claude-opus-5-5	draft
+延誤	ㄧㄢˊ ㄨˋ	動	0f0b71252ddc	遅らせる、遅延する、手遅れにする	遅らせて、事に支障をきたす。	model:claude-opus-5-5	draft
+回文	ㄏㄨㄟˊ ㄨㄣˊ	名	0f0d07e8c668	回答文書、返信の公文書	返答の公文書。	model:claude-opus-5-5	draft
+槍枝	ㄑㄧㄤ ㄓ	名	0f0d09afb513	銃、銃器	銃。	model:claude-opus-5-5	draft
+阿門	ㄚ ㄇㄣˊ	歎	0f0daebb534f	アーメン	キリスト教で祈りの終わりに唱える語。ヘブライ語に由来し、「そうでありますように」に近い意味。（英語 Amen）	model:claude-opus-5-5	draft
+環堵蕭然	ㄏㄨㄢˊ ㄉㄨˇ ㄒㄧㄠ ㄖㄢˊ	形	0f0debba4727	赤貧洗うがごとし、家に何もない、貧しく粗末な	家には四方を囲む土壁のほかに何もない。住まいが粗末で、非常に貧しいことを形容する。	model:claude-opus-5-5	draft
+磨杵作針	ㄇㄛˊ ㄔㄨˇ ㄗㄨㄛˋ ㄓㄣ	動	0f0feaa2e46b	鉄杵を磨いて針にする、点滴石を穿つ	「磨杵成針」に同じ。「磨杵成針」の項を参照。	model:claude-opus-5-5	draft
+土黃色	ㄊㄨˇ ㄏㄨㄤˊ ㄙㄜˋ	名	0f100cf6606e	黄土色、土色	土の色を帯びた黄色。	model:claude-opus-5-5	draft
+絕境	ㄐㄩㄝˊ ㄐㄧㄥˋ	名	0f104fe85ea3	窮地、絶体絶命、八方塞がり	行き詰まり、形勢が極めて険しい境遇。	model:claude-opus-5-5	draft
+劇組	ㄐㄩˋ ㄗㄨˇ	名	0f108cc2a769	撮影クルー、制作陣、撮影チーム	映画・テレビ・演劇などの出演者と制作チームで構成される団体。	model:claude-opus-5-5	draft
+無緣	ㄨˊ ㄩㄢˊ	副	0f118a16ca17	わけもなく、理由もなく、いわれなく	わけもなく。理由がなく。	model:claude-opus-5-5	draft
+無辜	ㄨˊ ㄍㄨ	名	0f118a9c7fd8	罪のない人、無辜の民、無実の人	罪のない人。	model:claude-opus-5-5	draft
+乖	ㄍㄨㄞ	動	0f119560b493	別れる、離れる	離れる。別れる。	model:claude-opus-5-5	draft
+翻船	ㄈㄢ ㄔㄨㄢˊ	動	0f12816faa73	転覆する、船がひっくり返る	船がひっくり返る。	model:claude-opus-5-5	draft
+虎	ㄏㄨˇ	名	0f13cf0eab7a	トラ、虎	動物の名。哺乳類食肉目ネコ科。形はネコに似て、全身が黄褐色で、不規則な黒い縞模様がある。性質は獰猛で、単独で暮らすことを好み、泳ぎが得意である。夜間に狩りをし、シカ・ヒツジ・イノシシなどを主食とする。	model:claude-opus-5-5	draft
+倖	ㄒㄧㄥˋ	形	0f141c4b3e35	寵愛を受けた、お気に入りの、側近の	親しく近い。	model:claude-opus-5-5	draft
+鐵路	ㄊㄧㄝˇ ㄌㄨˋ	名	0f142c0e2216	鉄道、線路	汽車や電車が通行するための鉄の軌道の道。	model:claude-opus-5-5	draft
+拉	ㄌㄚ	動	0f16ffdeca78	引く、引っ張る	引っ張る。	model:claude-opus-5-5	draft
+海鮮	ㄏㄞˇ ㄒㄧㄢ	名	0f17fcdef58a	海鮮、シーフード、海産物	海でとれる、食用になる新鮮な海産物。	model:claude-opus-5-5	draft
+鬥法	ㄉㄡˋ ㄈㄚˇ	動	0f18404ac989	駆け引きをする、策略を競う、しのぎを削る	さまざまな手段を用いて互いに対抗することのたとえ。	model:claude-opus-5-5	draft
+戲臺	ㄒㄧˋ ㄊㄞˊ	名	0f18538cfbc8	舞台、芝居の舞台	役者や芝居などが上演するための舞台。	model:claude-opus-5-5	draft
+言明	ㄧㄢˊ ㄇㄧㄥˊ	動	0f1a5dbd7fb6	明言する、はっきり言う	はっきりと言う。	model:claude-opus-5-5	draft
+照理	ㄓㄠˋ ㄌㄧˇ	副	0f1ae2733866	本来なら、道理から言えば、普通なら	情理に従えば。	model:claude-opus-5-5	draft
+西邊	ㄒㄧ ㄅㄧㄢ	名	0f1e1c60e3ec	西、西側	西の方。西側。	model:claude-opus-5-5	draft
+黑白分明	ㄏㄟ ㄅㄞˊ ㄈㄣ ㄇㄧㄥˊ	形	0f1efed3c64a	是非がはっきりした、白黒の明らかな	是非善悪をはっきり区別することのたとえ。	model:claude-opus-5-5	draft
+天造地設	ㄊㄧㄢ ㄗㄠˋ ㄉㄧˋ ㄕㄜˋ	形	0f22531785da	天然の、自然にできた、お似合いの	天然に出来上がったもの。語はあるいは宋の陸游「南園記」に出る。のちには「天造地設」を用いて、人や物事が互いに自然でふさわしく調和し、まるで天然にできたかのようであることも形容する。	model:claude-opus-5-5	draft
+雷霆之怒	ㄌㄟˊ ㄊㄧㄥˊ ㄓ ㄋㄨˋ	名	0f230a6c1dff	激怒、烈火のごとき怒り	大いに怒ること。激しい怒り。「大發雷霆」の項を参照。	model:claude-opus-5-5	draft
+態度	ㄊㄞˋ ㄉㄨˋ	名	0f23cb237e0b	態度、姿勢、立場	物事に対してとる主張や立場。	model:claude-opus-5-5	draft
+蒸	ㄓㄥ	動	0f271852e70d	蒸す、ふかす	調理法の一つ。水蒸気の熱で食物を温めたり、火を通したりする。	model:claude-opus-5-5	draft
+際	ㄐㄧˋ	名	0f2bf0c8c3fb	際、折、時	前後が移り変わる時。その間、その時を指す。	model:claude-opus-5-5	draft
+歐式	ㄡ ㄕˋ	形	0f2c126f5124	ヨーロッパ風の、欧風の、洋風の	物事の様式や内容がヨーロッパの趣を備えている。	model:claude-opus-5-5	draft
+燕麥	ㄧㄢˋ ㄇㄞˋ	名	0f2c50df4cfa	エンバク、オート麦、カラスムギ	植物の名。イネ科カラスムギ属の二年生草本。葉は細長く、茎は短く硬く、高さは一メートル余り。花は穂状で多くは直立し、実は密につき、食用になる。茎は帽子を編むのに使える。北方で多く栽培される。	model:claude-opus-5-5	draft
+抽空	ㄔㄡ ㄎㄨㄥˋ	動	0f2d0ee69b84	時間を作る、暇を見つける、合間を縫う	暇な時間を割く。	model:claude-opus-5-5	draft
+不勝	ㄅㄨˋ ㄕㄥ	副	0f2e43f129cd	この上なく、限りなく、非常に	限りなく。程度が極めて大きいことを形容する。	model:claude-opus-5-5	draft
+言而無信	ㄧㄢˊ ㄦˊ ㄨˊ ㄒㄧㄣˋ	形	0f2f9731eb68	約束を守らない、信用のおけない、言行不一致の	言ったことに信用がない。	model:claude-opus-5-5	draft
+罄竹難書	ㄑㄧㄥˋ ㄓㄨˊ ㄋㄢˊ ㄕㄨ	形	0f314e932db0	枚挙にいとまがない、数え切れない	罄は音ㄑㄧㄥˋで、使い尽くすの意。「罄竹難書」は、すべての竹を竹簡にして書いても書き尽くすことは難しいことを指す。災いや乱れ、異変が極めて多く、いちいち記録しきれないことを形容する。語は『呂氏春秋』「季夏紀・明理」に基づく。のちに「罄竹難書」は罪状が極めて多いことを形容するのに用いられる。	model:claude-opus-5-5	draft
+鄉下人	ㄒㄧㄤ ㄒㄧㄚˋ ㄖㄣˊ	名	0f31b0ff200a	田舎の人、田舎者	都市以外の土地に住む人。	model:claude-opus-5-5	draft
+太陽穴	ㄊㄞˋ ㄧㄤˊ ㄒㄩㄝˋ	名	0f32c2a42e06	こめかみ、太陽穴	人体の主要な経穴の一つ。眉の骨と目尻の中間点から後ろへ指一本分ほどの、動脈が脈打つところにある。	model:claude-opus-5-5	draft
+衛	ㄨㄟˋ	名	0f32ceb715f8	衛	古代の国名。周朝が封じた姫姓の諸侯国で、旧地はおおよそ今の河北省南部と河南省北部一帯にあり、のちに秦に滅ぼされた。	model:claude-opus-5-5	draft
+念念不忘	ㄋㄧㄢˋ ㄋㄧㄢˋ ㄅㄨˋ ㄨㄤˋ	動	0f3309b4539b	片時も忘れない、常に心に掛ける、忘れられない	心の中でいつも気にかけていて、忘れたことがない。	model:claude-opus-5-5	draft
+嬰兒	ㄧㄥ ㄦˊ	名	0f339a29b4f0	赤ん坊、乳児、嬰児	生まれたばかりの幼い子。	model:claude-opus-5-5	draft
+個	ㄍㄜˋ	代	0f33a5c5d643	これ、それ	これ。それ。	model:claude-opus-5-5	draft
+朽木	ㄒㄧㄡˇ ㄇㄨˋ	名	0f34ff21a6fb	朽ち木、役立たず	もとは腐った木を指し、のちに人が教え導いても見込みのないことのたとえに用いる。	model:claude-opus-5-5	draft
+通行無阻	ㄊㄨㄥ ㄒㄧㄥˊ ㄨˊ ㄗㄨˇ	動	0f354400b8d3	支障なく通行する、自由に通れる	出入りや進行が順調で、何の妨げも受けない。	model:claude-opus-5-5	draft
+花掉	ㄏㄨㄚ ㄉㄧㄠˋ	動	0f37971653c3	使い果たす、使ってしまう、費やす	費やす。使ってしまう。	model:claude-opus-5-5	draft
+渣滓	ㄓㄚ ㄗˇ	名	0f383c53d9d1	かす、残りかす、残滓	物からその精髄を取り去ったあとに残ったもの。	model:claude-opus-5-5	draft
+人力	ㄖㄣˊ ㄌㄧˋ	名	0f38664acad2	人の力、人力	人為的な力。	model:claude-opus-5-5	draft
+胸中無墨	ㄒㄩㄥ ㄓㄨㄥ ㄨˊ ㄇㄛˋ	形	0f3c8daa2e6d	無学である、学がない	「胸無點墨」に同じ。「胸無點墨」の項を参照。	model:claude-opus-5-5	draft
+浮	ㄈㄨˊ	動	0f3d73f440b6	浮かぶ、漂う	空中に漂う。	model:claude-opus-5-5	draft
+俎	ㄗㄨˇ	名	0f402d9ee92f	供物台、祭器	古代、祭祀の際に供物を盛るのに用いた礼器。	model:claude-opus-5-5	draft
+不學無術	ㄅㄨˋ ㄒㄩㄝˊ ㄨˊ ㄕㄨˋ	形	0f405c621fea	学問も才能もない、無学無能な	「不學無術」の「無」は、典拠では「亡」と書く。「亡」は「無」に通じる。経典を学んでそこから経験と知識を得ることを知らず、そのため行いや物事の処し方に偏りや誤りがあることを指す。語は『漢書』巻六十八「霍光金日磾伝・霍光」に出る。のちに「不學無術」は、広く人が学んでいないために学問も才能もないことを指す。	model:claude-opus-5-5	draft
+前奏	ㄑㄧㄢˊ ㄗㄡˋ	名	0f40739c2f3b	前奏、イントロ、序奏	楽曲や歌の序曲。	model:claude-opus-5-5	draft
+報應	ㄅㄠˋ ㄧㄥˋ	名	0f4176e446a6	報い、因果応報、天罰	善い因を植えれば善い果を得、悪い因を植えれば悪い果を得ること。のちに専ら、悪事を働いた者は必ず不運や罰を受けることを指す。	model:claude-opus-5-5	draft
+生存空間	ㄕㄥ ㄘㄨㄣˊ ㄎㄨㄥ ㄐㄧㄢ	名	0f43492afed6	生存空間、生息空間、生息域	生物が生活する環境の領域。	model:claude-opus-5-5	draft
+仁人君子	ㄖㄣˊ ㄖㄣˊ ㄐㄩㄣ ㄗˇ	名	0f44134d4d99	篤志家、慈善家、仁徳ある人	徳が厚く、熱心に人を助ける人。	model:claude-opus-5-5	draft
+無上	ㄨˊ ㄕㄤˋ	形	0f44ce94b666	この上ない、無上の、最高の	最も高い。極致の。	model:claude-opus-5-5	draft
+肝腸寸斷	ㄍㄢ ㄔㄤˊ ㄘㄨㄣˋ ㄉㄨㄢˋ	形	0f452a193934	断腸の思いである、悲嘆に暮れる	悲しみが極みに達しているさまを形容する。	model:claude-opus-5-5	draft
+土魠魚羹	ㄊㄨˇ ㄊㄨㄛ ㄩˊ ㄍㄥ	名	0f4571144192	サワラのとろみスープ、揚げサワラのあんかけ汁	揚げたサワラの切り身を主な材料とし、とろみをつけて煮込んだ料理。	model:claude-opus-5-5	draft
+舍下	ㄕㄜˋ ㄒㄧㄚˋ	名	0f4696ac044f	拙宅、弊宅、小宅	自分の住まいをへりくだっていう語。	model:claude-opus-5-5	draft
+虎口逃生	ㄏㄨˇ ㄎㄡˇ ㄊㄠˊ ㄕㄥ	動	0f46e47d5aaf	虎口を脱する、九死に一生を得る	「虎口餘生」に同じ。「虎口餘生」の項を参照。	model:claude-opus-5-5	draft
+擔綱	ㄉㄢ ㄍㄤ	動	0f49ec6e3dfd	主役を務める、主要な役割を担う、担う	主要な任務を担当する。	model:claude-opus-5-5	draft
+星	ㄒㄧㄥ	形	0f4b39960131	星のように白い、白い	星のように白い色である。	model:claude-opus-5-5	draft
+公館	ㄍㄨㄥ ㄍㄨㄢˇ	名	0f4c1eb24052	公邸、官邸、屋敷	官吏の住まい。	model:claude-opus-5-5	draft
+盈餘	ㄧㄥˊ ㄩˊ	名	0f4cae8e5743	利益、黒字、剰余金	利潤。	model:claude-opus-5-5	draft
+鑠	ㄕㄨㄛˋ	形	0f4cce1bfa4e	きらめく、光り輝く	明るく光り輝くさま。「爍」に通じる。	model:claude-opus-5-5	draft
+萬仞	ㄨㄢˋ ㄖㄣˋ	名	0f512f4e4765	万仞、非常な高さ	古くは七尺または八尺を一仞といい、万仞は山の勢いが非常に高いことを形容する。	model:claude-opus-5-5	draft
+驀然回首	ㄇㄛˋ ㄖㄢˊ ㄏㄨㄟˊ ㄕㄡˇ	動	0f52600eb3d4	ふと振り返る、不意に振り向く	突然振り返る。	model:claude-opus-5-5	draft
+零點	ㄌㄧㄥˊ ㄉㄧㄢˇ	名	0f528d98af5d	零時、午前零時、深夜零時	夜の十二時から一時まで。すなわち前日の二十四時ちょうどから翌日未明の一時まで。	model:claude-opus-5-5	draft
+藺	ㄌㄧㄣˋ	名	0f539e8a3bd0	藺	姓。	model:claude-opus-5-5	draft
+登革熱	ㄉㄥ ㄍㄜˊ ㄖㄜˋ	名	0f54025606cb	デング熱	ネッタイシマカまたはヒトスジシマカによって病原体が人体に持ち込まれる急性感染症。患者には全身の倦怠感、発熱、悪寒、頭痛、全身の筋肉痛があり、皮膚に発疹が現れるなどの症状が見られる。	model:claude-opus-5-5	draft
+無與倫比	ㄨˊ ㄩˇ ㄌㄨㄣˊ ㄅㄧˇ	形	0f54828b7bfb	比類ない、並ぶものがない、無比の	「倫比」は匹敵すること。「無與倫比」は、比べられるものがないことのたとえ。語はおそらく三国魏・華歆「請受禪上言」に基づく。	model:claude-opus-5-5	draft
+幻化	ㄏㄨㄢˋ ㄏㄨㄚˋ	動	0f556b23bb0c	死ぬ、世を去る	人が死ぬことを指す。	model:claude-opus-5-5	draft
+前呼後擁	ㄑㄧㄢˊ ㄏㄨ ㄏㄡˋ ㄩㄥˇ	形	0f55fc4f43ad	大勢の供を従えた、物々しい	前には大声で先払いをする者がおり、後ろには取り巻いて付き従う者がいる。高官や貴人が外出する際の盛大な勢いと物々しさを形容する。	model:claude-opus-5-5	draft
+酲	ㄔㄥˊ	形	0f5653ac573c	悪酔いした、二日酔いの	酒を飲んだあとで体調が悪い、または意識がはっきりしない。	model:claude-opus-5-5	draft
+主祭	ㄓㄨˇ ㄐㄧˋ	名	0f56a726e3d0	祭主、斎主	祭礼を主宰する人。	model:claude-opus-5-5	draft
+知	ㄓ	名	0f58098813ea	友人、知己、知人	友人。	model:claude-opus-5-5	draft
+殉情	ㄒㄩㄣˋ ㄑㄧㄥˊ	動	0f58551cd176	心中する、情死する	恋人同士が、愛が実らないために命を絶つことを選ぶ。	model:claude-opus-5-5	draft
+勁	ㄐㄧㄥˋ	名	0f595239130e	意気込み、気力、元気	気分。気力。	model:claude-opus-5-5	draft
+翱翔	ㄠˊ ㄒㄧㄤˊ	動	0f5a20c510c9	飛翔する、空を舞う、旋回する	空中を自由自在に旋回しながら高く飛ぶ。	model:claude-opus-5-5	draft
+打對臺	ㄉㄚˇ ㄉㄨㄟˋ ㄊㄞˊ	動	0f5b151c50aa	張り合う、競り合う、対抗する	互いに競い合う。力比べをする。	model:claude-opus-5-5	draft
+同步衛星	ㄊㄨㄥˊ ㄅㄨˋ ㄨㄟˋ ㄒㄧㄥ	名	0f5c90ff0b42	静止衛星、同期衛星	人工衛星の一種。その飛行の速度と角度が地球の自転の速度と角度に完全に一致するため、地上から見ると静止しており、気象や軍事の監視、電気通信の中継に用いられる。	model:claude-opus-5-5	draft
+惜別	ㄒㄧˊ ㄅㄧㄝˊ	動	0f5da885f3f9	別れを惜しむ	別れるのを惜しむ。	model:claude-opus-5-5	draft
+弄倒	ㄋㄨㄥˋ ㄉㄠˇ	動	0f5e4475d9f9	倒す、ひっくり返す	物を倒す。	model:claude-opus-5-5	draft
+半百	ㄅㄢˋ ㄅㄞˇ	名	0f5ed0b0ef0e	五十、五十歳	すなわち五十。多くは人の年齢を指す。	model:claude-opus-5-5	draft
+社教	ㄕㄜˋ ㄐㄧㄠˋ	名	0f5f0cff189a	社会教育	学校以外の機関が民衆に対して行う、文化を主体とした教育。	model:claude-opus-5-5	draft
+長青學苑	ㄔㄤˊ ㄑㄧㄥ ㄒㄩㄝˊ ㄩㄢˋ	名	0f60016c9d01	長青学苑、高齢者大学、シニアカレッジ	政府が運営する高齢者福祉施策の一つ。民国七十一年に高雄市政府社会局とYWCAによって創立され、同年十二月六日に正式に開講した。その後、各県市で次々と創立された。設立の趣旨は「生きている限り学び続ける」精神を提唱することにあり、研修によって新しい知識を増やし、高齢者の心身を陶冶し、生活の楽しみを育み、生活の領域を広げることを目指す。	model:claude-opus-5-5	draft
+鄞	ㄧㄣˊ	名	0f610c2a75b8	鄞県、鄞	「鄞縣」を参照。	model:claude-opus-5-5	draft
+牽掛	ㄑㄧㄢ ㄍㄨㄚˋ	動	0f61cd951dce	気にかける、案じる、心配する	気にかけて思いを寄せる。	model:claude-opus-5-5	draft
+轉彎	ㄓㄨㄢˇ ㄨㄢ	動	0f622f1645ec	曲がる、角を曲がる	曲がった道筋に沿って向きを変える。	model:claude-opus-5-5	draft
+鄉音	ㄒㄧㄤ ㄧㄣ	名	0f63bc7bc155	お国訛り、郷里の訛り	故郷の言葉の訛りや口調。	model:claude-opus-5-5	draft
+染髮	ㄖㄢˇ ㄈㄚˇ	動	0f64443de747	髪を染める、染髪する	髪を別の色に染める。	model:claude-opus-5-5	draft
+神速	ㄕㄣˊ ㄙㄨˋ	形	0f665958e82b	非常に速い、神速の、迅速な	非常に速い。	model:claude-opus-5-5	draft
+小水常流	ㄒㄧㄠˇ ㄕㄨㄟˇ ㄔㄤˊ ㄌㄧㄡˊ	形	0f68334a8165	細く長く続ける、地道に続ける	「細水長流」に同じ。「細水長流」の項を参照。	model:claude-opus-5-5	draft
+劣質	ㄌㄧㄝˋ ㄓˊ	名	0f6b2c5b51a7	粗悪、低品質、劣悪な品質	劣った品質。	model:claude-opus-5-5	draft
+無脛而行	ㄨˊ ㄐㄧㄥˋ ㄦˊ ㄒㄧㄥˊ	動	0f6bb5ae3457	瞬く間に広まる、ひとりでに広まる	「不脛而走」に同じ。「不脛而走」の項を参照。	model:claude-opus-5-5	draft
+霹靂	ㄆㄧ ㄌㄧˋ	名	0f6cbbd5807f	霹靂、雷鳴、落雷	激しく鳴り響く雷。	model:claude-opus-5-5	draft
+顯微手術	ㄒㄧㄢˇ ㄨㄟˊ ㄕㄡˇ ㄕㄨˋ	名	0f6d0f57ba63	顕微鏡手術、マイクロサージャリー	顕微鏡技術を利用して、血管や神経などの組織を縫合する外科手術。切断された手足や指の接合に多く用いられる。	model:claude-opus-5-5	draft
+瑰	ㄍㄨㄟ	名	0f6d3ede1f14	美石、玉に次ぐ美しい石	質が玉（ぎょく）に次ぐ美しい石。	model:claude-opus-5-5	draft
+刊	ㄎㄢ	名	0f6d5f38155e	刊行物、定期刊行物、コラム	定期的に出版される読み物、または定期的に掲載されるコラム。	model:claude-opus-5-5	draft
+病在膏肓	ㄅㄧㄥˋ ㄗㄞˋ ㄍㄠ ㄏㄨㄤ	動	0f6e73ca4018	病膏肓に入る、手の施しようがない	「病入膏肓」に同じ。「病入膏肓」の項を参照。	model:claude-opus-5-5	draft
+迷惑	ㄇㄧˊ ㄏㄨㄛˋ	動	0f6e92922bc4	惑わす、迷わせる、惑乱する	人を迷わせ、惑わせる。	model:claude-opus-5-5	draft
+目不暫瞬	ㄇㄨˋ ㄅㄨˋ ㄓㄢˋ ㄕㄨㄣˋ	動	0f6f8996a91a	じっと見つめる、目を凝らす、まばたきもせず見る	「瞬」は目玉を動かすこと。「目不暫瞬」は「目不轉睛」に同じ。「目不轉睛」の項を参照。	model:claude-opus-5-5	draft
+有眼共見	ㄧㄡˇ ㄧㄢˇ ㄍㄨㄥˋ ㄐㄧㄢˋ	動	0f70b7725a08	誰の目にも明らかである、衆目の見るところである	「有目共睹」に同じ。「有目共睹」の項を参照。	model:claude-opus-5-5	draft
+鐐	ㄌㄧㄠˊ	名	0f7245d52536	足かせ、足枷	囚人の両足を拘束する刑具。	model:claude-opus-5-5	draft
+潤澤	ㄖㄨㄣˋ ㄗㄜˊ	形	0f731ee19447	つややかな、しっとりとした、光沢のある	しっとりとした潤いと光沢があるさまを形容する。	model:claude-opus-5-5	draft
+大街	ㄉㄚˋ ㄐㄧㄝ	名	0f73fc090c48	大通り、目抜き通り、繁華街	町の中で道幅が比較的広く、にぎやかで繁華な通り。	model:claude-opus-5-5	draft
+打分數	ㄉㄚˇ ㄈㄣ ㄕㄨˋ	動	0f74827cae00	点数をつける、採点する、評価する	成績を評定する。	model:claude-opus-5-5	draft
+護送	ㄏㄨˋ ㄙㄨㄥˋ	動	0f75fffe2548	送り届ける、護送する、付き添って守る	一緒について行き、その安全を守る。	model:claude-opus-5-5	draft
+小憩	ㄒㄧㄠˇ ㄑㄧˋ	動	0f7608e74e68	一休みする、小休止する	しばらく休む。	model:claude-opus-5-5	draft
+多元化	ㄉㄨㄛ ㄩㄢˊ ㄏㄨㄚˋ	動	0f76b43e340a	多様化する、多元化する	形式や規模が多様な様相を呈する。	model:claude-opus-5-5	draft
+羊質虎皮	ㄧㄤˊ ㄓˊ ㄏㄨˇ ㄆㄧˊ	形	0f77d1204d53	見かけ倒しの、張り子の虎のような	外見は虎の皮をかぶっていても、中身はやはり羊である。見かけ倒しであることのたとえ。語は漢・揚雄『法言』「吾子」に出る。	model:claude-opus-5-5	draft
+封	ㄈㄥ	量	0f781dd3f99c	通、封	量詞。包みや封筒に入れた物を数える単位。	model:claude-opus-5-5	draft
+流光	ㄌㄧㄡˊ ㄍㄨㄤ	動	0f7922b0f5f4	光り輝く、きらめく	光彩がきらめいて照り映える。	model:claude-opus-5-5	draft
+邦	ㄅㄤ	名	0f7a000c5751	封国、封土	古代の諸侯の封土。大きいものを「邦」、小さいものを「国」と呼んだ。	model:claude-opus-5-5	draft
+僕役	ㄆㄨˊ ㄧˋ	名	0f7b4a73f043	使用人、召使い、下男	雇われて家の中で雑用に使われる人。	model:claude-opus-5-5	draft
+譟	ㄗㄠˋ	動	0f7fddd5c63f	騒ぐ、騒ぎ立てる、わめく	やかましく騒ぐ。騒ぎ立てる。	model:claude-opus-5-5	draft
+有機化學	ㄧㄡˇ ㄐㄧ ㄏㄨㄚˋ ㄒㄩㄝˊ	名	0f808f1064ad	有機化学	炭素および炭素を含む化合物を研究する科学。	model:claude-opus-5-5	draft
+分子	ㄈㄣˋ ˙ㄗ	名	0f829d464bad	割り前、祝儀、香典	全体の金額のうち、各人が分担する金額。婚礼や葬儀などの慶弔の際の贈り金を指すことが多い。	model:claude-opus-5-5	draft
+生平	ㄕㄥ ㄆㄧㄥˊ	名	0f82f2074dcf	生まれてこのかた、生涯、人生	生まれて以来。生まれてから現在まで。	model:claude-opus-5-5	draft
+緊湊	ㄐㄧㄣˇ ㄘㄡˋ	形	0f83f7d984d1	ぎっしり詰まった、緊密な、タイトな	ぴったりとくっついていて、隙間がない。	model:claude-opus-5-5	draft
+道士	ㄉㄠˋ ㄕˋ	名	0f84c3377c48	道士、道教の僧	道教の経典と戒律を守り、俗世を離れて道法を修行し、斎醮や祭祀・祈祷の儀式に通じた人。	model:claude-opus-5-5	draft
+南非	ㄋㄢˊ ㄈㄟ	名	0f8569699d97	南アフリカ、南アフリカ共和国	アフリカ大陸の最南端に位置する国。1910年に独立し、もとの名は南アフリカ連邦で、1961年に「南アフリカ共和国」と改称した。	model:claude-opus-5-5	draft
+捍	ㄏㄢˋ	動	0f86b3001477	防ぐ、食い止める、防御する	阻み止める。防ぎ守る。	model:claude-opus-5-5	draft
+船舶	ㄔㄨㄢˊ ㄅㄛˊ	名	0f880c198c0a	船舶、船	各種の船の総称。	model:claude-opus-5-5	draft
+愛	ㄞˋ	名	0f891255e73b	仁徳、恩恵、慈しみ	仁徳。恩恵。	model:claude-opus-5-5	draft
+前	ㄑㄧㄢˊ	動	0f8986a84555	進む、前進する	前に向かって進む。	model:claude-opus-5-5	draft
+政	ㄓㄥˋ	動	0f898dceab00	添削する、正す	文章を正すこと。多くは教えを請う際の言葉に用いる。	model:claude-opus-5-5	draft
+電蚊香	ㄉㄧㄢˋ ㄨㄣˊ ㄒㄧㄤ	名	0f89b4d4dda6	電子蚊取り、電気蚊取り器	電源につなぐと蚊を追い払うことができる装置。台座に発熱器があり、蚊取りマットや蚊取り液を入れて電源につなぐと、蚊よけの成分が揮発する。	model:claude-opus-5-5	draft
+打	ㄉㄚˇ	介	0f8a69f6233d	から、より	…から。…より。	model:claude-opus-5-5	draft
+臢	ㄗㄤ	形	0f8d596c7505	汚い、不潔な	「腌臢」を参照。	model:claude-opus-5-5	draft
+列車員	ㄌㄧㄝˋ ㄔㄜ ㄩㄢˊ	名	0f8d87a86926	列車乗務員、車掌	列車内で乗客へのサービスを専門に担当する係員。	model:claude-opus-5-5	draft
+盡心盡力	ㄐㄧㄣˋ ㄒㄧㄣ ㄐㄧㄣˋ ㄌㄧˋ	動	0f97bd7083e5	全力を尽くす、誠心誠意努める、心血を注ぐ	心を砕き、力の限りを尽くす。	model:claude-opus-5-5	draft
+知書達禮	ㄓ ㄕㄨ ㄉㄚˊ ㄌㄧˇ	形	0f98366e0b9d	教養がある、礼儀をわきまえた	詩書を熟読し、礼節をわきまえている。人が学識と教養を備えていることを形容する。	model:claude-opus-5-5	draft
+手心	ㄕㄡˇ ㄒㄧㄣ	名	0f9adbc32997	掌中、手の内、支配下	支配の及ぶ範囲のたとえ。	model:claude-opus-5-5	draft
+駁回	ㄅㄛˊ ㄏㄨㄟˊ	動	0f9be526605b	却下する、棄却する、退ける	裁判所が、訴訟手続きに適合せず法定の要件を欠く事件を受理しない。	model:claude-opus-5-5	draft
+輕	ㄑㄧㄥ	動	0f9c113e370b	軽んじる、見下す、軽視する	重視しない。見くびる。	model:claude-opus-5-5	draft
+媯	ㄍㄨㄟ	名	0f9c244bcca7	媯水、媯河	川の名。	model:claude-opus-5-5	draft
+小聰明	ㄒㄧㄠˇ ㄘㄨㄥ ㄇㄧㄥˊ	名	0f9c3b4dc15e	小才、浅知恵、小賢しさ	多少の知恵。通常、けなす意味合いを含む。	model:claude-opus-5-5	draft
+風移俗易	ㄈㄥ ㄧˊ ㄙㄨˊ ㄧˋ	動	0f9ce0fe0eb5	風俗を改める、風習を改善する	「移風易俗」に同じ。「移風易俗」の項を参照。	model:claude-opus-5-5	draft
+腔	ㄑㄧㄤ	名	0f9e100d5bc9	節回し、曲調	音楽の曲調。	model:claude-opus-5-5	draft
+好	ㄏㄠˋ	動	0f9f1af12f95	好む、愛好する	好む。愛好する。	model:claude-opus-5-5	draft
+整建	ㄓㄥˇ ㄐㄧㄢˋ	動	0f9fb727da87	改修する、修築する、整備する	整備して修理・建設する。	model:claude-opus-5-5	draft
+窘境	ㄐㄩㄥˇ ㄐㄧㄥˋ	名	0fa0e8b8b9c7	苦境、窮地、窮状	困難で貧しい境遇。	model:claude-opus-5-5	draft
+朱顏	ㄓㄨ ㄧㄢˊ	名	0fa0eeccb9a9	紅顔、美人	血色がよく赤みを帯びた顔。多く美人のたとえに用いる。	model:claude-opus-5-5	draft
+三五成群	ㄙㄢ ㄨˇ ㄔㄥˊ ㄑㄩㄣˊ	形	0fa322d9985e	三々五々、三々五々の	三人あるいは五人ずつ集まること。大勢の人がまばらに小さな群れをなして集まっている様子をいう。	model:claude-opus-5-5	draft
+輕於鴻毛	ㄑㄧㄥ ㄩˊ ㄏㄨㄥˊ ㄇㄠˊ	形	0fa42215a347	鴻毛より軽い、取るに足りない	「鴻毛」は大雁の羽毛。「輕於鴻毛」は鳥の羽よりも軽いことをいう。ごくわずかで、価値のないことのたとえ。	model:claude-opus-5-5	draft
+沾	ㄓㄢ	動	0fa48f8bd7c8	関わりがある、縁がある、つながりがある	何らかの関係を持つ。	model:claude-opus-5-5	draft
+踢毽子	ㄊㄧ ㄐㄧㄢˋ ˙ㄗ	名	0fa51e9f3c5e	羽根蹴り、毽子蹴り	民間に伝わる体育運動の一つ。足で毽子（羽根をつけた蹴り玩具）を蹴り上げ、空中で上下に舞わせる。さまざまな蹴り方で多様な技を見せることができる。	model:claude-opus-5-5	draft
+軸心國	ㄓㄡˊ ㄒㄧㄣ ㄍㄨㄛˊ	名	0fa58fd9d77e	枢軸国	1930年代に侵略行動をとり、第二次世界大戦を引き起こしたドイツ・イタリア・日本などの国々。	model:claude-opus-5-5	draft
+生理時鐘	ㄕㄥ ㄌㄧˇ ㄕˊ ㄓㄨㄥ	名	0fa65877c4a7	体内時計、生物時計	大脳によって制御される生理的反応の一種。時間を見積もる働きを持ち、生理機能を周期的に営ませる。動物の睡眠・活動・摂食や、植物の発芽・開花・結実などは、いずれもその影響を受ける。	model:claude-opus-5-5	draft
+倒掛金鉤	ㄉㄠˋ ㄍㄨㄚˋ ㄐㄧㄣ ㄍㄡ	名	0fabd8f06264	片足逆さ吊り、逆さ吊りの技	片足で支えとなる物に逆さにぶら下がる技。	model:claude-opus-5-5	draft
+寬鬆	ㄎㄨㄢ ㄙㄨㄥ	形	0fac53ee8cb3	ゆったりした、緩い、だぶだぶの	幅が広く、ゆるい。	model:claude-opus-5-5	draft
+嘻嘻哈哈	ㄒㄧ ㄒㄧ ㄏㄚ ㄏㄚ	形	0fac7e86e859	へらへらした、ふざけた、不真面目な	軽薄で真面目さに欠ける。	model:claude-opus-5-5	draft
+虛脫	ㄒㄩ ㄊㄨㄛ	名	0fadf9a0cf8f	虚脱、虚脱状態、循環虚脱	心臓と血液循環が突然衰える現象。通常、大量出血・脱水・中毒などによって引き起こされる。主な症状は、脈拍の微弱、体温および血圧の低下、止まらない冷や汗、顔面蒼白、ショックなどである。	model:claude-opus-5-5	draft
+斑駁	ㄅㄢ ㄅㄛˊ	形	0fae090baaf0	まだらな、斑模様の	色が入り混じって一様でない。	model:claude-opus-5-5	draft
+何不	ㄏㄜˊ ㄅㄨˋ	副	0faedba16e05	なぜ〜しないのか、〜してはどうか	なぜ〜しないのか。反語の語気で、してよい、すべきである、してはどうかという意を表す。	model:claude-opus-5-5	draft
+開學	ㄎㄞ ㄒㄩㄝˊ	動	0fb0162773aa	学期が始まる、始業する	各学期の授業が始まる。	model:claude-opus-5-5	draft
+長跪	ㄔㄤˊ ㄍㄨㄟˋ	動	0fb138789d81	膝立ちで跪く、長跪する	上体をまっすぐ起こし、膝を直角に曲げて跪く礼をする。古人は床に座る際、両膝を地につけ、尻をかかとの上に載せていた。長跪する時は腰と腿をまっすぐに伸ばし、恭しさを示した。	model:claude-opus-5-5	draft
+撫	ㄈㄨˇ	動	0fb25044474d	慰める、なだめる	慰める。	model:claude-opus-5-5	draft
+平頂	ㄆㄧㄥˊ ㄉㄧㄥˇ	名	0fb2c01dd604	平らな頂部、平坦な頂上	物体の頂上の平らな部分。	model:claude-opus-5-5	draft
+嶺	ㄌㄧㄥˇ	名	0fb4c5cfa0a0	五嶺	「五嶺」の略称。	model:claude-opus-5-5	draft
+賊頭賊腦	ㄗㄟˊ ㄊㄡˊ ㄗㄟˊ ㄋㄠˇ	形	0fb544165999	こそこそした、挙動不審な、怪しげな	振る舞いがこそこそとして怪しげな様子をいう。	model:claude-opus-5-5	draft
+打點滴	ㄉㄚˇ ㄉㄧㄢˇ ㄉㄧ	動	0fb570d8a4df	点滴を打つ、点滴する	薬剤をゆっくりと滴下させて静脈に注入する方法で注射する。	model:claude-opus-5-5	draft
+出於一轍	ㄔㄨ ㄩˊ ㄧ ㄔㄜˋ	形	0fb5bda65d93	軌を一にする、瓜二つの、酷似した	「如出一轍」に同じ。「如出一轍」の項を参照。	model:claude-opus-5-5	draft
+遺作	ㄧˊ ㄗㄨㄛˋ	名	0fb77e725414	遺作	故人が残した作品。	model:claude-opus-5-5	draft
+胸脯	ㄒㄩㄥ ㄆㄨˊ	名	0fb896b2f0b6	胸、胸板	体の前面で、首の下、腹の上の部分。	model:claude-opus-5-5	draft
+總統制	ㄗㄨㄥˇ ㄊㄨㄥˇ ㄓˋ	名	0fbb5d59d806	大統領制	民主国家において行政権と立法権が完全に分立し、行政機関の職権が元首に集中する政治制度を「大統領制」という。この制度はアメリカを代表とする。	model:claude-opus-5-5	draft
+駿馬加鞭	ㄐㄩㄣˋ ㄇㄚˇ ㄐㄧㄚ ㄅㄧㄢ	動	0fbbc81c821e	拍車をかける、さらに急ぐ	「快馬加鞭」に同じ。「快馬加鞭」の項を参照。	model:claude-opus-5-5	draft
+力不副心	ㄌㄧˋ ㄅㄨˋ ㄈㄨˋ ㄒㄧㄣ	形	0fbbdd894517	力が及ばない、心余って力足らず	「力不從心」に同じ。「力不從心」の項を参照。	model:claude-opus-5-5	draft
+售罄	ㄕㄡˋ ㄑㄧㄥˋ	動	0fbc456421c3	売り切れる、完売する	すべて売り切れる。	model:claude-opus-5-5	draft
+成熟	ㄔㄥˊ ㄕㄡˊ	形	0fbca06c2028	機が熟した、熟した	事態が十分に発展している。	model:claude-opus-5-5	draft
+股東	ㄍㄨˇ ㄉㄨㄥ	名	0fbd88176746	株主、出資者	会社に出資して経営に参加し、会社の株式を保有する者。	model:claude-opus-5-5	draft
+諜	ㄉㄧㄝˊ	名	0fbeaf7df64e	スパイ、間者、密偵	敵の情報や内情を探る者。	model:claude-opus-5-5	draft
+奢侈品	ㄕㄜ ㄔˇ ㄆㄧㄣˇ	名	0fbf25aa0f69	贅沢品、奢侈品	生活必需品ではない消費財。	model:claude-opus-5-5	draft
+久而久之	ㄐㄧㄡˇ ㄦˊ ㄐㄧㄡˇ ㄓ	副	0fbfa84c3aec	長い間に、そのうちに、次第に	相当長い時間が経過して。	model:claude-opus-5-5	draft
+雙重身分	ㄕㄨㄤ ㄔㄨㄥˊ ㄕㄣ ㄈㄣˋ	名	0fc12f431d20	二重の身分、二つの肩書き	一人の人が二つの異なる身分を持っていること。	model:claude-opus-5-5	draft
+郁	ㄩˋ	形	0fc28ec23a13	濃厚な、芳醇な、豊かな	濃く強い様子。豊かな様子。	model:claude-opus-5-5	draft
+撤守	ㄔㄜˋ ㄕㄡˇ	動	0fc29d894ffb	撤退する、守備を撤収する	防備や守衛を取りやめて引き揚げる。	model:claude-opus-5-5	draft
+對	ㄉㄨㄟˋ	動	0fc2cf473b2d	答える、応じる	応答する。	model:claude-opus-5-5	draft
+膝下	ㄒㄧ ㄒㄧㄚˋ	名	0fc2f05dd5d6	膝下	手紙で、子や孫が父母または祖父母に宛てる際に、宛名に添える脇付の語。	model:claude-opus-5-5	draft
+快艇	ㄎㄨㄞˋ ㄊㄧㄥˇ	名	0fc37b2ca2d7	モーターボート、快速艇、スピードボート	速度の速い軽便な小型艇。一般のレジャーボートを指すこともある。	model:claude-opus-5-5	draft
+刀背	ㄉㄠ ㄅㄟˋ	名	0fc396da27f1	峰、刃物の背、包丁の背	刃物の刃のない側。	model:claude-opus-5-5	draft
+應	ㄧㄥ	副	0fc47ddfd2f9	きっと〜だろう、〜はずだ	推測を表す語。	model:claude-opus-5-5	draft
+仁智之見	ㄖㄣˊ ㄓˋ ㄓ ㄐㄧㄢˋ	名	0fc499ba67ba	人それぞれの見方、見解の相違	「見仁見智」に同じ。「見仁見智」の項を参照。	model:claude-opus-5-5	draft
+諒	ㄌㄧㄤˋ	動	0fc509f74c89	許す、思いやる、察する	寛大に許す。また、相手の事情を察して思いやる。	model:claude-opus-5-5	draft
+弄潮	ㄋㄨㄥˋ ㄔㄠˊ	動	0fc6772b6231	海水浴をする、波と戯れる	海辺で泳いだり水遊びをしたりする。	model:claude-opus-5-5	draft
+邂逅	ㄒㄧㄝˋ ㄏㄡˋ	動	0fc8d5a1d056	巡り合う、邂逅する、偶然出会う	見知らぬ者同士が偶然に知り合う。	model:claude-opus-5-5	draft
+掛號	ㄍㄨㄚˋ ㄏㄠˋ	動	0fc943005907	受付をする、登録する	番号をつけて登録し、後の照合に備える。	model:claude-opus-5-5	draft
+探勘	ㄊㄢˋ ㄎㄢ	動	0fcbee9941cb	探査する、探鉱する、調査する	エネルギー資源・鉱物資源・路線、あるいはまだ発見されていないさまざまな地理的現象を探し求めて調査する。	model:claude-opus-5-5	draft
+野生動物	ㄧㄝˇ ㄕㄥ ㄉㄨㄥˋ ㄨˋ	名	0fcd12adf19c	野生動物	人の手で飼育・繁殖されたのではなく、野外で自然に育つ動物。	model:claude-opus-5-5	draft
+耒耜	ㄌㄟˇ ㄙˋ	名	0fcd895b4033	鋤、耒耜	古代の農作業で、土を掘り返すのに用いた農具。耒はその柄、耜はその刃である。	model:claude-opus-5-5	draft
+各別	ㄍㄜˋ ㄅㄧㄝˊ	副	0fce8dea9ff6	個別に、別々に、特別に	単独に。特別に。	model:claude-opus-5-5	draft
+中流	ㄓㄨㄥ ㄌㄧㄡˊ	名	0fceae61a2dd	川の中ほど、流れの中央	川の中央。	model:claude-opus-5-5	draft
+中國畫	ㄓㄨㄥ ㄍㄨㄛˊ ㄏㄨㄚˋ	名	0fceecc5a2a6	中国画	中国の伝統的な絵画。用いる道具・材料は毛筆、墨と硯、顔料、宣紙や絹布である。人物・山水・界画・花卉・禽鳥・走獣・虫魚などの画科、および工筆・写意・鉤勒・没骨・設色・水墨などの技法形式に分けられる。景の取り方や構図は視野が広く、焦点透視法にとらわれず、世界の美術の中で独自の体系をなしている。	model:claude-opus-5-5	draft
+癸	ㄍㄨㄟˇ	名	0fd0acd33b1f	癸、みずのと	十干の第十番目。	model:claude-opus-5-5	draft
+三民主義	ㄙㄢ ㄇㄧㄣˊ ㄓㄨˇ ㄧˋ	名	0fd10190364a	三民主義	国父孫文（孫中山）が建国のために唱えた政治的主張で、民族主義・民権主義・民生主義からなる。国民の自由・平等・富裕を目的とし、中華民国の建国の最高原則とされる。	model:claude-opus-5-5	draft
+交卷	ㄐㄧㄠ ㄐㄩㄢˋ	動	0fd178b72dd4	答案を提出する、答案を出す	試験の終了時、または解答を終えた時に答案用紙を提出する。	model:claude-opus-5-5	draft
+悚若木雞	ㄙㄨㄥˇ ㄖㄨㄛˋ ㄇㄨˋ ㄐㄧ	形	0fd18ca3c19b	呆然とした、あっけにとられた、茫然自失の	「呆若木雞」に同じ。「呆若木雞」の項を参照。	model:claude-opus-5-5	draft
+紋飾	ㄨㄣˊ ㄕˋ	名	0fd3be127751	文様、装飾模様	線や筋模様による装飾。	model:claude-opus-5-5	draft
+轉發	ㄓㄨㄢˇ ㄈㄚ	動	0fd596e00ffc	転送する、回送する	受けたものをさらに他へ送り出す。	model:claude-opus-5-5	draft
+磨坊	ㄇㄛˋ ㄈㄤ	名	0fd65702941d	製粉所、粉ひき場	米や麦などをひいて粉にする場所。	model:claude-opus-5-5	draft
+本票	ㄅㄣˇ ㄆㄧㄠˋ	名	0fd7a12e53d8	約束手形	振出人が金額を記して振り出し、指定の満期日に、自らが受取人または所持人に無条件で代金を支払う手形。	model:claude-opus-5-5	draft
+賢臣	ㄒㄧㄢˊ ㄔㄣˊ	名	0fdb977145e7	賢臣	才能と徳を兼ね備えた臣下。	model:claude-opus-5-5	draft
+不祥	ㄅㄨˋ ㄒㄧㄤˊ	形	0fdbd49514e3	不吉な、縁起の悪い	よくない。縁起が悪い。	model:claude-opus-5-5	draft
+鞭炮	ㄅㄧㄢ ㄆㄠˋ	名	0fdc3ab250ef	爆竹	連ねてひと続きにした爆竹。	model:claude-opus-5-5	draft
+大夢初醒	ㄉㄚˋ ㄇㄥˋ ㄔㄨ ㄒㄧㄥˇ	動	0fdcda6871b2	迷いから覚める、目が覚める	誤り・迷い・欺かれた状態から目覚めることのたとえ。	model:claude-opus-5-5	draft
+水滴	ㄕㄨㄟˇ ㄉㄧ	名	0fe02f0be098	しずく、水滴	下へ落ちる水のしずく。	model:claude-opus-5-5	draft
+艇	ㄊㄧㄥˇ	名	0fe1e81e14b7	艇、船艇	艇の形をした比較的大型の船。	model:claude-opus-5-5	draft
+是非曲直	ㄕˋ ㄈㄟ ㄑㄩ ㄓˊ	名	0fe243cec673	是非曲直、理非	正しいか誤りか、および道理があるかないか。	model:claude-opus-5-5	draft
+高枕安寢	ㄍㄠ ㄓㄣˇ ㄢ ㄑㄧㄣˇ	動	0fe25981c5ba	枕を高くして寝る、安心して眠る	「高枕無憂」に同じ。「高枕無憂」の項を参照。	model:claude-opus-5-5	draft
+瞋	ㄔㄣ	動	0fe3232d498d	目を見張る、目を見開く	目を大きく見開く。	model:claude-opus-5-5	draft
+疹子	ㄓㄣˇ ˙ㄗ	名	0fe3b2153791	はしか、麻疹	麻疹の俗称。	model:claude-opus-5-5	draft
+外	ㄨㄞˋ	形	0fe3e6cc3777	別の、ほかの	別の。ほかの。	model:claude-opus-5-5	draft
+雲消霧散	ㄩㄣˊ ㄒㄧㄠ ㄨˋ ㄙㄢˋ	動	0fe4635e54d9	雲散霧消する、すっかり消え去る	雲や霧が消え散って、空が晴れる。疑いや怒りなどがすっかり消え去ることのたとえ。	model:claude-opus-5-5	draft
+闡	ㄔㄢˇ	動	0fe6062f6fe5	開く、広げる、押し広げる	開く。広げる。	model:claude-opus-5-5	draft
+出亡	ㄔㄨ ㄨㄤˊ	動	0fe638319d6a	亡命する、逃亡する	逃げ去る。祖国を離れてさすらう。	model:claude-opus-5-5	draft
+杏	ㄒㄧㄥˋ	名	0fe7e25138db	アンズ、杏	植物名。バラ科サクラ属の落葉高木。樹皮は赤みを帯びる。三月に淡紅色の花を咲かせ、花と葉は梅に似る。果実は扁円形で肉厚、味はやや酸っぱい。核の中に仁があり、食用にも薬用にもなる。花と果実も「杏」と呼ぶ。	model:claude-opus-5-5	draft
+葛	ㄍㄜˊ	名	0fe8c602d848	クズ、葛	植物名。マメ科クズ属の多年生のつる草。茎は細長く四方に広がり、複葉は大きく幅広い。秋に紫紅色の花を咲かせ、花が散ると莢果を結ぶ。根は塊状で薬用になり、また澱粉を取って食用や糊の原料にする。繊維は布を織るのに用いられ、製紙の原料にもなる。	model:claude-opus-5-5	draft
+定錢	ㄉㄧㄥˋ ㄑㄧㄢˊ	名	0fe9b69ef2ab	手付金、内金	手付金。購入や賃貸の際に、取引の保証として前もって支払う費用。	model:claude-opus-5-5	draft
+淚珠	ㄌㄟˋ ㄓㄨ	名	0fea8994ecf9	涙の粒、涙	一滴一滴の涙。	model:claude-opus-5-5	draft
+傾訴	ㄑㄧㄥ ㄙㄨˋ	動	0fed8aa01bbf	打ち明ける、吐露する	心の中の思いをすべて話す。	model:claude-opus-5-5	draft
+投刃皆虛	ㄊㄡˊ ㄖㄣˋ ㄐㄧㄝ ㄒㄩ	動	0fefe26946d2	道に従って世を渡る、余裕をもって処する	道に則って世を渡ることのたとえ。意味は「遊刃有餘」に基づく。「遊刃有餘」の項を参照。	model:claude-opus-5-5	draft
+誓	ㄕˋ	動	0ff26a198e8d	誓う	言葉によって決意や約束を表明する。	model:claude-opus-5-5	draft
+抽籤	ㄔㄡ ㄑㄧㄢ	動	0ff37005b44a	おみくじを引く、籤を引く	廟で籤番号の書かれた竹の籤を引き、吉凶を占う。	model:claude-opus-5-5	draft
+泉水	ㄑㄩㄢˊ ㄕㄨㄟˇ	名	0ff47d2c728c	泉、湧き水	地下から湧き出る水。	model:claude-opus-5-5	draft
+卑劣	ㄅㄟ ㄌㄧㄝˋ	形	0ff4d22367f0	卑劣な、下劣な	人格が低劣である。	model:claude-opus-5-5	draft
+泱泱	ㄧㄤ ㄧㄤ	形	0ff66766c3d0	堂々とした、広大な	気勢が壮大である様子をいう。	model:claude-opus-5-5	draft
+雌雄	ㄘ ㄒㄩㄥˊ	名	0ff773e8cfea	雌雄、雄と雌	雌と雄。	model:claude-opus-5-5	draft
+無須	ㄨˊ ㄒㄩ	副	0ff93a9ab0fe	〜する必要はない、〜しなくてよい	〜する必要がない。〜しなくてよい。	model:claude-opus-5-5	draft
+空門	ㄎㄨㄥ ㄇㄣˊ	名	0ff9a8971646	仏門、空門	仏教用語。仏教は万物はすべて空であると説き、「空」を悟ることを涅槃に入る門とするので、仏教を「空門」という。	model:claude-opus-5-5	draft
+沒三沒四	ㄇㄟˊ ㄙㄢ ㄇㄟˊ ㄙˋ	形	0ffb2c436f83	いかがわしい、ろくでもない	「不三不四」に同じ。「不三不四」を参照。	model:claude-opus-5-5	draft
+溫存	ㄨㄣ ㄘㄨㄣˊ	形	0ffb54fec63d	優しい、思いやりのある	穏やかで優しく、思いやりがある。	model:claude-opus-5-5	draft
+心算	ㄒㄧㄣ ㄙㄨㄢˋ	動	0ffb79803304	暗算する	紙と筆、そろばん、計算機などの道具を使わず、頭の中だけで数を計算する。	model:claude-opus-5-5	draft
+義民	ㄧˋ ㄇㄧㄣˊ	名	10001acf2029	義民	行いが正義にかなう人民。	model:claude-opus-5-5	draft
+暗語	ㄢˋ ㄩˇ	名	1000eba842b6	合言葉、隠語、暗号	暗号として用いる秘密の言葉。	model:claude-opus-5-5	draft
+江	ㄐㄧㄤ	名	100272beb590	江蘇省	江蘇省の略称。	model:claude-opus-5-5	draft
+浮沉	ㄈㄨˊ ㄔㄣˊ	名	10038f49e463	浮き沈み、栄枯盛衰	得意と失意。	model:claude-opus-5-5	draft
+糊塗	ㄏㄨˊ ㄊㄨˊ	形	1006e89f0f40	でたらめな、混乱した、わけのわからない	混乱していて、はっきりしない。	model:claude-opus-5-5	draft
+貨物稅	ㄏㄨㄛˋ ㄨˋ ㄕㄨㄟˋ	名	10075af0b1c9	物品税	商品の売買を課税対象とする租税で、消費税の一種。	model:claude-opus-5-5	draft
+髒兮兮	ㄗㄤ ㄒㄧ ㄒㄧ	形	100a66833c55	薄汚い、汚らしい	汚れていて不潔な様子。	model:claude-opus-5-5	draft
+脫節	ㄊㄨㄛ ㄐㄧㄝˊ	動	100c903cd88f	つながらない、かけ離れる、乖離する	物事の前後がつながらない。言葉・思想・事物などについていう。	model:claude-opus-5-5	draft
+撣人	ㄕㄢˋ ㄖㄣˊ	名	100cafc6d227	シャン族	アジアのインドシナ半島に住む民族の一つ。主にミャンマー東部のシャン州に分布する。紀元初めには中国西南辺境や東南アジア北部に住み、撣国を建てたことがある。14世紀にはミャンマー北部にアヴァ王朝を建てた。1948年のミャンマー独立後、33の土侯国が連合してシャン州となり、一定の自治権を得た。シャン族は主に農業に従事し、稲・茶・サトウキビ・ケシなどを栽培する。	model:claude-opus-5-5	draft
+資本	ㄗ ㄅㄣˇ	名	100cde70c6ca	資本、元手	生産を行うために投入される費用と資源。原料・設備・人手などを含む。生産要素の一つ。	model:claude-opus-5-5	draft
+吃	ㄔ	動	100d04247086	食べる、飲む	口の中で食べ物を噛んでから飲み込む。液体を吸ったり飲んだりすることも「吃」ということがある。	model:claude-opus-5-5	draft
+電掣	ㄉㄧㄢˋ ㄔㄜˋ	形	100d21144ca7	電光石火の、稲妻のように速い	稲妻のように速いさまを形容する。	model:claude-opus-5-5	draft
+秋分	ㄑㄧㄡ ㄈㄣ	名	100d69369005	秋分	二十四節気の一つ。新暦の9月23日または24日にあたり、この日は太陽がほぼ赤道の真上にあって、昼と夜の長さが等しくなる。	model:claude-opus-5-5	draft
+最後的晚餐	ㄗㄨㄟˋ ㄏㄡˋ ˙ㄉㄜ ㄨㄢˇ ㄘㄢ	名	100e52380630	最後の晩餐	キリストが受難の前夜、十二使徒を集めて催した別れの晩餐。その席で互いに助け合い愛し合うよう戒めを教えた。歴代のヨーロッパの美術家がしばしば絵画や彫刻の題材としており、中でもレオナルド・ダ・ヴィンチがミラノ郊外の小さな教会に描いた壁画が最も有名である。	model:claude-opus-5-5	draft
+好逸惡勞	ㄏㄠˋ ㄧˋ ㄨˋ ㄌㄠˊ	動	1011599f7a36	怠惰を好む、楽をしたがる、骨惜しみする	安逸をむさぼり、働こうとしないこと。『呂氏春秋』仲夏紀・適音に基づく。	model:claude-opus-5-5	draft
+逗點	ㄉㄡˋ ㄉㄧㄢˇ	名	1011a9f058d4	読点、コンマ	「逗號」を参照。	model:claude-opus-5-5	draft
+倨	ㄐㄩˋ	形	10125893f20b	傲慢な、横柄な、尊大な	おごり高ぶって無礼であること。	model:claude-opus-5-5	draft
+冷眼傍觀	ㄌㄥˇ ㄧㄢˇ ㄆㄤˊ ㄍㄨㄢ	動	101644840d50	傍観する、冷ややかに見る、高みの見物をする	「冷眼旁觀」に同じ。「冷眼旁觀」の項を参照。	model:claude-opus-5-5	draft
+少	ㄕㄠˇ	動	101695c2486b	足りない、不足する、欠ける	足りない、不十分である。	model:claude-opus-5-5	draft
+股	ㄍㄨˇ	名	1016bcd61d38	係、課	機関や団体の中の部署の名称。	model:claude-opus-5-5	draft
+鋒利	ㄈㄥ ㄌㄧˋ	形	1016d6963ebe	鋭い、辛辣な、舌鋒鋭い	言葉が鋭く力強いことのたとえ。	model:claude-opus-5-5	draft
+詼	ㄏㄨㄟ	形	101819cbb79f	ユーモラスな、滑稽な、おどけた	「詼諧」を参照。	model:claude-opus-5-5	draft
+俄	ㄜˊ	名	1019a46a469c	ロシア、露	ロシア共和国の略称。	model:claude-opus-5-5	draft
+政風	ㄓㄥˋ ㄈㄥ	名	101b15b38d53	政治風土、政界の気風	政治の気風。	model:claude-opus-5-5	draft
+誓海盟山	ㄕˋ ㄏㄞˇ ㄇㄥˊ ㄕㄢ	動	101baa15e777	永遠の愛を誓う、固く誓い合う	「海誓山盟」に同じ。「海誓山盟」の項を参照。	model:claude-opus-5-5	draft
+廣開門路	ㄍㄨㄤˇ ㄎㄞ ㄇㄣˊ ㄌㄨˋ	動	101ca3c40f43	門戸を広く開く、広く道を開く	問題を解決したり目的を達成したりするための道筋や方法を広く提供すること。	model:claude-opus-5-5	draft
+婦孺	ㄈㄨˋ ㄖㄨˊ	名	101d86f41bac	女性と子供、婦女子	女性と子供。	model:claude-opus-5-5	draft
+轟	ㄏㄨㄥ	擬	101d99a24f2c	ごうごう、どかん、ゴロゴロ	擬声語。大きな音響を形容する。	model:claude-opus-5-5	draft
+水平面	ㄕㄨㄟˇ ㄆㄧㄥˊ ㄇㄧㄢˋ	名	101f919b4356	水平面、水面	完全に静止した水がつくる平面。	model:claude-opus-5-5	draft
+差	ㄘㄨㄛ	動	1021ecddcf4f	揉む、こする、擦り合わせる	両手で物を揉む、または両手を互いに揉み合わせる。「搓」に通じる。	model:claude-opus-5-5	draft
+卞	ㄅㄧㄢˋ	名	102368459488	卞	姓の一つ。	model:claude-opus-5-5	draft
+相識	ㄒㄧㄤ ㄕˋ	名	10239f36fbad	知り合い、知人、顔なじみ	知っている人。	model:claude-opus-5-5	draft
+威武	ㄨㄟ ㄨˇ	名	102552d3530b	武威、威力、権勢と武力	威勢と武力。	model:claude-opus-5-5	draft
+攤	ㄊㄢ	名	102661dfcb7e	露店、屋台	道端や夜市などに設けられた、簡単な商品の小売り場所。	model:claude-opus-5-5	draft
+下落	ㄒㄧㄚˋ ㄌㄨㄛˋ	名	10272f7f1ff7	行方、消息、所在	落ち着き先、行き先、足取り。	model:claude-opus-5-5	draft
+攏	ㄌㄨㄥˇ	動	102738eb1593	弦を押さえる、撫でるように弾く	手で弦を撫でるように押さえる弾奏法の一つ。	model:claude-opus-5-5	draft
+清麗	ㄑㄧㄥ ㄌㄧˋ	形	102755ac61c4	清楚で美しい、すがすがしく美しい、清麗な	清新で美しいこと。	model:claude-opus-5-5	draft
+翻新	ㄈㄢ ㄒㄧㄣ	動	102824650631	一新する、刷新する、新しくする	古いものを退けて新しいものを生み出し、新しいもので古いものに取って代えること。	model:claude-opus-5-5	draft
+烈酒	ㄌㄧㄝˋ ㄐㄧㄡˇ	名	102827fea4d7	強い酒、蒸留酒、火酒	アルコール度数が比較的高く、作用の強い酒。	model:claude-opus-5-5	draft
+快車	ㄎㄨㄞˋ ㄔㄜ	動	102b2a2cba58	スピードを出す、飛ばす、スピード違反をする	車両が制限速度を超えて走ること。	model:claude-opus-5-5	draft
+跗	ㄈㄨ	名	102b2cb50da2	足の甲、足	足、足の甲。	model:claude-opus-5-5	draft
+麵團	ㄇㄧㄢˋ ㄊㄨㄢˊ	名	102ff0ded93f	生地、パン生地、練り粉	小麦粉に液体を加えてこねた塊。	model:claude-opus-5-5	draft
+輪休	ㄌㄨㄣˊ ㄒㄧㄡ	動	10300a5ae522	交代で休む、輪番で休む	順番に交代して休むこと。	model:claude-opus-5-5	draft
+柱頭	ㄓㄨˋ ㄊㄡˊ	名	103117e89977	柱頭、柱の上部	柱の頂部。	model:claude-opus-5-5	draft
+共	ㄍㄨㄥ	形	1032c2b1cb08	恭しい、うやうやしい	うやうやしいこと。「恭」に通じる。	model:claude-opus-5-5	draft
+住戶	ㄓㄨˋ ㄏㄨˋ	名	1033f7501d2c	住民、世帯、居住者	一定の区域内に住んでいる家庭。	model:claude-opus-5-5	draft
+不治	ㄅㄨˋ ㄓˋ	動	1034c3e11e66	助からない、治らない	治療することができないこと。	model:claude-opus-5-5	draft
+金像獎	ㄐㄧㄣ ㄒㄧㄤˋ ㄐㄧㄤˇ	名	1034dfc3d039	アカデミー賞、オスカー	アメリカのオスカー（Oscar）金像賞の略称。米国映画芸術科学アカデミーが設けた国際的な賞で、毎年一回開催され、選ばれたその年の最優秀作品・監督・脚本家・俳優など映画関係者に授与される。映画界の年に一度の盛大な行事とされる。トロフィーは金めっきを施した男性の人体像であることから、この名がある。	model:claude-opus-5-5	draft
+踽踽	ㄐㄩˇ ㄐㄩˇ	形	1035befefa40	とぼとぼと、ひとりぼっちで	一人寂しく歩くさま。	model:claude-opus-5-5	draft
+長風破浪	ㄔㄤˊ ㄈㄥ ㄆㄛˋ ㄌㄤˋ	動	10361077f063	困難を乗り越えて進む、大志を抱いて邁進する	「乘風破浪」と同じような意味。「乘風破浪」の項を参照。	model:claude-opus-5-5	draft
+形單影單	ㄒㄧㄥˊ ㄉㄢ ㄧㄥˇ ㄉㄢ	形	103a0858881b	ひとりぼっちの、孤独な	「形單影隻」に同じ。「形單影隻」の項を参照。	model:claude-opus-5-5	draft
+御駕親征	ㄩˋ ㄐㄧㄚˋ ㄑㄧㄣ ㄓㄥ	動	103a7795d7a2	親征する、陣頭指揮を執る、自ら乗り出す	古くは、皇帝がみずから兵を率いて出征することをいった。今では、指導者がみずから先頭に立って事に当たることのたとえにも用いる。	model:claude-opus-5-5	draft
+搭救	ㄉㄚ ㄐㄧㄡˋ	動	103adf63af9b	救助する、救い出す、助ける	助けること、救うこと。	model:claude-opus-5-5	draft
+悶	ㄇㄣ	動	103c4f4c07c6	胸にしまい込む、心に秘める、鬱屈する	心の中にため込むこと。	model:claude-opus-5-5	draft
+沾光	ㄓㄢ ㄍㄨㄤ	動	103ccd935ef7	おこぼれにあずかる、恩恵にあずかる、余禄にあずかる	関わりがあることによって栄誉や利益を得ること。	model:claude-opus-5-5	draft
+若無其事	ㄖㄨㄛˋ ㄨˊ ㄑㄧˊ ㄕˋ	形	103d38095ebd	何食わぬ顔の、平然とした、何事もなかったような	まるでそんなことはなかったかのようであること。態度が落ち着いて自然であることを形容する。『雪巖外伝』第十回に出るとされる。	model:claude-opus-5-5	draft
+吐痰	ㄊㄨˇ ㄊㄢˊ	動	103d9d731311	痰を吐く	痰を口から吐き出すこと。	model:claude-opus-5-5	draft
+甄	ㄓㄣ	名	103ec69df7a9	甄	姓の一つ。	model:claude-opus-5-5	draft
+縋	ㄓㄨㄟˋ	動	10408cc88398	縄で吊り下ろす、吊るして下ろす	縄で物を縛って吊り、下へ下ろすこと。	model:claude-opus-5-5	draft
+拍	ㄆㄞ	名	1041ab10c8ac	ラケット、叩き	物を打ち叩く道具。	model:claude-opus-5-5	draft
+強顏歡笑	ㄑㄧㄤˇ ㄧㄢˊ ㄏㄨㄢ ㄒㄧㄠˋ	動	104205538fec	作り笑いをする、無理に笑顔を作る、空元気を出す	無理に嬉しそうな、楽しそうな様子を装うこと。	model:claude-opus-5-5	draft
+型態	ㄒㄧㄥˊ ㄊㄞˋ	名	104686c8a38c	形態、様態	物事がある条件の範囲のもとで表す形式。	model:claude-opus-5-5	draft
+蒸騰	ㄓㄥ ㄊㄥˊ	動	10472c1ee1cc	立ち上る、湯気が立つ	熱気が立ちのぼる。	model:claude-opus-5-5	draft
+拉丁風情	ㄌㄚ ㄉㄧㄥ ㄈㄥ ㄑㄧㄥˊ	名	10477daa7fcb	ラテンの風情、ラテン情緒	ラテン語系の言語が話される地域の風土と人情。	model:claude-opus-5-5	draft
+排球	ㄆㄞˊ ㄑㄧㄡˊ	名	1048c7beb468	バレーボール、排球	球技の一つ。アメリカ人が考案した。コートは長方形で、中央に高いネットが張られている。各チーム六人で、双方がそれぞれ一方の側に分かれ、手でボールを受けたり打ったりして、ボールを地面に落とさずにネット越しに打ち合う。同じチーム内でボールをパスできるのは三回までで、両チームの選手はいずれもボールをつかんだりネットに触れたりしてはならず、相手のコートに入ってはならず、一人が続けて二度打ってはならない。試合は三セットのうち二セットを先取した方が勝つ方式をとり、サーブ権を持つチームだけが得点でき、先に十五点を取った方がそのセットに勝つ。	model:claude-opus-5-5	draft
+情歌	ㄑㄧㄥˊ ㄍㄜ	名	10493f84aec4	ラブソング、恋歌、恋の歌	男女の恋愛を表現した歌。	model:claude-opus-5-5	draft
+原生	ㄩㄢˊ ㄕㄥ	形	104b522f1710	一次的な、最初の、原初の	最初の。	model:claude-opus-5-5	draft
+天書	ㄊㄧㄢ ㄕㄨ	名	104de695cde7	天書、天から授かった書	天や神仙が下し与えた書物。	model:claude-opus-5-5	draft
+亂	ㄌㄨㄢˋ	動	104e752ab6fe	紛らわす、混同させる、かき乱す	入り混じらせて区別がつかないようにすること。	model:claude-opus-5-5	draft
+耍	ㄕㄨㄚˇ	動	104f43998dca	弄ぶ、ひけらかす、振り回す	もてあそぶこと、見せびらかすこと。	model:claude-opus-5-5	draft
+籽	ㄗˇ	名	1051c0ffd845	種、種子	植物の種子。	model:claude-opus-5-5	draft
+越線	ㄩㄝˋ ㄒㄧㄢˋ	動	1052aa43cca6	線をはみ出す、線を越える、越境する	境界線を越えること。	model:claude-opus-5-5	draft
+傾圮	ㄑㄧㄥ ㄆㄧˇ	動	105740438648	倒壊する、崩れ落ちる、崩壊する	倒れて壊れること。	model:claude-opus-5-5	draft
+不輸	ㄅㄨˋ ㄕㄨ	動	10585e262a86	引けを取らない、負けない、劣らない	他人に比べて劣らないこと。	model:claude-opus-5-5	draft
+求愛	ㄑㄧㄡˊ ㄞˋ	動	1058f3b001b6	求愛する、告白する、言い寄る	人に愛情を示すこと。	model:claude-opus-5-5	draft
+小數	ㄒㄧㄠˇ ㄕㄨˋ	名	1059c8355ffa	わずかな額、少額、はした金	わずかな金額。	model:claude-opus-5-5	draft
+稅捐	ㄕㄨㄟˋ ㄐㄩㄢ	名	105a21f2bbfd	租税、税金、諸税	政府が国民から徴収する各種の税金。	model:claude-opus-5-5	draft
+鷥	ㄙ	名	105a577deb02	サギ、白鷺	「鷺鷥」を参照。	model:claude-opus-5-5	draft
+衝	ㄔㄨㄥ	名	105a6acc0ae0	要衝、要所、交通の要地	交通の重要な道。広く重要な場所を指す。	model:claude-opus-5-5	draft
+從容就義	ㄘㄨㄥ ㄖㄨㄥˊ ㄐㄧㄡˋ ㄧˋ	動	105bf5e76f65	従容として死に就く、泰然と死を受け入れる	正義や道義を守るために、少しも恐れずに落ち着いて死に赴くこと。	model:claude-opus-5-5	draft
+永世	ㄩㄥˇ ㄕˋ	副	105c05fbe0cb	一生、終生、永遠に	生涯、一生の間。	model:claude-opus-5-5	draft
+孤	ㄍㄨ	形	105ca59f5e6b	風変わりな、偏屈な、変わった	際立って異なっている、風変わりである。	model:claude-opus-5-5	draft
+書寫	ㄕㄨ ㄒㄧㄝˇ	動	105ca6806903	書く、書き記す、筆記する	筆で書くこと。	model:claude-opus-5-5	draft
+土味	ㄊㄨˇ ㄨㄟˋ	名	105dcc148c53	土臭さ、泥臭さ、土の匂い	泥土のにおい。	model:claude-opus-5-5	draft
+姑婆	ㄍㄨ ㄆㄛˊ	名	105edf657078	大おば、祖父の姉妹	呼称。祖父または母方の祖父の姉妹を指す。	model:claude-opus-5-5	draft
+夾帶	ㄐㄧㄚˊ ㄉㄞˋ	動	105f292ddff5	隠し持つ、忍ばせる、密かに持ち込む	身につけて隠したり、ほかの品物に紛れ込ませたりして、ひそかに持ち運ぶこと。	model:claude-opus-5-5	draft
+稜角	ㄌㄥˊ ㄐㄧㄠˇ	名	105ffac96ec4	角、とげ、鋭さ	人があらわにする鋭さや、率直な物事の処し方のたとえ。	model:claude-opus-5-5	draft
+疑點	ㄧˊ ㄉㄧㄢˇ	名	106020c4811f	疑問点、不審な点、疑わしい点	人に疑いを抱かせるところ。	model:claude-opus-5-5	draft
+率	ㄕㄨㄞˋ	動	106334ccffe6	率いる、引き連れる	引き連れること。	model:claude-opus-5-5	draft
+赴任	ㄈㄨˋ ㄖㄣˋ	動	1063362987c9	赴任する、着任する	新しい職に就くためにその地へ赴くこと。	model:claude-opus-5-5	draft
+順水	ㄕㄨㄣˋ ㄕㄨㄟˇ	動	10640e7d7172	流れに乗る、川を下る	船の進む方向が水の流れと同じであること。	model:claude-opus-5-5	draft
+棒球	ㄅㄤˋ ㄑㄧㄡˊ	名	10652b8af8f6	野球、ベースボール	球技の一つ。試合では、出場選手は通常各チーム九人で、一試合は九回からなり、両チームが攻守を一度ずつ行って一回とする。九回が終わって得点の多い方が勝ちとなり、両チームの得点が同じであれば延長戦を行う。	model:claude-opus-5-5	draft
+不寒而慄	ㄅㄨˋ ㄏㄢˊ ㄦˊ ㄌㄧˋ	形	106697678ae0	身の毛がよだつ、ぞっとする、戦慄する	「不寒而慄」の「慄」は、典拠では「栗」となっている。「栗」は「慄」に通じる。寒くもないのに震えること。心の中の恐怖がきわまっていることを形容する。『史記』巻一二二・酷吏列伝・義縦に基づく。	model:claude-opus-5-5	draft
+瑩	ㄧㄥˊ	形	1067dbf811a3	透き通った、つややかな、澄みきった	透明で光沢があり、清らかであること。	model:claude-opus-5-5	draft
+鄙陋	ㄅㄧˇ ㄌㄡˋ	形	10689295a596	浅はかな、見識の狭い、無知な	見識が浅く薄っぺらであること。	model:claude-opus-5-5	draft
+兩	ㄌㄧㄤˇ	量	10699fe71344	両、テール	量詞。重さを計る単位。(1) メートル法では1キログラムが10公両に等しい。(2) 台湾の斤では1台斤が16台両に等しい。	model:claude-opus-5-5	draft
+電動玩具	ㄉㄧㄢˋ ㄉㄨㄥˋ ㄨㄢˊ ㄐㄩˋ	名	106aeb59c27f	テレビゲーム、ビデオゲーム、電動おもちゃ	広くは電気を動力源とするおもちゃを指し、狭くは大型のアーケードゲーム機やテレビゲーム機を指す。遊ぶ人はコントローラーで画面上の人物や図形を操作し、冒険や知恵比べの楽しさがある。	model:claude-opus-5-5	draft
+走	ㄗㄡˇ	形	106b1d785625	使い走りの、手先の、下働きの	人に使われる、こき使われる立場の。	model:claude-opus-5-5	draft
+鄙	ㄅㄧˇ	名	106dd7030625	辺鄙な地、郊外、僻地	郊外、都会から遠く離れた地域。	model:claude-opus-5-5	draft
+得道成仙	ㄉㄜˊ ㄉㄠˋ ㄔㄥˊ ㄒㄧㄢ	動	106e8ab99420	仙人になる、登仙する、得道して仙人となる	道家で、道術の修練を成就して仙人となることをいう。	model:claude-opus-5-5	draft
+訂約	ㄉㄧㄥˋ ㄩㄝ	動	106f5b99074c	契約を結ぶ、締約する、契約する	契約を取り結ぶこと。	model:claude-opus-5-5	draft
+曉	ㄒㄧㄠˇ	名	106fc1a2780e	夜明け、明け方、暁	空が明るくなったばかりの時分。	model:claude-opus-5-5	draft
+筆下	ㄅㄧˇ ㄒㄧㄚˋ	名	10735a2de85b	筆致、筆遣い	作者が文章や書画において表す全体的な作風と、その意味合い。	model:claude-opus-5-5	draft
+陽壽	ㄧㄤˊ ㄕㄡˋ	名	1075d2670fb1	寿命、天寿	人がこの世に生きている年数。	model:claude-opus-5-5	draft
+火籠	ㄏㄨㄛˇ ㄌㄨㄥˊ	名	107688f0b1e6	手あぶり、火鉢、行火	冬に暖を取るために用いる道具。	model:claude-opus-5-5	draft
+渺茫	ㄇㄧㄠˇ ㄇㄤˊ	形	1076dcbdd047	茫漠とした、果てしなくかすんだ、ぼんやりとした	景色が広々として果てしなく、ぼんやりとかすんではっきりしないさま。	model:claude-opus-5-5	draft
+閒散	ㄒㄧㄢˊ ㄙㄢˇ	形	107788dccd45	暇な、のんびりした、気楽な	暇で用事が少ないこと。	model:claude-opus-5-5	draft
+西潮	ㄒㄧ ㄔㄠˊ	名	1079709c9bc3	西潮	書名。民国の蒋夢麟の著で、三十四章からなる。散文体の雑記である。清末に西洋の風潮が東洋に及んだいきさつとその得失を記し、東西文化の違いを分析しており、深く考えさせられるところが多い。もとは英語で書かれ、民国四十六年（1957年）の改訂を経て初めて中国語訳が世に出た。	model:claude-opus-5-5	draft
+手忙腳亂	ㄕㄡˇ ㄇㄤˊ ㄐㄧㄠˇ ㄌㄨㄢˋ	形	10798a2e1e26	てんてこ舞いの、慌てふためいた、大わらわの	物事をするのに慌てふためき、段取りを失っているさまを形容する。語はおそらく『景徳伝灯録』巻十九「韶州雲門山文偃禅師」に基づく。また、非常に忙しいさまを形容することもある。	model:claude-opus-5-5	draft
+長頸鹿	ㄔㄤˊ ㄐㄧㄥˇ ㄌㄨˋ	名	1079a0f1a6ea	キリン、麒麟	動物名。哺乳綱偶蹄目キリン科。アフリカのサハラ以南の大部分の地域が原産。形はややシカに似て、脚と首がきわめて長く、視覚・聴覚ともに優れる。毛は淡黄色で、淡い褐色の斑点がある。群れで暮らし、平原や開けた灌木地帯に生息し、アカシア属の植物の葉を食べる。歩幅が大きく走るのが速く、性質はおとなしい。	model:claude-opus-5-5	draft
+升等	ㄕㄥ ㄉㄥˇ	動	1079bd88e254	昇級する、昇格する、等級が上がる	等級が上に進むこと。	model:claude-opus-5-5	draft
+一口	ㄧ ㄎㄡˇ	量	107b02fb9bf5	一人、家族一人	一人。	model:claude-opus-5-5	draft
+庫房	ㄎㄨˋ ㄈㄤˊ	名	107c25ff544f	倉庫、物置、蔵	物品を貯蔵しておく建物。	model:claude-opus-5-5	draft
+鄉試	ㄒㄧㄤ ㄕˋ	名	107e0e6a3407	郷試	科挙の時代に、各省で三年に一度行われた試験。合格者は「挙人」と呼ばれた。	model:claude-opus-5-5	draft
+戰果	ㄓㄢˋ ㄍㄨㄛˇ	名	1081784b0631	戦果	戦闘が終わったあとに得られた成果。	model:claude-opus-5-5	draft
+報戶口	ㄅㄠˋ ㄏㄨˋ ㄎㄡˇ	動	1082e4e4f092	戸籍の届け出をする、戸籍登録をする	戸籍を扱う役所で、身分や戸籍の登録手続きをする。	model:claude-opus-5-5	draft
+除溼	ㄔㄨˊ ㄕ	動	1083705f1f94	除湿する、湿気を取る	湿気や湿りを取り除く。	model:claude-opus-5-5	draft
+傳票	ㄔㄨㄢˊ ㄆㄧㄠˋ	名	1086b6ac2e2b	伝票、会計伝票	会計業務において、帳簿への記帳や帳簿の監査の証拠とする書類。	model:claude-opus-5-5	draft
+飛車	ㄈㄟ ㄔㄜ	名	1086e7333123	カージャンプ、車での空中飛越	車両で空中を飛び越える走り方。	model:claude-opus-5-5	draft
+省電	ㄕㄥˇ ㄉㄧㄢˋ	動	10884454a395	節電する、電気を節約する	電力の消費を減らす。	model:claude-opus-5-5	draft
+目擊者	ㄇㄨˋ ㄐㄧˊ ㄓㄜˇ	名	108aa6b7213a	目撃者	出来事が起こった経過を自分の目で見た人。	model:claude-opus-5-5	draft
+觸網	ㄔㄨˋ ㄨㄤˇ	動	108aea92c06e	ネットに触れる、タッチネットする	球技で、ボールや選手がネットに触れる。	model:claude-opus-5-5	draft
+代庖越俎	ㄉㄞˋ ㄆㄠˊ ㄩㄝˋ ㄗㄨˇ	動	108b741ab5e8	越権行為をする、他人の職分に手を出す、出しゃばる	「越俎代庖」に同じ。「越俎代庖」の項を参照。	model:claude-opus-5-5	draft
+除患未然	ㄔㄨˊ ㄏㄨㄢˋ ㄨㄟˋ ㄖㄢˊ	動	108ccada8a92	災いを未然に防ぐ、予防する	「防患未然」に同じ。「防患未然」の項を参照。	model:claude-opus-5-5	draft
+垂楊	ㄔㄨㄟˊ ㄧㄤˊ	名	108cd770135b	シダレヤナギ、柳	「柳樹」を参照。	model:claude-opus-5-5	draft
+客氣	ㄎㄜˋ ㄑㄧˋ	動	108d1cc8d3bb	遠慮する、謙遜する	へりくだった言葉を言い、へりくだった振る舞いをする。	model:claude-opus-5-5	draft
+鬥	ㄉㄡˋ	動	108d5b4a44bb	組み立てる、寄せ集める、組み合わせる	寄せ集めて組み合わせる。集めてまとめる。	model:claude-opus-5-5	draft
+埸	ㄧˋ	名	108dba77aed8	国境、辺境	国の境。辺境。	model:claude-opus-5-5	draft
+氣餒	ㄑㄧˋ ㄋㄟˇ	動	108e652de727	気落ちする、くじける、落胆する	闘志を失い、勇気と自信をなくす。	model:claude-opus-5-5	draft
+誤認	ㄨˋ ㄖㄣˋ	動	108f4bd741bb	誤認する、勘違いする、思い違いする	見誤る。誤ってそうだと思い込む。	model:claude-opus-5-5	draft
+血小板	ㄒㄧㄝˇ ㄒㄧㄠˇ ㄅㄢˇ	名	108fcdc5c152	血小板	血液中にある小型で不規則な形の細胞で、細胞核を持たない。正常な血液凝固に欠かせない成分であり、血液の凝固と血餅の収縮を助ける。体積は小さいが、数は非常に多い。	model:claude-opus-5-5	draft
+改頭換面	ㄍㄞˇ ㄊㄡˊ ㄏㄨㄢˋ ㄇㄧㄢˋ	動	1091483618a5	装いを変える、看板を掛け替える、生まれ変わる	衆生が六道を輪廻する中で絶えず姿形を変えながらも、その心識は変わらないことをいう。語は唐の寒山の「詩」其の二一二に出る。のちに「改頭換面」は、形式は変わっても実質は変わらないことのたとえとして用いられる。また、人が徹底的に変わり、生まれ変わって出直すという意味のたとえにも用いる。	model:claude-opus-5-5	draft
+免試	ㄇㄧㄢˇ ㄕˋ	動	1092efcefb53	試験を免除する、試験を免除される	試験を経る必要がない。	model:claude-opus-5-5	draft
+油庫	ㄧㄡˊ ㄎㄨˋ	名	10937f0df4c1	石油貯蔵庫、油槽所、油庫	石油製品を貯蔵する倉庫。	model:claude-opus-5-5	draft
+兼	ㄐㄧㄢ	動	109574998cc8	併せる、合わせて一つにする、兼ねる	二つのものを合わせて一つにする。	model:claude-opus-5-5	draft
+地平線	ㄉㄧˋ ㄆㄧㄥˊ ㄒㄧㄢˋ	名	1096cfc6e8b3	地平線、水平線	水平の方向を眺めたとき、海や陸地と空とが接してできる横の線。	model:claude-opus-5-5	draft
+鄙人	ㄅㄧˇ ㄖㄣˊ	代	1096d5709c02	小生、私め、拙者	辺鄙な田舎に住む人。見聞が広くないことから、のちに多く自分の謙称として用いられる。	model:claude-opus-5-5	draft
+飽經世故	ㄅㄠˇ ㄐㄧㄥ ㄕˋ ㄍㄨˋ	形	1097aec8adf3	世故に長けた、酸いも甘いも噛み分けた、世慣れた	世の中の移り変わりを味わい尽くし、世渡りの経験が豊かである。	model:claude-opus-5-5	draft
+芭樂	ㄅㄚ ㄌㄜˋ	名	1099edd254e3	グアバ、バンジロウ	番石榴（グアバ）の別名。	model:claude-opus-5-5	draft
+引領	ㄧㄣˇ ㄌㄧㄥˇ	動	109a40b399b5	案内する、率いる、導く	先に立って連れて行く。	model:claude-opus-5-5	draft
+當下	ㄉㄤ ㄒㄧㄚˋ	副	109ad0de80eb	即座に、その場で、ただちに	すぐに。ただちに。	model:claude-opus-5-5	draft
+輸精管	ㄕㄨ ㄐㄧㄥ ㄍㄨㄢˇ	名	109caab5aab8	精管、輸精管	雄の動物の生殖器官の一部。精液を送る筋肉性の細い管である。人体では、上端は精巣上体（副睾丸）につながり、下端は尿道に通じる。	model:claude-opus-5-5	draft
+容許	ㄖㄨㄥˊ ㄒㄩˇ	動	109e876797ab	許す、許容する、認める	許可する。	model:claude-opus-5-5	draft
+嫁禍	ㄐㄧㄚˋ ㄏㄨㄛˋ	動	109eaffe6f08	罪をなすりつける、責任を転嫁する、濡れ衣を着せる	罪や責任を他人に押しつける。	model:claude-opus-5-5	draft
+纏	ㄔㄢˊ	動	109f1173cc97	付きまとう、まとわりつく、しつこく困らせる	かき乱して邪魔をする。うるさく悩ます。	model:claude-opus-5-5	draft
+盲人摸象	ㄇㄤˊ ㄖㄣˊ ㄇㄛ ㄒㄧㄤˋ	動	10a019111f75	群盲象を評す、一部を見て全体を判断する	仏典の話で、盲人たちがそれぞれ触った象の体の異なる部分によって象を言い表したことから、一部分をもって全体を推し量り、真相を見抜けないことのたとえ。典拠は『大般涅槃経』巻三十。	model:claude-opus-5-5	draft
+同好	ㄊㄨㄥˊ ㄏㄠˋ	名	10a17eb080d1	同好の士、愛好家仲間、同好者	志や趣味を同じくする人。	model:claude-opus-5-5	draft
+舊	ㄐㄧㄡˋ	形	10a1f1c48a42	古い、使い古した、中古の	しばらくの間使われた。「新」の対。	model:claude-opus-5-5	draft
+過人	ㄍㄨㄛˋ ㄖㄣˊ	形	10a5bfefedec	人並み外れた、抜きん出た、人に優れた	一般の人を上回っている。	model:claude-opus-5-5	draft
+焚琴煮鶴	ㄈㄣˊ ㄑㄧㄣˊ ㄓㄨˇ ㄏㄜˋ	動	10a71c2eb324	殺風景なことをする、風流を解さない	琴を薪として燃やし、鶴を煮て食べる。俗っぽく無知な人がする、殺風景で趣のない行いのたとえ。	model:claude-opus-5-5	draft
+健朗	ㄐㄧㄢˋ ㄌㄤˇ	形	10a9a0931855	矍鑠とした、達者な、元気な	健康で丈夫である。	model:claude-opus-5-5	draft
+大贏家	ㄉㄚˋ ㄧㄥˊ ㄐㄧㄚ	名	10aa949ff4dc	最大の勝者、大勝者	同時に複数の優れた成績を勝ち取った人や団体。	model:claude-opus-5-5	draft
+閃	ㄕㄢˇ	動	10aae288ac2f	ひらめく、ちらりと現れる、さっと過ぎる	物事が突然現れてすばやく消え去る。	model:claude-opus-5-5	draft
+導熱	ㄉㄠˇ ㄖㄜˋ	動	10ab6a8153ad	熱を伝える、熱伝導する	熱エネルギーが温度の高い部分から低い部分へ伝わることを「導熱」という。	model:claude-opus-5-5	draft
+令	ㄌㄧㄥˋ	形	10abb939e93b	ご、令、お	敬語。他人の親族を敬って呼ぶのに用いる。	model:claude-opus-5-5	draft
+靡	ㄇㄧˊ	動	10abf471cad3	浪費する、無駄遣いする	浪費する。「糜」に通じる。	model:claude-opus-5-5	draft
+魷魚	ㄧㄡˊ ㄩˊ	名	10adb5d5575e	イカ	動物名。軟体動物門頭足綱。体は円錐形の肉質の外套膜からなる。外套膜が広がると水が体内に入り、縮むと頭の下部にある管状の漏斗から水が噴き出し、その噴射で生じる力によって前進する。触腕の吸盤で小型のイカ類、甲殻類や魚類を捕らえて食べる。危険に遭うと、肛門付近の墨袋から墨を吐き、その隙に逃れる。	model:claude-opus-5-5	draft
+疑犯	ㄧˊ ㄈㄢˋ	名	10add772568d	容疑者、被疑者	犯罪の嫌疑がある人。	model:claude-opus-5-5	draft
+芭蕾舞	ㄅㄚ ㄌㄟˇ ㄨˇ	名	10af02dd8c25	バレエ	ヨーロッパの古典舞踊劇の総称。十五世紀のイタリアの宮廷に起源を持つ、優雅で劇的な要素を帯びた舞踊である。つま先で踊る技巧を重んじ、動作によってさまざまな感情を表現する。（英語 ballet）	model:claude-opus-5-5	draft
+忿怒	ㄈㄣˋ ㄋㄨˋ	動	10af0e08d65e	憤る、怒る、腹を立てる	腹を立てる。怒りを発する。	model:claude-opus-5-5	draft
+百謀千計	ㄅㄞˇ ㄇㄡˊ ㄑㄧㄢ ㄐㄧˋ	副	10b0d8b60840	あらゆる手を尽くして、手を替え品を替え、策を尽くして	「千方百計」に同じ。「千方百計」の項を参照。	model:claude-opus-5-5	draft
+峰巒	ㄈㄥ ㄌㄨㄢˊ	名	10b46679a47f	連山、山並み、峰々	大小の山々を広く指す。	model:claude-opus-5-5	draft
+兩造	ㄌㄧㄤˇ ㄗㄠˋ	名	10b6e6d3da8b	両当事者、原告と被告	訴訟の双方、すなわち原告と被告。	model:claude-opus-5-5	draft
+蒸	ㄓㄥ	動	10b7545e4d3a	立ちのぼる、蒸発する	熱気が上昇する。	model:claude-opus-5-5	draft
+關卡	ㄍㄨㄢ ㄎㄚˇ	名	10b912507454	関所、検問所、税関の出入口	ある国や地域に入る際に、物品や証明書の検査、または徴税のために設けられた税関の出入口や臨時の検問所。	model:claude-opus-5-5	draft
+暴亂	ㄅㄠˋ ㄌㄨㄢˋ	名	10b9971f6953	暴動、騒乱	暴力や違法な行動によって引き起こされた騒乱。	model:claude-opus-5-5	draft
+施行	ㄕ ㄒㄧㄥˊ	動	10b9a89d8eac	施行する、実施する、実行する	執行する。実践する。	model:claude-opus-5-5	draft
+調頭寸	ㄉㄧㄠˋ ㄊㄡˊ ㄘㄨㄣˋ	動	10b9d86bff50	資金を工面する、金策する、資金を融通する	資金のやりくりのために、金を動かして調達する。	model:claude-opus-5-5	draft
+清秀	ㄑㄧㄥ ㄒㄧㄡˋ	形	10bba7bd3e90	清楚な、すっきりと美しい、端麗な	すがすがしく美しく、俗っぽくない。	model:claude-opus-5-5	draft
+開闊	ㄎㄞ ㄎㄨㄛˋ	形	10bc690880e5	広々とした、開けた	広く平らで、さえぎるものがない。	model:claude-opus-5-5	draft
+堂妹	ㄊㄤˊ ㄇㄟˋ	名	10bc8d80ea3d	従妹、いとこ	呼称。父の兄弟の娘のうち、自分より年下の者を呼ぶのに用いる。	model:claude-opus-5-5	draft
+看待	ㄎㄢˋ ㄉㄞˋ	動	10bd8f22c1ff	見なす、扱う、受け止める	見て、それに対処する。対応する。	model:claude-opus-5-5	draft
+外敵	ㄨㄞˋ ㄉㄧˊ	名	10bf88e5659c	外敵	外から侵入してくる敵。	model:claude-opus-5-5	draft
+講求	ㄐㄧㄤˇ ㄑㄧㄡˊ	動	10c3ce2ff052	重んじる、追求する、重視する	重視し、追い求める。	model:claude-opus-5-5	draft
+左	ㄗㄨㄛˇ	名	10c46d0ff7af	東、東方	地理上の位置で、南を向いたときの東側を指す。「右」の対。	model:claude-opus-5-5	draft
+勁	ㄐㄧㄥˋ	名	10c5e525d71d	力	体の力。	model:claude-opus-5-5	draft
+水性	ㄕㄨㄟˇ ㄒㄧㄥˋ	名	10c6a33b6a57	泳ぎの腕前、水泳の心得	泳ぐ技能。	model:claude-opus-5-5	draft
+俱樂部	ㄐㄩˋ ㄌㄜˋ ㄅㄨˋ	名	10c7c9a7977f	クラブ、倶楽部	社交、余暇、娯楽などの特定の目的を達するために組織された社会団体と、その使用する場所。多くは会員制で構成員を受け入れ、会員資格の制限はさまざまで、定期的に会費を納める必要があるものもある。（英語 club）	model:claude-opus-5-5	draft
+偈	ㄐㄧㄝˊ	形	10c7d4409527	勇ましい、雄々しい、たくましい	勇猛でたくましいさま。	model:claude-opus-5-5	draft
+鎖鏈	ㄙㄨㄛˇ ㄌㄧㄢˋ	名	10ca3b708426	鎖、チェーン、チェーンロック	鉄の輪をつなぎ連ねたもので、物に錠をかけるのに用いる鎖状のもの。	model:claude-opus-5-5	draft
+即	ㄐㄧˊ	形	10ca72e98db1	即座の、その場の、即時の	その時その場であること。	model:claude-opus-5-5	draft
+估量	ㄍㄨ ㄌㄧㄤˋ	動	10caef4becb4	推し量る、見積もる、見定める	よく見て、観察し推し量る。	model:claude-opus-5-5	draft
+曉	ㄒㄧㄠˇ	動	10cb50294290	知る、わかる、悟る	知っている。理解する。	model:claude-opus-5-5	draft
+農地	ㄋㄨㄥˊ ㄉㄧˋ	名	10cc8cb4fefe	農地、耕地	もっぱら耕作に用いる土地。	model:claude-opus-5-5	draft
+大快朵頤	ㄉㄚˋ ㄎㄨㄞˋ ㄉㄨㄛˇ ㄧˊ	動	10cc8e66bc07	舌鼓を打つ、たらふく食べる、存分に味わう	楽しそうに食べ物をかみしめるさまをいう。	model:claude-opus-5-5	draft
+腳步	ㄐㄧㄠˇ ㄅㄨˋ	名	10cd0b2fc61a	足取り、歩み、足並み	歩くときの足の動き。	model:claude-opus-5-5	draft
+生產力	ㄕㄥ ㄔㄢˇ ㄌㄧˋ	名	10cd326514ff	生産性、生産力	生産資源一単位あたりの生産効率。	model:claude-opus-5-5	draft
+線	ㄒㄧㄢˋ	名	10ce0f968598	線、境界線、ライン	へり。境界。	model:claude-opus-5-5	draft
+推磨	ㄊㄨㄟ ㄇㄛˋ	動	10ced64c8841	石臼を回す、臼をひく	石臼を押して回す。	model:claude-opus-5-5	draft
+嚴格	ㄧㄢˊ ㄍㄜˊ	形	10d1b50771ff	厳しい、厳格な	一定の基準を守り、決して寛大に扱わない。	model:claude-opus-5-5	draft
+送	ㄙㄨㄥˋ	動	10d2c09d2e41	送り出す、派遣する、差し向ける	行かせる。差し向ける。	model:claude-opus-5-5	draft
+征服	ㄓㄥ ㄈㄨˊ	動	10d2f352822b	征服する、打ち勝つ、克服する	戦って勝つ。困難などを乗り越える。	model:claude-opus-5-5	draft
+公平	ㄍㄨㄥ ㄆㄧㄥˊ	形	10d3831dfacf	公平な、公正な	一方にかたよらず、私心がない。	model:claude-opus-5-5	draft
+管路	ㄍㄨㄢˇ ㄌㄨˋ	名	10d548a66b4b	管路、パイプライン、配管	金属、プラスチック、セメントなどの材料で作られた管で、大量の物質を遠くへ輸送または排出するための通り道。天然ガス、水、石油、泥漿などを送り、電力や電話も管路を利用して伝送される。	model:claude-opus-5-5	draft
+空白	ㄎㄨㄥˋ ㄅㄞˊ	名	10d5f6252d35	余白、空欄、空白	紙の上で埋められていない部分。	model:claude-opus-5-5	draft
+安步當車	ㄢ ㄅㄨˋ ㄉㄤ ㄐㄩ	動	10d8e010463a	車に乗らずゆったり歩く、清貧に甘んじる	ゆったりと落ち着いて歩き、それを車に乗ることの代わりとする。貧しく低い身分に甘んじてそれを楽しむことのたとえ。語は『戦国策』斉策四に出る。のちに「安歩当車」は、態度がゆったりとして落ち着いているさまを形容するのに用いられる。	model:claude-opus-5-5	draft
+耳福	ㄦˇ ㄈㄨˊ	名	10d9b7fcd6dc	耳の保養、耳の幸せ	美しい音楽や講演などを聞いて楽しむことのできる幸せ。	model:claude-opus-5-5	draft
+一念之錯	ㄧ ㄋㄧㄢˋ ㄓ ㄘㄨㄛˋ	名	10da48cbd644	一瞬の心得違い、魔が差すこと、一時の過ち	「一念之差」に同じ。「一念之差」の項を参照。	model:claude-opus-5-5	draft
+羞愧	ㄒㄧㄡ ㄎㄨㄟˋ	形	10db5b2debd8	恥ずかしい、面目ない、きまりが悪い	恥ずかしく、面目ない。	model:claude-opus-5-5	draft
+滿臉通紅	ㄇㄢˇ ㄌㄧㄢˇ ㄊㄨㄥ ㄏㄨㄥˊ	形	10dbaed82b55	顔を真っ赤にした、赤面した	顔全体が真っ赤になる。恥ずかしがったり酒に酔ったりしたさまを形容する。	model:claude-opus-5-5	draft
+躡手躡腳	ㄋㄧㄝˋ ㄕㄡˇ ㄋㄧㄝˋ ㄐㄧㄠˇ	形	10dd726d3eef	抜き足差し足の、忍び足の、こっそりとした	手足の動きを軽くして歩き、物音を立てないよう用心して行動するさま。	model:claude-opus-5-5	draft
+躲閃	ㄉㄨㄛˇ ㄕㄢˇ	動	10dd953d513a	身をかわす、よける、避ける	体を横に向けてよける。	model:claude-opus-5-5	draft
+靠背	ㄎㄠˋ ㄅㄟˋ	名	10dd968dc896	背もたれ	椅子の背。	model:claude-opus-5-5	draft
+禱詞	ㄉㄠˇ ㄘˊ	名	10df7657c4bd	祈りの言葉、祈祷文	神に祈るときに心の中で唱える言葉。	model:claude-opus-5-5	draft
+首為屈指	ㄕㄡˇ ㄨㄟˊ ㄑㄩ ㄓˇ	形	10dfdee22a12	屈指の、随一の、指折りの	「首屈一指」に同じ。「首屈一指」の項を参照。	model:claude-opus-5-5	draft
+麻將	ㄇㄚˊ ㄐㄧㄤˋ	名	10e06bf07a2f	麻雀、マージャン	牌を使う遊戯の一種。牌は全部で百四十四枚あり、そのうち八枚は花牌である。四人で遊び、娯楽とするほか、賭博にも用いられる。	model:claude-opus-5-5	draft
+夫子	ㄈㄨ ㄗˇ	名	10e082e983d8	夫、旦那様、主人	妻が夫を敬って呼ぶ語。	model:claude-opus-5-5	draft
+翻天作地	ㄈㄢ ㄊㄧㄢ ㄗㄨㄛˋ ㄉㄧˋ	名	10e1b04d6b98	天地がひっくり返るほどの変化、激変、大変動	「天翻地覆」と同じ。「天翻地覆」の項を参照。	model:claude-opus-5-5	draft
+摘星	ㄓㄞ ㄒㄧㄥ	動	10e457b0629e	スターになる、スターの座をつかむ	スターになることのたとえ。	model:claude-opus-5-5	draft
+現場	ㄒㄧㄢˋ ㄔㄤˇ	副	10e60d8ee25e	その場で、現場で、生で	その場で。まさにその時、その場所において。	model:claude-opus-5-5	draft
+泯沒	ㄇㄧㄣˇ ㄇㄛˋ	動	10e623680430	消え失せる、消滅する、失われる	消滅する。消えてなくなる。	model:claude-opus-5-5	draft
+鈉	ㄋㄚˋ	名	10e6cdc708dc	ナトリウム	化学元素の一つ。元素記号はNa。銀白色の金属で、柔らかく延性・展性がある。空気中では非常に酸化しやすいため、石油中に貯蔵する必要がある。主に食塩のような化合物の形で存在する。還元剤や熱交換媒体にも用いられ、用途は非常に広い。	model:claude-opus-5-5	draft
+授徒	ㄕㄡˋ ㄊㄨˊ	動	10e6fbf3e212	弟子をとる、門弟に教える、教授する	学生を受け入れて、学問や技芸を教え授ける。	model:claude-opus-5-5	draft
+知覺	ㄓ ㄐㄩㄝˊ	動	10e7d6a69233	気づく、察知する、知る	知る。気づく。	model:claude-opus-5-5	draft
+乳	ㄖㄨˇ	形	10e83cc57241	生まれたばかりの、幼い	生まれたばかりの。	model:claude-opus-5-5	draft
+老人	ㄌㄠˇ ㄖㄣˊ	名	10ead3f12457	老人、高齢者、お年寄り	年老いた人。	model:claude-opus-5-5	draft
+掙扎	ㄓㄥ ㄓㄚˊ	動	10ec1203e479	葛藤する、思い悩む、迷う	ひどくためらい、なかなか決められないさまをいう。	model:claude-opus-5-5	draft
+臚	ㄌㄨˊ	形	10ed20923b2d	伝えられた、語り伝えられた	伝え広められた。語り伝えられた。	model:claude-opus-5-5	draft
+祭典	ㄐㄧˋ ㄉㄧㄢˇ	名	10ef6bf675c1	祭儀、祭礼、祭典	神や祖先を祭る儀式・式典。	model:claude-opus-5-5	draft
+腦筋	ㄋㄠˇ ㄐㄧㄣ	名	10ef8b5af42e	頭、頭脳、知恵	記憶・想像・理解・思考などの能力。	model:claude-opus-5-5	draft
+華美	ㄏㄨㄚˊ ㄇㄟˇ	形	10f2db44b055	華やかで美しい、華麗な、きらびやかな	光り輝いて美しい。	model:claude-opus-5-5	draft
+瞞天過海	ㄇㄢˊ ㄊㄧㄢ ㄍㄨㄛˋ ㄏㄞˇ	形	10f33968d6af	巧妙に人を欺く、まんまと人をだます	人をだます手口が非常に巧妙であるさまをいう。	model:claude-opus-5-5	draft
+昵	ㄋㄧˋ	動	10f33d0c18ff	親しむ、なじむ、親しく近づく	親しく近づく。「暱」に通じる。	model:claude-opus-5-5	draft
+辯白	ㄅㄧㄢˋ ㄅㄞˊ	動	10f37b8ff44b	弁明する、釈明する、申し開きをする	事実や理由を説明する。	model:claude-opus-5-5	draft
+電動	ㄉㄧㄢˋ ㄉㄨㄥˋ	形	10f4a8b8293c	電動の、電気で動く	電力を利用して作動・駆動する。	model:claude-opus-5-5	draft
+庚	ㄍㄥ	名	10f6b2dcd9d5	かのえ、庚	十干の第七番目。	model:claude-opus-5-5	draft
+批	ㄆㄧ	動	10f70cf8924f	批評する、判断する、論評する	判断する。論評する。	model:claude-opus-5-5	draft
+新知	ㄒㄧㄣ ㄓ	名	10f7ca90239b	新しい知識、新知識、最新情報	新しい知識や情報。	model:claude-opus-5-5	draft
+公制	ㄍㄨㄥ ㄓˋ	名	10f95192627d	メートル法	度量衡制度の一つ。十進法を採り、1メートル・1キログラム・1リットルをそれぞれ長さ・重さ・容積の基本単位とする。フランスで創始され、現在では国際的に通用する計量制度となっている。例えば、メートル法では1メートルは100センチメートルに等しい。	model:claude-opus-5-5	draft
+雪車	ㄒㄩㄝˇ ㄔㄜ	名	10fa05541983	ボブスレー、ボブスレーのそり	ボブスレー競技で用いる用具。そりのランナー（すなわちブレード）の全長は2人乗りが2.7メートル、4人乗りが3.8メートルで、幅は中心から両側へそれぞれ0.67メートルである。	model:claude-opus-5-5	draft
+陪襯	ㄆㄟˊ ㄔㄣˋ	名	10fa4e30822c	引き立て役、添え物、脇役	主となるものを引き立てるために用いる事物を「陪襯」という。	model:claude-opus-5-5	draft
+憑證	ㄆㄧㄥˊ ㄓㄥˋ	名	10fa9ca2cdbb	証拠、証明、裏付け	証明とすることのできる事物。	model:claude-opus-5-5	draft
+怵	ㄔㄨˋ	動	10fab9b67c21	怖がらせる、恐れさせる、おびえさせる	恐れさせる。怖がらせる。	model:claude-opus-5-5	draft
+遺孤	ㄧˊ ㄍㄨ	名	10faecbfb27e	遺児、孤児、忘れ形見	両親がともに亡くなった後に残された孤児。	model:claude-opus-5-5	draft
+海員	ㄏㄞˇ ㄩㄢˊ	名	10fb0b7cf922	船員、船乗り、海員	海を行く船舶で働く人員の総称。	model:claude-opus-5-5	draft
+交涉	ㄐㄧㄠ ㄕㄜˋ	動	10fc1f23d90a	交渉する、話し合う、掛け合う	問題を解決するために互いに協議する。	model:claude-opus-5-5	draft
+蓄精養銳	ㄒㄩˋ ㄐㄧㄥ ㄧㄤˇ ㄖㄨㄟˋ	動	10fc20968267	英気を養う、鋭気を蓄える、力を蓄える	「養精蓄銳」と同じ。「養精蓄銳」の項を参照。	model:claude-opus-5-5	draft
+年少	ㄋㄧㄢˊ ㄕㄠˋ	形	10fd3f6913d6	若い、年若い	年が若く、年齢がまだ多くない。	model:claude-opus-5-5	draft
+跳表	ㄊㄧㄠˋ ㄅㄧㄠˇ	名	10feac500a06	メーター、計量器、料金メーター	度数や走行距離を記録する装置。水道・電気のメーターやタクシーのメーターなど。	model:claude-opus-5-5	draft
+當時	ㄉㄤ ㄕˊ	名	110293e3178f	当時、その時、あの頃	以前。その時。	model:claude-opus-5-5	draft
+氣息奄奄	ㄑㄧˋ ㄒㄧˊ ㄧㄢ ㄧㄢ	形	1102fb3cd92c	虫の息の、息も絶え絶えな、瀕死の	「奄奄一息」と同じ。「奄奄一息」の項を参照。	model:claude-opus-5-5	draft
+劈頭	ㄆㄧ ㄊㄡˊ	副	110442fffbe6	真っ向から、頭からまともに	頭の真上から。頭にまともに向かって。	model:claude-opus-5-5	draft
+婉謝	ㄨㄢˇ ㄒㄧㄝˋ	動	1105083a279b	婉曲に断る、丁重に辞退する、やんわり断る	婉曲に断る。	model:claude-opus-5-5	draft
+剛毅	ㄍㄤ ㄧˋ	形	1105193f6e8f	剛毅な、意志の強い、気丈な	気性が強く、意志が固くて屈しない。	model:claude-opus-5-5	draft
+郵電	ㄧㄡˊ ㄉㄧㄢˋ	名	1105dde52d29	郵便と電信、郵政と電気通信	郵政と電信を指す。	model:claude-opus-5-5	draft
+裝修	ㄓㄨㄤ ㄒㄧㄡ	動	1107138e1b3b	改装する、内装工事をする、リフォームする	装飾し、修繕する。	model:claude-opus-5-5	draft
+神工鬼斧	ㄕㄣˊ ㄍㄨㄥ ㄍㄨㄟˇ ㄈㄨˇ	形	110814010de6	神業のような、人間業とは思えない、精巧極まる	「鬼斧神工」と同じ。「鬼斧神工」の項を参照。	model:claude-opus-5-5	draft
+安撫	ㄢ ㄈㄨˇ	動	11085841f906	なだめる、慰める、落ち着かせる	落ち着かせ、慰める。	model:claude-opus-5-5	draft
+用法	ㄩㄥˋ ㄈㄚˇ	名	110913c37104	使い方、用法、使用法	使用する方法。	model:claude-opus-5-5	draft
+慶	ㄑㄧㄥˋ	名	11094d40079e	慶事、祝い事、めでたい事	祝うに値する出来事。	model:claude-opus-5-5	draft
+卞	ㄅㄧㄢˋ	形	110956a0e013	せっかちな、短気な、性急な	気性がせっかちである。	model:claude-opus-5-5	draft
+效勞	ㄒㄧㄠˋ ㄌㄠˊ	動	11095fb67644	尽力する、力を尽くす、お役に立つ	力を尽くす。奉仕する。	model:claude-opus-5-5	draft
+歛襟危坐	ㄌㄧㄢˋ ㄐㄧㄣ ㄨㄟˊ ㄗㄨㄛˋ	動	110a0cc30563	居住まいを正す、襟を正して座る、端座する	「正襟危坐」と同じ。「正襟危坐」の項を参照。	model:claude-opus-5-5	draft
+上賓	ㄕㄤˋ ㄅㄧㄣ	名	110d4ccee157	上客、賓客、大切な客	貴賓。重んじられる客。	model:claude-opus-5-5	draft
+厚薄	ㄏㄡˋ ㄅㄛˊ	名	110f8cc0de4d	多寡、親疎、情の厚さ	多いか少ないか。親しいか疎遠か。	model:claude-opus-5-5	draft
+改觀	ㄍㄞˇ ㄍㄨㄢ	動	11113b30f94d	見方が変わる、考えを改める、見直す	もとの見方を変える。	model:claude-opus-5-5	draft
+剛	ㄍㄤ	副	11113d984b23	…したばかり、ついさっき、たった今	状況や行動が少し前に起きたばかりであることを表す。	model:claude-opus-5-5	draft
+以鄰為壑	ㄧˇ ㄌㄧㄣˊ ㄨㄟˊ ㄏㄨㄛˋ	動	1113e4dfccf3	災いを他人に押しつける、他人を犠牲にする	隣国を洪水のはけ口となる谷として扱う。《孟子・告子下》の語に基づく。のちに「以鄰為壑」で、困難や災いを他人に押しつけることのたとえとする。	model:claude-opus-5-5	draft
+蓋章	ㄍㄞˋ ㄓㄤ	動	1114c8bff5f2	判を押す、捺印する、押印する	証拠とするために印章を押す。	model:claude-opus-5-5	draft
+謹嚴	ㄐㄧㄣˇ ㄧㄢˊ	形	11159335e08b	厳密な、謹厳な、緻密な	慎重で厳密である。	model:claude-opus-5-5	draft
+偷偷的	ㄊㄡ ㄊㄡ ˙ㄉㄜ	副	111789a53bd8	こっそり、ひそかに、内緒で	人に知られないように。ひそかに。	model:claude-opus-5-5	draft
+及時	ㄐㄧˊ ㄕˊ	動	11182e2d7e2a	時機を逃さない、機をとらえる、時を失わない	時機をしっかりとらえる。	model:claude-opus-5-5	draft
+央求	ㄧㄤ ㄑㄧㄡˊ	動	111a31b53645	せがむ、懇願する、頼み込む	懇願する。頼み求める。	model:claude-opus-5-5	draft
+峭立	ㄑㄧㄠˋ ㄌㄧˋ	形	111a80960e61	切り立った、険しい、そそり立つ	山の壁面が切り立って険しい。	model:claude-opus-5-5	draft
+訂立	ㄉㄧㄥˋ ㄌㄧˋ	動	111ac15b0cdb	締結する、取り決める、制定する	契約などを取り交わす。また、規則などを定める。	model:claude-opus-5-5	draft
+鳳尾草	ㄈㄥˋ ㄨㄟˇ ㄘㄠˇ	名	111bf4b9dd94	イノモトソウ	植物の名。イノモトソウ科イノモトソウ属の多年生常緑草本。根茎は短く、横に這い、褐色で線形の鱗片に覆われる。葉は束生し、葉柄は細長く、二回羽状複葉で、最も下の羽片は数片に分裂し、縁は鋸歯状である。赤痢を治療する効能がある。	model:claude-opus-5-5	draft
+電匯	ㄉㄧㄢˋ ㄏㄨㄟˋ	名	111bfaf4125e	電信送金、電信為替	送金者が郵便局や取引銀行に依頼し、電信によってその支店や代理銀行に通知させ、送金額を受取人の口座に入金させる送金方法。現在では各銀行がコンピューターのオンライン処理を採用しているため、この業務はより便利かつ迅速になった。また、電信によって取り扱われる為替送金をも指す。	model:claude-opus-5-5	draft
+急切	ㄐㄧˊ ㄑㄧㄝˋ	形	111d924981e0	性急な、切迫した、切実な	差し迫って急を要する。	model:claude-opus-5-5	draft
+耳目	ㄦˇ ㄇㄨˋ	名	111ea027cf2b	密偵、間者、スパイ	人に代わって情報を探り出す者。	model:claude-opus-5-5	draft
+產物保險	ㄔㄢˇ ㄨˋ ㄅㄠˇ ㄒㄧㄢˇ	名	11204a569603	損害保険、財産保険	財産（動産および不動産を含む）を保険の目的とする保険。火災保険・海上保険・陸上航空保険・責任保険・保証保険、および主務官庁の認可を受けたその他の財産保険を含む。	model:claude-opus-5-5	draft
+德政	ㄉㄜˊ ㄓㄥˋ	名	11208b7f610e	善政	人民の利益となる政治上の施策。	model:claude-opus-5-5	draft
+東床嬌婿	ㄉㄨㄥ ㄔㄨㄤˊ ㄐㄧㄠ ㄒㄩˋ	名	1121bdbf6c7a	娘婿、婿殿	「坦腹東床」と同じ。「坦腹東床」の項を参照。	model:claude-opus-5-5	draft
+柔道	ㄖㄡˊ ㄉㄠˋ	名	11241003e8ee	柔道	武術の競技の一つ。体で相手を押さえ込み、動けなくする格闘の技。嘉納治五郎が伝統的な柔術を改良して発展させたもの。攻防において柔よく剛を制し、剛柔を兼ね備えることを特徴とするため、この名がある。	model:claude-opus-5-5	draft
+署	ㄕㄨˋ	動	112429e45363	代理を務める、職務を代行する、署理する	ある職務を一時的に代行する、または試みに務める。	model:claude-opus-5-5	draft
+狀元	ㄓㄨㄤˋ ㄩㄢˊ	名	1124d6a36aae	状元、首席、トップ合格者	昔の科挙の制度で、殿試に第一位で及第した者。現在では各種の試験や選抜における第一位の者を広く指す。	model:claude-opus-5-5	draft
+邦	ㄅㄤ	名	112502bd33fe	国、邦、国家	広く国家をいう。	model:claude-opus-5-5	draft
+圓夢	ㄩㄢˊ ㄇㄥˋ	動	1125aeeffafa	夢判断をする、夢を解く、夢占いをする	夢のお告げの吉凶を解き明かす。	model:claude-opus-5-5	draft
+投機	ㄊㄡˊ ㄐㄧ	形	11283c61b245	気が合う、話が合う、意気投合した	意見が互いに合う。	model:claude-opus-5-5	draft
+噌	ㄘㄥ	動	112d1ec1fb85	叱りつける、どなりつける、叱責する	叱責する。ののしって叱る。	model:claude-opus-5-5	draft
+直	ㄓˊ	形	112df948ac93	縦の、垂直の	垂直方向になっている。「橫」（横）に対する。	model:claude-opus-5-5	draft
+對獎	ㄉㄨㄟˋ ㄐㄧㄤˇ	動	112e8f0294a7	当選番号を照合する、当たりを確かめる	控えの券と、懸賞企画で発表された当選番号とを照らし合わせる。	model:claude-opus-5-5	draft
+開課	ㄎㄞ ㄎㄜˋ	動	112f38a5fb86	授業が始まる、開講する	学校で授業が始まる。	model:claude-opus-5-5	draft
+年利	ㄋㄧㄢˊ ㄌㄧˋ	名	11311d04b007	年利、年利息	一年単位で計算する利息。	model:claude-opus-5-5	draft
+撤換	ㄔㄜˋ ㄏㄨㄢˋ	動	11343a42a6f5	更迭する、交代させる、取り替える	入れ替える。取り替える。	model:claude-opus-5-5	draft
+球根	ㄑㄧㄡˊ ㄍㄣ	名	113577b0d534	球根	植物の、肥大した各種の地下茎や根の総称。	model:claude-opus-5-5	draft
+涓滴歸公	ㄐㄩㄢ ㄉㄧ ㄍㄨㄟ ㄍㄨㄥ	動	11363c5e5277	一銭も私しない、公金を清廉に扱う	「涓」は細い流れの水。「涓滴」は水のしずくで、ごくわずかな金銭や物品のたとえ。「涓滴歸公」は、たとえごくわずかな金銭や物品であっても公に納めることをいい、人柄が清廉であることを形容する。語は《清史稿・巻二十・文宗紀》に出るともいう。	model:claude-opus-5-5	draft
+存貨	ㄘㄨㄣˊ ㄏㄨㄛˋ	名	11382cf77cd7	在庫、ストック、在庫品	蓄えてある商品。	model:claude-opus-5-5	draft
+痀	ㄐㄩ	形	113871ac569d	背中の曲がった、腰の曲がった	「痀僂」を参照。	model:claude-opus-5-5	draft
+懈怠	ㄒㄧㄝˋ ㄉㄞˋ	形	1138a0e68273	怠惰な、だらけた、怠慢な	だらけていて勤勉でない。	model:claude-opus-5-5	draft
+八拜定交	ㄅㄚ ㄅㄞˋ ㄉㄧㄥˋ ㄐㄧㄠ	名	1138e08c035c	義兄弟の契り、義兄弟	「八拜之交」と同じ。「八拜之交」の項を参照。	model:claude-opus-5-5	draft
+大爆冷門	ㄉㄚˋ ㄅㄠˋ ㄌㄥˇ ㄇㄣˊ	動	113a0b46d14a	大番狂わせが起こる、番狂わせになる	まったく予想外の結果になる。	model:claude-opus-5-5	draft
+陽春	ㄧㄤˊ ㄔㄨㄣ	形	113c2cebb021	素の、シンプルな、オプションなしの	何の添加物や付属品もないさまをいう。	model:claude-opus-5-5	draft
+霸王	ㄅㄚˋ ㄨㄤˊ	名	113cbf6ebe78	覇王	覇者に対する尊称。	model:claude-opus-5-5	draft
+瓣	ㄅㄢˋ	名	113da5949154	花びら、花弁	花の一片一片。	model:claude-opus-5-5	draft
+有功	ㄧㄡˇ ㄍㄨㄥ	動	113df342280c	功績を挙げる、手柄を立てる、功がある	勲功や功労がある。	model:claude-opus-5-5	draft
+一切從簡	ㄧ ㄑㄧㄝˋ ㄘㄨㄥˊ ㄐㄧㄢˇ	動	113e331a42d2	万事簡素にする、簡略に済ませる	すべてに最も簡単な形式を用いる。	model:claude-opus-5-5	draft
+卓見	ㄓㄨㄛˊ ㄐㄧㄢˋ	名	113f10bc6a80	卓見、優れた見識、高見	きわめて優れた見解。	model:claude-opus-5-5	draft
+當日	ㄉㄤ ㄖˋ	名	113f190178f1	即日、当日、その日のうち	即日。その日のうち。	model:claude-opus-5-5	draft
+疾風	ㄐㄧˊ ㄈㄥ	名	11400867824b	強風	気象学で、風力7の風をいう。	model:claude-opus-5-5	draft
+大費脣舌	ㄉㄚˋ ㄈㄟˋ ㄔㄨㄣˊ ㄕㄜˊ	動	1140213a2f5f	言葉を尽くす、口を酸っぱくする、さんざん説得する	多くの言葉を費やす。力を尽くして人を説得することをいう。	model:claude-opus-5-5	draft
+布道	ㄅㄨˋ ㄉㄠˋ	動	11407030fbfe	布教する、伝道する、説教する	宣教師や牧師などが人々に教義を広め説くことをいう。	model:claude-opus-5-5	draft
+主人	ㄓㄨˇ ㄖㄣˊ	名	11414d61d6a7	ホスト、主催者、もてなし役	主人役となって客をもてなす人。客に対していう。	model:claude-opus-5-5	draft
+甕中捉鱉	ㄨㄥˋ ㄓㄨㄥ ㄓㄨㄛ ㄅㄧㄝ	動	114159abfa7a	袋のねずみを捕らえる、たやすく手に入れる	手を伸ばせばすぐ得られ、確実に見込みがあることのたとえ。	model:claude-opus-5-5	draft
+涔	ㄘㄣˊ	形	114277ee49ae	とめどなく流れる、だらだらと流れる	絶え間なく流れ落ちるさま。	model:claude-opus-5-5	draft
+調兵遣將	ㄉㄧㄠˋ ㄅㄧㄥ ㄑㄧㄢˇ ㄐㄧㄤˋ	動	114322b8cd44	兵を動かす、人員を配置する、采配を振る	兵士を動員し、将軍を任命して派遣する。広く人員を配置することをいう。	model:claude-opus-5-5	draft
+繪圖	ㄏㄨㄟˋ ㄊㄨˊ	動	11443cc771e1	製図する、作図する、図面を描く	幾何学や設計・工事などの図形を描く。	model:claude-opus-5-5	draft
+細事	ㄒㄧˋ ㄕˋ	名	11473a8d0022	些事、雑事、つまらない事	こまごまとした取るに足りない事柄。	model:claude-opus-5-5	draft
+最	ㄗㄨㄟˋ	名	1147dc38b53f	最たるもの、一番、ナンバーワン	極みに位置する事物。	model:claude-opus-5-5	draft
+秋色	ㄑㄧㄡ ㄙㄜˋ	名	114904cdd9bd	秋色、秋景色、秋の気配	秋の景色。	model:claude-opus-5-5	draft
+人望所歸	ㄖㄣˊ ㄨㄤˋ ㄙㄨㄛˇ ㄍㄨㄟ	形	114961714344	衆望を担う、人望が集まる、人望の厚い	「衆望所帰」に同じ。「衆望所帰」の項を参照。	model:claude-opus-5-5	draft
+合用	ㄏㄜˊ ㄩㄥˋ	動	11499f53414c	共用する、共同で使う	共同で使用する。	model:claude-opus-5-5	draft
+表露	ㄅㄧㄠˇ ㄌㄨˋ	動	1149e09a765f	表す、表に出す、あらわにする	自然に表に出る、示す。	model:claude-opus-5-5	draft
+愛心	ㄞˋ ㄒㄧㄣ	名	114a0a60257c	思いやり、愛情、慈愛の心	人を気遣い慈しむ心。	model:claude-opus-5-5	draft
+回門	ㄏㄨㄟˊ ㄇㄣˊ	名	114a0b344141	里帰り、里開き	女性が嫁いだのち、初めて夫と共に実家へ帰り、目上の人や親類・知人に挨拶をする風習。	model:claude-opus-5-5	draft
+有為	ㄧㄡˇ ㄨㄟˊ	形	114a7028a2b1	有為な、有能な、将来有望な	有能で、事を成し遂げる力がある。	model:claude-opus-5-5	draft
+模式	ㄇㄛˊ ㄕˋ	名	114b5597ed5c	モデル、方式、パターン	物事を処理するやり方。	model:claude-opus-5-5	draft
+闈	ㄨㄟˊ	名	114c01cc583b	試験場、科挙の試験場、貢院	科挙の時代の試験会場。	model:claude-opus-5-5	draft
+悲觀主義	ㄅㄟ ㄍㄨㄢ ㄓㄨˇ ㄧˋ	名	114c34816b54	悲観主義、ペシミズム、厭世主義	この世には苦しみがあって楽しみはなく、悪があって善はなく、苦しみと悪が喜びと楽しみを上回るとする主義。あらゆる事物の本質は悪であり、死によってのみ解脱が得られると主張し、人生の価値を否定する。楽観主義に対していう。ドイツのショーペンハウアー（Schopenhauer）がこの主義の典型的な代表者である。	model:claude-opus-5-5	draft
+寫意	ㄒㄧㄝˇ ㄧˋ	形	114ccbb6eb16	気ままな、くつろいだ、心地よい	のびのびとして自由気ままで、心地よく満ち足りている。	model:claude-opus-5-5	draft
+奈何橋	ㄋㄞˋ ㄏㄜˊ ㄑㄧㄠˊ	名	114ce1397cf0	奈何橋、三途の川の橋	伝説で、この世とあの世の間にあるとされる橋で、渡るのが非常に難しいことから「奈何橋（いかんともしがたい橋）」と呼ばれる。仏家では、この橋を渡れば生まれ変わることができるとする。民間の言い伝えでは、この橋を渡るとこの世を離れ、本当に地獄に入るとされる。	model:claude-opus-5-5	draft
+譯者	ㄧˋ ㄓㄜˇ	名	114d21cd30f2	訳者、翻訳者、通訳者	文字による著作、言語、手話を翻訳する人。	model:claude-opus-5-5	draft
+窘態百出	ㄐㄩㄥˇ ㄊㄞˋ ㄅㄞˇ ㄔㄨ	形	114d96c85eb8	醜態をさらす、失態続きの、しどろもどろ	人がたびたび醜態をさらし、ひどく決まりが悪い様子を形容する。	model:claude-opus-5-5	draft
+矮人一截	ㄞˇ ㄖㄣˊ ㄧ ㄐㄧㄝˊ	動	114e0367e644	人に引けを取る、見劣りする、一段劣る	他人と比べて一段の差がある。	model:claude-opus-5-5	draft
+饕餮	ㄊㄠ ㄊㄧㄝˋ	名	1153ba4ed9c2	食いしん坊、大食漢、大食らい	食い意地の張った人のたとえ。	model:claude-opus-5-5	draft
+合	ㄏㄜˊ	動	11540ae2e327	合う、かなう、適合する	一致する、背かない。	model:claude-opus-5-5	draft
+試管	ㄕˋ ㄍㄨㄢˇ	名	1154798b5a72	試験管	化学実験器具の一種。円柱形のガラス管で、一端が開口し、もう一端は半球形に閉じている。さまざまな口径や長さの規格があり、耐食性が強い。	model:claude-opus-5-5	draft
+氐	ㄉㄧ	名	1155ce36ce47	氐、氐族	中国古代の少数民族の一つ。殷・周から魏晋南北朝の時代にかけて、現在の中国大陸の陝西・甘粛・四川一帯に分布していた。氐族は東晋の時代に前秦・後涼などの国を建てた。	model:claude-opus-5-5	draft
+褪色	ㄊㄨㄣˋ ㄙㄜˋ	動	1157be436fba	色あせる、退色する、褪色する	「退色」を参照。	model:claude-opus-5-5	draft
+黑死病	ㄏㄟ ㄙˇ ㄅㄧㄥˋ	名	1159504c9e83	黒死病、ペスト	「鼠疫」を参照。	model:claude-opus-5-5	draft
+硼砂	ㄆㄥˊ ㄕㄚ	名	11598c83aa87	ホウ砂、硼砂	ホウ酸の水溶液を炭酸ナトリウムで中和して得られる白色または無色の結晶で、天然に産するものもある。防腐剤として、また光学ガラス・医薬品・溶接用フラックス・試薬などの製造によく用いられる。	model:claude-opus-5-5	draft
+炒股票	ㄔㄠˇ ㄍㄨˇ ㄆㄧㄠˋ	動	115a222d1a44	株の投機をする、株を転がす、株で儲ける	投機的な気持ちで株を売買し、そこから利益を得ようとする行為。	model:claude-opus-5-5	draft
+羅漢	ㄌㄨㄛˊ ㄏㄢˋ	名	115c5e936e15	羅漢、阿羅漢	小乗仏教で修行によって到達する悟りの位。一般には釈迦に従って修行し悟りを得た弟子を指す。	model:claude-opus-5-5	draft
+發明	ㄈㄚ ㄇㄧㄥˊ	名	115ce8af79bd	独創的な見解、新説、創見	独創性のある見解や解明。	model:claude-opus-5-5	draft
+伍	ㄨˇ	名	115d30c766d8	伍	姓。	model:claude-opus-5-5	draft
+合不攏嘴	ㄏㄜˊ ㄅㄨˋ ㄌㄨㄥˇ ㄗㄨㄟˇ	動	115d5d38ea6d	口が閉まらない、開いた口が塞がらない、笑いが止まらない	人が嬉しさや驚きのあまり口が閉じられないことをいう。	model:claude-opus-5-5	draft
+衛	ㄨㄟˋ	名	11600df9605f	衛	姓。	model:claude-opus-5-5	draft
+賣關子	ㄇㄞˋ ㄍㄨㄢ ˙ㄗ	動	1160e30545b8	もったいぶる、じらす、気を持たせる	物事の肝心なところでわざと思わせぶりな態度をとり、人に知りたくてたまらなくさせる。	model:claude-opus-5-5	draft
+將	ㄐㄧㄤˋ	名	11616c2fd6ba	将官、将	高級の軍の階級の名称。	model:claude-opus-5-5	draft
+金科玉條	ㄐㄧㄣ ㄎㄜ ㄩˋ ㄊㄧㄠˊ	名	116383fadd49	金科玉条、不変の鉄則	「金科玉律」に同じ。「金科玉律」の項を参照。	model:claude-opus-5-5	draft
+仿造	ㄈㄤˇ ㄗㄠˋ	動	116551e6e62f	模造する、複製する、まねて作る	模倣して製造する。	model:claude-opus-5-5	draft
+順民	ㄕㄨㄣˋ ㄇㄧㄣˊ	動	1165a86562b5	民意に従う、民心に従う	民の心に従う。	model:claude-opus-5-5	draft
+跩	ㄓㄨㄞˇ	動	1166883417df	よたよた歩く、よちよち歩く、体を揺すって歩く	体を揺らして不安定に歩く。	model:claude-opus-5-5	draft
+國門	ㄍㄨㄛˊ ㄇㄣˊ	名	1166de746d70	国内、本国、祖国	広く国境の内側を指す。	model:claude-opus-5-5	draft
+悠久	ㄧㄡ ㄐㄧㄡˇ	形	116a6bda8c3f	悠久の、長い、久しい	長く久しい。	model:claude-opus-5-5	draft
+並進	ㄅㄧㄥˋ ㄐㄧㄣˋ	動	116c3ab61aa4	並行して進む、併進する、足並みをそろえる	同時に前進し、先後の別がない。	model:claude-opus-5-5	draft
+鎚	ㄔㄨㄟˊ	名	11706929eef8	槌、ハンマー、金づち	物を打ちたたく道具。「錘」に通じる。	model:claude-opus-5-5	draft
+雙全	ㄕㄨㄤ ㄑㄩㄢˊ	形	1171fda02a4c	兼ね備えた、両全の、双方を備えた	二つの面をどちらも完全に備えている。	model:claude-opus-5-5	draft
+落寞	ㄌㄨㄛˋ ㄇㄛˋ	形	11733ce89c75	寂しい、わびしい、物寂しい	ひっそりとして、寂しい。	model:claude-opus-5-5	draft
+改過自新	ㄍㄞˇ ㄍㄨㄛˋ ㄗˋ ㄒㄧㄣ	動	1174b7be331a	改過自新する、心を入れ替える、更生する	過ちを改め、新たに人としてやり直す。◎出典は『史記』巻十「孝文本紀」。	model:claude-opus-5-5	draft
+硬度	ㄧㄥˋ ㄉㄨˋ	名	11763872f51d	硬度、硬さ	固体の硬さの度合い。	model:claude-opus-5-5	draft
+腰果	ㄧㄠ ㄍㄨㄛˇ	名	1176981619e7	カシューナッツ、カシューの木	植物の名。常緑高木。南アメリカ原産。葉は互生し、倒卵形。花は淡紅色。果実も「腰果」と呼ばれ、腎臓形で、種子の仁は食用になり、殻からは油を搾ることができる。	model:claude-opus-5-5	draft
+登高	ㄉㄥ ㄍㄠ	動	1177b33253c7	高い所に登る、登高する	高い所に登る。	model:claude-opus-5-5	draft
+跳	ㄊㄧㄠˋ	動	117b56f7271b	脈打つ、ぴくぴくする、動悸がする	震え動く。	model:claude-opus-5-5	draft
+夢話	ㄇㄥˋ ㄏㄨㄚˋ	名	117b6e63720b	寝言	熟睡中に脳の意識活動によって発せられる言葉。	model:claude-opus-5-5	draft
+油	ㄧㄡˊ	形	117d469b26d2	口先だけの、軽薄な、うわべだけの	うわべだけ華やかで実がない。	model:claude-opus-5-5	draft
+魔王	ㄇㄛˊ ㄨㄤˊ	名	117e07522ae0	魔王、天魔	仏教で、天魔の中の王をいい、人が仏道を修め善を行うのを妨げる鬼の類である。	model:claude-opus-5-5	draft
+電風扇	ㄉㄧㄢˋ ㄈㄥ ㄕㄢˋ	名	11800c0418b4	扇風機	プロペラ状の羽根やタービン送風機によって空気を動かし、空気を流通させる装置。	model:claude-opus-5-5	draft
+青	ㄐㄧㄥ	形	1182fd982229	生い茂った、青々とした、繁茂した	草木が盛んに茂っている様子。「菁」に通じる。	model:claude-opus-5-5	draft
+飽以老拳	ㄅㄠˇ ㄧˇ ㄌㄠˇ ㄑㄩㄢˊ	動	11841d49bfc8	拳でぶちのめす、鉄拳を食らわす、さんざん殴る	拳でひどく殴る。	model:claude-opus-5-5	draft
+畢精竭思	ㄅㄧˋ ㄐㄧㄥ ㄐㄧㄝˊ ㄙ	動	1184ec5f411c	心血を注ぐ、知恵を絞り尽くす、精魂を傾ける	「殫精竭慮」に同じ。「殫精竭慮」の項を参照。	model:claude-opus-5-5	draft
+師友	ㄕ ㄧㄡˇ	名	1185f2dfd757	師友、師や友人	教えを請い、互いに切磋琢磨できる人々の総称。	model:claude-opus-5-5	draft
+華爾滋	ㄏㄨㄚˊ ㄦˇ ㄗ	名	118650bd8310	ワルツ、円舞	社交ダンスの一種。オーストリアの民間の三拍子の踊りに起源をもつ。十七、八世紀以降、宮廷や社交ダンスに取り入れられた。円舞曲を伴奏とし、二人一組で回転しながら踊り、速いものとゆっくりしたものの二種類がある。（英語 waltz）	model:claude-opus-5-5	draft
+滄桑之變	ㄘㄤ ㄙㄤ ㄓ ㄅㄧㄢˋ	名	11869d27a143	滄桑の変、世の移り変わり、桑田変じて海となる	「滄海桑田」に同じ。「滄海桑田」の項を参照。	model:claude-opus-5-5	draft
+花椒	ㄏㄨㄚ ㄐㄧㄠ	名	11874d508fe2	花椒、カホクザンショウ、中国山椒	植物の名。ミカン科サンショウ属の落葉低木または小高木。高さは三～六メートルで、葉は羽状複葉、花は六、七月に咲く。果実は赤色で、九、十月に実る。果実と茎の外皮はいずれも香辛料となり、漢方では寒を散じ、湿を乾かし、気を下し、中焦を温め、食欲を増進させる効果がある。	model:claude-opus-5-5	draft
+期許	ㄑㄧˊ ㄒㄩˇ	動	118896480a6a	期待する、望む、願う	希望する、期待する。	model:claude-opus-5-5	draft
+密使	ㄇㄧˋ ㄕˇ	名	118922383c74	密使	秘密の使者。	model:claude-opus-5-5	draft
+縱觀	ㄗㄨㄥˋ ㄍㄨㄢ	動	1189d2861d40	見渡す、眺望する、概観する	広く見渡す。	model:claude-opus-5-5	draft
+泛泛之交	ㄈㄢˋ ㄈㄢˋ ㄓ ㄐㄧㄠ	名	1189f65fe868	浅い付き合い、うわべだけの交際、通り一遍の付き合い	ありふれた浅い交わり。	model:claude-opus-5-5	draft
+賦	ㄈㄨˋ	名	118af7e13344	租税、税、年貢	税の収入。	model:claude-opus-5-5	draft
+漏失	ㄌㄡˋ ㄕ	動	118b175a4500	取り逃す、逸する、失う	取りこぼして失う。	model:claude-opus-5-5	draft
+泥土	ㄋㄧˊ ㄊㄨˇ	名	118be2913a22	土、土壌、泥土	土壌、泥地。	model:claude-opus-5-5	draft
+盦	ㄢ	名	118c80f5b9b2	食器、蓋付きの器	古代に食物を盛るのに用いた器。	model:claude-opus-5-5	draft
+皇上	ㄏㄨㄤˊ ㄕㄤˋ	名	118d011eb5ec	陛下、皇帝陛下、お上	古代に臣下や民が皇帝を呼んだ尊称。	model:claude-opus-5-5	draft
+藩鎮	ㄈㄢˊ ㄓㄣˋ	名	118d31463d80	藩鎮、節度使	唐代に辺境の各地に節度使を置き、土地を守り外敵を防がせたものを「藩鎮」と呼ぶ。のちに権力が次第に拡大して軍人による割拠を形成し、しばしば朝廷と対抗して、甚だしい災いとなった。	model:claude-opus-5-5	draft
+靠山	ㄎㄠˋ ㄕㄢ	名	118da6dd131f	後ろ盾、後援者、バック	頼りにできる人や勢力のたとえ。	model:claude-opus-5-5	draft
+老態	ㄌㄠˇ ㄊㄞˋ	名	118e4bfca7c8	老い、老け込んだ様子、老態	年老いた様子。	model:claude-opus-5-5	draft
+橫渡	ㄏㄥˊ ㄉㄨˋ	動	118e4fbb5a48	横断する、渡る、渡航する	海洋や川のこちらの岸から向こう側へ渡る。	model:claude-opus-5-5	draft
+穿鑿附會	ㄔㄨㄢ ㄗㄨㄛˋ ㄈㄨˋ ㄏㄨㄟˋ	動	118f6adeda6d	こじつける、牽強付会する	「穿鑿」は、無理な解釈をして、筋の通らない事柄を無理に通そうとすること。出典は『漢書』巻七十二「王貢両龔鮑伝・王吉」。「附会」の「附」は、典拠では「傅」とし、あるいは「傅会」とも書き、古事を引いて時事と結びつけ、それに基づいて議論を述べることを指す。のちに「附会」は、関係のない事物を関連があるように結びつけることのたとえとなった。出典は『史記』巻一〇一「袁盎鼂錯列伝」。「穿鑿附会」は、無理やり引っ張ってきて、こじつけの解釈をすることをいう。	model:claude-opus-5-5	draft
+兩不相欠	ㄌㄧㄤˇ ㄅㄨˋ ㄒㄧㄤ ㄑㄧㄢˋ	動	11914bd4d899	貸し借りがない、おあいこになる	互いに何の借りもない。	model:claude-opus-5-5	draft
+兵變	ㄅㄧㄥ ㄅㄧㄢˋ	名	1191589779be	兵変、軍の反乱、クーデター	軍隊が指揮に従わずに起こす反乱行動。	model:claude-opus-5-5	draft
+更迭	ㄍㄥ ㄉㄧㄝˊ	動	11917190be7f	移り変わる、入れ替わる、交代する	絶え間なく次々と入れ替わる。交代する。	model:claude-opus-5-5	draft
+眾多	ㄓㄨㄥˋ ㄉㄨㄛ	形	119240366262	多くの、おびただしい、数多い	数量が非常に多い。	model:claude-opus-5-5	draft
+湮	ㄧㄣ	動	11930cd3c56f	埋もれる、湮没する、消え失せる	埋もれて消える。	model:claude-opus-5-5	draft
+慈	ㄘˊ	形	1193ed0dc675	慈しみ深い、優しい、慈悲深い	深い愛情を持った、穏やかで優しい。	model:claude-opus-5-5	draft
+棣	ㄉㄧˋ	名	1195078baddc	弟、年下の男性、弟分	自分より年下の男性。「弟」に通じる。	model:claude-opus-5-5	draft
+吳	ㄨˊ	名	1196368578a0	呉	姓。	model:claude-opus-5-5	draft
+光溜溜	ㄍㄨㄤ ㄌㄧㄡ ㄌㄧㄡ	形	119679cdbe36	素っ裸の、丸裸の、すっぽんぽん	何も覆うものがなく、すっかり裸になっている様子。	model:claude-opus-5-5	draft
+多難	ㄉㄨㄛ ㄋㄢˋ	形	11975471f914	災難続きの、多難な	災難が頻繁に起こる。	model:claude-opus-5-5	draft
+興師問罪	ㄒㄧㄥ ㄕ ㄨㄣˋ ㄗㄨㄟˋ	動	119be0e0e8cd	討伐する、詰め寄る、責任を追及する	兵を起こして罪ある者を討伐する。出典はおそらく唐の樊綽『蛮書』巻四「名類」。のちに「興師問罪」は、出向いて相手の罪状を言い立て、厳しく責めることも指すようになった。	model:claude-opus-5-5	draft
+煙毒	ㄧㄢ ㄉㄨˊ	名	119c0b376abb	麻薬、薬物	「煙」はアヘン、ケシ、ケシの種子、大麻、または禁断症状を抑える物品を指す。「毒」はモルヒネ、コカイン、ヘロイン、またはそれらの合成製品を指す。「煙毒」は広く麻薬類を指す。	model:claude-opus-5-5	draft
+虺隤	ㄏㄨㄟ ㄊㄨㄟˊ	形	119c0ee67238	疲れ果てて病む、疲弊した	過度の疲労のために病気になる。多く馬についていう。	model:claude-opus-5-5	draft
+蕩	ㄉㄤˋ	形	119c3baadeb2	放蕩な、気ままな、放縦な	勝手気ままで束縛を受けない。	model:claude-opus-5-5	draft
+調換	ㄉㄧㄠˋ ㄏㄨㄢˋ	動	119d23e32ed0	取り替える、交換する、入れ替える	取り替える。	model:claude-opus-5-5	draft
+書櫥	ㄕㄨ ㄔㄨˊ	名	119d88e537a2	本棚、書棚、書架	本を置く戸棚。	model:claude-opus-5-5	draft
+搭乘	ㄉㄚ ㄔㄥˊ	動	119d97e8a1ed	乗る、乗車する、搭乗する	交通機関に乗る。	model:claude-opus-5-5	draft
+巹	ㄐㄧㄣˇ	名	119e114c7b82	合卺の杯、婚礼の杯	古代、婚礼を挙げる際に新郎・新婦が用いた酒杯。	model:claude-opus-5-5	draft
+洒家	ㄙㄚˇ ㄐㄧㄚ	代	119e547d2547	わし、おいら、俺様	宋・元の時代、関西一帯の人の自称。	model:claude-opus-5-5	draft
+心如鐵石	ㄒㄧㄣ ㄖㄨˊ ㄊㄧㄝˇ ㄕˊ	形	119f1300a375	意志が固い、鉄石の心を持つ、志操堅固な	心が鉄や石のように固い。意志が固く、忠実で二心がないことを形容する。「鉄石心腸」の項を参照。	model:claude-opus-5-5	draft
+刁鑽	ㄉㄧㄠ ㄗㄨㄢ	形	119f261bd679	ずる賢い、狡猾な、意地悪な	悪賢く、ずるい。	model:claude-opus-5-5	draft
+幽	ㄧㄡ	形	11a0b505fcd1	ひっそりとした、閑静な、幽雅な	人里離れて静かで、趣がある。	model:claude-opus-5-5	draft
+婚	ㄏㄨㄣ	名	11a1a1bdbf03	婚姻、結婚	婚姻関係。	model:claude-opus-5-5	draft
+峽谷	ㄒㄧㄚˊ ㄍㄨˇ	名	11a20dda3d68	峡谷、渓谷	狭く深い谷。河川の強い下方侵食によって谷壁が切り立ち、谷底が広がって、横断面がしばしばＶ字形を呈する谷。	model:claude-opus-5-5	draft
+老而益壯	ㄌㄠˇ ㄦˊ ㄧˋ ㄓㄨㄤˋ	形	11a2a5275c37	老いてますます盛ん、老当益壮	「老当益壮」に同じ。「老当益壮」の項を参照。	model:claude-opus-5-5	draft
+干	ㄍㄢ	動	11a3c346c6de	犯す、侵す、触れる	冒し犯す、抵触する。	model:claude-opus-5-5	draft
+疲乏	ㄆㄧˊ ㄈㄚˊ	形	11a40750b2ca	疲れた、疲労した、くたびれた	人の体力と気力が疲れて弱っていることを指す。	model:claude-opus-5-5	draft
+囂張	ㄒㄧㄠ ㄓㄤ	形	11a4e2baadfd	傲慢な、横柄な、傍若無人な	勝手気ままで傲慢である。	model:claude-opus-5-5	draft
+衝擊	ㄔㄨㄥ ㄐㄧˊ	名	11a53fe87a4f	衝撃、打撃、影響	打撃。影響。	model:claude-opus-5-5	draft
+接管	ㄐㄧㄝ ㄍㄨㄢˇ	動	11a55a514103	引き継ぐ、管理を引き継ぐ	引き継いで管理する。	model:claude-opus-5-5	draft
+椿	ㄔㄨㄣ	名	11a576c197c8	チャンチン、香椿	植物名。センダン科チャンチン属の落葉高木。夏に白い花を咲かせ、若葉は食用になる。高さは三、四丈に達し、木材は器具を作るのに用いられる。	model:claude-opus-5-5	draft
+年久失修	ㄋㄧㄢˊ ㄐㄧㄡˇ ㄕ ㄒㄧㄡ	形	11a79b44b819	老朽化した、荒れ果てた、長年修理されていない	建物が年月を経て古くなり、管理や修繕がなされないために傷んでいる。	model:claude-opus-5-5	draft
+謂	ㄨㄟˋ	名	11abc2a092ce	意味、道理、わけ	道理。意義。	model:claude-opus-5-5	draft
+遺體	ㄧˊ ㄊㄧˇ	名	11abd5380ffc	遺体、亡骸	死者のからだ。	model:claude-opus-5-5	draft
+萬萬不可	ㄨㄢˋ ㄨㄢˋ ㄅㄨˋ ㄎㄜˇ	副	11adfa05720e	決して…してはならない、絶対にいけない	絶対に許されないことを表す。	model:claude-opus-5-5	draft
+高職	ㄍㄠ ㄓˊ	名	11af3d730167	高給の職、高い地位、要職	給料の高い職位。	model:claude-opus-5-5	draft
+亭	ㄊㄧㄥˊ	名	11afaed4ff12	ボックス、ブース、売店	事務や営業に用いる小さな建物の一種。	model:claude-opus-5-5	draft
+間接	ㄐㄧㄢˋ ㄐㄧㄝ	形	11b24f242c49	間接的な、間接の	直接ではなく、媒介や第三者を通して初めて関係が生じるさま。	model:claude-opus-5-5	draft
+枯	ㄎㄨ	形	11b30ea3b00f	やつれた、痩せこけた、憔悴した	やつれている。痩せ衰えている。	model:claude-opus-5-5	draft
+洽詢	ㄑㄧㄚˋ ㄒㄩㄣˊ	動	11b593e0f588	問い合わせる、照会する	連絡をとって尋ねる。	model:claude-opus-5-5	draft
+檢察	ㄐㄧㄢˇ ㄔㄚˊ	動	11b69bbd583f	検査する、取り調べる、調べる	取り調べる。調べて見る。	model:claude-opus-5-5	draft
+死守	ㄙˇ ㄕㄡˇ	動	11b799d5ed85	固守する、かたくなに守る	かたくなに守り続け、融通がきかない。	model:claude-opus-5-5	draft
+摔跤	ㄕㄨㄞ ㄐㄧㄠ	動	11b7e93c9db3	レスリングをする、組み合う、取っ組み合う	「摔角」を参照。	model:claude-opus-5-5	draft
+沾親帶故	ㄓㄢ ㄑㄧㄣ ㄉㄞˋ ㄍㄨˋ	動	11b82cbe9032	縁故がある、親戚や知人のつてがある、コネを頼る	親戚や友人としてのつながりがある。	model:claude-opus-5-5	draft
+囉	ㄌㄨㄛ	形	11b879f1d4cd	くどい、煩わしい、口うるさい	「囉嗦」を参照。	model:claude-opus-5-5	draft
+風華絕代	ㄈㄥ ㄏㄨㄚˊ ㄐㄩㄝˊ ㄉㄞˋ	形	11b9b8e4f97a	絶世の、比類なく優美な、才色兼備の	優雅な趣と才能がきわめて際立っているさま。	model:claude-opus-5-5	draft
+不顧一切	ㄅㄨˋ ㄍㄨˋ ㄧ ㄑㄧㄝˋ	動	11bbfb58ff36	何もかも顧みない、なりふり構わない、後先を考えない	物事の状況や結果を考慮しない。	model:claude-opus-5-5	draft
+求才	ㄑㄧㄡˊ ㄘㄞˊ	動	11bccb9095c4	人材を募集する、求人する	人材を募る。	model:claude-opus-5-5	draft
+薄懲	ㄅㄛˊ ㄔㄥˊ	名	11bdb1970706	軽い罰、軽い処罰	軽い処罰。	model:claude-opus-5-5	draft
+倒果為因	ㄉㄠˋ ㄍㄨㄛˇ ㄨㄟˊ ㄧㄣ	動	11bdec08b6f0	因果を取り違える、因果を逆にする	物事の因果関係を逆さまにする。	model:claude-opus-5-5	draft
+偃	ㄧㄢˇ	動	11bf03d5f1ab	やめる、止める、収める	やめる。止む。	model:claude-opus-5-5	draft
+足球	ㄗㄨˊ ㄑㄧㄡˊ	名	11c0083faf17	サッカー、フットボール	球技の一種。試合の主な規則は、対戦する両チームがそれぞれ十一人の選手を出場させ、両手以外の体のあらゆる部分を使ってボールを運び、正当にボールを相手のゴールに蹴り入れた回数の多い方を勝ちとするものである。	model:claude-opus-5-5	draft
+五色	ㄨˇ ㄙㄜˋ	名	11c02d09f81c	五色、色とりどり	本来は青・黄・赤・白・黒の五つの色を指し、のちに広くさまざまな色を指すようになった。	model:claude-opus-5-5	draft
+老生常談	ㄌㄠˇ ㄕㄥ ㄔㄤˊ ㄊㄢˊ	名	11c130ff388a	陳腐な話、ありふれた言葉、決まり文句	「老生常談」の「談」は、典拠では「譚」と書かれる。「譚」は「談」と同じ。年老いた書生のありふれた言説。よく耳にする、少しも新味のない古くさい話のたとえ。語は『三国志』巻二十九・魏書・方技伝・管輅に基づく。	model:claude-opus-5-5	draft
+昏天暗地	ㄏㄨㄣ ㄊㄧㄢ ㄢˋ ㄉㄧˋ	形	11c15ec8a54e	真っ暗な、暗闇の	光が乏しく暗く、一面真っ暗であるさま。	model:claude-opus-5-5	draft
+脫售	ㄊㄨㄛ ㄕㄡˋ	動	11c4be8c9949	売却する、売り払う、手放す	品物を売り渡す。	model:claude-opus-5-5	draft
+傳教士	ㄔㄨㄢˊ ㄐㄧㄠˋ ㄕˋ	名	11c854b1ecae	宣教師、伝道師	宗教の教義を広める人。	model:claude-opus-5-5	draft
+謬	ㄇㄧㄡˋ	動	11c8ee5c95d5	誤る、間違える、違う	食い違う。誤る。	model:claude-opus-5-5	draft
+琦	ㄑㄧˊ	名	11c9b89ec2c3	美しい玉、美玉	美しい玉の名。	model:claude-opus-5-5	draft
+然後	ㄖㄢˊ ㄏㄡˋ	連	11c9e9eb87bf	それから、その後、そして	ある動作や状況に続いて、その後であることを表す。	model:claude-opus-5-5	draft
+墅	ㄕㄨˋ	名	11ca488d20df	田舎家、農家、農園	田舎の家。農場の家屋。	model:claude-opus-5-5	draft
+占有	ㄓㄢˋ ㄧㄡˇ	動	11cd2a2a4f17	占める、占有する、有する	占めて持つ。所有する。	model:claude-opus-5-5	draft
+英	ㄧㄥ	名	11cd9f990b48	英	姓。	model:claude-opus-5-5	draft
+牛舌餅	ㄋㄧㄡˊ ㄕㄜˊ ㄅㄧㄥˇ	名	11ce6b599572	牛舌餅、牛タン形の焼き菓子	小麦粉を牛の舌の形に焼き上げた、台湾の郷土の軽食の一種。甘い味と塩味のものがあり、宜蘭や鹿港などで作られるものが最も味わい深い。	model:claude-opus-5-5	draft
+大火	ㄉㄚˋ ㄏㄨㄛˇ	名	11cf32ba9639	大火、大火災	大規模な火災。	model:claude-opus-5-5	draft
+綿亙	ㄇㄧㄢˊ ㄍㄣˋ	動	11cff28b753c	連なる、延々と続く、わたる	途切れることなく続く。	model:claude-opus-5-5	draft
+差遣	ㄔㄞ ㄑㄧㄢˇ	動	11cffbda409d	派遣する、差し向ける、使いに出す	人を遣わす。仕事を割り当てる。	model:claude-opus-5-5	draft
+桶	ㄊㄨㄥˇ	名	11d115229797	桶、バケツ、樽	物を入れる円筒形の器具。	model:claude-opus-5-5	draft
+老	ㄌㄠˇ	形	11d1997c0f1c	年老いた、老いた、年寄りの	年齢が高い。「少」の対。	model:claude-opus-5-5	draft
+敦樸	ㄉㄨㄣ ㄆㄨˊ	形	11d21e01d199	素朴な、実直な、純朴な	人情に厚く、飾り気がなく誠実である。	model:claude-opus-5-5	draft
+權責	ㄑㄩㄢˊ ㄗㄜˊ	名	11d39c42422f	権限と責任	権力と責任。	model:claude-opus-5-5	draft
+沙土	ㄕㄚ ㄊㄨˇ	名	11d447cf5f97	砂質土、砂壌土	砂と粘土が混ざった土壌。	model:claude-opus-5-5	draft
+不稱心	ㄅㄨˋ ㄔㄥˋ ㄒㄧㄣ	形	11d50e45ecc1	気に入らない、思いどおりにならない、不満な	思いどおりにならない。順調でない。	model:claude-opus-5-5	draft
+大力士	ㄉㄚˋ ㄌㄧˋ ㄕˋ	名	11d62aa901d7	力持ち、怪力の持ち主	力がとても強い人。	model:claude-opus-5-5	draft
+卡通	ㄎㄚˇ ㄊㄨㄥ	名	11d6745e8175	アニメ、漫画、カートゥーン	誇張的・象徴的な美術の描き方の一種。本来は時事や特定の観念を題材とした風刺画を指した。のちに一種の続き漫画を指すようになった。通常は四コマで構成され、短い物語を語る。より多くの紙幅を使って長い物語を描くものもある。映画が発達すると、さらに漫画を連続した動きのあるアニメーション映画に制作するようになった。（英語 cartoon）	model:claude-opus-5-5	draft
+硝酸	ㄒㄧㄠ ㄙㄨㄢ	名	11d89a6c19a7	硝酸	液状の強酸の一種。無色または淡黄色で、腐食性が強く、燃えやすく、有毒である。主な製造法は、アンモニアを触媒を用いて酸化させるものである。	model:claude-opus-5-5	draft
+洗淨	ㄒㄧˇ ㄐㄧㄥˋ	動	11d9f73d3950	洗い清める、きれいに洗う、洗浄する	洗ってきれいにする。	model:claude-opus-5-5	draft
+躺下	ㄊㄤˇ ㄒㄧㄚˋ	動	11d9f77a999f	横になる、寝そべる、横たわる	体を後ろへ平らに倒す。	model:claude-opus-5-5	draft
+老態龍鍾	ㄌㄠˇ ㄊㄞˋ ㄌㄨㄥˊ ㄓㄨㄥ	形	11da645a8998	老いぼれた、よぼよぼの、老衰した	年老いて体が衰え、動作が緩慢で不自由なさま。	model:claude-opus-5-5	draft
+贅述	ㄓㄨㄟˋ ㄕㄨˋ	動	11db33eb3349	くどくど述べる、繰り返し述べる、贅言する	余計なことを述べる。	model:claude-opus-5-5	draft
+譜	ㄆㄨˇ	名	11dc53a54012	見栄、体裁、もったいぶり	偉そうな構え。派手な見かけ。	model:claude-opus-5-5	draft
+正色	ㄓㄥˋ ㄙㄜˋ	副	11dc6b1c8893	厳然と、真顔で、きっぱりと	厳粛で端正な表情や態度をとって。	model:claude-opus-5-5	draft
+熱能	ㄖㄜˋ ㄋㄥˊ	名	11dccff2c259	熱エネルギー、熱量	物質の燃焼や、物体内部の分子の不規則な運動によって放出されるエネルギー。	model:claude-opus-5-5	draft
+驗	ㄧㄢˋ	名	11dd2c891310	効き目、効験、霊験	効果。	model:claude-opus-5-5	draft
+羈留	ㄐㄧ ㄌㄧㄡˊ	動	11dee25cdc37	拘留する、勾留する、拘禁する	拘禁する。監視する。	model:claude-opus-5-5	draft
+贏得	ㄧㄥˊ ㄉㄜˊ	動	11e13cbc1f03	勝ち取る、獲得する、博する	博する。手に入れる。	model:claude-opus-5-5	draft
+電玩	ㄉㄧㄢˋ ㄨㄢˊ	名	11e2cdd960b6	電動玩具、ゲーム機、テレビゲーム	広義には電気を動力源とするあらゆるおもちゃを指し、電動の小型汽車の類がそれである。狭義には大型の遊戯機、またはテレビゲーム機や携帯ゲーム機を指す。	model:claude-opus-5-5	draft
+黏膜	ㄋㄧㄢˊ ㄇㄛˊ	名	11e3756ed573	粘膜	消化管・気道・生殖管や体腔などの器官の内壁を覆う薄い膜。内部に神経や血管があり、粘液を分泌して保護の働きをする。口腔粘膜など。	model:claude-opus-5-5	draft
+下意識	ㄒㄧㄚˋ ㄧˋ ㄕˋ	名	11e3e21b8dac	潜在意識、下意識、無意識	心理学で、はっきりせず明確でない意識を指す。たとえば人の記憶の中にある、ぼんやりとしていて具体的には説明できない経験は、この種の意識に属する。（英語 subconscious）	model:claude-opus-5-5	draft
+原型	ㄩㄢˊ ㄒㄧㄥˊ	名	11e3f6cbc678	原型、塑像の原型、ひな型	彫刻家が蝋・粘土・油土などで最初に造形した模型。それをもとに石や木などの材料で彫刻を制作する。	model:claude-opus-5-5	draft
+馬力	ㄇㄚˇ ㄌㄧˋ	名	11e466d76c6d	馬力	仕事率を測る単位。単位時間内に原動機がする仕事を測定したもの。英国式の一馬力（HP）は、一秒間に一ポンドの物体を550フィートの高さまで持ち上げる仕事率である。	model:claude-opus-5-5	draft
+姑姑	ㄍㄨ ˙ㄍㄨ	名	11e56e4a7427	おば、伯母、叔母	呼称。父の姉妹を呼ぶ語。	model:claude-opus-5-5	draft
+駑	ㄋㄨˊ	形	11e6a96265ba	愚鈍な、鈍い、浅はかな	浅はかである。愚かで鈍い。	model:claude-opus-5-5	draft
+點名	ㄉㄧㄢˇ ㄇㄧㄥˊ	動	11e6cdd78109	指名する、名指しする	名を挙げて指定する。	model:claude-opus-5-5	draft
+滿	ㄇㄢˇ	名	11e7ebde8135	満洲族、満族	中国の少数民族の一つ。もとは女真族の子孫で、清の太祖が満洲族と改称した。	model:claude-opus-5-5	draft
+咎	ㄐㄧㄡˋ	名	11e7f0303884	災い、災難、禍	災い。災難。	model:claude-opus-5-5	draft
+絕學	ㄐㄩㄝˊ ㄒㄩㄝˊ	名	11e8d87d11d5	絶学、途絶えた学問、失われた学術	伝承が途絶えた学問。	model:claude-opus-5-5	draft
+蹇	ㄐㄧㄢˇ	名	11ea5a1a2226	蹇、蹇の卦	六十四卦の一つ。艮（☶）が下、坎（☵）が上。困難な境遇にあるときは、身を修め徳を養って難局を乗り越えるべきことを表す。	model:claude-opus-5-5	draft
+頭寸	ㄊㄡˊ ㄘㄨㄣˋ	名	11eb3e972f7c	手元資金、準備現金、資金	銀行が準備している現金。	model:claude-opus-5-5	draft
+溜	ㄌㄧㄡˋ	量	11ebdf724895	列、並び、一続き	列。並んだものを数える語。	model:claude-opus-5-5	draft
+存	ㄘㄨㄣˊ	動	11ec5e2e850c	残す、保留する、とどめる	保留する。残しておく。	model:claude-opus-5-5	draft
+大我	ㄉㄚˋ ㄨㄛˇ	名	11ecfef2a59f	国家や集団、全体、公	国家または団体。「小我」に対していう。	model:claude-opus-5-5	draft
+蒼狗白雲	ㄘㄤ ㄍㄡˇ ㄅㄞˊ ㄩㄣˊ	名	11ed872bcb94	白雲蒼狗、世の移り変わりの激しさ、有為転変	「白雲蒼狗」に同じ。「白雲蒼狗」の項を参照。	model:claude-opus-5-5	draft
+害喜	ㄏㄞˋ ㄒㄧˇ	動	11eeca7b0f01	つわりになる、悪阻が起こる、つわりがある	女性が妊娠初期に、吐き気・嘔吐・食欲不振などの症状を起こす。	model:claude-opus-5-5	draft
+等閒	ㄉㄥˇ ㄒㄧㄢˊ	形	11f074de5825	ありふれた、並の、取るに足らない	普通である。取るに足らない。	model:claude-opus-5-5	draft
+某些	ㄇㄡˇ ㄒㄧㄝ	代	11f1188c1189	ある、一部の、いくつかの	名を挙げない一部の人・場所・事物を指して言う語。	model:claude-opus-5-5	draft
+吸吮	ㄒㄧ ㄕㄨㄣˇ	動	11f17b5bb650	吸う、しゃぶる、吸い込む	唇をすぼめて吸い取る。吸い込む。	model:claude-opus-5-5	draft
+落腳	ㄌㄨㄛˋ ㄐㄧㄠˇ	動	11f28d5f4297	身を寄せる、泊まる、滞在する	とどまる、休む、または一時的に住む。	model:claude-opus-5-5	draft
+培植	ㄆㄟˊ ㄓˊ	動	11f2e539ea8b	栽培する、育てる、植え育てる	植物を植えて育てる。	model:claude-opus-5-5	draft
+戢	ㄐㄧˊ	動	11f44abf6e98	収める、止める、やめる	止める。停止する。	model:claude-opus-5-5	draft
+得分	ㄉㄜˊ ㄈㄣ	名	11f46487a81a	得点、スコア	試合で得た点数。	model:claude-opus-5-5	draft
+撲面	ㄆㄨ ㄇㄧㄢˋ	動	11f465c9de26	顔に吹きつける、正面から迫る	真正面から向かってくる。	model:claude-opus-5-5	draft
+用逸待勞	ㄩㄥˋ ㄧˋ ㄉㄞˋ ㄌㄠˊ	動	11f54cb32fe0	英気を養って敵を待つ、逸を以て労を待つ	「以逸待勞」に同じ。「以逸待勞」の項を参照。	model:claude-opus-5-5	draft
+閉月羞花	ㄅㄧˋ ㄩㄝˋ ㄒㄧㄡ ㄏㄨㄚ	形	11f5ac793b35	閉月羞花の、絶世の美しさの、花も恥じらう	「閉月羞花」の「閉月」は、典拠では「蔽月」と書かれ、月が美人に及ばないと自ら悟って隠れることをいう。語は三国魏の曹植「洛神賦」に基づく。「羞花」は、女性の容貌が美しく、花が自ら恥じ入るほどであることをいう。語は唐の李白の詩「西施」に基づく。「閉月羞花」は、女性の容貌がきわめて美しいことを形容する。	model:claude-opus-5-5	draft
+枝葉扶疏	ㄓ ㄧㄝˋ ㄈㄨˊ ㄕㄨ	形	11f5bf7abe71	枝葉が生い茂った、鬱蒼とした、こんもりと茂った	枝葉が密に茂って四方に広がっているさま。樹木が盛んに茂っていることを形容する。	model:claude-opus-5-5	draft
+受獎	ㄕㄡˋ ㄐㄧㄤˇ	動	11f7136b3e20	受賞する、表彰を受ける、褒賞を受ける	褒賞を受ける。	model:claude-opus-5-5	draft
+睏倦	ㄎㄨㄣˋ ㄐㄩㄢˋ	形	11f95c1a94d3	眠たい、疲れて眠い、だるい	疲れてうとうとと眠くなっている。	model:claude-opus-5-5	draft
+祭悼	ㄐㄧˋ ㄉㄠˋ	動	11fae720d53d	弔い祭る、追悼する、慰霊する	祭祀を行って哀悼する。	model:claude-opus-5-5	draft
+沁	ㄑㄧㄣˋ	動	11fdb320d55a	しみ込む、しみ通る、浸透する	浸み入る。しみ込む。	model:claude-opus-5-5	draft
+千金諾	ㄑㄧㄢ ㄐㄧㄣ ㄋㄨㄛˋ	名	11fdbb703ec1	千金の重みのある約束、一諾千金、固い約束	「一諾千金」に同じ。「一諾千金」の項を参照。	model:claude-opus-5-5	draft
+金玉其外，敗絮其中	ㄐㄧㄣ ㄩˋ ㄑㄧˊ ㄨㄞˋ ㄅㄞˋ ㄒㄩˋ ㄑㄧˊ ㄓㄨㄥ	形	11fdf534d17c	見かけ倒しの、外面だけ立派な、羊頭狗肉の	外見は金や玉のように華やかで美しいのに、中身はすべてぼろぼろの綿くずである。外見は立派だが、中身はひどく劣っていることを形容する。	model:claude-opus-5-5	draft
+秉	ㄅㄧㄥˇ	量	11ff08db5518	キロリットル、秉	量詞。容量を量る単位。1公秉は1000リットルに等しい。古代には1秉は16斛に等しかった。	model:claude-opus-5-5	draft
+堅苦卓絕	ㄐㄧㄢ ㄎㄨˇ ㄓㄨㄛˊ ㄐㄩㄝˊ	形	11ff29c95af3	不屈の、刻苦精励の、忍耐強い	堅く粘り強く、苦難に耐える精神が常人をはるかに超えているさま。	model:claude-opus-5-5	draft
+興工	ㄒㄧㄥ ㄍㄨㄥ	動	11ffb9abd204	着工する、起工する、工事を始める	工事を始める。工事を起こして建設する。	model:claude-opus-5-5	draft
+呼叫	ㄏㄨ ㄐㄧㄠˋ	動	11ffeb70a3ac	呼び出す、コールする、呼びかける	無線局で呼出符号を使って相手を呼ぶ。	model:claude-opus-5-5	draft
+擲鼠忌器	ㄓˊ ㄕㄨˇ ㄐㄧˋ ㄑㄧˋ	動	11fff241b13a	鼠を投げうたんとして器を忌む、手出しをためらう	「投鼠忌器」に同じ。「投鼠忌器」の項を参照。	model:claude-opus-5-5	draft
+工	ㄍㄨㄥ	名	12040a396929	工業、工事	「工業」または「工程」（土木・建設などの工事、エンジニアリング）の略称。	model:claude-opus-5-5	draft
+銷路	ㄒㄧㄠ ㄌㄨˋ	名	120447af3186	販路、売り口、売りさばき先	商品が売りさばかれていく経路。	model:claude-opus-5-5	draft
+錘	ㄔㄨㄟˊ	名	120465fb8451	金槌、ハンマー、槌	物を打ち叩く道具。	model:claude-opus-5-5	draft
+其來有自	ㄑㄧˊ ㄌㄞˊ ㄧㄡˇ ㄗˋ	動	1204ef3586b6	由来がある、それなりの理由がある、根拠がある	物事が形づくられたり起こったりするのには、それなりの原因があること。	model:claude-opus-5-5	draft
+嫩	ㄋㄣˋ	形	12058413dc88	ほのかな、かすかな、わずかな	軽微な、わずかな。	model:claude-opus-5-5	draft
+各界	ㄍㄜˋ ㄐㄧㄝˋ	名	120774d2b62f	各界、各方面	それぞれの分野、それぞれの階層。	model:claude-opus-5-5	draft
+和平	ㄏㄜˊ ㄆㄧㄥˊ	名	1207fbf6bc8b	平和	争いがなく、穏やかで安らかな状態。	model:claude-opus-5-5	draft
+公共電視	ㄍㄨㄥ ㄍㄨㄥˋ ㄉㄧㄢˋ ㄕˋ	名	120897289047	公共放送、公共テレビ	公共の利益にかなうかどうかだけを考慮し、政権や商業的利益などの他の要素を問わない国営のテレビ放送。	model:claude-opus-5-5	draft
+吃齋	ㄔ ㄓㄞ	動	1208f3e705a6	精進料理を食べる、精進する、菜食する	菜食をとり、肉類や生臭物を食べないこと。	model:claude-opus-5-5	draft
+釘子	ㄉㄧㄥ ˙ㄗ	名	120948acdd45	釘	鋼鉄や竹・木で作られ、物体に打ち込んで固定することのできる、細長く先のとがったもの。	model:claude-opus-5-5	draft
+絆倒	ㄅㄢˋ ㄉㄠˇ	動	1209871fd262	つまずいて転ぶ、つまずく、足を取られる	歩いているときに足が物に当たって妨げられ、体の重心を失って転ぶこと。	model:claude-opus-5-5	draft
+栗子	ㄌㄧˋ ˙ㄗ	名	120988d6bc32	栗、栗の実	栗の木の果実。	model:claude-opus-5-5	draft
+分毫	ㄈㄣ ㄏㄠˊ	名	120bee0352ef	寸分、ごくわずか、一分一厘	極めて細かくわずかであることのたとえ。	model:claude-opus-5-5	draft
+非核武區	ㄈㄟ ㄏㄜˊ ㄨˇ ㄑㄩ	名	120cfefa2140	非核兵器地帯、非核地帯	国際的に認められた、核兵器の製造・貯蔵および実験を行わない地域。	model:claude-opus-5-5	draft
+鞠躬盡瘁	ㄐㄩˊ ㄍㄨㄥ ㄐㄧㄣˋ ㄘㄨㄟˋ	動	120d2d87853d	粉骨砕身する、身を粉にして尽くす、死力を尽くす	「鞠躬」は身をかがめて敬意と慎みを示すこと。『論語』郷党篇に見える。「尽瘁」は力の限り苦労を尽くすこと。『詩経』小雅・北山に見える。「鞠躬尽瘁」は、つつしみ深く身を戒め、苦労や病をいとわずに心力を捧げることをいう。典故は三国時代蜀の諸葛亮「後出師表」に出るとする説もある。	model:claude-opus-5-5	draft
+眾叛親離	ㄓㄨㄥˋ ㄆㄢˋ ㄑㄧㄣ ㄌㄧˊ	動	120dcb899e25	衆叛親離、孤立無援になる、人心が離れる	多くの人々に背かれ、身近な者にも離反されること。人心を得られず、孤立した境遇にあることを形容する。『左伝』隠公四年に見える。	model:claude-opus-5-5	draft
+兀坐	ㄨˋ ㄗㄨㄛˋ	動	120e985cebdf	独りじっと座る、端座する、兀座する	ひとりで端然と座ったまま動かないこと。	model:claude-opus-5-5	draft
+鋪陳	ㄆㄨ ㄔㄣˊ	動	120ee70e2ded	並べる、しつらえる、配置する	配置する、並べ据える。	model:claude-opus-5-5	draft
+信號	ㄒㄧㄣˋ ㄏㄠˋ	名	120f51f921a7	信号、合図、シグナル	情報や命令を伝えるために用いる音・動作・電波など。	model:claude-opus-5-5	draft
+樓宇	ㄌㄡˊ ㄩˇ	名	120f54d54342	建物、家屋、建築物	広く家屋を指す。	model:claude-opus-5-5	draft
+大海撈針	ㄉㄚˋ ㄏㄞˇ ㄌㄠ ㄓㄣ	名	120fa11a98e7	至難の業、大海で針を探すようなこと	「海底撈針」に同じ。「海底撈針」を参照。	model:claude-opus-5-5	draft
+單元劇	ㄉㄢ ㄩㄢˊ ㄐㄩˋ	名	12108909aceb	一話完結ドラマ、単発ドラマ	短い時間のうちに一つの筋を演じ終えるテレビドラマを「単元劇」という。連続ドラマに対していう。	model:claude-opus-5-5	draft
+近	ㄐㄧㄣˋ	形	12109628321f	近い、近しい	血縁関係が近く親密な。	model:claude-opus-5-5	draft
+恩	ㄣ	名	1211fd0accb1	情愛、愛情、情け	情愛。	model:claude-opus-5-5	draft
+觸景傷情	ㄔㄨˋ ㄐㄧㄥˇ ㄕㄤ ㄑㄧㄥˊ	動	12128bff34ea	情景に触れて悲しむ、感傷に浸る、見るにつけ悲しくなる	目の前の光景を見て、心に悲しみが生じること。	model:claude-opus-5-5	draft
+過量	ㄍㄨㄛˋ ㄌㄧㄤˋ	形	1214008e5b4f	過度の、度を越した、過剰な	適当な分量を超えている。	model:claude-opus-5-5	draft
+黜	ㄔㄨˋ	動	12171cdb22e9	退ける、排除する、しりぞける	払いのける、排斥する。	model:claude-opus-5-5	draft
+佶屈聱牙	ㄐㄧˊ ㄑㄩ ㄠˊ ㄧㄚˊ	形	121a308e109d	難解な、読みにくい、佶屈聱牙な	「佶屈」は曲がりくねって滑らかでないこと。「聱牙」は口調が悪く言いにくいこと。「佶屈聱牙」は、文章や語句が難解で、読んでも口になじまないさまを形容する。	model:claude-opus-5-5	draft
+牽涉	ㄑㄧㄢ ㄕㄜˋ	動	121ac23bc6bf	関わる、波及する、絡む	つながりがあって他に関係が及ぶこと。	model:claude-opus-5-5	draft
+救世主	ㄐㄧㄡˋ ㄕˋ ㄓㄨˇ	名	121d5d5d13fa	救世主、メシア	キリスト教徒がイエス・キリストを呼ぶ尊称。キリスト教徒は、イエスは神の子であり、自ら救われる力のない世の人々の罪を救うために人として生まれたと考えるので、イエスを「救世主」と尊称する。	model:claude-opus-5-5	draft
+幢	ㄔㄨㄤˊ	量	121de027bbfb	棟、軒	量詞。家屋を数える単位。	model:claude-opus-5-5	draft
+坐落	ㄗㄨㄛˋ ㄌㄨㄛˋ	動	121e7fcc49de	位置する、立地する、たたずむ	ある場所に位置すること。	model:claude-opus-5-5	draft
+主席	ㄓㄨˇ ㄒㄧˊ	名	121f4ed80670	主席、委員長	委員制をとる政党や政府機関の長。	model:claude-opus-5-5	draft
+剪貼	ㄐㄧㄢˇ ㄊㄧㄝ	動	121fa2189fe8	切り抜いて貼る、スクラップする	書籍や新聞・雑誌から記事や資料を切り抜き、紙や帳面に貼ること。	model:claude-opus-5-5	draft
+辟	ㄅㄧˋ	名	121ff1d34098	君主、天子	君主。	model:claude-opus-5-5	draft
+微醺	ㄨㄟˊ ㄒㄩㄣ	形	1220668e317d	ほろ酔いの、ほろ酔い加減の	少し酔っている。	model:claude-opus-5-5	draft
+砝	ㄈㄚˇ	名	12225a55e416	分銅	「砝碼」を参照。	model:claude-opus-5-5	draft
+章魚	ㄓㄤ ㄩˊ	名	12226ffa1280	タコ、蛸	動物名。頭足綱マダコ科。外見は球状で、イカに似るがより大きく、八本の腕を持ち、体内に墨袋がある、よく見られる食用の軟体動物。多くは浅い海の軟泥や岩礁に生息し、魚類や甲殻類を捕食する。肉は厚くて味がよく、栄養に富む。	model:claude-opus-5-5	draft
+粉	ㄈㄣˇ	名	122302500628	粉、粉末、パウダー	細かい粉末状の固体の粒。	model:claude-opus-5-5	draft
+督軍	ㄉㄨ ㄐㄩㄣ	名	12235b40451f	督軍	中華民国初期、各省の軍事長官をかつて督軍と称した。	model:claude-opus-5-5	draft
+絡繹	ㄌㄨㄛˋ ㄧˋ	形	1223fbba450a	引きも切らない、絶え間ない、ひっきりなしの	次々と連なって途切れない。	model:claude-opus-5-5	draft
+紅	ㄏㄨㄥˊ	名	12264e7d8b98	美女、佳人	転じて美しい女性を指す。	model:claude-opus-5-5	draft
+禁絕	ㄐㄧㄣˋ ㄐㄩㄝˊ	動	122789580d64	根絶する、厳禁する、一切禁止する	禁止して完全に絶つこと。	model:claude-opus-5-5	draft
+構	ㄍㄡˋ	名	12283f3ff3c8	組織、構造、仕組み	組織。組み立て。	model:claude-opus-5-5	draft
+賞金	ㄕㄤˇ ㄐㄧㄣ	名	122928c2e1ea	賞金、懸賞金、報奨金	褒美として与えるお金。	model:claude-opus-5-5	draft
+棋高一著	ㄑㄧˊ ㄍㄠ ㄧ ㄓㄨㄛˊ	連	1229860b6905	一枚上手、一枚上、一段上	碁や将棋の対局で相手を制する決め手となる一手。転じて、能力や知略が人より一段勝っていることのたとえ。	model:claude-opus-5-5	draft
+不屑	ㄅㄨˋ ㄒㄧㄝˋ	動	1229d43a5a9d	見下す、歯牙にもかけない、軽んじる	軽んじて、気にも留めない。	model:claude-opus-5-5	draft
+正步	ㄓㄥˋ ㄅㄨˋ	名	1229db20fc45	グースステップ、分列行進の歩調	隊列が行進するときの歩き方の一つ。上体をまっすぐに保って頭を正し、目は前方を見て、両脚をぴんと伸ばして交互に蹴り出すように歩を進め、両足が地に着くときに適度に力を込め、両腕を高めに振る。通常は閲兵の場で用いられる。	model:claude-opus-5-5	draft
+滌	ㄉㄧˊ	動	122a541a434d	取り除く、洗い流す、一掃する	取り除くこと。	model:claude-opus-5-5	draft
+月俸	ㄩㄝˋ ㄈㄥˋ	名	122bf74b7dd1	月給、月俸	毎月受け取る報酬。	model:claude-opus-5-5	draft
+拱手	ㄍㄨㄥˇ ㄕㄡˇ	動	122bf84b680e	拱手する、拱手の礼をする	両手を胸の前で組み合わせて礼をし、敬意を表すこと。	model:claude-opus-5-5	draft
+亡國	ㄨㄤˊ ㄍㄨㄛˊ	動	122c45895036	国が滅びる、亡国となる、滅亡する	国家が滅亡すること。	model:claude-opus-5-5	draft
+晃	ㄏㄨㄤˇ	形	122c675b6ed4	明るい、まばゆい	明るい。光り輝いている。	model:claude-opus-5-5	draft
+域	ㄩˋ	名	122d4fa60b50	区域、地域、領域	一定の範囲内の地域。	model:claude-opus-5-5	draft
+考場	ㄎㄠˇ ㄔㄤˇ	名	122d85e0cb7f	試験会場、試験場	試験を行う場所。	model:claude-opus-5-5	draft
+精	ㄐㄧㄥ	名	122d9a0069e5	精液、精子	雄の動物の精巣から分泌される液体、または生殖細胞。	model:claude-opus-5-5	draft
+同盟國	ㄊㄨㄥˊ ㄇㄥˊ ㄍㄨㄛˊ	名	122e95b9b445	同盟国、連合国	同盟条約を締結した、またはそれに加わった国家。たとえば第二次世界大戦中、ドイツ・日本・イタリアの三枢軸国に連合して対抗した国々で、中国・アメリカ・イギリス・フランス・ソ連などを含む。	model:claude-opus-5-5	draft
+畢	ㄅㄧˋ	副	122fc4163369	ことごとく、すべて、残らず	全部、そろって一斉に。	model:claude-opus-5-5	draft
+慟	ㄊㄨㄥˋ	副	123065841041	ひどく嘆き悲しんで、身も世もなく	極度に嘆き悲しんで、過度に悲しんで。	model:claude-opus-5-5	draft
+愛慕	ㄞˋ ㄇㄨˋ	動	123066c7f109	慕う、恋い慕う、思いを寄せる	好きになり、仰ぎ慕うこと。	model:claude-opus-5-5	draft
+廁	ㄘㄜˋ	名	12323c864fa1	便所、トイレ、厠	大小便をする場所。	model:claude-opus-5-5	draft
+發達	ㄈㄚ ㄉㄚˊ	形	123268ae931f	発達した、よく発達した	物体が十分に発達している。	model:claude-opus-5-5	draft
+譜系	ㄆㄨˇ ㄒㄧˋ	名	123597147432	系譜、家系図、族譜	一族の系統や源流の記録を載せた家系の記録。	model:claude-opus-5-5	draft
+從其所好	ㄘㄨㄥˊ ㄑㄧˊ ㄙㄨㄛˇ ㄏㄠˋ	動	1236d9924f9d	人の好みに迎合する、機嫌を取る	「投其所好」に同じ。「投其所好」を参照。	model:claude-opus-5-5	draft
+誆騙	ㄎㄨㄤ ㄆㄧㄢˋ	動	123733138ec6	だます、欺く、たぶらかす	うそをついてだますこと。	model:claude-opus-5-5	draft
+檢舉	ㄐㄧㄢˇ ㄐㄩˇ	動	1238cca95904	告発する、通報する、摘発する	他人の行為の過ちや違法な事柄を明るみに出して訴えること。	model:claude-opus-5-5	draft
+販賣	ㄈㄢˋ ㄇㄞˋ	動	123c6d32c15a	販売する、売買する、転売する	品物を仕入れてから売り、その差額で利益を得ること。	model:claude-opus-5-5	draft
+五線譜	ㄨˇ ㄒㄧㄢˋ ㄆㄨˇ	名	123cce46e9fe	五線譜	等間隔に平行に引いた五本の横線の上に音符を記し、旋律の高低やリズムなどを表す楽譜。	model:claude-opus-5-5	draft
+針芥相投	ㄓㄣ ㄐㄧㄝˋ ㄒㄧㄤ ㄊㄡˊ	動	123cd51db042	意気投合する、意見が一致する、気が合う	「芥」は草のこと。『三国志』巻五十七・呉書・虞陸張駱陸吾朱伝・虞翻の裴松之注が引く『呉書』に「虎魄（琥珀）は腐った芥を取らず、磁石は曲がった鍼を受けつけない」とある。「鍼」は「針」に同じ。「針芥相投」は双方の意見が一致することを指す。「針鋒相対」を参照。	model:claude-opus-5-5	draft
+花招	ㄏㄨㄚ ㄓㄠ	名	123e47a977fc	小細工、手管、トリック	人を欺くずる賢い手段や策略のたとえ。	model:claude-opus-5-5	draft
+教主	ㄐㄧㄠˋ ㄓㄨˇ	名	123efd55a6e8	教祖、開祖	宗教の創始者。たとえば仏教の釈迦牟尼、イスラム教のムハンマドなど。	model:claude-opus-5-5	draft
+血液	ㄒㄧㄝˇ ㄧㄝˋ	名	124071e68a7f	血液、血	高等動物の血管系の中を循環して流れる液体。主に血漿・血球細胞・血小板から成り、赤色で、粘りけと塩味がある。細胞に養分や酸素を運び、二酸化炭素などの老廃物を排泄器官へ送り出すほか、体温を調節し、抗体を作って病気に抵抗する。	model:claude-opus-5-5	draft
+離心力	ㄌㄧˊ ㄒㄧㄣ ㄌㄧˋ	名	1241afb8c7df	遠心力	物理学で、物体が曲線運動をするときに、慣性によって曲率の中心から離れようとして現れる力をいう。	model:claude-opus-5-5	draft
+赴考	ㄈㄨˋ ㄎㄠˇ	動	124397ebf5af	受験に行く、試験に臨む、受験する	試験を受けに出向くこと。	model:claude-opus-5-5	draft
+萬化千變	ㄨㄢˋ ㄏㄨㄚˋ ㄑㄧㄢ ㄅㄧㄢˋ	形	12440fd88f22	千変万化の、変幻自在な、目まぐるしく変わる	「千変万化」に同じ。「千変万化」を参照。	model:claude-opus-5-5	draft
+心懷鬼胎	ㄒㄧㄣ ㄏㄨㄞˊ ㄍㄨㄟˇ ㄊㄞ	動	12455d969234	腹に一物ある、下心を抱く、よからぬことを企む	心の中に人に言えない考えを隠し持っていること。	model:claude-opus-5-5	draft
+篩檢	ㄕㄞ ㄐㄧㄢˇ	動	124580a8dc39	選別検査する、ふるい分ける、スクリーニングする	ふるいにかけて選り分け、検査すること。	model:claude-opus-5-5	draft
+善變	ㄕㄢˋ ㄅㄧㄢˋ	形	1249963f5dcc	移り気な、気が変わりやすい、気まぐれな	気持ちが揺れ動いて定まらず、変わりやすい。	model:claude-opus-5-5	draft
+車廠	ㄔㄜ ㄔㄤˇ	名	1249c8d7ed2c	自動車工場、整備工場	自動車を生産したり、自動車の修理・整備などを行ったりする工場。	model:claude-opus-5-5	draft
+前生	ㄑㄧㄢˊ ㄕㄥ	名	124c26e15e7a	前世、先の世	この世に生まれる前の一生。	model:claude-opus-5-5	draft
+光明正大	ㄍㄨㄤ ㄇㄧㄥˊ ㄓㄥˋ ㄉㄚˋ	形	124e68714fbe	公明正大な、正々堂々とした、後ろ暗いところのない	人の心が率直で隠し立てがなく、言動が正しいさまを形容する。	model:claude-opus-5-5	draft
+大江東去	ㄉㄚˋ ㄐㄧㄤ ㄉㄨㄥ ㄑㄩˋ	動	12502c1e3c61	時は流れて帰らない、大河は東へ流れ去る	広々とした川の水が東へと勢いよく流れ去ること。時が流れ去って二度と戻らないことのたとえ。	model:claude-opus-5-5	draft
+克勤克儉	ㄎㄜˋ ㄑㄧㄣˊ ㄎㄜˋ ㄐㄧㄢˇ	形	125071cecdb9	勤勉で倹約な、勤倹な、よく働きよく倹約する	勤勉であると同時に倹約もできる。『書経』大禹謨に基づく。	model:claude-opus-5-5	draft
+為	ㄨㄟˊ	動	1251e1a0b4c4	である、だ	…である。	model:claude-opus-5-5	draft
+預	ㄩˋ	副	12523642303b	あらかじめ、前もって、事前に	事に先立って、事前に。	model:claude-opus-5-5	draft
+庭	ㄊㄧㄥˊ	名	12541447b78c	広間、母屋、広い場所	もとは広間や母屋を指す。また広く、広々とした場所をいう。	model:claude-opus-5-5	draft
+勢必	ㄕˋ ㄅㄧˋ	副	125427996327	必ず、必然的に、きっと	情勢の成り行きから、必然的にそうなる方向を推し量っていう語。	model:claude-opus-5-5	draft
+凶耗	ㄒㄩㄥ ㄏㄠˋ	名	12545d018419	訃報、悲報、死去の知らせ	人が死んだという知らせ。	model:claude-opus-5-5	draft
+神靈	ㄕㄣˊ ㄌㄧㄥˊ	名	125559cffe22	神、神々、神霊	神々。	model:claude-opus-5-5	draft
+身體力行	ㄕㄣ ㄊㄧˇ ㄌㄧˋ ㄒㄧㄥˊ	動	1255a66b1a3f	自ら実践する、身をもって行う、躬行する	「身体」は、自ら身をもって実践することを指す。『淮南子』氾論訓に見える。「力行」は、全力で実行すること。『礼記』中庸に見える。「身体力行」は、自ら努力して実践することを指す。	model:claude-opus-5-5	draft
+垂下	ㄔㄨㄟˊ ㄒㄧㄚˋ	動	1255c1eb382f	垂れ下がる、垂れる、しなだれる	上から下へ垂れ下がること。	model:claude-opus-5-5	draft
+分割	ㄈㄣ ㄍㄜ	動	12575cd48b45	切り離す、分割する、引き離す	互いに関連のある物事を分け離すこと。	model:claude-opus-5-5	draft
+睡不著	ㄕㄨㄟˋ ㄅㄨˋ ㄓㄠˊ	動	1259de09c4e4	眠れない、寝つけない	眠りにつくことができないこと。	model:claude-opus-5-5	draft
+捆工	ㄎㄨㄣˇ ㄍㄨㄥ	名	1259ea86e523	運送助手、荷役作業員、積み下ろし作業員	車に同乗して貨物の積み下ろしや運搬を受け持つ作業員。	model:claude-opus-5-5	draft
+一日千里	ㄧ ㄖˋ ㄑㄧㄢ ㄌㄧˇ	形	125a01f3d247	一日千里の、飛躍的な、目覚ましい	一日に千里の遠くまで行けること。良馬が非常に速く走ることを形容する。『荘子』秋水篇に基づく。のちに「一日千里」は速度が極めて速いことの形容にも用いられる。また進歩が極めて速いこと、進展が迅速であることのたとえにも用いる。あるいは人材が抜きん出ていることのたとえ。	model:claude-opus-5-5	draft
+造	ㄗㄠˋ	動	125a7083552a	建てる、建造する、築く	建設する、建築する。	model:claude-opus-5-5	draft
+唸書	ㄋㄧㄢˋ ㄕㄨ	動	125a9a7113c5	学校に通う、学ぶ、進学する	学問を修める、学校で学ぶこと。	model:claude-opus-5-5	draft
+配偶	ㄆㄟˋ ㄡˇ	名	125b32aa72a0	配偶者、連れ合い	結婚した後、夫婦が互いに相手を指していう語。	model:claude-opus-5-5	draft
+廟宇	ㄇㄧㄠˋ ㄩˇ	名	125b3ae1e130	寺院、廟、お宮	神仏や先賢・聖人を祀る場所。	model:claude-opus-5-5	draft
+調人	ㄉㄧㄠˋ ㄖㄣˊ	動	125f8236c9c8	人員を回す、応援を出す、人手を手配する	人手を派遣し配置すること。	model:claude-opus-5-5	draft
+旅	ㄌㄩˇ	名	125fc6537cce	旅団	軍隊の編制単位。師団の管轄下に置かれるか、または軍団に直属して独立した旅団となる。	model:claude-opus-5-5	draft
+鬱悶	ㄩˋ ㄇㄣˋ	形	1260d7d558be	鬱々とした、気がふさぐ、憂鬱だ	憂いがあって気分が晴れない様子。	model:claude-opus-5-5	draft
+大家風範	ㄉㄚˋ ㄐㄧㄚ ㄈㄥ ㄈㄢˋ	名	1264927c1a23	名家の風格、名門の気品	代々続く名家や貴族のような気品と手本となる風格。	model:claude-opus-5-5	draft
+兼	ㄐㄧㄢ	副	1265491b34da	同時に、併せて、兼ねて	同時に、一緒に。	model:claude-opus-5-5	draft
+興革	ㄒㄧㄥ ㄍㄜˊ	動	1265f1c4ce06	改革する、刷新する	新しく興したり改めたりして改革する。	model:claude-opus-5-5	draft
+秉燭夜遊	ㄅㄧㄥˇ ㄓㄨˊ ㄧㄝˋ ㄧㄡˊ	動	1266784dd7c2	夜も遊び楽しむ、時を惜しんで楽しむ	「秉」は手に持つの意。秉燭夜遊とは、燭（ともしび）を手に持って夜をも昼のように利用することをいう。人生は短いので、時を逃さず楽しむべきだという生き方を指す。	model:claude-opus-5-5	draft
+會期	ㄏㄨㄟˋ ㄑㄧˊ	名	12675e56e328	落ち合う日、集合の日、会合の日取り	会合する日。	model:claude-opus-5-5	draft
+倒帳	ㄉㄠˇ ㄓㄤˋ	名	1268024e059e	貸し倒れ、不払い、焦げ付き	支払うべき代金を支払わないこと、または回収できなくなった代金。	model:claude-opus-5-5	draft
+創痛	ㄔㄨㄤ ㄊㄨㄥˋ	名	1268b11a7a6e	痛手、心の傷、悲痛	傷の痛み。心の痛手。	model:claude-opus-5-5	draft
+環球	ㄏㄨㄢˊ ㄑㄧㄡˊ	動	126af898e1c0	世界を一周する、地球を一周する	地球をぐるりと一周すること。	model:claude-opus-5-5	draft
+考訂	ㄎㄠˇ ㄉㄧㄥˋ	動	126bb135f765	考証して校訂する、校訂する、考証する	調べて考察し、審査して訂正すること。	model:claude-opus-5-5	draft
+校刊	ㄒㄧㄠˋ ㄎㄢ	名	126d381d8659	校内誌、学校誌、学内報	学校を代表する刊行物。通常は教師と生徒が共同で制作し、学校が発行する。学校行事の報道や教師・生徒の作品を主な内容とする。	model:claude-opus-5-5	draft
+抽水機	ㄔㄡ ㄕㄨㄟˇ ㄐㄧ	名	1270e448ffa6	揚水ポンプ、ポンプ	空気の圧力を利用して、低い所の水を高い所へ送る機械。	model:claude-opus-5-5	draft
+毽	ㄐㄧㄢˋ	名	12734ef31620	蹴り羽根、羽根蹴りの羽根	「毽子」を参照。	model:claude-opus-5-5	draft
+剖肝瀝膽	ㄆㄡˇ ㄍㄢ ㄌㄧˋ ㄉㄢˇ	形	12736c04a0e1	誠心誠意の、真心を尽くす、赤誠の	「披肝瀝膽」に同じ。「披肝瀝膽」の項を参照。	model:claude-opus-5-5	draft
+藥商	ㄧㄠˋ ㄕㄤ	名	1273c2f3c223	製薬業者、薬品業者、薬屋	薬を製造または販売する業者。	model:claude-opus-5-5	draft
+欠揍	ㄑㄧㄢˋ ㄗㄡˋ	動	12749d822190	殴られたいのか、お仕置きが必要だ	相手に改めるよう求める警告の言葉。	model:claude-opus-5-5	draft
+歸國	ㄍㄨㄟ ㄍㄨㄛˊ	動	1274dc5b5f46	帰国する	自分の国に帰ること。	model:claude-opus-5-5	draft
+工場	ㄍㄨㄥ ㄔㄤˇ	名	1274e182b410	作業場、工場	労働者が作業をする場所。	model:claude-opus-5-5	draft
+坪	ㄆㄧㄥˊ	名	127531b6887d	地名に用いる字	地名に用いる字。例えば桃園市大渓区の阿姆坪。	model:claude-opus-5-5	draft
+顫動	ㄓㄢˋ ㄉㄨㄥˋ	動	127ba83cdbea	震える、振動する、小刻みに揺れる	震えること。振動すること。	model:claude-opus-5-5	draft
+生涯	ㄕㄥ ㄧㄚˊ	名	127d993e5e62	人生、生涯、キャリア	もとは人の生命には終わりがあることをいった。今は送っている生活や経てきた人生を指す。『荘子』養生主篇に基づく。	model:claude-opus-5-5	draft
+大環境	ㄉㄚˋ ㄏㄨㄢˊ ㄐㄧㄥˋ	名	127ea7854e4b	地球環境、生活環境全体	広く人類の生活空間およびそのすべての自然生態を指す。	model:claude-opus-5-5	draft
+與聞	ㄩˋ ㄨㄣˊ	動	127f91e96ff5	関与する、内情に通じる	関わって内部の事情を知ること。	model:claude-opus-5-5	draft
+衛星	ㄨㄟˋ ㄒㄧㄥ	形	12803a0f7a9f	付属の、系列の	付属している。	model:claude-opus-5-5	draft
+楚歌四面	ㄔㄨˇ ㄍㄜ ㄙˋ ㄇㄧㄢˋ	形	1282426e331e	四面楚歌の、孤立無援の	「四面楚歌」に同じ。「四面楚歌」の項を参照。	model:claude-opus-5-5	draft
+守	ㄕㄡˇ	名	12844ed3598f	郡守、太守	古代における一郡の行政長官。	model:claude-opus-5-5	draft
+沙袋	ㄕㄚ ㄉㄞˋ	名	128717a37c61	土嚢、砂袋、サンドバッグ	砂や土を詰めた袋。戦闘の際には、よく積み重ねて堡塁のようにし、遮蔽物として用いる。また、洪水や火災の防止や、ボクシングの練習用具としても用いられる。	model:claude-opus-5-5	draft
+攻進	ㄍㄨㄥ ㄐㄧㄣˋ	動	1287db2d58ff	攻め入る、攻め落とす、攻略する	攻め落とすこと。攻め破ること。	model:claude-opus-5-5	draft
+抵	ㄉㄧˇ	動	128819b15ee7	抵抗する、防ぐ、阻む	防ぎ止めること。逆らうこと。	model:claude-opus-5-5	draft
+頂尖	ㄉㄧㄥˇ ㄐㄧㄢ	名	12884bb30836	てっぺん、先端、頂	物体の頂部のとがった先。	model:claude-opus-5-5	draft
+安培	ㄢ ㄆㄟˊ	量	128904b75ae1	アンペア	量詞。電流の強さを測る単位。1センチメートル離れた平行な2本の長い直線導線に同じ電流が流れているとき、各導線の長さ1センチメートル当たりにちょうど0.2ダインの斥力または引力が働く場合、その電流の強さを「1アンペア」という。	model:claude-opus-5-5	draft
+三言五語	ㄙㄢ ㄧㄢˊ ㄨˇ ㄩˇ	名	128ad0f8cc62	二言三言、一言二言、手短な言葉	「三言兩語」に同じ。「三言兩語」の項を参照。	model:claude-opus-5-5	draft
+糟蹋	ㄗㄠ ㄊㄚˋ	動	128b3da0e0ad	粗末にする、無駄にする、台無しにする	大切にせず、浪費したり損なったりすること。	model:claude-opus-5-5	draft
+雜燴	ㄗㄚˊ ㄏㄨㄟˋ	名	128b69a2d7f0	五目煮、ごった煮、寄せ煮	さまざまな料理や具材をとろみのある汁で煮込んだ料理。	model:claude-opus-5-5	draft
+綽綽有餘力	ㄔㄨㄛˋ ㄔㄨㄛˋ ㄧㄡˇ ㄩˊ ㄌㄧˋ	形	128f7ca7d7c8	十分に余裕がある、ゆとり十分な	「綽綽有餘」に同じ。「綽綽有餘」の項を参照。	model:claude-opus-5-5	draft
+耐勞	ㄋㄞˋ ㄌㄠˊ	形	12912b6f1480	苦労に耐える、辛抱強い、働き者の	疲れや苦労に耐えることができる。	model:claude-opus-5-5	draft
+陶鑄	ㄊㄠˊ ㄓㄨˋ	動	12941096e547	人材を育成する、陶冶する、養成する	土で鋳型を作って銅器を鋳造すること。人材を育て上げることのたとえ。	model:claude-opus-5-5	draft
+盈	ㄧㄥˊ	動	1295a6b1250c	満ちる、あふれる、いっぱいになる	満ちること。	model:claude-opus-5-5	draft
+感訓	ㄍㄢˇ ㄒㄩㄣˋ	動	1295fb8cac7f	感化して教え導く、感化する、教化する	感化して教え諭すこと。	model:claude-opus-5-5	draft
+滴血	ㄉㄧ ㄒㄧㄝˇ	形	129715b76367	胸が張り裂けるような、悲痛な	非常につらく、心を痛める様子を形容する。	model:claude-opus-5-5	draft
+新型	ㄒㄧㄣ ㄒㄧㄥˊ	名	12987142f6d1	新型、ニューモデル、新タイプ	新しいデザインや型。	model:claude-opus-5-5	draft
+葆	ㄅㄠˇ	形	1298e7209764	草が生い茂った、草深い	多くの草が群がって生えている様子。	model:claude-opus-5-5	draft
+有感而發	ㄧㄡˇ ㄍㄢˇ ㄦˊ ㄈㄚ	動	129caea8331e	感じて口にする、思いを吐露する、感慨を述べる	何かに心を動かされ、それを言葉などに表すこと。	model:claude-opus-5-5	draft
+雪風花月	ㄒㄩㄝˇ ㄈㄥ ㄏㄨㄚ ㄩㄝˋ	名	129cc1af30b9	花鳥風月、色恋沙汰、美辞麗句	「風花雪月」に同じ。「風花雪月」の項を参照。	model:claude-opus-5-5	draft
+大鼓	ㄉㄚˋ ㄍㄨˇ	名	129d019f45bf	大鼓、大鼓書	中国の語り物芸能の一種。韻文で物語を歌い語り、その間に台詞を挟み、多く三弦・板鼓・拍子木の伴奏が付く。広く流行し、全国に及ぶ。しばしば地域の方言や旋律と結びついて、異なる名称を持つ。例えば京韻大鼓、梅花大鼓、山東大鼓。	model:claude-opus-5-5	draft
+發怒	ㄈㄚ ㄋㄨˋ	動	129d104b74db	怒る、腹を立てる、憤る	腹を立てて怒ること。	model:claude-opus-5-5	draft
+魂魄	ㄏㄨㄣˊ ㄆㄛˋ	名	129daf15edf7	魂、霊魂、魂魄	人体に宿る精神や霊気。	model:claude-opus-5-5	draft
+雝	ㄩㄥ	形	129e408a2939	和やかな、和らいだ	「雍」に同じ。	model:claude-opus-5-5	draft
+點點滴滴	ㄉㄧㄢˇ ㄉㄧㄢˇ ㄉㄧ ㄉㄧ	形	129ebc7c0b75	ささやかな、細々とした、こまごまとした	細かく、こまごまとしている。	model:claude-opus-5-5	draft
+棍子	ㄍㄨㄣˋ ˙ㄗ	名	12a07dcebc0b	棒、棍棒、こん棒	木材・金属・プラスチックなどの材料で作った棒。	model:claude-opus-5-5	draft
+內功	ㄋㄟˋ ㄍㄨㄥ	名	12a3a3a46c76	内功	気をめぐらせて力を込め、功力を体内に蓄える武術の一種。体内の器官を鍛え、内膜を強固にすることを主とする。	model:claude-opus-5-5	draft
+晤	ㄨˋ	動	12a42cec282e	会う、面会する、対面する	顔を合わせること。会うこと。	model:claude-opus-5-5	draft
+門	ㄇㄣˊ	名	12a47a9eb425	門派、宗派、流派	学派、宗派。	model:claude-opus-5-5	draft
+伸冤	ㄕㄣ ㄩㄢ	動	12a48e36f252	冤罪を晴らす、無実を訴える、濡れ衣を晴らす	無実の罪を訴え出て、その汚名をすすぐ。	model:claude-opus-5-5	draft
+弓開得勝	ㄍㄨㄥ ㄎㄞ ㄉㄜˊ ㄕㄥˋ	名	12a4cca3b8bc	緒戦の勝利、初戦で勝つこと、幸先のよい成功	「旗開得勝」に同じ。「旗開得勝」の項を参照。	model:claude-opus-5-5	draft
+靠岸	ㄎㄠˋ ㄢˋ	動	12a6c6cf4c4b	接岸する、着岸する、入港する	船が埠頭に近づくこと、または岸辺に停泊すること。	model:claude-opus-5-5	draft
+餐桌	ㄘㄢ ㄓㄨㄛ	名	12a8d0f6cf12	食卓、ダイニングテーブル	食事に使う机。	model:claude-opus-5-5	draft
+面善心惡	ㄇㄧㄢˋ ㄕㄢˋ ㄒㄧㄣ ㄜˋ	形	12a8e591adb2	腹黒い、表裏のある	表向きは穏やかで善良そうだが、内心はひどく悪辣である。	model:claude-opus-5-5	draft
+再	ㄗㄞˋ	副	12a9602f3bbd	さらに、その上、別に	別に、ほかに。	model:claude-opus-5-5	draft
+忙得不可開交	ㄇㄤˊ ˙ㄉㄜ ㄅㄨˋ ㄎㄜˇ ㄎㄞ ㄐㄧㄠ	形	12a97c8798b3	てんてこ舞いだ、目が回るほど忙しい、忙殺される	用事が多く、ひどく忙しくて慌ただしい。	model:claude-opus-5-5	draft
+羸弱	ㄌㄟˊ ㄖㄨㄛˋ	形	12aad639e5b9	痩せ衰えた、ひ弱な、虚弱な	痩せて弱々しい。	model:claude-opus-5-5	draft
+機	ㄐㄧ	名	12ad66edaba0	きっかけ、原因、契機	物事が起こったり変化したりするもと。	model:claude-opus-5-5	draft
+呆	ㄉㄞ	動	12ae3cd3e755	ぼんやりする、呆然とする、放心する	ぼうっとすること。我を失うこと。	model:claude-opus-5-5	draft
+貫徹	ㄍㄨㄢˋ ㄔㄜˋ	動	12ae93f850b2	貫徹する、やり通す、徹底する	初めから終わりまで、貫き通して実行すること。	model:claude-opus-5-5	draft
+未來主義	ㄨㄟˋ ㄌㄞˊ ㄓㄨˇ ㄧˋ	名	12af99be6f5b	未来派、未来主義	西暦1910年にイタリアのマリネッティ（Marinetti）を中心として興った前衛芸術の主張。伝統芸術を排斥し、近代の科学、機械工業、戦争、革命など刺激の強い事物を謳歌し、騒々しさや喧噪をしばしば芸術創作の中心とし、運動と速度を新たな美とみなした。	model:claude-opus-5-5	draft
+函	ㄏㄢˊ	名	12b17b52a2ca	書簡、公文書、照会状	現行の公文書の一種。各級機関の間の公文書のやり取りや、人民と機関との間の申請および回答に用いる。	model:claude-opus-5-5	draft
+一息尚在	ㄧ ㄒㄧˊ ㄕㄤˋ ㄗㄞˋ	副	12b18e1e392a	息のある限り、命ある限り	「一息尚存」に同じ。「一息尚存」の項を参照。	model:claude-opus-5-5	draft
+不寒而栗	ㄅㄨˋ ㄏㄢˊ ㄦˊ ㄌㄧˋ	動	12b2871527d9	ぞっとする、身の毛がよだつ、震え上がる	「不寒而慄」に同じ。「不寒而慄」の項を参照。	model:claude-opus-5-5	draft
+綠籬	ㄌㄩˋ ㄌㄧˊ	名	12b2e903294d	生け垣、生垣	草木を密に植えて作った垣根。	model:claude-opus-5-5	draft
+螳螂	ㄊㄤˊ ㄌㄤˊ	名	12b5590a9daa	カマキリ、蟷螂	動物の名。節足動物門昆虫綱。全身が緑色または黄土色を呈する。体は細長く、腹部は太く、頭は三角形で、前胸は首のように長く伸び、前肢は鎌の形をしていて棘があり、ほかの昆虫を捕らえて食べるのに適している。害虫を捕食し、農作物の生育に役立つため、農民には益虫とみなされている。	model:claude-opus-5-5	draft
+票源	ㄆㄧㄠˋ ㄩㄢˊ	名	12b5f3024a3e	票田、支持基盤、地盤	選挙の際、自陣営に投票してくれる可能性のある有権者の集団。	model:claude-opus-5-5	draft
+雪泥鴻爪	ㄒㄩㄝˇ ㄋㄧˊ ㄏㄨㄥˊ ㄓㄠˇ	名	12b5f8884363	過去の痕跡、昔の名残、往事の跡	雁が雪解けのぬかるみを踏んで残した爪の跡。過ぎ去った出来事が残した痕跡のたとえ。宋の蘇軾の詩「和子由澠池懐旧」に基づく。	model:claude-opus-5-5	draft
+定時炸彈	ㄉㄧㄥˋ ㄕˊ ㄓㄚˋ ㄉㄢˋ	名	12b63e478264	時限爆弾	雷管がタイマーで制御され、内部に延長信管を備え、あらかじめ設定した時刻に爆発させることのできる爆弾。	model:claude-opus-5-5	draft
+自視	ㄗˋ ㄕˋ	動	12b6c33f064d	自己評価する、自らを評価する	自分で自分を評価する。	model:claude-opus-5-5	draft
+憨	ㄏㄢ	形	12b987f5732e	愚かな、間の抜けた、うすのろの	愚かで鈍い。ぼんやりして間が抜けている。	model:claude-opus-5-5	draft
+九重葛	ㄐㄧㄡˇ ㄔㄨㄥˊ ㄍㄜˊ	名	12baac376930	ブーゲンビリア、イカダカズラ	植物の名。オシロイバナ科ブーゲンビリア属の常緑つる性木本。南米ブラジルなどの原産。茎にとげがあり、葉は卵形。花は三つずつまとまって小枝の先端につき、それぞれの花に葉のような大きな苞が一枚ある。苞は白・ピンク・赤紫などの色で、三枚が合わさって一つの大きな花のように見える。観賞用のほか、日よけ棚や垣根としてよく植えられる。	model:claude-opus-5-5	draft
+燭火	ㄓㄨˊ ㄏㄨㄛˇ	名	12bb29e3c0cb	ろうそくの火、灯火、ともしび	ろうそくの炎。また、広く灯火を指す。	model:claude-opus-5-5	draft
+鎮	ㄓㄣˋ	形	12bbb57bb141	まるごとの、全体の、すべての	まるごとの。すべての。	model:claude-opus-5-5	draft
+改面革心	ㄍㄞˇ ㄇㄧㄢˋ ㄍㄜˊ ㄒㄧㄣ	動	12bd72f9f1ac	改心する、心を入れ替える、更生する	過ちを改め、生まれ変わって新たな人間になること。	model:claude-opus-5-5	draft
+海葬	ㄏㄞˇ ㄗㄤˋ	名	12bd8b8902c5	海葬、水葬	遺骨や遺体を海に沈める葬儀。	model:claude-opus-5-5	draft
+謝天謝地	ㄒㄧㄝˋ ㄊㄧㄢ ㄒㄧㄝˋ ㄉㄧˋ	歎	12be130607ed	ありがたい、やれやれ、助かった	感謝し、幸運を喜ぶ気持ちを表す言葉。	model:claude-opus-5-5	draft
+一蹴可幾	ㄧ ㄘㄨˋ ㄎㄜˇ ㄐㄧ	形	12be39fbcc87	一足飛びに達成できる、たやすく成し遂げられる	非常に容易に成功することのたとえ。	model:claude-opus-5-5	draft
+跳行	ㄊㄧㄠˋ ㄏㄤˊ	名	12befefc8a09	平出、改行平出	文章中で他人を敬って呼ぶとき、行を改めて行頭から書くことを「跳行」という。	model:claude-opus-5-5	draft
+光顧	ㄍㄨㄤ ㄍㄨˋ	動	12bf4e403db3	ご来店くださる、ご愛顧くださる、ひいきにする	わざわざ足を運んで引き立ててくれること。客を歓迎する際に用いる敬語。	model:claude-opus-5-5	draft
+營私	ㄧㄥˊ ㄙ	動	12c0378b3198	私腹を肥やす、私利を図る	私的な利益を図ること。	model:claude-opus-5-5	draft
+發動	ㄈㄚ ㄉㄨㄥˋ	動	12c0389af854	始動させる、エンジンをかける、起動する	機械を動かすこと。	model:claude-opus-5-5	draft
+起司	ㄑㄧˇ ㄙ	名	12c05a41fea0	チーズ	動物の乳から凝固させて作る食品。（英語 cheese）	model:claude-opus-5-5	draft
+鞍	ㄢ	名	12c180e7083e	鞍	家畜の背に置いて、人がまたがって座るための特殊な敷物。	model:claude-opus-5-5	draft
+疼	ㄊㄥˊ	形	12c1aa207e72	痛い	痛い。	model:claude-opus-5-5	draft
+塗地	ㄊㄨˊ ㄉㄧˋ	形	12c48c3e63d1	塗炭の苦しみにある、苦境に陥った	置かれた境遇がひどく苦しいことのたとえ。	model:claude-opus-5-5	draft
+名家	ㄇㄧㄥˊ ㄐㄧㄚ	名	12c5e4fcb9df	大家、名人、第一人者	学術や技能の面で特別に優れた専門を持つ著名な人物。	model:claude-opus-5-5	draft
+強人	ㄑㄧㄤˊ ㄖㄣˊ	名	12c612bfd3c5	実力者、有力者、権力者	団体の中で影響力を持つ人、または権力を握っている人。	model:claude-opus-5-5	draft
+附議	ㄈㄨˋ ㄧˋ	動	12c76f5698c1	賛同する、支持する、賛成する	他人の提案に同意して、それに同調すること。	model:claude-opus-5-5	draft
+躍躍紙上	ㄩㄝˋ ㄩㄝˋ ㄓˇ ㄕㄤˋ	動	12c7ba4ec53d	紙上に躍る、生き生きと描かれる、真に迫る	「躍然紙上」に同じ。「躍然紙上」の項を参照。	model:claude-opus-5-5	draft
+人命關天	ㄖㄣˊ ㄇㄧㄥˋ ㄍㄨㄢ ㄊㄧㄢ	形	12c8eb939db7	人命にかかわる、重大な	人の命にかかわり、事が重大である。	model:claude-opus-5-5	draft
+作家	ㄗㄨㄛˋ ㄐㄧㄚ	名	12c96dd713f1	作家、文筆家	文学の創作に携わり、業績を上げた人。	model:claude-opus-5-5	draft
+次等	ㄘˋ ㄉㄥˇ	形	12ca52edb820	二流の、二級の、格下の	二番目の等級の。一段下の等級の。	model:claude-opus-5-5	draft
+孕	ㄩㄣˋ	動	12cb1e96748b	含む、内包する、はらむ	中に含むこと。	model:claude-opus-5-5	draft
+農宅	ㄋㄨㄥˊ ㄓㄞˊ	名	12cb1ebb1984	農家、農家の住宅	農家の家屋。	model:claude-opus-5-5	draft
+胡同	ㄏㄨˊ ㄊㄨㄥˊ	名	12cbd92cfcb1	路地、横町、胡同	中国北方の人が狭い路地を呼ぶ語。	model:claude-opus-5-5	draft
+利	ㄌㄧˋ	名	12cec8ea61aa	利息、利子	元金から生じる利子。	model:claude-opus-5-5	draft
+陽春白雪	ㄧㄤˊ ㄔㄨㄣ ㄅㄞˊ ㄒㄩㄝˇ	名	12d0c018a531	高尚な芸術、高雅な作品、陽春白雪	「陽春白雪」は比較的奥深く難解な音楽で、通俗的な音楽に対していう。出典は戦国時代楚の宋玉「対楚王問」。のちに「陽春白雪」で、奥深く高雅な文学・芸術作品のたとえとしても用いる。	model:claude-opus-5-5	draft
+宰割	ㄗㄞˇ ㄍㄜ	動	12d25ffafd48	蹂躙される、食い物にされる、虐げられる	他人から圧迫され、いじめられ、搾取されることのたとえ。	model:claude-opus-5-5	draft
+走筆成文	ㄗㄡˇ ㄅㄧˇ ㄔㄥˊ ㄨㄣˊ	動	12d29c16900f	筆を執ればたちまち文を成す、文才がある、筆が立つ	「下筆成章」に同じ。「下筆成章」の項を参照。	model:claude-opus-5-5	draft
+供不應求	ㄍㄨㄥ ㄅㄨˋ ㄧㄥˋ ㄑㄧㄡˊ	動	12d2cf4db7b8	供給が追いつかない、品薄になる、需要に追いつかない	供給量が需要量を満たせないこと。	model:claude-opus-5-5	draft
+好	ㄏㄠˋ	名	12d47bef5d60	好み、嗜好、好きなこと	心の中で好んでいる事柄。	model:claude-opus-5-5	draft
+氣短	ㄑㄧˋ ㄉㄨㄢˇ	形	12d77790b9c6	息苦しい、息切れしがちな	呼吸が短くせわしく、体力が足りないさま。多くは疲労や虚弱などによって起こる。	model:claude-opus-5-5	draft
+撒網	ㄙㄚ ㄨㄤˇ	動	12d79f243331	網を打つ、網を張る、網を投げる	網を広げる、網を下ろす。	model:claude-opus-5-5	draft
+旋	ㄒㄩㄢˊ	動	12d971e3cc82	帰る、戻る	帰る、戻る。	model:claude-opus-5-5	draft
+開眼界	ㄎㄞ ㄧㄢˇ ㄐㄧㄝˋ	動	12d9f3c2d637	見聞を広める、目を開かれる、視野を広げる	これまでにない経験をし、見聞を広めること。	model:claude-opus-5-5	draft
+籍	ㄐㄧˊ	名	12dabe44e838	籍、所属	個人の国家・団体・組織などに対する所属関係。	model:claude-opus-5-5	draft
+歡迎	ㄏㄨㄢ ㄧㄥˊ	動	12dcb4d537bd	歓迎する、喜んで迎える、喜んで受け入れる	心から望み、喜んで受け入れること。	model:claude-opus-5-5	draft
+含意	ㄏㄢˊ ㄧˋ	名	12dce69dd473	含意、意味合い、含み	含まれている意味。	model:claude-opus-5-5	draft
+龍泉	ㄌㄨㄥˊ ㄑㄩㄢˊ	名	12dd074e1ada	龍泉、龍泉剣、名剣	宝剣の名。古くは龍淵といったが、唐代に李淵の諱を避けて龍泉と改称した。	model:claude-opus-5-5	draft
+織物	ㄓ ㄨˋ	名	12de432176be	織物、布地、生地	衣類を構成する主な材料。繊維からなり、適切な加工を経て使用できるようになる。	model:claude-opus-5-5	draft
+空拳赤手	ㄎㄨㄥ ㄑㄩㄢˊ ㄔˋ ㄕㄡˇ	形	12deebf9f06f	素手、徒手空拳、手ぶら	「赤手空拳」に同じ。「赤手空拳」の項を参照。	model:claude-opus-5-5	draft
+讓	ㄖㄤˋ	動	12e01fec2b11	させる	…させる。	model:claude-opus-5-5	draft
+桃花運	ㄊㄠˊ ㄏㄨㄚ ㄩㄣˋ	名	12e3928831bb	異性運、モテ期、恋愛運	恋愛において他人から思いを寄せられること。	model:claude-opus-5-5	draft
+承包	ㄔㄥˊ ㄅㄠ	動	12e48b4163e7	請け負う、受注する、一手に引き受ける	工事や大口の注文などの業務を引き受け、一手に担う。	model:claude-opus-5-5	draft
+鋪	ㄆㄨˋ	名	12e73002f553	店、商店、店舗	商店。	model:claude-opus-5-5	draft
+挑釁	ㄊㄧㄠˇ ㄒㄧㄣˋ	動	12e86609c431	挑発する、けんかを売る、挑む	わざと争いごとを引き起こすこと。	model:claude-opus-5-5	draft
+句法	ㄐㄩˋ ㄈㄚˇ	名	12e8fa7a3011	統語法、構文、シンタックス	文の構造の規則を指す。	model:claude-opus-5-5	draft
+掠美	ㄌㄩㄝˋ ㄇㄟˇ	動	12e9aeca7247	手柄を横取りする、功を奪う、人の功を盗む	他人の功績や名声を奪い取ること。	model:claude-opus-5-5	draft
+一念之差	ㄧ ㄋㄧㄢˋ ㄓ ㄔㄚ	名	12ed15357d85	一瞬の気の迷い、魔が差すこと、一時の過ち	一つの考えの誤り。出典はおそらく宋の蘇軾の詩「次韻致政張朝奉仍招晩飲」。	model:claude-opus-5-5	draft
+蔥白	ㄘㄨㄥ ㄅㄞˊ	名	12edb93e92dd	ネギの白い部分、ネギの白根	ネギの根元に近い部分の茎。	model:claude-opus-5-5	draft
+僧	ㄙㄥ	名	12ee129d6934	僧、僧侶、坊さん	和尚。出家して修行する人。	model:claude-opus-5-5	draft
+欣欣	ㄒㄧㄣ ㄒㄧㄣ	形	12f08a96a9fc	嬉しそうな、喜ばしげな、喜々とした	喜んでいるさま。	model:claude-opus-5-5	draft
+宅院	ㄓㄞˊ ㄩㄢˋ	名	12f1f2cb02c7	屋敷、庭付きの家、邸宅	庭のある住まい。また、住宅を指す。	model:claude-opus-5-5	draft
+謎	ㄇㄧˊ	名	12f1f764c287	謎、不可解なこと、神秘	理解しがたく、わかりにくい物事の道理。	model:claude-opus-5-5	draft
+鉛字	ㄑㄧㄢ ㄗˋ	名	12f4d752fa4e	鉛活字、活字	印刷やタイプの際に用いる活字。ふつう鉛・アンチモン・錫などの原料で作られる。	model:claude-opus-5-5	draft
+應	ㄧㄥ	副	12f4d8921a1f	当然、…べき、まさに	当然…すべきである。〜するのが当然だ。	model:claude-opus-5-5	draft
+朝朝暮暮	ㄓㄠ ㄓㄠ ㄇㄨˋ ㄇㄨˋ	副	12f572cf810a	朝な夕な、明けても暮れても、日夜	朝から晩まで、毎日毎日。すなわち昼も夜も、いつもいつも。	model:claude-opus-5-5	draft
+行其素	ㄒㄧㄥˊ ㄑㄧˊ ㄙㄨˋ	動	12f5ad584c4e	我が道を行く、マイペースを貫く、自分流を通す	「我行我素」に同じ。「我行我素」の項を参照。	model:claude-opus-5-5	draft
+淨化	ㄐㄧㄥˋ ㄏㄨㄚˋ	動	12f5d223b870	浄化する、清める、純化する	不純物を取り除いて純粋にすること。	model:claude-opus-5-5	draft
+出世	ㄔㄨ ㄕˋ	動	12f5e39baf8f	世俗を超越する、浮世を離れる、超俗する	名誉や利益に恬淡とし、俗世を超越すること。	model:claude-opus-5-5	draft
+上聲	ㄕㄤˇ ㄕㄥ	名	12f7427abbc8	上声、第三声	漢語の声調の一つ。低く下がってから高く上がる調子である。現在の国語音では第三声にあたり、注音符号では「ˇ」で表す。たとえば、礼・馬・掌などの字はいずれも上声である。	model:claude-opus-5-5	draft
+觸電	ㄔㄨˋ ㄉㄧㄢˋ	動	12f807cecba2	ビビッとくる、一目惚れする、しびれる	強い魅力に衝撃を受け、心が一瞬ときめくことのたとえ。	model:claude-opus-5-5	draft
+回敬	ㄏㄨㄟˊ ㄐㄧㄥˋ	動	12f836897d5e	返礼する、お返しする、返杯する	他人からの贈り物やもてなしに報いること。	model:claude-opus-5-5	draft
+緝	ㄑㄧˋ	動	12f9b01b8f77	捕らえる、逮捕する、捜索して捕らえる	捜して捕らえること。	model:claude-opus-5-5	draft
+故態復作	ㄍㄨˋ ㄊㄞˋ ㄈㄨˋ ㄗㄨㄛˋ	動	12f9b284418b	悪い癖が再発する、元の木阿弥になる、ぶり返す	「故態復萌」に同じ。「故態復萌」の項を参照。	model:claude-opus-5-5	draft
+額頭	ㄜˊ ˙ㄊㄡ	名	12fa1c81a8cb	額、おでこ	眉の上、髪の生え際の下の部分。	model:claude-opus-5-5	draft
+蹂躪	ㄖㄡˊ ㄌㄧㄣˋ	動	12fa7952c976	蹂躙する、踏みにじる、痛めつける	踏みつけること。侮辱し、痛めつけることのたとえ。	model:claude-opus-5-5	draft
+者	ㄓㄜˇ	助	12faf6c1318b	者、…する人、…するもの	助詞。代名詞的な性質をもち、人・事・物を表す。	model:claude-opus-5-5	draft
+劇作	ㄐㄩˋ ㄗㄨㄛˋ	名	12fb79338ae8	劇作品、戯曲、脚本	演劇の作品。	model:claude-opus-5-5	draft
+鐵沙掌	ㄊㄧㄝˇ ㄕㄚ ㄓㄤˇ	名	12fbf06b0480	鉄砂掌	中国武術の掌法の一つ。鍛錬の際に手で鉄砂を打ったり突いたりすくったりすることから、「鉄砂掌」という。	model:claude-opus-5-5	draft
+清靜	ㄑㄧㄥ ㄐㄧㄥˋ	形	12fc0b83e784	静かな、閑静な、ひっそりした	静かで騒がしくないさま。	model:claude-opus-5-5	draft
+前肢	ㄑㄧㄢˊ ㄓ	名	12fc5558541b	前肢、前脚	昆虫や四肢のある脊椎動物の、体の頭部に近い側の一対の歩行肢。	model:claude-opus-5-5	draft
+沾	ㄓㄢ	動	12fd8ff2b3e5	恩恵にあずかる、おこぼれにあずかる、分かち合う	利益を受ける、分け前にあずかる。	model:claude-opus-5-5	draft
+椹	ㄓㄣ	名	12fffce48b5e	まな板、金床、台	「砧」に同じ。	model:claude-opus-5-5	draft
+穩	ㄨㄣˇ	副	1300b1a13eac	確実に、必ず、間違いなく	必ず。きっと。	model:claude-opus-5-5	draft
+明豔	ㄇㄧㄥˊ ㄧㄢˋ	形	13015d101916	華やかな、艶やかな、明るく美しい	明るく、あでやかで美しいさま。	model:claude-opus-5-5	draft
+一揮而成	ㄧ ㄏㄨㄟ ㄦˊ ㄔㄥˊ	動	13028e6f6cdd	一気に書き上げる、一筆で仕上げる、筆が速い	「一揮而就」に同じ。「一揮而就」の項を参照。	model:claude-opus-5-5	draft
+喜	ㄒㄧˇ	形	1302d3a0bc0b	嬉しい、楽しい、喜ばしい	嬉しい、楽しい。	model:claude-opus-5-5	draft
+截長補短	ㄐㄧㄝˊ ㄔㄤˊ ㄅㄨˇ ㄉㄨㄢˇ	動	1305fd4b2139	長を採り短を補う、やりくりする、過不足を調整する	余っているものを取って足りないところを補うこと。	model:claude-opus-5-5	draft
+驢	ㄌㄩˊ	名	13076b2d4f17	ロバ、驢馬	動物の名。哺乳綱奇蹄目ウマ科。外見は馬に似るが体は小さめで、耳が比較的長く、毛はたいてい灰褐色で、尾は牛の尾に似ている。性質はおとなしく、荷を背負ったり人を乗せたりすることができる。	model:claude-opus-5-5	draft
+多此一舉	ㄉㄨㄛ ㄘˇ ㄧ ㄐㄩˇ	動	1307b2af3481	余計なことをする、蛇足を加える、無用なことをする	必要のない、余計な行動をすること。	model:claude-opus-5-5	draft
+緩議	ㄏㄨㄢˇ ㄧˋ	動	1308d01cbbee	審議を先送りする、棚上げにする、後日に協議する	しばらく討議しない、あるいは後になってから相談すること。	model:claude-opus-5-5	draft
+長舌	ㄔㄤˊ ㄕㄜˊ	形	1308f6bc431d	口さがない、おしゃべりな、噂好きな	噂話を好み、いざこざの種をまくことのたとえ。	model:claude-opus-5-5	draft
+不只	ㄅㄨˋ ㄓˇ	連	130950056a19	…だけでなく、…ばかりでなく、…のみならず	…だけでなく。…ばかりでなく。	model:claude-opus-5-5	draft
+悼亡	ㄉㄠˋ ㄨㄤˊ	動	1309f7891026	亡き妻を悼む、妻の死を悼む	晋代の潘岳が妻を亡くして「悼亡詩」三首を作ったことから、後世の人は亡くなった妻を悼むことを「悼亡」と呼ぶようになった。	model:claude-opus-5-5	draft
+速讀	ㄙㄨˋ ㄉㄨˊ	名	130a13a823ab	速読	読む速度と読む量を増やす読書法の一つ。読み手が普段読むときの、一字ずつ読んだり、口の中や心の中で一字ずつ黙読したりする習慣を、目で見た文字がすぐに脳に伝わり、直接文意を理解する読み方に変えるよう訓練する。	model:claude-opus-5-5	draft
+鎖定	ㄙㄨㄛˇ ㄉㄧㄥˋ	動	130c4ecf9409	狙いを定める、ロックオンする、照準を合わせる	狙いを定めて正確に合わせること。	model:claude-opus-5-5	draft
+認同	ㄖㄣˋ ㄊㄨㄥˊ	名	130d55af23b1	同一化、同一視、アイデンティフィケーション	個人が感情的にある人物や集団を認め、それによって行動様式や価値基準などの面でそれを模倣し、自分を他者や集団と一致させていく心理的過程。	model:claude-opus-5-5	draft
+闊綽	ㄎㄨㄛˋ ㄔㄨㄛˋ	形	130da1076b95	羽振りがいい、豪勢な、金遣いが荒い	豪華で贅沢なさま。	model:claude-opus-5-5	draft
+推想	ㄊㄨㄟ ㄒㄧㄤˇ	動	130e18d3dc57	推測する、想像する、推し量る	推論する、推し量ること。	model:claude-opus-5-5	draft
+艋	ㄇㄥˇ	名	130e7f60fe06	小舟、小船	「舴艋」を参照。	model:claude-opus-5-5	draft
+經學	ㄐㄧㄥ ㄒㄩㄝˊ	名	130e9056b0e2	経学	儒家の経書とその注釈を研究し、その義理を明らかにする学問。	model:claude-opus-5-5	draft
+耐不住	ㄋㄞˋ ㄅㄨˋ ㄓㄨˋ	動	130edb65602c	我慢できない、耐えきれない、こらえきれない	我慢できないこと。	model:claude-opus-5-5	draft
+策	ㄘㄜˋ	名	130fb2f7cf32	策、策論	文体の名。内容は政治上の計画を述べることを主とする。	model:claude-opus-5-5	draft
+難分難解	ㄋㄢˊ ㄈㄣ ㄋㄢˊ ㄐㄧㄝˇ	形	13118c25bc0d	離れがたい、切っても切れない、べったりの	関係が親密で、情愛がきわめて深く、離れがたいさま。	model:claude-opus-5-5	draft
+作為	ㄗㄨㄛˋ ㄨㄟˊ	名	13120ad85471	業績、成果、功績	成果、業績。	model:claude-opus-5-5	draft
+志願	ㄓˋ ㄩㄢˋ	名	1312f7f62387	志、志望、抱負	心の中の望み。	model:claude-opus-5-5	draft
+膏肓	ㄍㄠ ㄏㄨㄤ	名	1313b781a801	膏肓、不治の病の段階	人体の心臓と横隔膜の間の部分。古くは薬の効き目が届かない所と考えられたため、転じて病気が治りがたい段階に達したことをいう。	model:claude-opus-5-5	draft
+利刃	ㄌㄧˋ ㄖㄣˋ	名	1315c20a9f0d	鋭い刃物、利刃、よく切れる刀	鋭利な刃物。	model:claude-opus-5-5	draft
+頓開茅塞	ㄉㄨㄣˋ ㄎㄞ ㄇㄠˊ ㄙㄜˋ	動	1315cb1616c5	目から鱗が落ちる、急に悟る、はっと理解する	「茅塞頓開」に同じ。「茅塞頓開」の項を参照。	model:claude-opus-5-5	draft
+盡責	ㄐㄧㄣˋ ㄗㄜˊ	形	1315db5d77ca	責任感の強い、職務に忠実な、責任を果たす	自分の責任の範囲内のことを力を尽くしてきちんと行うさま。	model:claude-opus-5-5	draft
+昶	ㄔㄤˇ	形	131bad46a3e7	日が長い、昼が長い	昼の時間が長いさま。	model:claude-opus-5-5	draft
+鋪蓋	ㄆㄨ ㄍㄞˋ	動	131c1da53596	覆う、敷き詰める、一面を覆う	平らに広がって覆うこと。	model:claude-opus-5-5	draft
+臏	ㄅㄧㄣˋ	名	131fd4b83121	臏刑、膝蓋骨を削る刑	古代の、膝の皿の骨を削り取る刑罰。	model:claude-opus-5-5	draft
+滅種	ㄇㄧㄝˋ ㄓㄨㄥˇ	動	1323af70f18c	民族が滅びる、絶滅する、種族を根絶やしにする	種族が滅び絶えること。	model:claude-opus-5-5	draft
+明若觀火	ㄇㄧㄥˊ ㄖㄨㄛˋ ㄍㄨㄢ ㄏㄨㄛˇ	動	13243a834457	明白に見抜く、はっきりと見通す、洞察する	「洞若観火」に同じ。「洞若観火」の項を参照。	model:claude-opus-5-5	draft
+當差	ㄉㄤ ㄔㄞ	動	1324d58ff3e9	勤める、奉公する、働く	仕事をする、勤めること。	model:claude-opus-5-5	draft
+追根究柢	ㄓㄨㄟ ㄍㄣ ㄐㄧㄡˋ ㄉㄧˇ	動	1325a2d2aaf9	根掘り葉掘り聞く、とことん追究する、根本を突き詰める	物事の根本を追及し探究すること。	model:claude-opus-5-5	draft
+人種	ㄖㄣˊ ㄓㄨㄥˇ	名	1327e4a08788	人種	人の種類。ふつう、共通の起源と共通の遺伝的特徴をもつ集団を指す。	model:claude-opus-5-5	draft
+輒	ㄓㄜˊ	副	1328c3a7c63e	いつも、そのたびに、常に	…するたびに、いつも。	model:claude-opus-5-5	draft
+檻	ㄐㄧㄢˋ	名	13299f3f5522	欄干、手すり	欄干。	model:claude-opus-5-5	draft
+禮節	ㄌㄧˇ ㄐㄧㄝˊ	名	132c676de548	礼儀、礼節、作法	礼の制度に基づく儀式や決まり。	model:claude-opus-5-5	draft
+家	ㄐㄧㄚ	綴	132cac1eb76d	…家、…者、専門家	ある専門的な学識や専門技術をもつ人に対する敬称。	model:claude-opus-5-5	draft
+邊陲	ㄅㄧㄢ ㄔㄨㄟˊ	名	132f0a6c8bc3	辺境、国境地帯、辺地	国の領土の周縁地帯。	model:claude-opus-5-5	draft
+改編	ㄍㄞˇ ㄅㄧㄢ	動	132f4f78e35a	再編する、改編する、編成し直す	新たに編成し直すこと。	model:claude-opus-5-5	draft
+預言	ㄩˋ ㄧㄢˊ	名	132f71b37bcb	予言	これから起こることを前もって推測して述べた言葉。	model:claude-opus-5-5	draft
+高射炮	ㄍㄠ ㄕㄜˋ ㄆㄠˋ	名	133140585659	高射砲、対空砲	空中への射撃性能をもつ火砲を特に指し、主に防空に用いる。	model:claude-opus-5-5	draft
+將李代桃	ㄐㄧㄤ ㄌㄧˇ ㄉㄞˋ ㄊㄠˊ	動	13328f98aa12	身代わりになる、肩代わりする、他人の罪をかぶる	「李代桃僵」に同じ。「李代桃僵」の項を参照。	model:claude-opus-5-5	draft
+對唱	ㄉㄨㄟˋ ㄔㄤˋ	名	13342cea762c	掛け合いの歌、デュエット、掛け合い	一つの歌を二人または二組の歌い手が交互に歌い、互いに応答し合う歌い方。	model:claude-opus-5-5	draft
+情有可原	ㄑㄧㄥˊ ㄧㄡˇ ㄎㄜˇ ㄩㄢˊ	形	1334a7fc697c	情状酌量の余地がある、無理もない、大目に見られる	犯した過ちの実情を考慮すると、なお許すに値するところがあるさま。	model:claude-opus-5-5	draft
+疋	ㄕㄨ	名	1335cffc2768	足、脚	足。	model:claude-opus-5-5	draft
+裾	ㄐㄩ	名	13367daea1c7	前身頃、後ろ身頃	衣服の前身頃または後ろ身頃。	model:claude-opus-5-5	draft
+羹	ㄍㄥ	名	1337529dc350	とろみのあるスープ、羹、あつもの	肉や野菜などを煮て、とろみをつけて作った濃いスープ。	model:claude-opus-5-5	draft
+俗套	ㄙㄨˊ ㄊㄠˋ	名	1337a389ad35	ありきたりのやり方、紋切り型、型どおりの儀礼	世間一般に広く行われているやり方・言い方・礼儀作法。	model:claude-opus-5-5	draft
+金風玉露	ㄐㄧㄣ ㄈㄥ ㄩˋ ㄌㄨˋ	名	133b61d994dd	秋風と白露、秋の景色	秋風と白露。秋の景色を形容する。	model:claude-opus-5-5	draft
+舒展	ㄕㄨ ㄓㄢˇ	動	133b98299b8a	のびのびさせる、くつろがせる	心身をのびやかで快適にさせる。	model:claude-opus-5-5	draft
+殆	ㄉㄞˋ	副	133bfb4124cb	おそらく、たぶん、ことによると	おそらく、たぶん、もしかすると。推測や不確かな語気を表す。	model:claude-opus-5-5	draft
+噴灑	ㄆㄣ ㄙㄚˇ	動	133c8b3c1283	噴霧する、散布する、吹き付ける	加圧の過程を利用して、液体や粉末を勢いよく噴き出させ、まき散らす。	model:claude-opus-5-5	draft
+不妄言笑	ㄅㄨˋ ㄨㄤˋ ㄧㄢˊ ㄒㄧㄠˋ	動	133d0fe8f624	軽々しく談笑しない、謹厳である	「不苟言笑」に同じ。「不苟言笑」の項を参照。	model:claude-opus-5-5	draft
+划槳	ㄏㄨㄚˊ ㄐㄧㄤˇ	名	133e5026573f	櫂、オール	船の櫂。	model:claude-opus-5-5	draft
+扭	ㄋㄧㄡˇ	動	133e8e67c4cf	くじく、捻挫する、ひねる	筋や骨を痛める。	model:claude-opus-5-5	draft
+尿道	ㄋㄧㄠˋ ㄉㄠˋ	名	133f04cc523b	尿道	膀胱から外へ伸びる管で、尿を排出する通り道。	model:claude-opus-5-5	draft
+發條	ㄈㄚ ㄊㄧㄠˊ	名	133fec832ca4	ぜんまい	低炭素鋼で作られた弾性のある鋼の帯。その弾力によって機械の歯車を回転させるもので、時計などの機械の主要な部品である。	model:claude-opus-5-5	draft
+囿	ㄧㄡˋ	動	1340996ca063	とらわれる、限られる、縛られる	拘束する。限定する。	model:claude-opus-5-5	draft
+什錦	ㄕˊ ㄐㄧㄣˇ	形	1340e0d11472	五目の、ミックスの、取り合わせの	多種の材料で作られた、または多種の品を取り合わせた。	model:claude-opus-5-5	draft
+礦	ㄎㄨㄤˋ	名	13413cf39ccf	鉱物、鉱石	天然に産出する均質な固体。一般に無機的な作用によって生成し、規則的な内部構造と、一定範囲の化学組成および物理的性質をもつ。	model:claude-opus-5-5	draft
+大道	ㄉㄚˋ ㄉㄠˋ	名	13420b3d5d95	大通り、大路、街道	大きな道。	model:claude-opus-5-5	draft
+勢不得已	ㄕˋ ㄅㄨˋ ㄉㄜˊ ㄧˇ	副	13421a5686a6	やむを得ず、仕方なく	情勢に迫られて、そうせざるを得ない。	model:claude-opus-5-5	draft
+打草蛇驚	ㄉㄚˇ ㄘㄠˇ ㄕㄜˊ ㄐㄧㄥ	動	1342ccc4d68b	相手に感づかれる、相手を警戒させる	「打草驚蛇」に同じ。「打草驚蛇」の項を参照。	model:claude-opus-5-5	draft
+奶	ㄋㄞˇ	動	134351016cc2	授乳する、乳を飲ませる、育てる	乳を飲ませる。転じて、養い育てる。	model:claude-opus-5-5	draft
+落第	ㄌㄨㄛˋ ㄉㄧˋ	動	13471a1ac4fa	落第する、不合格になる、試験に落ちる	試験を受けて合格しない。	model:claude-opus-5-5	draft
+秋收	ㄑㄧㄡ ㄕㄡ	名	134a386ef75d	秋の収穫、秋の取り入れ	秋の農作物の収穫。	model:claude-opus-5-5	draft
+匍匐	ㄆㄨˊ ㄈㄨˊ	動	134ab4d44e30	這う、よじ登る、はい上がる	よじ登る。	model:claude-opus-5-5	draft
+跬步不離	ㄎㄨㄟˇ ㄅㄨˋ ㄅㄨˋ ㄌㄧˊ	動	134b58983507	片時も離れない、ぴったり寄り添う	跬歩は半歩のこと。「跬歩不離」は「寸歩不離」に同じ。「寸歩不離」の項を参照。	model:claude-opus-5-5	draft
+友	ㄧㄡˇ	名	134d383b2cf5	友、友人、友達	意気投合し、互いに情の通い合う人。	model:claude-opus-5-5	draft
+分別	ㄈㄣ ㄅㄧㄝˊ	副	134dbf81697f	それぞれ、別々に、個別に	一つ一つを分けて。	model:claude-opus-5-5	draft
+口	ㄎㄡˇ	量	13516b3548a3	人、頭、個	量詞。(1) 人数を数える単位。(2) 家畜の数を数える単位。「隻」「頭」に相当する。(3) 器物の数を数える単位。	model:claude-opus-5-5	draft
+看	ㄎㄢˋ	動	1351821e1725	見る、鑑賞する、見物する	鑑賞する。	model:claude-opus-5-5	draft
+太空劇場	ㄊㄞˋ ㄎㄨㄥ ㄐㄩˋ ㄔㄤˇ	名	1351f2fd707a	スペースシアター、プラネタリウム型劇場	宇宙の実景を模して作られた立体的な音響・映像の劇場。特殊な視聴覚効果を用いて、観客がまるで宇宙空間に身を置いているかのように感じさせる。	model:claude-opus-5-5	draft
+古典	ㄍㄨˇ ㄉㄧㄢˇ	形	13524efea06d	古典的な、クラシックの	過去の、伝統的な様式に属する。	model:claude-opus-5-5	draft
+春假	ㄔㄨㄣ ㄐㄧㄚˋ	名	135372264655	春休み	学校が三月末から四月初めにかけて設ける休み。	model:claude-opus-5-5	draft
+洪流	ㄏㄨㄥˊ ㄌㄧㄡˊ	名	13538d5713f4	激流、奔流、洪水	水勢の盛んな流れ。	model:claude-opus-5-5	draft
+內應	ㄋㄟˋ ㄧㄥˋ	名	13543702c7a2	内通者、内応者	内部で手引きをする人。	model:claude-opus-5-5	draft
+薪給	ㄒㄧㄣ ㄐㄧˇ	名	13557cd513ec	給料、給与、俸給	仕事に対して支払われる報酬。	model:claude-opus-5-5	draft
+茶葉	ㄔㄚˊ ㄧㄝˋ	名	135611879733	茶葉、茶	茶の若葉で、焙じて乾燥させた後、湯を注いで飲む。種類が非常に多く、分類の方法もさまざまである。一般に色によって緑茶・白茶・黄茶・青茶・紅茶・黒茶の六種に分け、茶を摘む季節によって春茶・夏茶・秋茶・冬茶に分け、焙煎の程度によって生茶・半熟茶・熟茶に分け、製造工程によって荒茶と精製茶に分ける。	model:claude-opus-5-5	draft
+壁	ㄅㄧˋ	名	13563baaf87b	壁、内壁	器物や生物の組織で、形を保ち内部を保護する働きをもつもの。	model:claude-opus-5-5	draft
+但凡	ㄉㄢˋ ㄈㄢˊ	連	13575868e9e1	…さえすれば、…しさえすれば	…さえすれば。	model:claude-opus-5-5	draft
+禍結兵連	ㄏㄨㄛˋ ㄐㄧㄝˊ ㄅㄧㄥ ㄌㄧㄢˊ	名	135893bf40f5	戦乱が続くこと、兵乱と災禍の連続	「兵連禍結」に同じ。「兵連禍結」の項を参照。	model:claude-opus-5-5	draft
+漏水	ㄌㄡˋ ㄕㄨㄟˇ	動	135937bea645	水が漏れる、漏水する、雨漏りする	物が破損して、水がしみ出る。	model:claude-opus-5-5	draft
+旁及	ㄆㄤˊ ㄐㄧˊ	動	1359df2a02ec	波及する、巻き込む、及ぶ	関わりが広がって及ぶ。	model:claude-opus-5-5	draft
+記住	ㄐㄧˋ ㄓㄨˋ	動	135a0ab9b696	覚える、記憶する、覚えておく	しっかりと記憶して忘れない。	model:claude-opus-5-5	draft
+辦事	ㄅㄢˋ ㄕˋ	動	135a4101932c	用事を済ませる、仕事をする、事務を処理する	物事を処理する。事務を取りさばく。	model:claude-opus-5-5	draft
+卵石	ㄌㄨㄢˇ ㄕˊ	名	135a74d97bde	玉石、丸石、小石	岩石が自然の風化や水流の衝撃・摩擦によって卵形または楕円形になった石。建築や舗装に用いることができる。鵝卵石など。	model:claude-opus-5-5	draft
+船錨	ㄔㄨㄢˊ ㄇㄠˊ	名	135b6a0fbb9b	錨、アンカー	船舶を安定させる鉄製の鉤。一端が鎖で船体とつながっており、水底や岸に投げ下ろすと船を停めることができる。	model:claude-opus-5-5	draft
+沉	ㄔㄣˊ	形	135c21bcea62	重い、ずっしりした	目方が重く、圧力が大きい。	model:claude-opus-5-5	draft
+贈閱	ㄗㄥˋ ㄩㄝˋ	動	135cb42236d0	献本する、寄贈する、無料配布する	書籍・新聞や雑誌を無料で人に贈って読ませる。	model:claude-opus-5-5	draft
+腓	ㄈㄟˊ	名	135cdcb361eb	刖刑、足切りの刑	古代の、足を断ち切る残酷な刑罰。「臏」に同じ。	model:claude-opus-5-5	draft
+呵	ㄛ	助	135e3f39d025	…なあ、…ねえ	助詞。文末または語気の切れ目に用いて、驚嘆の語気を表す。	model:claude-opus-5-5	draft
+精	ㄐㄧㄥ	形	135f077dbc6f	精密な、細かい、緻密な	きめ細かい。緻密である。「粗」の対。	model:claude-opus-5-5	draft
+外籍	ㄨㄞˋ ㄐㄧˊ	名	135f3ba6ec1e	外国籍	自国以外の国籍。	model:claude-opus-5-5	draft
+鐵皮	ㄊㄧㄝˇ ㄆㄧˊ	名	135fadcf8a37	鉄板、薄鋼板、トタン	低炭素鋼を圧延してさまざまな厚さにした金属板。多くは錆を防ぐため塗装される。亜鉛めっきしたものをトタン（白鉄皮）、錫めっきしたものをブリキ（馬口鉄）という。	model:claude-opus-5-5	draft
+說	ㄕㄨㄛ	動	1360701e27bb	縁談を持ちかける、仲人をする	縁談を紹介する。	model:claude-opus-5-5	draft
+吃	ㄔ	動	136197fad8f2	取る、取り上げる	将棋やトランプなどで、相手の駒や札を奪い取る。	model:claude-opus-5-5	draft
+廣播	ㄍㄨㄤˇ ㄅㄛˋ	名	13620b7c2180	ラジオ、ラジオ放送、放送番組	音声で送り出される放送番組を指す。	model:claude-opus-5-5	draft
+崽	ㄗㄞˇ	名	13625fc4cf5a	子、動物の子、幼獣	幼い動物。	model:claude-opus-5-5	draft
+亂闖	ㄌㄨㄢˋ ㄔㄨㄤˇ	動	136384ac2a74	うろつく、むやみに歩き回る、さまよう	でたらめに歩き回る。	model:claude-opus-5-5	draft
+坍塌	ㄊㄢ ㄊㄚ	動	1365b80738db	崩れる、倒壊する、崩落する	崩れて倒れる。	model:claude-opus-5-5	draft
+過	ㄍㄨㄛˋ	動	1366753caaaf	耐える、味わう、堪え忍ぶ	堪え忍ぶ。身に受ける。	model:claude-opus-5-5	draft
+轄	ㄒㄧㄚˊ	動	13668961d494	管轄する、統轄する、治める	管理する。統率する。	model:claude-opus-5-5	draft
+抽筋	ㄔㄡ ㄐㄧㄣ	名	1367cd364c1e	痙攣、こむら返り、引きつけ	筋肉が痙攣して痛むこと。	model:claude-opus-5-5	draft
+溼氣	ㄕ ㄑㄧˋ	名	1368f26228d1	湿気、湿り気	水分が多いために立ちのぼる気。	model:claude-opus-5-5	draft
+夜長夢多	ㄧㄝˋ ㄔㄤˊ ㄇㄥˋ ㄉㄨㄛ	動	136a260b607c	長引くと面倒が起きる、時間がたつと変事が生じる	長い長い夜に、繰り返し夢を見る。語は宋の王令の詩「客次寄王正叔」に基づくとされる。のちに「夜長夢多」を用いて、時間が長引くと不利な変化が起こりやすいことにたとえる。	model:claude-opus-5-5	draft
+近處	ㄐㄧㄣˋ ㄔㄨˋ	名	136d0bdd0c15	近く、近所、付近	付近。距離の遠くない所。	model:claude-opus-5-5	draft
+踞	ㄐㄩˋ	動	136e19d6f161	足を投げ出して座る	脚を伸ばして座る。	model:claude-opus-5-5	draft
+銜	ㄒㄧㄢˊ	名	136eb374ceda	肩書き、官位、職名	官職の等級。職名。	model:claude-opus-5-5	draft
+語焉不詳	ㄩˇ ㄧㄢ ㄅㄨˋ ㄒㄧㄤˊ	形	136ee091bf54	説明が詳しくない、言葉足らずな、あいまいな	話し方が十分に詳しくない。	model:claude-opus-5-5	draft
+苗	ㄇㄧㄠˊ	名	1370b691b96a	苗	姓。	model:claude-opus-5-5	draft
+秀	ㄒㄧㄡˋ	動	1372bc3ddd97	披露する、見せる、パフォーマンスする	演じる。見せる。（英語の show）	model:claude-opus-5-5	draft
+惡報	ㄜˋ ㄅㄠˋ	名	1373b137e625	悪報、罰、報い	過去に悪事を行ったことによってもたらされる苦しい結果。	model:claude-opus-5-5	draft
+聯合	ㄌㄧㄢˊ ㄏㄜˊ	動	1373f15a9628	連合する、提携する、手を組む	結びつける。結合する。	model:claude-opus-5-5	draft
+青	ㄑㄧㄥ	名	137543b0ed23	青、青色	青い色。	model:claude-opus-5-5	draft
+蝗災	ㄏㄨㄤˊ ㄗㄞ	名	1376ad15c847	蝗害、イナゴの害	群れをなしたイナゴが通過することによって農作物にもたらされる災害。	model:claude-opus-5-5	draft
+間歇	ㄐㄧㄢˋ ㄒㄧㄝ	副	137727add5fd	断続的に、間欠的に、時々	動作や変化などが、一定の時間をおいて起こったり止まったりするさま。	model:claude-opus-5-5	draft
+癩蝦蟆	ㄌㄞˋ ㄏㄚˊ ㄇㄚˊ	名	1378c0e5f4c7	ヒキガエル、ガマガエル	「蟾蜍」を参照。	model:claude-opus-5-5	draft
+偏重	ㄆㄧㄢ ㄓㄨㄥˋ	動	137b1f01d514	偏重する、一方に偏る、重視しすぎる	一方面だけを重んじる。	model:claude-opus-5-5	draft
+初一	ㄔㄨ ㄧ	名	137c971427b8	ついたち、一日、朔日	本来は旧暦の毎月の第一日を指す。今は新暦の毎月の第一日も指す。	model:claude-opus-5-5	draft
+眾生相	ㄓㄨㄥˋ ㄕㄥ ㄒㄧㄤˋ	名	137cc8d865fe	人間模様、世相、人々の姿	もとは仏教用語で、今は広く世の中の人々のさまざまな振る舞いや姿を指す。	model:claude-opus-5-5	draft
+公寸	ㄍㄨㄥ ㄘㄨㄣˋ	量	137e3b93bc09	デシメートル	量詞。長さを計る単位。1公寸は10分の1メートルに等しい。	model:claude-opus-5-5	draft
+矣	ㄧˇ	助	1380c50a519f	…である、…した	助詞。(1) 肯定・断定の語気を表す。(2) すでにそうなったという語気を表す。	model:claude-opus-5-5	draft
+包紮	ㄅㄠ ㄓㄚˊ	動	138614739ebe	包帯を巻く、包んで縛る、手当てする	包んで縛る。	model:claude-opus-5-5	draft
+個展	ㄍㄜˋ ㄓㄢˇ	名	138672304a87	個展	個人の芸術作品の展覧会。	model:claude-opus-5-5	draft
+哪	ㄋㄚˇ	代	1387b591389f	どの、どれ、どこ	疑問を表す指示語。	model:claude-opus-5-5	draft
+破碎	ㄆㄛˋ ㄙㄨㄟˋ	動	138966b22aea	砕ける、粉々になる、割れる	割れて粉々に砕ける。	model:claude-opus-5-5	draft
+鑷	ㄋㄧㄝˋ	動	138c6bf7df6b	ピンセットでつまむ、毛抜きで抜く	ピンセットで物をつまみ取ったり、毛髪を抜き取ったりする。	model:claude-opus-5-5	draft
+談心	ㄊㄢˊ ㄒㄧㄣ	動	138c6fa7d3bd	心を打ち明けて話す、語り合う、腹を割って話す	心の中の悩みや思いを語る。胸の内を話す。	model:claude-opus-5-5	draft
+部	ㄅㄨˋ	名	138c844953d4	部分、部	全体の中の一部分。	model:claude-opus-5-5	draft
+當家小生	ㄉㄤ ㄐㄧㄚ ㄒㄧㄠˇ ㄕㄥ	名	138ca51a1a3e	看板若手俳優、花形の若手男優	映画・テレビ会社で、今まさに人気があり最も重用されている若い男性俳優。	model:claude-opus-5-5	draft
+披掛	ㄆㄧ ㄍㄨㄚˋ	動	138cfedb5017	鎧を着る、武装する、甲冑に身を固める	鎧兜を身に着ける。	model:claude-opus-5-5	draft
+津	ㄐㄧㄣ	名	138f9c163122	天津	天津市の略称。	model:claude-opus-5-5	draft
+妖魔鬼怪	ㄧㄠ ㄇㄛˊ ㄍㄨㄟˇ ㄍㄨㄞˋ	名	13915ba243cf	悪党、悪人ども、魑魅魍魎	他人に害をなす邪悪な人のたとえ。	model:claude-opus-5-5	draft
+大進擊	ㄉㄚˋ ㄐㄧㄣˋ ㄐㄧˊ	名	1391f1be2756	大攻勢、大進撃	大規模な進撃・攻撃。	model:claude-opus-5-5	draft
+加足馬力	ㄐㄧㄚ ㄗㄨˊ ㄇㄚˇ ㄌㄧˋ	動	1392e22991ae	全速力で走る、フルスロットルで進む、エンジン全開にする	自動車・オートバイなどの交通手段が全速力で進む。	model:claude-opus-5-5	draft
+通稱	ㄊㄨㄥ ㄔㄥ	名	1392ee0eaed4	通称、一般的な呼び方、総称	普遍的または一般的な呼び方。	model:claude-opus-5-5	draft
+白米	ㄅㄞˊ ㄇㄧˇ	名	13944fedd721	白米、精米	稲籾の殻を取り除き、搗いてきめ細かく白くきれいにした米粒。	model:claude-opus-5-5	draft
+思潮	ㄙ ㄔㄠˊ	名	13945347fba4	胸に湧く思い、思いの起伏、思い	潮のように起伏し湧き上がる思い。	model:claude-opus-5-5	draft
+復古	ㄈㄨˋ ㄍㄨˇ	動	13951965efb7	復古する、昔に戻す、昔の風習を復活させる	昔の制度・習俗または風潮を復活させる。	model:claude-opus-5-5	draft
+蓄意	ㄒㄩˋ ㄧˋ	副	13960030191b	故意に、わざと、意図的に	わざと。前々から抱いている意図によって。	model:claude-opus-5-5	draft
+緒	ㄒㄩˋ	名	1396450c4ceb	思い、心持ち、気持ち	心の思い。念頭にある考え。	model:claude-opus-5-5	draft
+親炙	ㄑㄧㄣ ㄓˋ	動	139654cc5aaa	親しく教えを受ける、直接指導を受ける	直接に教えを受ける。	model:claude-opus-5-5	draft
+主日	ㄓㄨˇ ㄖˋ	名	1396ae14de8b	主日、日曜日	キリスト教徒による日曜日の呼び名。イエスは死後三日目の朝に復活し、その日が日曜日であったと伝えられることから、「主日」と呼ぶ。	model:claude-opus-5-5	draft
+人	ㄖㄣˊ	名	1398cb89a518	他人、人、ひと	他人を指す。「己」の対。	model:claude-opus-5-5	draft
+手銬	ㄕㄡˇ ㄎㄠˋ	名	1399329a90a2	手錠	犯人の手にはめる刑具。	model:claude-opus-5-5	draft
+赫	ㄏㄜˋ	形	139c9f85af55	顕著な、盛大な、輝かしい	はっきりと目立つ。盛大である。	model:claude-opus-5-5	draft
+愁眉苦眼	ㄔㄡˊ ㄇㄟˊ ㄎㄨˇ ㄧㄢˇ	形	139faf199e59	浮かない顔の、憂い顔の、苦り切った	「愁眉苦臉」に同じ。「愁眉苦臉」の項を参照。	model:claude-opus-5-5	draft
+訂票	ㄉㄧㄥˋ ㄆㄧㄠˋ	動	13a0d293408e	切符を予約する、チケットを予約する	切符を予約して購入すること。	model:claude-opus-5-5	draft
+水壺	ㄕㄨㄟˇ ㄏㄨˊ	名	13a2ada10520	水筒、やかん	水を入れる器具。	model:claude-opus-5-5	draft
+躍進	ㄩㄝˋ ㄐㄧㄣˋ	動	13a360f383d7	躍進する、飛躍する	速く前進すること。	model:claude-opus-5-5	draft
+作為	ㄗㄨㄛˋ ㄨㄟˊ	動	13a4ac33f71c	…とする、…として用いる、見なす	…として扱うこと。	model:claude-opus-5-5	draft
+好球帶	ㄏㄠˇ ㄑㄧㄡˊ ㄉㄞˋ	名	13a52b2a963b	ストライクゾーン	野球・ソフトボールで、打者が自然に立ったときの、脇の下から膝までの本塁上方の空間を「ストライクゾーン」という。	model:claude-opus-5-5	draft
+投鼠忌器	ㄊㄡˊ ㄕㄨˇ ㄐㄧˋ ㄑㄧˋ	動	13a56f58da9f	鼠を投げうたんとして器を忌む、手出しをためらう	鼠に物を投げつけようとしても、鼠のそばにある器物に当たるのを恐れて手を下せないこと。害を除きたいが、はばかるところがあって手を下せないことのたとえ。『漢書』巻四十八・賈誼伝に由来する。	model:claude-opus-5-5	draft
+服食	ㄈㄨˊ ㄕˊ	動	13a5c398d2b6	服用する、飲む、食べる	服用すること、食べること。	model:claude-opus-5-5	draft
+便便	ㄆㄧㄢˊ ㄆㄧㄢˊ	形	13a5d43763c8	でっぷりした、太った	太っている様子。	model:claude-opus-5-5	draft
+聽證會	ㄊㄧㄥ ㄓㄥˋ ㄏㄨㄟˋ	名	13a6be3c3adf	公聴会、聴聞会	聴聞のために開かれる会議。政府や議会が特定の事件や問題の真相を明らかにするため、関係者の説明や証言を聞く目的で開く会議。英米法系における公正な聴聞の重視に由来し、現在ではアメリカ議会がこのような正式な法的手続きをよく行っている。	model:claude-opus-5-5	draft
+代表權	ㄉㄞˋ ㄅㄧㄠˇ ㄑㄩㄢˊ	名	13a70722ff32	代表権	国家・地域・組織などを代表して出席・出場・立候補する権利。	model:claude-opus-5-5	draft
+網球	ㄨㄤˇ ㄑㄧㄡˊ	名	13a7381027f5	テニス、庭球	球技の一つ。長方形のコートの中央にネットを張って境とし、二人のシングルスまたは四人のダブルスで、両者が分かれて立ち、それぞれラケットで、一度地面に弾んだ球または空中の球をネット越しに打ち合い、相手が球を打ち返せないようにすることが得点の鍵となる。先に四ポイントを取ると一ゲームを取り、先に六ゲームを取ると一セットを取る。男子の試合は五セット中三セット先取制、女子は三セット中二セット先取制である。	model:claude-opus-5-5	draft
+憑依	ㄆㄧㄥˊ ㄧ	動	13a814b6a53c	頼る、よりどころとする	頼ること、よりどころとすること。	model:claude-opus-5-5	draft
+泮	ㄆㄢˋ	動	13a8996eab44	解ける、溶ける	氷が解けること、融けること。	model:claude-opus-5-5	draft
+燃點	ㄖㄢˊ ㄉㄧㄢˇ	名	13aa4aab05e4	発火点、着火点	物質を空気中または酸素中で加熱したとき、燃焼し始めるのに必要な最低温度。例えば木炭の発火点は350～550℃である。	model:claude-opus-5-5	draft
+烤火	ㄎㄠˇ ㄏㄨㄛˇ	動	13aa72410637	火にあたる、暖を取る	ストーブや焚き火のそばで暖を取ること。	model:claude-opus-5-5	draft
+廣思集益	ㄍㄨㄤˇ ㄙ ㄐㄧˊ ㄧˋ	動	13aace90fbbb	衆知を集める、広く意見を集める	「集思廣益」に同じ。「集思廣益」の項を参照。	model:claude-opus-5-5	draft
+鈕	ㄋㄧㄡˇ	名	13ac2085f44e	ボタン	衣服などを留めるもの。「紐」に通じる。	model:claude-opus-5-5	draft
+完好	ㄨㄢˊ ㄏㄠˇ	形	13b073f3acfc	完全な、無傷の	完全で欠けたところがないこと。	model:claude-opus-5-5	draft
+從頭到尾	ㄘㄨㄥˊ ㄊㄡˊ ㄉㄠˋ ㄨㄟˇ	副	13b19e587db7	始めから終わりまで、一部始終、終始	始まりから終わりまで。	model:claude-opus-5-5	draft
+蠡	ㄌㄧˊ	名	13b2deb05db3	ひさごの柄杓、ひしゃく	ひょうたんで作った水をくむ柄杓。	model:claude-opus-5-5	draft
+顧後瞻前	ㄍㄨˋ ㄏㄡˋ ㄓㄢ ㄑㄧㄢˊ	動	13b47e3cc65e	前後をよく考える、ためらう、躊躇する	「瞻前顧後」に同じ。「瞻前顧後」の項を参照。	model:claude-opus-5-5	draft
+寄發	ㄐㄧˋ ㄈㄚ	動	13b484061d85	発送する、郵送する	物を郵便で送り出すこと。	model:claude-opus-5-5	draft
+隔靴抓癢	ㄍㄜˊ ㄒㄩㄝ ㄓㄨㄚ ㄧㄤˇ	動	13b49eca5b78	要点を外す、核心に触れない、隔靴掻痒の感がある	「隔靴搔癢」に同じ。「隔靴搔癢」の項を参照。	model:claude-opus-5-5	draft
+傳	ㄓㄨㄢˋ	名	13b525fcd10b	伝、注釈書	経書の意味を解釈した書物・著作。	model:claude-opus-5-5	draft
+幄	ㄨㄛˋ	名	13b5edf06094	幕、とばり	テントや幕。	model:claude-opus-5-5	draft
+電容	ㄉㄧㄢˋ ㄖㄨㄥˊ	名	13b84731e075	静電容量、キャパシタンス、電気容量	コンデンサーが電気を蓄える量のことで、電荷と電位差の比である。単位はファラド。	model:claude-opus-5-5	draft
+鑿	ㄗㄠˊ	動	13b849ede26d	掘る、穿つ、穴を開ける	掘ること、穴を開けること。	model:claude-opus-5-5	draft
+勾心鬥角	ㄍㄡ ㄒㄧㄣ ㄉㄡˋ ㄐㄧㄠˇ	動	13b8e7ee9129	暗闘する、互いに策を弄する、腹の探り合いをする	互いに表でも裏でも争い、それぞれ策を巡らすことのたとえ。	model:claude-opus-5-5	draft
+閻	ㄧㄢˊ	名	13b902700086	路地、村里、巷	村里の路地。	model:claude-opus-5-5	draft
+保齡球	ㄅㄠˇ ㄌㄧㄥˊ ㄑㄧㄡˊ	名	13b9fb8eb01d	ボウリングの球、ボウリングボール	ボウリングで使う球。直径約21.6センチ、重さは7.3キロを超えない。ゴムやプラスチックなどの材料で作られる。球の表面には握るための指穴が三つある。	model:claude-opus-5-5	draft
+牽扯	ㄑㄧㄢ ㄔㄜˇ	動	13ba059754f2	巻き込む、かかわり合う、絡む	互いに関係して引きずり合うこと。	model:claude-opus-5-5	draft
+乘興	ㄔㄥˊ ㄒㄧㄥˋ	副	13ba737554e7	興に乗って、興に任せて	興が乗っているときに乗じて。	model:claude-opus-5-5	draft
+說書	ㄕㄨㄛ ㄕㄨ	名	13bc5630ba80	講談、語り物	民間に広まった語りと歌の芸能。民間の物語や歴史物語を語るのを主な内容とする。	model:claude-opus-5-5	draft
+嘍囉	ㄌㄡˊ ㄌㄨㄛˊ	名	13bd3d028a64	手下、子分、下っ端	盗賊の手下。	model:claude-opus-5-5	draft
+不關心	ㄅㄨˋ ㄍㄨㄢ ㄒㄧㄣ	動	13be60ec3e8c	無関心である、気にかけない	注意を払わないこと、気にかけないこと。	model:claude-opus-5-5	draft
+妾身	ㄑㄧㄝˋ ㄕㄣ	代	13bf3ea3d3e7	わらわ、わたくし	昔、女性が自分をへりくだっていう語。	model:claude-opus-5-5	draft
+鍋巴	ㄍㄨㄛ ㄅㄚ	名	13c093b27a5c	おこげ、お焦げ	ご飯を炊くときに鍋の底にこびりついた焦げた飯の層。ふつう薄黄色か黒色をしている。	model:claude-opus-5-5	draft
+姑嫂	ㄍㄨ ㄙㄠˇ	名	13c17d7800c4	小姑と兄嫁、義理の姉妹	女性と、その兄弟の妻とを合わせた呼び方。	model:claude-opus-5-5	draft
+紅顏	ㄏㄨㄥˊ ㄧㄢˊ	名	13c2948dbfb9	紅顔、若い頃、若者	年若いこと。また、若者。	model:claude-opus-5-5	draft
+旗手	ㄑㄧˊ ㄕㄡˇ	名	13c37092e4fb	旗手	隊列の先頭で旗を持つ人。	model:claude-opus-5-5	draft
+王	ㄨㄤˊ	名	13c447fba10d	王、君主	古代、天下を統治する君主をいう。	model:claude-opus-5-5	draft
+調開	ㄉㄧㄠˋ ㄎㄞ	動	13c55552481d	異動させる、配置換えする、引き離す	配置を移して引き離すこと。	model:claude-opus-5-5	draft
+自助餐	ㄗˋ ㄓㄨˋ ㄘㄢ	名	13c589afc24e	バイキング、ビュッフェ、セルフサービスの食堂	料理をそれぞれ器に盛って一か所に集めて置き、各自が皿や容器を取って、自分で料理を選んで食べる形式。一般の飲食店より安くて手軽である。現在では宴会でもこの形式が多く採られる。	model:claude-opus-5-5	draft
+略	ㄌㄩㄝˋ	動	13c75c7a8a0b	省く、略する、簡略化する	省くこと、簡略にすること。	model:claude-opus-5-5	draft
+股市	ㄍㄨˇ ㄕˋ	名	13c7e8cb12cf	株式市場、株式相場	株式を売買する市場。	model:claude-opus-5-5	draft
+過時	ㄍㄨㄛˋ ㄕˊ	形	13c8b09a88f1	時代遅れの、流行遅れの、古臭い	古くて時代に合わないさま。	model:claude-opus-5-5	draft
+暴躁如雷	ㄅㄠˋ ㄗㄠˋ ㄖㄨˊ ㄌㄟˊ	動	13c8d5df9ef8	激怒する、烈火のごとく怒る、地団駄を踏んで怒る	「暴跳如雷」に同じ。「暴跳如雷」の項を参照。	model:claude-opus-5-5	draft
+長壽	ㄔㄤˊ ㄕㄡˋ	形	13cb32855f55	長生きの、長寿の	命が長いこと、高齢まで生きること。	model:claude-opus-5-5	draft
+裝點	ㄓㄨㄤ ㄉㄧㄢˇ	動	13cbbc861685	飾る、彩る、装飾する	飾ること、彩りを添えること。	model:claude-opus-5-5	draft
+暗算	ㄢˋ ㄙㄨㄢˋ	動	13cd749a5734	陥れる、闇討ちする、謀る	ひそかに企んで人を害すること。	model:claude-opus-5-5	draft
+足下	ㄗㄨˊ ㄒㄧㄚˋ	名	13cdb530bfed	足もと、足の下	足の下。	model:claude-opus-5-5	draft
+愉快	ㄩˊ ㄎㄨㄞˋ	形	13cfff9b58f2	愉快な、楽しい、うれしい	喜ばしく楽しいこと。	model:claude-opus-5-5	draft
+跳蚤市場	ㄊㄧㄠˋ ㄗㄠˇ ㄕˋ ㄔㄤˇ	名	13d13170b3ea	フリーマーケット、蚤の市	中古品を売る市場。	model:claude-opus-5-5	draft
+然	ㄖㄢˊ	動	13d1abb6440c	燃える、燃やす	燃えること。「燃」の本字。	model:claude-opus-5-5	draft
+豆沙	ㄉㄡˋ ㄕㄚ	名	13d3217111f8	あんこ、こしあん、餡	豆を煮てすりつぶし、砂糖や油などの調味料を加えて作った食品。よく菓子の餡として用いる。	model:claude-opus-5-5	draft
+婆心苦口	ㄆㄛˊ ㄒㄧㄣ ㄎㄨˇ ㄎㄡˇ	形	13d364793c07	懇切丁寧な、懇々と諭すような	「苦口婆心」に同じ。「苦口婆心」の項を参照。	model:claude-opus-5-5	draft
+伐	ㄈㄚ	動	13d3bf575bdb	伐る、伐採する、切り倒す	切ること。	model:claude-opus-5-5	draft
+攸	ㄧㄡ	助	13d3dc9a18f3	…するところ、所	助詞。動詞の前に置き、指示・代替の働きをする。「所」に相当する。	model:claude-opus-5-5	draft
+多人聊天系統	ㄉㄨㄛ ㄖㄣˊ ㄌㄧㄠˊ ㄊㄧㄢ ㄒㄧˋ ㄊㄨㄥˇ	名	13d4032f3b97	IRC、インターネット・リレー・チャット	サイトを問わず、複数のインターネット利用者がリアルタイムで会話できる機能。利用者はネット上ですでに開かれているチャットチャンネルを選んで参加することも、新たにチャンネルを開いて他の人を参加させることもできる。同じサイトの利用者同士でしか会話できないBBSのチャット広場とは異なる。英語の略称はIRC（Internet Relay Chat）。	model:claude-opus-5-5	draft
+商用	ㄕㄤ ㄩㄥˋ	形	13d49b7e2367	業務用の、商用の	営利事業に用いるさま。	model:claude-opus-5-5	draft
+臨頭	ㄌㄧㄣˊ ㄊㄡˊ	動	13d501d9dc09	降りかかる、身に迫る	やって来て、自分の身にふりかかること。	model:claude-opus-5-5	draft
+疆埸	ㄐㄧㄤ ㄧˋ	名	13d753064e69	戦場	戦場を指す。	model:claude-opus-5-5	draft
+主力	ㄓㄨˇ ㄌㄧˋ	名	13d775cc75c9	主力	主要な力。	model:claude-opus-5-5	draft
+拾破爛	ㄕˊ ㄆㄛˋ ㄌㄢˋ	動	13d8829ad205	廃品を拾い集める、くず拾いをする	くず鉄や古紙などを拾い集めること。	model:claude-opus-5-5	draft
+衊	ㄇㄧㄝˋ	名	13d911b5eee4	汚れた血、汚血	汚れた血。	model:claude-opus-5-5	draft
+引	ㄧㄣˇ	動	13da1f309c0c	引く、導く、率いる	引っ張ること、導くこと。	model:claude-opus-5-5	draft
+繭	ㄐㄧㄢˇ	名	13da79717ab5	繭	蚕が蛹になる前に白色または黄色の糸を吐いて作る、自分を包み込むための楕円形のもの。	model:claude-opus-5-5	draft
+種性	ㄓㄨㄥˇ ㄒㄧㄥˋ	名	13dab1e80dfa	民族性、国民性	一つの民族に自然に形成された特性。	model:claude-opus-5-5	draft
+跋	ㄅㄚˊ	動	13dad381ea68	山野を歩く、陸路を行く、跋渉する	陸地を歩いて行くこと。	model:claude-opus-5-5	draft
+疊被	ㄉㄧㄝˊ ㄅㄟˋ	動	13dc38deb4ed	布団を畳む	掛け布団を折り畳むこと。	model:claude-opus-5-5	draft
+烹煮	ㄆㄥ ㄓㄨˇ	動	13dd1241149d	調理する、料理する、煮炊きする	食べ物を調理すること。焼く、煮る、炒める、揚げるなど。	model:claude-opus-5-5	draft
+歸	ㄎㄨㄟˋ	動	13de4a6e5d18	贈る、贈呈する	贈ること。「饋」に通じる。	model:claude-opus-5-5	draft
+金三角	ㄐㄧㄣ ㄙㄢ ㄐㄧㄠˇ	名	13de582b7a90	黄金の三角地帯、ゴールデン・トライアングル	タイ北部にあってラオスおよびミャンマーと接する地域。この地域の住民の多くはケシを栽培し、アヘンやヘロインを精製して生計を立てているため、麻薬の主要な生産地となっている。	model:claude-opus-5-5	draft
+日偏蝕	ㄖˋ ㄆㄧㄢ ㄕˊ	名	13e08f327c18	部分日食	「日偏食」を参照。	model:claude-opus-5-5	draft
+收發	ㄕㄡ ㄈㄚ	名	13e0f8a060a6	文書の受付と発送、受発信	官公庁や学校などで、公文書や郵便物を受け取ったり発送したりすること。	model:claude-opus-5-5	draft
+錄影帶	ㄌㄨˋ ㄧㄥˇ ㄉㄞˋ	名	13e1b3f44f67	ビデオテープ	ビデオデッキで使う、音声や映像を記録する、またはすでに録画済みの磁気テープ。ふつう消去して繰り返し使うことができる。	model:claude-opus-5-5	draft
+攬權	ㄌㄢˇ ㄑㄩㄢˊ	動	13e25f24bf61	権力を握る、権限を独占する	権力を握ること。多く、自分の職分以外の権限まで一手に握ることをいう。	model:claude-opus-5-5	draft
+起伏	ㄑㄧˇ ㄈㄨˊ	名	13e41205b3e9	浮き沈み、盛衰、起伏	栄えることと衰えること。	model:claude-opus-5-5	draft
+殫精畢力	ㄉㄢ ㄐㄧㄥ ㄅㄧˋ ㄌㄧˋ	動	13e454a0dc4a	全力を尽くす、心血を注ぐ、精魂を傾ける	精神と力を尽くし切ること。「殫精竭慮」の項を参照。	model:claude-opus-5-5	draft
+贈送	ㄗㄥˋ ㄙㄨㄥˋ	動	13e52185069f	贈る、贈呈する、プレゼントする	物を人に贈ること。	model:claude-opus-5-5	draft
+應急	ㄧㄥˋ ㄐㄧˊ	動	13e71478df9f	急場をしのぐ、応急処置をする	緊急の必要に対処すること。	model:claude-opus-5-5	draft
+投	ㄊㄡˊ	動	13e83ae4a02c	贈る	贈ること。	model:claude-opus-5-5	draft
+喘	ㄔㄨㄢˇ	動	13e94f26e865	あえぐ、息を切らす、喘ぐ	せわしく呼吸すること。	model:claude-opus-5-5	draft
+籃下三秒鐘	ㄌㄢˊ ㄒㄧㄚˋ ㄙㄢ ㄇㄧㄠˇ ㄓㄨㄥ	名	13ebe726b1e0	3秒ルール、スリーセカンド・バイオレーション	バスケットボールの試合規則の一つ。試合の進行中に、ボールを保持しているチームの選手が、相手側のエンドラインからフリースローラインまでの制限区域内に3秒を超えてとどまる違反。	model:claude-opus-5-5	draft
+獨奏	ㄉㄨˊ ㄗㄡˋ	動	13ee8ed911c6	独奏する、ソロで演奏する	一人の演奏者が単独で曲を演奏すること。	model:claude-opus-5-5	draft
+骨瘦如豺	ㄍㄨˇ ㄕㄡˋ ㄖㄨˊ ㄔㄞˊ	形	13efe743bf1f	骨と皮ばかりの、痩せこけた、がりがりの	豺は獣の名で、イヌ科に属し、体が細く痩せている。「骨瘦如豺」は「骨瘦如柴」と同じ。「骨瘦如柴」の項を参照。	model:claude-opus-5-5	draft
+空手道	ㄎㄨㄥ ㄕㄡˇ ㄉㄠˋ	名	13f1402eb362	空手、空手道	武術競技の一つ。手・足・拳・肘など体の部位を用いて、効果的に相手を制する格闘技。琉球では「唐手道」と呼ばれ、日本に伝わってから「空手道」と改称された。	model:claude-opus-5-5	draft
+牢騷	ㄌㄠˊ ㄙㄠ	名	13f16a23e169	不平、愚痴、不満	不満や恨み言の、鬱々とした気持ち。	model:claude-opus-5-5	draft
+手腳無措	ㄕㄡˇ ㄐㄧㄠˇ ㄨˊ ㄘㄨㄛˋ	形	13f17c6c84f3	途方に暮れる、おろおろする、なすすべがない	「手足無措」に同じ。「手足無措」の項を参照。	model:claude-opus-5-5	draft
+革	ㄍㄜˊ	名	13f185ed20a1	なめし革、革、皮革	毛を取り除き、加工処理を施した獣の皮。	model:claude-opus-5-5	draft
+調駐	ㄉㄧㄠˋ ㄓㄨˋ	動	13f1cca5cfd4	転任して駐在する、配置転換して駐屯する	異動して派遣され、駐在すること。	model:claude-opus-5-5	draft
+幽門	ㄧㄡ ㄇㄣˊ	名	13f1d00cd16c	幽門	胃の下端で十二指腸につながる部分。周囲に輪状の括約筋があり、食物が腸に入る速さを調節する。	model:claude-opus-5-5	draft
+侵吞	ㄑㄧㄣ ㄊㄨㄣ	動	13f2ca8b3a38	横領する、着服する	公共の物や他人の財物を不法に自分のものにすること。	model:claude-opus-5-5	draft
+搪	ㄊㄤˊ	動	13f2cc36bca9	ごまかす、言い逃れる、いい加減にあしらう	いい加減にあしらうこと、その場しのぎで済ませること。	model:claude-opus-5-5	draft
+魚販	ㄩˊ ㄈㄢˋ	名	13f36646bd9e	魚屋、鮮魚商	魚を売る人。	model:claude-opus-5-5	draft
+收	ㄕㄡ	動	13f3e71c0016	抑える、引き締める	制御すること、抑えること。	model:claude-opus-5-5	draft
+吞噬	ㄊㄨㄣ ㄕˋ	動	13f44e9d2478	貪食する、食作用で取り込む	医学で、細菌やその他の異物を消滅・破壊する現象をいう。	model:claude-opus-5-5	draft
+集錦	ㄐㄧˊ ㄐㄧㄣˇ	名	13f5dc55b2c3	傑作集、ハイライト集、名場面集	一つに集められた、互いに関連のあるさまざまな優れたもの。	model:claude-opus-5-5	draft
+籌建	ㄔㄡˊ ㄐㄧㄢˋ	動	13f72a89d905	建設を計画する、建設を準備する	建設を計画し準備すること。	model:claude-opus-5-5	draft
+過度	ㄍㄨㄛˋ ㄉㄨˋ	形	13f8ac2b207a	過度の、度を越した、過剰な	適当な限度を超えているさま。	model:claude-opus-5-5	draft
+躲不了	ㄉㄨㄛˇ ㄅㄨˋ ㄌㄧㄠˇ	動	13fba20a83a5	逃げられない、逃れられない、隠れきれない	逃げることも隠れることもできない。	model:claude-opus-5-5	draft
+檢視	ㄐㄧㄢˇ ㄕˋ	動	13fbc7f98eca	点検する、検査する、調べる	検査し、調べて確かめる。	model:claude-opus-5-5	draft
+辭	ㄘˊ	名	13fbfea56a57	言葉、文辞、言辞	物事を述べたり説明したりする言語や文字。「詞」に通じる。	model:claude-opus-5-5	draft
+歉	ㄑㄧㄢˋ	形	13fd12c017bb	不作の、凶作の	作物の収穫が悪い。	model:claude-opus-5-5	draft
+機械化	ㄐㄧ ㄒㄧㄝˋ ㄏㄨㄚˋ	形	13ff03538c3f	機械的、単調な、型にはまった	物事が機械の動作のように変化に乏しいさまを形容する。	model:claude-opus-5-5	draft
+男扮女裝	ㄋㄢˊ ㄅㄢˋ ㄋㄩˇ ㄓㄨㄤ	動	13ff50ee5937	女装する、男が女に扮する	男性が女性の姿に装う。	model:claude-opus-5-5	draft
+一同	ㄧ ㄊㄨㄥˊ	形	14004780c58a	同じ、一様な、共通の	同じである。	model:claude-opus-5-5	draft
+居住	ㄐㄩ ㄓㄨˋ	動	1401393b3af1	住む、居住する、暮らす	長期間にわたって一か所に住む。	model:claude-opus-5-5	draft
+失陷	ㄕ ㄒㄧㄢˋ	動	14013b2009a2	陥落する、占領される	領土や都市などが敵に攻め落とされる。	model:claude-opus-5-5	draft
+駝	ㄊㄨㄛˊ	形	14017d67c9ba	ラクダの	ラクダに関係のある。	model:claude-opus-5-5	draft
+濁	ㄓㄨㄛˊ	形	140540e3b90d	濁った、汚い、不潔な	汚れていて清潔でない。「清」の対。	model:claude-opus-5-5	draft
+氣勢	ㄑㄧˋ ㄕˋ	名	1405925a837d	風格、威容、勢い	様子や雰囲気、堂々とした風格。	model:claude-opus-5-5	draft
+繫	ㄒㄧˋ	動	1406509de7f5	気にかける、心にかける、案じる	気に留める。心配して思いをかける。	model:claude-opus-5-5	draft
+連	ㄌㄧㄢˊ	名	140733c7f7cd	中隊	軍隊の編制単位。大隊の下、小隊の上に位置する。	model:claude-opus-5-5	draft
+將信將疑	ㄐㄧㄤ ㄒㄧㄣˋ ㄐㄧㄤ ㄧˊ	形	14093cf93a9f	半信半疑、半信半疑の	「将」は「また、かつ」の意。「将信将疑」は、少し信じながらも少し疑ってもいることを表す。物事の真偽をはっきり判断できないさまを形容する。唐の李華「弔古戦場文」に由来する。	model:claude-opus-5-5	draft
+剃頭刀	ㄊㄧˋ ㄊㄡˊ ㄉㄠ	名	140a4df09d70	剃刀、かみそり	髪を剃ったり切ったりするための専用の刃物。	model:claude-opus-5-5	draft
+貪汙	ㄊㄢ ㄨ	動	140b8b0841a1	汚職する、横領する、収賄する	職務上の便宜を利用して、不法に金銭や財物を得る。	model:claude-opus-5-5	draft
+太白粉	ㄊㄞˋ ㄅㄞˊ ㄈㄣˇ	名	140dd29eca4c	片栗粉、でんぷん	キャッサバやトウモロコシを挽いて加工した白い粉末状の食品で、料理の際にとろみをつけるのに用いる。	model:claude-opus-5-5	draft
+冰清玉潔	ㄅㄧㄥ ㄑㄧㄥ ㄩˋ ㄐㄧㄝˊ	形	1410a89634cd	清廉潔白、純潔な、高潔な	氷のように澄みきって透き通り、玉のように清らかで傷一つない。品行が高潔で公明正大であることのたとえ。漢の司馬遷「与摯伯陵書」に由来する。のちに女性が貞操を固く守ることのたとえにも用いる。	model:claude-opus-5-5	draft
+片頭	ㄆㄧㄢˋ ㄊㄡˊ	名	1411e482f1b2	オープニング、タイトルバック、オープニングクレジット	本編の前に置かれる映像で、通常は出演者、スタッフ、物語の概要、制作・発行元などを紹介するのに用いる。	model:claude-opus-5-5	draft
+原裝	ㄩㄢˊ ㄓㄨㄤ	名	14125427edaf	輸入品の包装、海外製パッケージ	転じて、国外から輸入された商品の包装を指す。	model:claude-opus-5-5	draft
+儘早	ㄐㄧㄣˇ ㄗㄠˇ	副	14127ea6dd28	なるべく早く、早めに、できるだけ早く	できる限り早めに。	model:claude-opus-5-5	draft
+淒厲	ㄑㄧ ㄌㄧˋ	形	1412f3080bef	悲痛な、甲高く痛ましい、凄まじい	声が悲しげで鋭いさまを形容する。	model:claude-opus-5-5	draft
+不配	ㄅㄨˋ ㄆㄟˋ	動	14131c23bb8c	資格がない、値しない、ふさわしくない	資格が足りない。皮肉や軽蔑の意味を含む。	model:claude-opus-5-5	draft
+招財進寶	ㄓㄠ ㄘㄞˊ ㄐㄧㄣˋ ㄅㄠˇ	名	141518da7045	金運招来、財運招来、商売繁盛	財物や宝を招き入れること。人が金持ちになることを祝う縁起のよい言葉。	model:claude-opus-5-5	draft
+拐跑	ㄍㄨㄞˇ ㄆㄠˇ	動	14158dabf7db	連れ去る、誘拐する、持ち逃げする	人や財物をだまして連れ去ったり持ち去ったりする。	model:claude-opus-5-5	draft
+恭	ㄍㄨㄥ	名	1417feb8b5aa	拱手の礼、拱手	両手を胸の前で組み合わせて敬意を表す礼の一種。	model:claude-opus-5-5	draft
+朱	ㄓㄨ	名	1418b9e0b5b7	朱	姓の一つ。	model:claude-opus-5-5	draft
+紋	ㄨㄣˊ	名	14192454c963	筋、しわ	物の表面に現れる線のような筋やしわ。	model:claude-opus-5-5	draft
+傳家之寶	ㄔㄨㄢˊ ㄐㄧㄚ ㄓ ㄅㄠˇ	名	141a1bbcc732	家宝、伝家の宝	家で代々受け継がれてきた珍しい宝物。	model:claude-opus-5-5	draft
+民國	ㄇㄧㄣˊ ㄍㄨㄛˊ	名	141b107d6919	民主国家、共和国	民主主義の国家を指す。	model:claude-opus-5-5	draft
+暖	ㄋㄨㄢˇ	動	141dc9eb461c	温める、燗をする	冷たいものを温かくする。	model:claude-opus-5-5	draft
+牙慧	ㄧㄚˊ ㄏㄨㄟˋ	名	141ddcb60f6b	受け売り、他人の説、人の言葉の焼き直し	他人がすでに述べた言論や見解。	model:claude-opus-5-5	draft
+小滿	ㄒㄧㄠˇ ㄇㄢˇ	名	141ea756913e	小満	二十四節気の一つ。新暦の五月二十一日前後にあたる。	model:claude-opus-5-5	draft
+垂涎三尺	ㄔㄨㄟˊ ㄒㄧㄢˊ ㄙㄢ ㄔˇ	動	141fb160880b	垂涎する、よだれを垂らす、喉から手が出る	よだれが三尺もの長さに垂れる。ひどく食い意地が張っているさまを形容する。漢の賈誼『新書』巻四「匈奴」に基づくとされる。のちに「垂涎三尺」で、他人の物を見て自分のものにしたくてたまらないことのたとえに用いる。	model:claude-opus-5-5	draft
+巫	ㄨ	名	141fe1a948b5	シャーマン、祈祷師、巫覡	鬼神の代弁者、あるいは人のために占いや祈祷を行い、鬼神に福を授かるよう祈って吉凶の問題を解決する人。	model:claude-opus-5-5	draft
+變化球	ㄅㄧㄢˋ ㄏㄨㄚˋ ㄑㄧㄡˊ	名	14205c2ac47c	変化球、予測できない行動、奇策	予測がつかず、変化に富んだ振る舞いのたとえ。	model:claude-opus-5-5	draft
+惆悵	ㄔㄡˊ ㄔㄤˋ	形	142109d1e6ce	悲しい、やるせない、失意の	悲しみ憂えるさま。失意のさま。	model:claude-opus-5-5	draft
+伶俐	ㄌㄧㄥˊ ㄌㄧˋ	形	14218377da4f	利発な、賢い、機転が利く	賢くて機転が利き、反応がすばやい。	model:claude-opus-5-5	draft
+奈何	ㄋㄞˋ ㄏㄜˊ	動	1424550a0356	どうにかする、対処する	相手をどうにかする。処置する。	model:claude-opus-5-5	draft
+也罷	ㄧㄝˇ ㄅㄚˋ	歎	1425695918c3	仕方ない、まあいい、もういい	こうするしかない。もうよい、やめにしようの意。	model:claude-opus-5-5	draft
+左右	ㄗㄨㄛˇ ㄧㄡˋ	名	14266c416bc2	身辺、そば、近所	付近。身の回り。	model:claude-opus-5-5	draft
+毫無節制	ㄏㄠˊ ㄨˊ ㄐㄧㄝˊ ㄓˋ	形	1428f3fa975d	節度がない、野放図な、際限がない	少しも抑制がきかない。	model:claude-opus-5-5	draft
+琉璃	ㄌㄧㄡˊ ㄌㄧˊ	名	1428fefd64e7	ガラス、玻璃	ガラスの古称。	model:claude-opus-5-5	draft
+不暢	ㄅㄨˋ ㄔㄤˋ	形	142a0aeb68c4	滞った、流れが悪い、円滑でない	順調でない。滞って流れない。	model:claude-opus-5-5	draft
+調子	ㄉㄧㄠˋ ˙ㄗ	名	142c07403f31	口調、語調、話しぶり	話すときにとる態度や語気。	model:claude-opus-5-5	draft
+祖籍	ㄗㄨˇ ㄐㄧˊ	名	142e01101e74	先祖の出身地、父祖の地	先祖のもとの出身地。	model:claude-opus-5-5	draft
+悲切	ㄅㄟ ㄑㄧㄝˋ	形	142fd50cb9a8	悲痛な、悲しい、痛ましい	悲しみ嘆くさま。	model:claude-opus-5-5	draft
+儷影	ㄌㄧˋ ㄧㄥˇ	名	143251af80f6	ツーショット写真、夫婦の写真	恋人どうしや夫婦が一緒に写った写真。	model:claude-opus-5-5	draft
+濟弱扶傾	ㄐㄧˋ ㄖㄨㄛˋ ㄈㄨˊ ㄑㄧㄥ	動	14334a8e510e	弱者を救う、弱きを助ける	弱小な者や危難に遭った人・国家を救済し助ける。	model:claude-opus-5-5	draft
+絮叨	ㄒㄩˋ ㄉㄠ	形	1434517480ee	くどい、口うるさい、くどくどしい	話がくどくどとして止まらない。	model:claude-opus-5-5	draft
+冗長	ㄖㄨㄥˇ ㄔㄤˊ	形	1435a68f9412	冗長な、冗漫な、長たらしい	多すぎて無駄である。	model:claude-opus-5-5	draft
+只怕	ㄓˇ ㄆㄚˋ	副	143797018bd9	ただ…だけが心配、恐れるのは…だけ	ただそれだけを心配する。	model:claude-opus-5-5	draft
+奧斯卡金像獎	ㄠˋ ㄙ ㄎㄚˇ ㄐㄧㄣ ㄒㄧㄤˋ ㄐㄧㄤˇ	名	14379909b959	アカデミー賞、オスカー	国際的な映画の祭典の一つ。1929年に創設され、アメリカの映画芸術科学アカデミーが主催し、毎年一回開催される。その年度に最も優れた映画関係者に授与され、作品賞、監督賞、主演男優賞・主演女優賞、助演男優賞・助演女優賞などがある。	model:claude-opus-5-5	draft
+登高一呼	ㄉㄥ ㄍㄠ ㄧ ㄏㄨ	動	143b466bacf7	呼びかける、音頭を取る、号令をかける	影響力のある指導者が表に立って提唱したり呼びかけたりすることのたとえ。	model:claude-opus-5-5	draft
+無聲電影	ㄨˊ ㄕㄥ ㄉㄧㄢˋ ㄧㄥˇ	名	143ca6532529	無声映画、サイレント映画	映像だけで音声のない映画。1895年に初めて登場し、フランスのリュミエール兄弟が製作に成功した。	model:claude-opus-5-5	draft
+鯉魚	ㄌㄧˇ ㄩˊ	名	143e064def06	コイ、鯉	「鯉」を参照。	model:claude-opus-5-5	draft
+亭亭獨立	ㄊㄧㄥˊ ㄊㄧㄥˊ ㄉㄨˊ ㄌㄧˋ	形	14404b869265	すらりとした、すらりと美しい、すっくとそびえる	「亭亭玉立」と同じ。「亭亭玉立」の項を参照。	model:claude-opus-5-5	draft
+官派	ㄍㄨㄢ ㄆㄞˋ	形	1441156c13c3	官選の、政府任命の	政府によって派遣・任命された。	model:claude-opus-5-5	draft
+折扣	ㄓㄜˊ ㄎㄡˋ	名	144167a85e9f	割引、値引き、ディスカウント	商品を定価から一定の額を差し引いて売ること。	model:claude-opus-5-5	draft
+山居	ㄕㄢ ㄐㄩ	動	14417f6c7d37	山に住む、山暮らしをする	山の中に住む。	model:claude-opus-5-5	draft
+沒錯	ㄇㄟˊ ㄘㄨㄛˋ	形	1442e7c4a6d8	間違っていない、悪くない、落ち度がない	間違ったことをしていない。	model:claude-opus-5-5	draft
+後世	ㄏㄡˋ ㄕˋ	名	14439090578b	来世、後世	仏教用語。次の世、生まれ変わった後の世を指す。	model:claude-opus-5-5	draft
+有情人終成眷屬	ㄧㄡˇ ㄑㄧㄥˊ ㄖㄣˊ ㄓㄨㄥ ㄔㄥˊ ㄐㄩㄢˋ ㄕㄨˇ	名	1444109e819b	愛し合う二人は結ばれる、恋が実る	（ことわざ）恋人どうしがついに結ばれ、夫婦となる。	model:claude-opus-5-5	draft
+檣帆	ㄑㄧㄤˊ ㄈㄢˊ	名	1445e3596ae3	帆柱と帆	船の帆柱と帆。	model:claude-opus-5-5	draft
+球莖	ㄑㄧㄡˊ ㄐㄧㄥ	名	14464bbd701b	球茎	植物の地下茎の一種。球のように肥厚し、多量の養分を蓄える。オオクログワイの地下茎など。	model:claude-opus-5-5	draft
+夜總會	ㄧㄝˋ ㄗㄨㄥˇ ㄏㄨㄟˋ	名	1446afa74819	墓場、墓地	墓地をおどけて言う語。	model:claude-opus-5-5	draft
+試車	ㄕˋ ㄔㄜ	動	14470e73ad8a	試運転する、試乗する	車両を運転して、その性能や馬力を試す。	model:claude-opus-5-5	draft
+天性	ㄊㄧㄢ ㄒㄧㄥˋ	名	144bb0c616e2	天性、本性、生まれつきの性質	生まれつきの本性。	model:claude-opus-5-5	draft
+餘波盪漾	ㄩˊ ㄅㄛ ㄉㄤˋ ㄧㄤˋ	名	144be2c0a0b7	余波、尾を引く影響	出来事が終わった後に残された影響で、しばらくは収まりにくいもの。	model:claude-opus-5-5	draft
+悼念	ㄉㄠˋ ㄋㄧㄢˋ	動	144cfca198fb	悼む、追悼する、偲ぶ	悲しみながら死者を追懐する。	model:claude-opus-5-5	draft
+踰越	ㄩˊ ㄩㄝˋ	動	144d34042e03	逸脱する、踰越する、越える	超える。越えて出る。	model:claude-opus-5-5	draft
+紋風不動	ㄨㄣˊ ㄈㄥ ㄅㄨˋ ㄉㄨㄥˋ	形	144db80c1507	微動だにしない、泰然とした、びくともしない	少しも動かない。落ち着いて動じない態度を形容する。	model:claude-opus-5-5	draft
+奘	ㄗㄤˋ	形	144dbfd49d51	たくましい、大柄な、太い	大きくてたくましい。	model:claude-opus-5-5	draft
+箱子	ㄒㄧㄤ ˙ㄗ	名	144f7b26a097	箱、ケース、トランク	物を入れる四角い入れ物。	model:claude-opus-5-5	draft
+撥用	ㄅㄛ ㄩㄥˋ	動	144fa04e9e86	流用する、充当する、割り当てて使う	一部を割いて使用に充てる。	model:claude-opus-5-5	draft
+婦科	ㄈㄨˋ ㄎㄜ	名	14507da3bda5	婦人科	医学において、女性の生殖器系の解剖、生理、病理、治療および診断などを専門に扱う診療科。通常は産科と合わせて「産婦人科」と呼ばれる。	model:claude-opus-5-5	draft
+運動員	ㄩㄣˋ ㄉㄨㄥˋ ㄩㄢˊ	名	145116496d6a	スポーツ選手、競技者、アスリート	運動競技の試合に出場する選手。	model:claude-opus-5-5	draft
+聲勢浩大	ㄕㄥ ㄕˋ ㄏㄠˋ ㄉㄚˋ	形	145285807f21	大規模な、勢いが盛んな、威勢がよい	威勢や気勢が非常に盛んであるさま。	model:claude-opus-5-5	draft
+遵	ㄗㄨㄣ	動	1453e1d8af7d	従う、遵守する、のっとる	従う。そのとおりにする。	model:claude-opus-5-5	draft
+儲	ㄔㄨˊ	動	14545ac2b836	蓄える、貯める、貯蔵する	蓄積する。集める。	model:claude-opus-5-5	draft
+雕飾	ㄉㄧㄠ ㄕˋ	動	1454a7fe8a59	文章を飾る、潤色する、修辞を凝らす	文章の言葉を飾って美しくする。	model:claude-opus-5-5	draft
+僚	ㄌㄧㄠˊ	名	14564b06ad95	同僚、仲間	一緒に仕事をする人。	model:claude-opus-5-5	draft
+獨	ㄉㄨˊ	副	145aca169392	ただ、だけ、ひとり	わずかに。ただ。唯一。それだけ。	model:claude-opus-5-5	draft
+濯濯	ㄓㄨㄛˊ ㄓㄨㄛˊ	形	145ba9c58864	はげ山の、草木のない、禿げた	山がはげて草木がないさまを形容する。	model:claude-opus-5-5	draft
+塞	ㄙㄞ	動	145bfff5d791	詰める、ふさぐ、詰め込む	すき間を埋めてふさぐ。	model:claude-opus-5-5	draft
+社會學	ㄕㄜˋ ㄏㄨㄟˋ ㄒㄩㄝˊ	名	145c49a75133	社会学	人間の社会関係、組織構造、社会の発展などを研究する科学。社会静学と社会動学の二部門に分けられ、前者は社会構造の相互関係を、後者は社会の発展と変遷の法則を研究する。	model:claude-opus-5-5	draft
+飆	ㄅㄧㄠ	動	145e7fe7c82c	飛ばす、熱中する、激しくやる	ある事を激しく、熱中して行う。	model:claude-opus-5-5	draft
+心腹	ㄒㄧㄣ ㄈㄨˋ	名	145eb991f531	急所、要所、要害	急所、要害のたとえ。	model:claude-opus-5-5	draft
+助聽器	ㄓㄨˋ ㄊㄧㄥ ㄑㄧˋ	名	145f59810383	補聴器	聴覚の不自由な人を補助する器具。主にマイクロホン、増幅器およびイヤホンから成る。マイクロホンと増幅器で音波を大きくし、耳の中または耳の上に装着したイヤホンで音を耳に伝える。	model:claude-opus-5-5	draft
+晚飯	ㄨㄢˇ ㄈㄢˋ	名	146034979f8e	夕食、晩ご飯、晩飯	夜に食べる主な食事。	model:claude-opus-5-5	draft
+齏	ㄐㄧ	名	14606cae7203	薬味、刻み香辛料	味付けに用いる細かく刻んだ辛味のある食品や野菜のみじん切り。ショウガの粉、ニンニクの粉、ニラのみじん切りなど。	model:claude-opus-5-5	draft
+生理學	ㄕㄥ ㄌㄧˇ ㄒㄩㄝˊ	名	1460c9fd4280	生理学	生物体を構成する各単位の機能と、それらの機能がどのように調節されるかを研究する学問。	model:claude-opus-5-5	draft
+愁苦	ㄔㄡˊ ㄎㄨˇ	形	1463a5bb6039	憂鬱な、悲痛な、苦悶に満ちた	憂え悲しみ、もだえ苦しむさま。	model:claude-opus-5-5	draft
+跟	ㄍㄣ	介	146500d24a4a	…と、…と一緒に	「…と」の意。	model:claude-opus-5-5	draft
+意氣風發	ㄧˋ ㄑㄧˋ ㄈㄥ ㄈㄚ	形	1465fe5c2bba	意気揚々、意気軒昂、はつらつとした	気力が奮い立ち、意気盛んなさまを形容する。	model:claude-opus-5-5	draft
+轉帳	ㄓㄨㄢˇ ㄓㄤˋ	動	14661518c123	振り込む、振り替える、送金する	金融機関を通じて、代金を支払い側の口座から受け取り側の口座へ移す。	model:claude-opus-5-5	draft
+把	ㄅㄚˇ	量	146644930b09	本、束、握り	量詞。(1) 柄や取っ手のある器物を数える単位。(2) 束になった細長い物を数える単位。(3) 片手で握れる量を数える単位。(4) 手の動作を数える単位。(5) 火を数える単位。	model:claude-opus-5-5	draft
+瑕瑜互見	ㄒㄧㄚˊ ㄩˊ ㄏㄨˋ ㄒㄧㄢˋ	動	1467e0e91a49	一長一短、長所も短所もある	「見」は「現」と同じで、現れるの意。「瑕瑜互見」は玉の上の傷と光沢が同時に現れることを指す。『礼記』聘義に基づく。のちに「瑕瑜互見」で、欠点と長所が同時に併存することのたとえにも用いる。	model:claude-opus-5-5	draft
+喜帖	ㄒㄧˇ ㄊㄧㄝˇ	名	1467e1564d2f	結婚式の招待状、披露宴の招待状	結婚式に人を招く招待状。	model:claude-opus-5-5	draft
+綿長	ㄇㄧㄢˊ ㄔㄤˊ	形	1468c4ff69b9	長く続く、綿々たる、尽きることのない	長く続いて絶えることがない。	model:claude-opus-5-5	draft
+耵聹	ㄉㄧㄥˇ ㄋㄧㄥˊ	名	1468e6de84cb	耳垢、耵聹	人の外耳道の皮膚には耵聹腺があり、この腺から分泌される黄色い蝋状の垢を「耵聹」という。	model:claude-opus-5-5	draft
+兩虎相爭	ㄌㄧㄤˇ ㄏㄨˇ ㄒㄧㄤ ㄓㄥ	名	1469233b8ec9	両雄の争い、竜虎の争い、強者同士の争い	強い者同士が互いに争うことのたとえ。	model:claude-opus-5-5	draft
+識趣	ㄕˋ ㄑㄩˋ	形	146a006e0812	風流を解する、趣がわかる、趣味が良い	情趣を解する。	model:claude-opus-5-5	draft
+瀕臨	ㄅㄧㄣ ㄌㄧㄣˊ	動	146b40958049	瀕する、差し迫る、直面する	間近に迫る。差し迫る。	model:claude-opus-5-5	draft
+赫茲	ㄏㄜˋ ㄗ	量	146bce4a77e2	ヘルツ	量詞。周波数を数える単位。1秒間に1回振動することを1ヘルツという。略して「赫」ともいう。（英語 Hertz）	model:claude-opus-5-5	draft
+隔靴搔痒	ㄍㄜˊ ㄒㄩㄝ ㄙㄠ ㄧㄤˇ	動	146c9ae216e6	要点を外す、核心を突かない、隔靴掻痒の感がある	「痒」は「癢」に同じ。「隔靴搔痒」は「隔靴搔癢」と同じ。「隔靴搔癢」の項を参照。	model:claude-opus-5-5	draft
+鉋	ㄅㄠˋ	名	146ee55372fb	鉋、かんな	鋭い刃を取り付けた、削って平らにするための道具。木材を削って平らにする鉋や、銅や鉄を削って平らにする鋼の鉋など。	model:claude-opus-5-5	draft
+處世待人	ㄔㄨˇ ㄕˋ ㄉㄞˋ ㄖㄣˊ	動	1474a2e7c9fa	世渡りする、人と付き合う	世の中で暮らし、人と交わる。	model:claude-opus-5-5	draft
+網點	ㄨㄤˇ ㄉㄧㄢˇ	名	1474c906334a	ウェブサイト、サイト	インターネット上のサイトを指す。	model:claude-opus-5-5	draft
+弘	ㄏㄨㄥˊ	形	1475be7a3dc4	広大な、大いなる	広く大きい。	model:claude-opus-5-5	draft
+響叮噹	ㄒㄧㄤˇ ㄉㄧㄥ ㄉㄤ	擬	14763de4daf5	チリンチリン、リンリン、カランカラン	音が澄んでよく響くさまを形容する。	model:claude-opus-5-5	draft
+鑪	ㄌㄨˊ	名	1477bb92e692	ラザホージウム	化学元素。元素記号はRf。人工的に合成された放射性元素である。	model:claude-opus-5-5	draft
+筆挺	ㄅㄧˇ ㄊㄧㄥˇ	形	1478ccf3483f	ぱりっとした、ぴしっとした	衣服にアイロンをかけた後、布地が平らになめらかで、折り目がまっすぐなさまを形容する。	model:claude-opus-5-5	draft
+不在意	ㄅㄨˋ ㄗㄞˋ ㄧˋ	動	147ac3e72b8b	気にしない、意に介さない、構わない	心に留めない。関心を持たない。	model:claude-opus-5-5	draft
+崎	ㄑㄧˊ	形	147adc2c6683	険しい、でこぼこした	「崎嶇」を参照。	model:claude-opus-5-5	draft
+失學	ㄕ ㄒㄩㄝˊ	動	147b373b34d4	就学の機会を失う、学校に行けない	学校で学ぶ機会を失う。	model:claude-opus-5-5	draft
+慘絕人寰	ㄘㄢˇ ㄐㄩㄝˊ ㄖㄣˊ ㄏㄨㄢˊ	形	147e136617e6	この上なく悲惨な、目を覆うばかりの、凄惨極まりない	その惨状が世の中にほとんどないほどである。悲惨さが極まっていることを形容する。	model:claude-opus-5-5	draft
+攪拌	ㄐㄧㄠˇ ㄅㄢˋ	動	147f0b4ff9d2	かき混ぜる、攪拌する、混ぜ合わせる	かき回して混ぜ合わせる。	model:claude-opus-5-5	draft
+渾	ㄏㄨㄣˊ	形	1481a8c6938e	全体の、まるごとの、全部の	全部の。まるごとの。	model:claude-opus-5-5	draft
+人浮於事	ㄖㄣˊ ㄈㄨˊ ㄩˊ ㄕˋ	形	14821dce89a9	人余り、人員過剰、人が仕事より多い	人の才能が受ける俸禄を上回ること。語は『礼記』「坊記」に基づく。後に「人浮於事」で人が多く仕事が少ないことを表すようになった。	model:claude-opus-5-5	draft
+推論	ㄊㄨㄟ ㄌㄨㄣˋ	動	1482bbae9019	検討する、推論する、論究する	推し究めて論じる。	model:claude-opus-5-5	draft
+波光	ㄅㄛ ㄍㄨㄤ	名	14843f766f6f	波の光、水面のきらめき	水の波が映し出す光と影。	model:claude-opus-5-5	draft
+專題	ㄓㄨㄢ ㄊㄧˊ	名	1484ea03682f	テーマ、特定の主題	研究や討論を行う際の特定の主題。	model:claude-opus-5-5	draft
+月閉花羞	ㄩㄝˋ ㄅㄧˋ ㄏㄨㄚ ㄒㄧㄡ	名	14851b126ff6	閉月羞花、沈魚落雁、絶世の美貌	「閉月羞花」に同じ。「閉月羞花」の項を参照。	model:claude-opus-5-5	draft
+說風涼話	ㄕㄨㄛ ㄈㄥ ㄌㄧㄤˊ ㄏㄨㄚˋ	動	14855e51b553	無責任な口を利く、高みの見物で皮肉を言う、冷やかす	傍観者の立場に立って、無責任なことを言う。	model:claude-opus-5-5	draft
+歸	ㄍㄨㄟ	動	148844a82707	帰る、戻る	帰る。戻る。	model:claude-opus-5-5	draft
+挖角	ㄨㄚ ㄐㄩㄝˊ	動	148856f97801	引き抜く、ヘッドハンティングする	さまざまな手段を用いて、他の団体の有能な人や重要な人物を自分の側に加わらせる。	model:claude-opus-5-5	draft
+可知	ㄎㄜˇ ㄓ	動	148a7175d3b0	わかる、知ることができる、うかがえる	知ることができる。他の事柄から推して知ることができる。	model:claude-opus-5-5	draft
+傳導	ㄔㄨㄢˊ ㄉㄠˇ	名	148af9628b03	伝導、神経伝導	生物学で、神経線維が外界の刺激を大脳や脊髄に伝え、あるいは大脳や脊髄の興奮を末梢神経に伝える過程を指す。	model:claude-opus-5-5	draft
+浸漬	ㄐㄧㄣˋ ㄗˋ	動	148b3cdef2b2	漬ける、浸す、浸漬する	液体に浸す。	model:claude-opus-5-5	draft
+受益人	ㄕㄡˋ ㄧˋ ㄖㄣˊ	名	148be885350b	受益者、信用状受益者	金融・貿易で、信用状の条件に従って為替手形を振り出し、または書類を呈示して信用状の代金を受け取る者を指す。多くは売り手または輸出業者である。	model:claude-opus-5-5	draft
+富	ㄈㄨˋ	動	148d24716571	豊かにする、富ませる	豊かにする。	model:claude-opus-5-5	draft
+痛打	ㄊㄨㄥˋ ㄉㄚˇ	動	148e1c0f01b7	ひどく殴る、痛めつける、打ちのめす	容赦なく激しく殴る。	model:claude-opus-5-5	draft
+死心	ㄙˇ ㄒㄧㄣ	動	148ece2322b0	諦める、断念する、思い切る	思いを断ち切り、もう望みを抱かない。	model:claude-opus-5-5	draft
+雀	ㄑㄩㄝˋ	名	148f2f57f6ea	スズメ、小鳥	動物の名。鳥綱スズメ目の鳴禽類。体は小さく、発声器官が発達している。羽毛は褐色で黒い斑がある。ふだんは果実・種子・穀類を食べ、昆虫も捕食する。	model:claude-opus-5-5	draft
+曾	ㄘㄥˊ	副	148f95ade50d	かつて、以前に	「嘗」に同じく、過去に起こったこと、経験したことを表す。	model:claude-opus-5-5	draft
+風衣	ㄈㄥ ㄧ	名	149126fdf2a2	ウインドブレーカー、コート、トレンチコート	一番外側に着て風や寒さを防ぐための上着。	model:claude-opus-5-5	draft
+涅	ㄋㄧㄝˋ	動	14987275b655	黒く染める	黒く染める。	model:claude-opus-5-5	draft
+近期	ㄐㄧㄣˋ ㄑㄧˊ	名	1498ee269993	近いうち、近日、近々	短期間のうち。	model:claude-opus-5-5	draft
+迷夢	ㄇㄧˊ ㄇㄥˋ	名	149a0f1211fc	幻想、迷夢、夢物語	常識に合わない、現実離れした夢想。	model:claude-opus-5-5	draft
+蒲扇	ㄆㄨˊ ㄕㄢˋ	名	149ab6074097	蒲葵の団扇、ガマの団扇	ガマの葉やビロウ（蒲葵）の葉で作った扇。	model:claude-opus-5-5	draft
+昏天暗地	ㄏㄨㄣ ㄊㄧㄢ ㄢˋ ㄉㄧˋ	形	149bb82cf342	放蕩三昧の、すさんだ、乱れきった	生活がただれ、行いが放蕩であるさまを形容する。	model:claude-opus-5-5	draft
+綣	ㄑㄩㄢˇ	形	149cecf1e58d	離れがたい、情愛こまやかな	「繾綣」を参照。	model:claude-opus-5-5	draft
+開小差	ㄎㄞ ㄒㄧㄠˇ ㄔㄞ	動	149d04f370e9	脱走する、持ち場を抜け出す、さぼる	軍人が無断で所属部隊を離れること。広く一般の人が無断で持ち場を離れ、怠けてさぼることにもいう。	model:claude-opus-5-5	draft
+登時	ㄉㄥ ㄕˊ	副	149d81ae8ae4	たちまち、即座に、すぐさま	すぐに。	model:claude-opus-5-5	draft
+餛飩	ㄏㄨㄣˊ ㄉㄨㄣˋ	名	149f011c05a0	ワンタン	薄い小麦粉の皮で肉餡を包んだ食べ物。	model:claude-opus-5-5	draft
+背書	ㄅㄟˋ ㄕㄨ	動	149f3af11c13	暗唱する、本を暗記する、そらんじる	本の内容を暗唱する。	model:claude-opus-5-5	draft
+煙火連天	ㄧㄢ ㄏㄨㄛˇ ㄌㄧㄢˊ ㄊㄧㄢ	名	14a026168330	打ち続く戦乱、絶え間ない戦火	「烽火連天」に同じ。「烽火連天」の項を参照。	model:claude-opus-5-5	draft
+先知	ㄒㄧㄢ ㄓ	名	14a045164d47	預言者、予言者	予言者。多くは宗教上、神の意志を伝え、未来を予知して世の人々に警告を与える人を指す。	model:claude-opus-5-5	draft
+謹慎	ㄐㄧㄣˇ ㄕㄣˋ	形	14a2269704ba	慎重な、用心深い、注意深い	細やかで慎重である。	model:claude-opus-5-5	draft
+直搗	ㄓˊ ㄉㄠˇ	動	14a3fda50df3	直撃する、一気に攻め込む、本拠を突く	まっすぐに攻め込む。	model:claude-opus-5-5	draft
+如意郎君	ㄖㄨˊ ㄧˋ ㄌㄤˊ ㄐㄩㄣ	名	14a40bfff657	理想の夫、理想の伴侶	理想的で満足のいく夫。	model:claude-opus-5-5	draft
+樓	ㄌㄡˊ	名	14a44772f9a9	二階建て以上の建物、ビル、楼閣	二階建てまたはそれ以上の家屋。	model:claude-opus-5-5	draft
+副	ㄆㄧˋ	動	14a583fc8db5	割る、裂く、切り開く	切り開く。裂ける。	model:claude-opus-5-5	draft
+家眷	ㄐㄧㄚ ㄐㄩㄢˋ	名	14a7e4e1ddf2	家族、妻子、家の者	家の中の親族。	model:claude-opus-5-5	draft
+射屏之約	ㄕㄜˋ ㄆㄧㄥˊ ㄓ ㄩㄝ	名	14a7e866c546	婿に選ばれること、婿選びの縁	「雀屏中選」に同じ。「雀屏中選」の項を参照。	model:claude-opus-5-5	draft
+先天	ㄒㄧㄢ ㄊㄧㄢ	名	14a9c9362ed2	先天、生まれつき、天性	人が生まれながらに備えている条件。	model:claude-opus-5-5	draft
+紅	ㄏㄨㄥˊ	形	14aa97a7f1d1	赤い、紅の	赤い色の。	model:claude-opus-5-5	draft
+藥劑	ㄧㄠˋ ㄐㄧˋ	名	14adac16d271	薬剤、調剤薬、薬	処方に基づいて調合した薬品。	model:claude-opus-5-5	draft
+辛	ㄒㄧㄣ	名	14adf2399b2b	辛味、辛さ	辛い味。	model:claude-opus-5-5	draft
+知己	ㄓ ㄐㄧˇ	名	14afbb12231c	親友、知己、心の友	互いに理解し合い、友情の深い人を指す。	model:claude-opus-5-5	draft
+肽	ㄊㄞˋ	名	14afc7bb2787	ペプチド	分子構造がタンパク質に似ているが、分子量のより小さい有機物質。ペプチド分子は二つ以上のアミノ酸が結合してできている。構成する分子の違いにより、その名称もそれぞれ異なる。そのうち分子量が五千を超えるポリペプチドを「タンパク質」という。	model:claude-opus-5-5	draft
+代管	ㄉㄞˋ ㄍㄨㄢˇ	動	14afd3739f35	代わりに管理する、預かる、代理管理する	代わって管理する。	model:claude-opus-5-5	draft
+途遙日暮	ㄊㄨˊ ㄧㄠˊ ㄖˋ ㄇㄨˋ	名	14b200be99f2	日暮れて道遠し、窮地、八方塞がり	「日暮途窮」に同じ。「日暮途窮」の項を参照。	model:claude-opus-5-5	draft
+求償	ㄑㄧㄡˊ ㄔㄤˊ	動	14b208ff777d	賠償を求める、補償を請求する、損害賠償を請求する	補償または賠償を要求する。	model:claude-opus-5-5	draft
+級	ㄐㄧˊ	名	14b37f9c8d1b	学年、年	学校で年齢によって分けた学年の区分。	model:claude-opus-5-5	draft
+磧	ㄑㄧˋ	名	14b3ccb06867	中州、砂州	浅い水の中に露出した砂や石の堆積。	model:claude-opus-5-5	draft
+畫面	ㄏㄨㄚˋ ㄇㄧㄢˋ	名	14b5a68ee814	画面、場面、映像	絵画やスクリーンなどの表面に現れる像。	model:claude-opus-5-5	draft
+國徽	ㄍㄨㄛˊ ㄏㄨㄟ	名	14b6f1dea018	国章	国家が制定し、一国を代表するために用いる紋章。例えば中華民国では青天白日を国章としている。	model:claude-opus-5-5	draft
+偏向	ㄆㄧㄢ ㄒㄧㄤˋ	動	14b746d5f238	傾く、肩入れする、味方する	一方に傾く。一方を支持する。	model:claude-opus-5-5	draft
+報答	ㄅㄠˋ ㄉㄚˊ	動	14b8a22d7c77	恩返しする、報いる	恩恵に感謝して報いる。	model:claude-opus-5-5	draft
+揚	ㄧㄤˊ	動	14b97a811112	あおる、風選する、箕であおる	穀物を上に投げ上げて、外皮を取り除く。	model:claude-opus-5-5	draft
+純利	ㄔㄨㄣˊ ㄌㄧˋ	名	14ba5c9bc678	純利益、純益	営業収入から一切の雑費・人件費・税金などの費用を差し引いた後に残る利益。	model:claude-opus-5-5	draft
+陳	ㄔㄣˊ	名	14bc9e0f1841	陳、陳国	古代の国名。周王朝が舜の子孫である嬀満を封じて建てさせた諸侯国。故地はおおよそ現在の河南省旧開封の東から安徽省旧亳州の間にあった。	model:claude-opus-5-5	draft
+稍息	ㄕㄠ ㄒㄧˊ	動	14bcaa760e55	休めの姿勢をとる、休めをする	軍事や体操で、少し休むとみなされる動作。両足を肩幅ほどに開き、手のひらを交差させて背中の腰のあたりに置く、立ったまま休む姿勢である。	model:claude-opus-5-5	draft
+衲	ㄋㄚˋ	動	14bdbe9fc40d	繕う、縫い合わせる、継ぎを当てる	縫って繕う。縫い合わせて織る。	model:claude-opus-5-5	draft
+天有不測風雲	ㄊㄧㄢ ㄧㄡˇ ㄅㄨˋ ㄘㄜˋ ㄈㄥ ㄩㄣˊ	名	14bdbeb6f137	一寸先は闇、明日は何が起こるかわからない、天に不測の風雲あり	（ことわざ）世の中の吉凶は予測しがたいことのたとえ。	model:claude-opus-5-5	draft
+追蹤	ㄓㄨㄟ ㄗㄨㄥ	動	14be1010051d	経過観察する、追跡調査する、フォローアップする	継続的に観察を行う。	model:claude-opus-5-5	draft
+面皰	ㄇㄧㄢˋ ㄆㄠˋ	名	14be323e234d	にきび、吹き出物、面皰	顔の皮膚にできる小さな粒。皮脂腺の分泌が盛んになり、毛穴が詰まることによって生じる。	model:claude-opus-5-5	draft
+嫵媚	ㄨˇ ㄇㄟˋ	形	14c0070afc5b	あでやかな、なまめかしい、艶やかな	女性の姿態がなよやかで美しく愛らしいさまを形容する。	model:claude-opus-5-5	draft
+貉一丘	ㄏㄜˊ ㄧ ㄑㄧㄡ	名	14c2d549df00	同じ穴の狢、同類、似た者同士	「一丘之貉」に同じ。「一丘之貉」の項を参照。	model:claude-opus-5-5	draft
+愬	ㄙㄨˋ	動	14c5f6ffd890	誹謗する、中傷する、讒言する	そしる。無実の罪に陥れる。	model:claude-opus-5-5	draft
+費	ㄈㄟˋ	名	14c6c6f17802	費	姓。	model:claude-opus-5-5	draft
+方丈	ㄈㄤ ㄓㄤˋ	名	14c7bdaf74e2	一丈四方、方丈	縦横それぞれ一丈の面積。	model:claude-opus-5-5	draft
+編碼	ㄅㄧㄢ ㄇㄚˇ	動	14c85f1fc8b3	符号化する、エンコードする、コード化する	特定の規則に従って、文字・数字または特殊記号を数値の符号に編成すること。また、ある記号の集まりに対して設定された符号番号をも指す。コンピューターや電子映像の分野で広く用いられる。	model:claude-opus-5-5	draft
+寡婦	ㄍㄨㄚˇ ㄈㄨˋ	名	14c8ca310cd5	未亡人、寡婦、やもめ	夫を亡くした女性。	model:claude-opus-5-5	draft
+八字	ㄅㄚ ㄗˋ	名	14cbc546f848	四柱推命の八字、生年月日時の干支、四柱	占い師が、人の生まれた年・月・日・時を四組の干支、計八字に置き換えたもので、それによってその人の一生の禍福吉凶を推し量る。	model:claude-opus-5-5	draft
+飛行傘	ㄈㄟ ㄒㄧㄥˊ ㄙㄢˇ	名	14cc7ca00eec	パラグライダー、パラグライディング	滑空スポーツの一種。このスポーツを行うには、まず斜面に登り、一定の距離を助走して翼に空気をはらませて揚力を生じさせ、上昇した後に上空から滑空して降りる。操縦索を使って滑空の速度と方向を制御することができる。	model:claude-opus-5-5	draft
+遊	ㄧㄡˊ	動	14ccbe944fd3	交わる、付き合う、交遊する	交際する。友として交わる。	model:claude-opus-5-5	draft
+不見書傳	ㄅㄨˋ ㄐㄧㄢˋ ㄕㄨ ㄓㄨㄢˋ	形	14cd9c808b18	無名の、典拠のない、名もない	「不見経伝」に同じ。「不見経伝」の項を参照。	model:claude-opus-5-5	draft
+娑	ㄙㄨㄛ	形	14cda22242a3	揺らめく、舞い踊る	「婆娑」を参照。	model:claude-opus-5-5	draft
+宸	ㄔㄣˊ	名	14cdb473ae7f	奥深い屋敷、家屋	家屋。奥深い建物。	model:claude-opus-5-5	draft
+生年	ㄕㄥ ㄋㄧㄢˊ	名	14cef4e1a22a	生年、生まれ年	生まれた年。	model:claude-opus-5-5	draft
+寵幸	ㄔㄨㄥˇ ㄒㄧㄥˋ	動	14cfe679a35b	寵愛する、かわいがる	寵愛する。	model:claude-opus-5-5	draft
+依依	ㄧ ㄧ	形	14d02589ae3c	名残惜しい、去りがたい、別れがたい	未練があって離れがたいさま。	model:claude-opus-5-5	draft
+對坐	ㄉㄨㄟˋ ㄗㄨㄛˋ	動	14d06156a6c6	向かい合って座る、対座する	向かい合って座る。	model:claude-opus-5-5	draft
+與	ㄩˇ	名	14d1905335fc	仲間、同類、党派	同類。仲間や党派。	model:claude-opus-5-5	draft
+退徙三舍	ㄊㄨㄟˋ ㄒㄧˇ ㄙㄢ ㄕㄜˋ	動	14d200b04008	一歩譲る、身を引く、退避三舎	「退避三舎」に同じ。「退避三舎」の項を参照。	model:claude-opus-5-5	draft
