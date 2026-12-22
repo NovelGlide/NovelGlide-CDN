@@ -1,21 +1,5 @@
 headword	reading	pos	key	translation	definition	source	status
-提得起放得下	ㄊㄧˊ ˙ㄉㄜ ㄑㄧˇ ㄈㄤˋ ˙ㄉㄜ ㄒㄧㄚˋ	形	711eda7b2690	able to take up and let go、decisive and fair-minded	Figuratively, when facing a choice about something that one may or may not do, being able to weigh gains and losses oneself, unswayed by worldly considerations or selfish motives, and deciding everything fairly.	model:claude-sonnet-5-5	translated
-紛紛	ㄈㄣ ㄈㄣ	形	9ed8e0871169	numerous and disorderly、profuse	Numerous and disorderly in appearance.	model:claude-sonnet-5-5	translated
-豪情	ㄏㄠˊ ㄑㄧㄥˊ	名	ad734ce0a16d	bold spirit、heroic sentiment	Bold, unrestrained emotion.	model:claude-sonnet-5-5	translated
-部	ㄅㄨˋ	量	bb3331295507	measure word for books and films、measure word for vehicles and machines	Measure word: (1) used for books, films, dramas and the like. (2) used for vehicles, machines and the like.	model:claude-sonnet-5-5	translated
-適	ㄕˋ	副	d23de21bf61f	just、exactly	Just right; exactly; precisely.	model:claude-sonnet-5-5	translated
-桿	ㄍㄢˇ	量	e030ac037d4e	measure word for long thin objects	Measure word: a unit for counting long, slender objects.	model:claude-sonnet-5-5	translated
-耐	ㄋㄞˋ	副	e3584321216c	durable、long-lasting、-resistant	Lasting a long time; able to withstand long use or wear.	model:claude-sonnet-5-5	translated
-歷	ㄌㄧˋ	形	f993120f7512	past、previous	Past; of earlier times.	model:claude-sonnet-5-5	translated
-芻狗	ㄔㄨˊ ㄍㄡˇ	名	f9fd1ba9b8b6	straw dog、useless thing	In ancient times, a dog shaped from tied straw, used in sacrificial rites and thrown away after use. Later used figuratively for something useless.	model:claude-sonnet-5-5	translated
-中間	ㄓㄨㄥ ㄐㄧㄢ	名	fb6211bc8b75	inside、the midst	The inside; the interior of a group or space.	model:claude-sonnet-5-5	translated
-睡	ㄕㄨㄟˋ	動	fc3f0f16a2d4	to sleep	To close one's eyes and rest peacefully.	model:claude-sonnet-5-5	translated
-策	ㄘㄜˋ	動	fc63d9c3d7aa	to lean on、to support oneself with	To lean on or support oneself with something.	model:claude-sonnet-5-5	translated
-無福消受	ㄨˊ ㄈㄨˊ ㄒㄧㄠ ㄕㄡˋ	動	fd44d4cd8362	to not be fortunate enough to enjoy、to be unable to enjoy	To lack the good fortune to enjoy something.	model:claude-sonnet-5-5	translated
-祖師	ㄗㄨˇ ㄕ	名	fe39cd74f59c	founder、patriarch	The founder of a field of learning, a religion, a craft or a trade.	model:claude-sonnet-5-5	translated
-朴	ㄆㄛˋ	名	fefd7cddf539	Chinese hackberry、hackberry	The name of a plant, of the genus Celtis in the elm family; a deciduous tree. Its leaves are oval and pointed, and its fruit is sweet and edible. The bark and flowers can be used as medicine, and the wood can be made into utensils.	model:claude-sonnet-5-5	translated
-管	ㄍㄨㄢˇ	介	bcfc89980fe8	object marker	Used like the object markers 將 and 把, together with 叫 (to call), as in "everyone calls her Mama Li".	model:claude-opus-5-5	translated
-同床異夢	ㄊㄨㄥˊ ㄔㄨㄤˊ ㄧˋ ㄇㄥˋ	名	fcf3894269d2	sharing a bed but dreaming differently、partners with different agendas	Sleeping in the same bed but each having one's own dreams; a metaphor for people who live or work together but hold different views and each have their own plans. The phrase derives from Chen Liang of the Song dynasty, 'Another Letter, Spring of the Yisi Year, No. 1'.	model:claude-sonnet-5-5	translated
+提得起放得下	ㄊㄧˊ ˙ㄉㄜ ㄑㄧˇ ㄈㄤˋ ˙ㄉㄜ ㄒㄧㄚˋ	形	711eda7b2690	clear-headed、able to take it or leave it	Able to judge calmly whether something is worth doing, weighing the gains and losses for yourself without being swayed by self-interest or what other people think, and then to take it on or let it go.	model:claude-opus-5-5	draft
 自棄自暴	ㄗˋ ㄑㄧˋ ㄗˋ ㄅㄠˋ	動	00017f46490e	to give up on oneself、to abandon oneself to despair、to give oneself up as hopeless	See 自暴自棄.	model:claude-opus-5-5	draft
 代理	ㄉㄞˋ ㄌㄧˇ	動	00023803ac18	to act for、to act on behalf of、to stand in for	If you act for someone, you do their job for a while or handle something for them in their place.	model:claude-opus-5-5	draft
 屆	ㄐㄧㄝˋ	量	0003e4f59f7f	session、term、class	A measure word used to count events that are held at regular intervals, such as meetings or games, or the periods during which people hold a post or belong to a group, such as a year's graduates.	model:claude-opus-5-5	draft
@@ -63503,3 +63487,19 @@ headword	reading	pos	key	translation	definition	source	status
 停經	ㄊㄧㄥˊ ㄐㄧㄥ	動	f5ef356e0b4c	to stop menstruating	Of a woman, to stop having periods, as happens at menopause, in pregnancy or through illness.	model:claude-opus-5-5	draft
 妙手空空	ㄇㄧㄠˋ ㄕㄡˇ ㄎㄨㄥ ㄎㄨㄥ	名	f67a1bb796b0	pickpocket、thief、empty-handed person	A thief or pickpocket. It can also mean someone who has nothing at all, or a person short of money who is clever at juggling what little they have.	model:claude-opus-5-5	draft
 聲名狼籍	ㄕㄥ ㄇㄧㄥˊ ㄌㄤˊ ㄐㄧˊ	形	f80ea312e820	notorious、infamous、disreputable	See 聲名狼藉.	model:claude-opus-5-5	draft
+紛紛	ㄈㄣ ㄈㄣ	形	9ed8e0871169	profuse、numerous、in profusion	Great in number and all mixed up together, with no order to them.	model:claude-opus-5-5	draft
+豪情	ㄏㄠˊ ㄑㄧㄥˊ	名	ad734ce0a16d	bold spirit、heroic spirit、boldness	A bold, free-spirited feeling that is full of confidence and holds nothing back.	model:claude-opus-5-5	draft
+部	ㄅㄨˋ	量	bb3331295507	title、copy、set	Used when counting a complete written or filmed work, or a car or other machine. English usually needs no counting word here.	model:claude-opus-5-5	draft
+管	ㄍㄨㄢˇ	介	bcfc89980fe8	to call、to refer to as、to know as	Used with a verb meaning 'call' to bring in the person or thing being named, so that together they mean 'to call someone something'.	model:claude-opus-5-5	draft
+適	ㄕˋ	副	d23de21bf61f	just、exactly、precisely	Exactly or precisely; used in formal or literary writing.	model:claude-opus-5-5	draft
+桿	ㄍㄢˇ	量	e030ac037d4e	stick、length、piece	Used when counting things that are long and thin, especially ones with a shaft or handle.	model:claude-opus-5-5	draft
+耐	ㄋㄞˋ	副	e3584321216c	well、durably、for a long time	Placed before a verb to say that something holds up well when it is used in that way and keeps going for a long time.	model:claude-opus-5-5	draft
+歷	ㄌㄧˋ	形	f993120f7512	past、previous、successive	Having come before; belonging to earlier times that are now over.	model:claude-opus-5-5	draft
+芻狗	ㄔㄨˊ ㄍㄡˇ	名	f9fd1ba9b8b6	straw dog、useless thing、worthless thing	Something of no value or use. Originally a dog made of straw for ancient sacrifices and thrown away afterwards.	model:claude-opus-5-5	draft
+中間	ㄓㄨㄥ ㄐㄧㄢ	名	fb6211bc8b75	midst、among、within	Among or within a group of people or things.	model:claude-opus-5-5	draft
+睡	ㄕㄨㄟˋ	動	fc3f0f16a2d4	to sleep	To be in the natural state of rest, usually at night, in which your eyes are closed and you are not aware of what is around you.	model:claude-opus-5-5	draft
+策	ㄘㄜˋ	動	fc63d9c3d7aa	to lean on、to prop oneself up on	To lean on a walking stick or staff for support.	model:claude-opus-5-5	draft
+同床異夢	ㄊㄨㄥˊ ㄔㄨㄤˊ ㄧˋ ㄇㄥˋ	名	fcf3894269d2	same bed, different dreams、different agendas、divided aims	A situation in which people who live or work together each have their own ideas and plans, like two people sharing a bed but dreaming different dreams.	model:claude-opus-5-5	draft
+無福消受	ㄨˊ ㄈㄨˊ ㄒㄧㄠ ㄕㄡˋ	動	fd44d4cd8362	to be unable to enjoy、to not be lucky enough to enjoy	To miss out on something good because you are not lucky enough, or not able, to enjoy it; often said lightly when you turn down a treat.	model:claude-opus-5-5	draft
+祖師	ㄗㄨˇ ㄕ	名	fe39cd74f59c	founder、patriarch、founding father	The person who founded a school of thought, a religion, a craft or a trade, and who is honoured by those who follow it.	model:claude-opus-5-5	draft
+朴	ㄆㄛˋ	名	fefd7cddf539	Chinese hackberry、hackberry	A tree of the elm family native to East Asia that loses its leaves in autumn and bears small, sweet berries. People make things from its wood and use its bark and flowers as medicine.	model:claude-opus-5-5	draft
