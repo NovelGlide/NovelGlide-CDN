@@ -89,12 +89,18 @@ const toGivenPosRule = (pair) => (pair === MOE_POS_PAIR
     ? 'When the item gives one, keep it unless it plainly does not fit this sense: it was matched from another dictionary and is sometimes wrong.'
     : 'When the item gives one, return it unchanged.');
 
+// How a definition that only points to another word reads in each pair.
+const CROSS_REFERENCES = Object.freeze({
+    'zh-Hant-en': 'See 行行.',
+    'zh-Hant-ja': '「行行」を参照。',
+});
+
 // What the model does with one 教育部 sense, besides the common rules.
 const toMoeRules = (pair) => [
     'Each item is one sense of a word in 教育部《國語辭典簡編本》, the Taiwan Ministry of Education dictionary: the headword, its 注音 and 拼音, the Chinese definition and its examples.',
     'Give the equivalents of the headword in this sense, and the definition translated faithfully and completely: every part of it, however long.',
     `The translated definition has at most ${MAX_DEFINITION_CHARS} characters; keep any (1) (2) parts it has.`,
-    'A definition that only points to another word ("→行行") is translated as "See 行行." with the equivalents of the headword in that sense.',
+    `A definition that only points to another word ("→行行") is translated as "${CROSS_REFERENCES[pair]}" with the equivalents of the headword in that sense.`,
     `Give the part of speech as one of ${MOE_PARTS_OF_SPEECH.join(' ')} (名 noun, 動 verb, 形 adjective, 副 adverb, 代 pronoun, 介 preposition, 連 conjunction, 助 particle, 歎 interjection, 擬 onomatopoeia, 量 measure word, 綴 affix). ${toGivenPosRule(pair)}`,
     'Do not translate the examples; they show how the word is used.',
     'An item that gives an allusion (典故) is an idiom from 教育部《成語典》, the Ministry of Education idiom dictionary; the allusion tells the story or text the idiom comes from. Translate it into allusion faithfully and completely, every part of it, however long, as one paragraph. Give an empty allusion for an item that has none.',

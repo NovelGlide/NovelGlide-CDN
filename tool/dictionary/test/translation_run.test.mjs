@@ -55,6 +55,13 @@ describe('translation_batch', () => {
         assert.equal(sent[0].key, undefined, 'the model is not told the key');
     });
 
+    it('tells each 教育部 pair how a cross-reference reads in its language', () => {
+        assert.match(buildWriteParams('zh-Hant-en', 'claude-sonnet-5-5', [item('1')]).system, /"See 行行\."/);
+        const ja = buildWriteParams('zh-Hant-ja', 'claude-sonnet-5-5', [item('1')]).system;
+        assert.match(ja, /"「行行」を参照。"/);
+        assert.doesNotMatch(ja, /See 行行/);
+    });
+
     it('builds review and judge requests', () => {
         const review = buildReviewParams('en-ja', 'claude-opus-5-5', [{ ...item('1'), equivalents: ['猫'] }]);
         assert.match(review.messages[0].content, /"equivalents"/);
