@@ -17,6 +17,14 @@ test('every pack the build makes lists its sources, each with a name, a licence 
     }
 });
 
+test('a source named in Chinese has an id, so the app can translate it', () => {
+    for (const key of PACKS) {
+        for (const { id, name } of findPackSources(key)) {
+            assert.equal(id, /\p{Script=Han}/u.test(name) ? 'moe' : undefined, `${key}: ${name}`);
+        }
+    }
+});
+
 test('a pack with no sources listed fails the build', () => {
     assert.throws(() => findPackSources('ko-en'), /ko-en/);
 });
@@ -29,10 +37,10 @@ test('each call hands back its own copies', () => {
 
 test('an English → 日 / 繁 / 简 pack lists Wiktionary and CMUdict, then where its equivalents came from, once each', () => {
     const names = (sources) => sources.map((s) => s.name);
-    assert.deepEqual(names(findPackSources('en-ja', [])), ['Wiktionary（英文版）', 'CMUdict']);
+    assert.deepEqual(names(findPackSources('en-ja', [])), ['Wiktionary', 'CMUdict']);
     assert.deepEqual(names(findPackSources('en-ja', new Set(['wiktionary', 'jmdict', 'model:claude-opus-5-5', 'novelglide']))),
-        ['Wiktionary（英文版）', 'CMUdict', 'JMdict', 'NovelGlide']);
-    assert.deepEqual(names(findPackSources('en-zh-Hans', ['cc-cedict', 'ejdict'])), ['Wiktionary（英文版）', 'CMUdict', 'CC-CEDICT', 'EJDict-hand']);
+        ['Wiktionary', 'CMUdict', 'JMdict', 'NovelGlide']);
+    assert.deepEqual(names(findPackSources('en-zh-Hans', ['cc-cedict', 'ejdict'])), ['Wiktionary', 'CMUdict', 'CC-CEDICT', 'EJDict-hand']);
     assert.throws(() => findPackSources('en-zh-Hant', ['somewhere']), /somewhere/);
 });
 

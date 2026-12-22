@@ -7,20 +7,24 @@
 // listed, readings included; a source only consulted (the 教育部 overlap check
 // of the 简→简 pack) is not.
 //
-// `name` and `license` are shown as written. `url` is the licence's own page,
+// `name` and `license` are shown as written, whatever language the reader uses,
+// so a name is one that reads the same in every language. A source that can't
+// have such a name also has an `id`: the app shows its own translated name for
+// an id it knows, and falls back to `name`. `url` is the licence's own page,
 // which the app opens when the reader taps the source.
 // =============================================================================
 
 const CC_BY_SA_4 = { license: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 
 const MOE = {
+    id: 'moe',
     name: '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
     license: '© 教育部 · CC BY-ND 3.0 TW',
     url: 'https://creativecommons.org/licenses/by-nd/3.0/tw/',
 };
 const CC_CEDICT = { name: 'CC-CEDICT', ...CC_BY_SA_4 };
-const ZH_WIKTIONARY = { name: 'Wiktionary（中文版）', ...CC_BY_SA_4 };
-const EN_WIKTIONARY = { name: 'Wiktionary（英文版）', ...CC_BY_SA_4 };
+// The Chinese edition for 简→简, the English one for the English packs.
+const WIKTIONARY = { name: 'Wiktionary', ...CC_BY_SA_4 };
 const CMUDICT = {
     name: 'CMUdict',
     license: '© Carnegie Mellon University · BSD-2-Clause',
@@ -33,7 +37,7 @@ const JMDICT = { name: 'JMdict', license: '© EDRDG · CC BY-SA 4.0', url: CC_BY
 // released as part of the pack, under its licence.
 const NOVELGLIDE = { name: 'NovelGlide', ...CC_BY_SA_4 };
 const EQUIVALENT_SOURCES = new Map([
-    ['wiktionary', EN_WIKTIONARY],
+    ['wiktionary', WIKTIONARY],
     ['jmdict', JMDICT],
     ['cc-cedict', CC_CEDICT],
     ['ejdict', { name: 'EJDict-hand', license: 'CC0 1.0', url: 'https://creativecommons.org/publicdomain/zero/1.0/' }],
@@ -45,9 +49,9 @@ const SOURCES = new Map([
     ['zh-Hant-en', [MOE, CC_CEDICT]],
     ['zh-Hant-ja', [MOE]],
     ['zh-Hans-en', [CC_CEDICT]],
-    ['zh-Hans-zh-Hans', [ZH_WIKTIONARY, CC_CEDICT]],
+    ['zh-Hans-zh-Hans', [WIKTIONARY, CC_CEDICT]],
     ['ja-en', [JMDICT]],
-    ['en-en', [EN_WIKTIONARY, CMUDICT]],
+    ['en-en', [WIKTIONARY, CMUDICT]],
 ]);
 
 // The sources of the pack `key` (`<sourceLang>-<glossLang>`). An English →
@@ -59,7 +63,7 @@ const SOURCES = new Map([
 // listed, so a new pack or source cannot ship without its attribution.
 export const findPackSources = (key, equivalentSources = []) => {
     if (key.startsWith('en-') && key !== 'en-en') {
-        const listed = [EN_WIKTIONARY, CMUDICT];
+        const listed = [WIKTIONARY, CMUDICT];
         for (const id of equivalentSources) {
             const source = EQUIVALENT_SOURCES.get(id.startsWith('model:') ? 'novelglide' : id);
             if (source === undefined) {
