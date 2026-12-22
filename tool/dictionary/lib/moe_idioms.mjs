@@ -68,9 +68,16 @@ export const toIdiomWords = (idioms) => [...idioms].map(([headword, idiom]) => {
     };
 });
 
-// The words of every 繁 pack: the 簡編本 words (moe_senses.mjs readMoeWords)
-// whose headword is no idiom, then the idiom words.
-export const mergeIdiomWords = (moeWords, idiomWords) => {
+// The 簡編本 words (moe_senses.mjs readMoeWords) whose headword is no idiom:
+// 成語典 wins a headword both have, so the 簡編本 senses of those words are
+// never shown and need no translation.
+export const removeIdiomHeadwords = (moeWords, idiomWords) => {
     const idiomHeadwords = new Set(idiomWords.map((word) => word.headword));
-    return [...moeWords.filter((word) => !idiomHeadwords.has(word.headword)), ...idiomWords];
+    return moeWords.filter((word) => !idiomHeadwords.has(word.headword));
+};
+
+// The words of every 繁 pack: the 簡編本 words whose headword is no idiom,
+// then the idiom words.
+export const mergeIdiomWords = (moeWords, idiomWords) => {
+    return [...removeIdiomHeadwords(moeWords, idiomWords), ...idiomWords];
 };

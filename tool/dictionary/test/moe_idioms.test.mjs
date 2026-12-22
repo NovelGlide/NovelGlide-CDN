@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-    cleanIdiomDefinition, mergeIdiomWords, replacePictures, splitIdiomExamples, toIdiomSenseKey, toIdiomWords,
+    cleanIdiomDefinition, mergeIdiomWords, removeIdiomHeadwords, replacePictures, splitIdiomExamples, toIdiomSenseKey,
+    toIdiomWords,
 } from '../lib/moe_idioms.mjs';
 import { toMoeSenseKey } from '../lib/moe_senses.mjs';
 
@@ -68,4 +69,10 @@ test('an idiom replaces every 簡編本 word with its headword', () => {
     const moe = [{ headword: '書', senses: [] }, { headword: '朝三暮四', senses: [] }, { headword: '朝三暮四', senses: [] }];
     const idiom = { headword: '朝三暮四', senses: [{ key: 'x' }] };
     assert.deepEqual(mergeIdiomWords(moe, [idiom]), [moe[0], idiom]);
+});
+
+test('a 簡編本 word that is also an idiom is left out of the 簡編本 count', () => {
+    const moeWords = [{ headword: '朝三暮四', senses: [] }, { headword: '書', senses: [] }];
+    const idiomWords = [{ headword: '朝三暮四', senses: [] }];
+    assert.deepEqual(removeIdiomHeadwords(moeWords, idiomWords), [{ headword: '書', senses: [] }]);
 });
