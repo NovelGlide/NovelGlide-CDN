@@ -53,9 +53,9 @@ const LANGUAGE_RULES = {
     ],
     'zh-Hant-en': [
         'Write natural, plain English as a learner\'s dictionary does.',
-        'Explain the sense the way an English dictionary explains it to a native reader, in everyday words and familiar patterns ("If you …, you …", "used to say that …", "a person who …"), not Chinese sentence structure.',
+        'Explain the sense the way an English dictionary explains it to a native reader, in everyday words and familiar patterns ("If you …, you …", "used to say that …", "a person who …"), not Chinese sentence structure. An "If you …" definition says what you do: never "If you do this" or "If something is like this", where "this" points at nothing.',
         'Give a verb with "to" (to walk), as Chinese–English dictionaries do.',
-        'Write no Chinese characters in the equivalents.',
+        'Write no Chinese characters in the equivalents, and none in the definition except a word after "See".',
     ],
     'en-zh-Hant': [
         'Write Traditional Chinese exactly as it is used in Taiwan (Taiwan Mandarin, as in the Ministry of Education dictionaries).',
