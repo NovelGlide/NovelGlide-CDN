@@ -63483,3 +63483,23 @@ headword	reading	pos	key	translation	definition	source	status
 故	ㄍㄨˋ	連	c5b69c4220ee	ゆえに、そのため、だから	前に述べたことを理由として、その結果を後に続ける語。	model:claude-opus-5-6	draft
 衣豐食足	ㄧ ㄈㄥ ㄕˊ ㄗㄨˊ	形	c5b6c86f5dfd	衣食に不自由しない、暮らしが豊かな	「豐衣足食」を参照。	model:claude-opus-5-6	draft
 聲稱	ㄕㄥ ㄔㄥ	動	c5b6f4ac45f7	言明する、主張する、称する	自分の立場や考えなどを、人に向かってはっきりと言う。	model:claude-opus-5-6	draft
+劈	ㄆㄧ	動	9a9f199c8c20	面と向かう、正面から向かう	まっすぐ相手や物の正面に向かう。	model:claude-opus-5-5	draft
+在內	ㄗㄞˋ ㄋㄟˋ	動	9fb30e81034e	含まれる、入る	ある範囲の中に含まれる。	model:claude-opus-5-5	draft
+在家靠父母，出外靠朋友	ㄗㄞˋ ㄐㄧㄚ ㄎㄠˋ ㄈㄨˋ ㄇㄨˇ ㄔㄨ ㄨㄞˋ ㄎㄠˋ ㄆㄥˊ ㄧㄡˇ	名	a151c9ac6d0e	外では友を頼れ	家にいる間は親に頼れるが、よその土地に出たら友人どうしで助け合うものだということわざ。	model:claude-opus-5-5	draft
+分	ㄈㄣ	形	aba31186d704	支部の、支所の	本部や本校から分かれて、別に設けられた。	model:claude-opus-5-5	draft
+爐臺	ㄌㄨˊ ㄊㄞˊ	名	b869df13cfcb	コンロの天板、かまどの上面	コンロやかまどの上の、鍋や物を置ける平らな面。	model:claude-opus-5-5	draft
+一	ㄧ	形	bc89093bf9aa	すべての、全体の、まるごとの	ある範囲の全部にわたるさま。	model:claude-opus-5-5	draft
+時分	ㄕˊ ㄈㄣ	名	c5fb763cc371	頃、時分、時刻	ある時をおおまかに指していう語。ころ。	model:claude-opus-5-5	draft
+春	ㄔㄨㄣ	形	cc675686dc5f	春の	春という季節の。	model:claude-opus-5-5	draft
+年幼	ㄋㄧㄢˊ ㄧㄡˋ	形	ce4d9723737e	幼い、年少の	年齢が低く、まだ子どもであるさま。	model:claude-opus-5-5	draft
+一口	ㄧ ㄎㄡˇ	形	ceefccc65875	生粋の、丸出しの	話す言葉が、すっかりある言語やなまりになっているさま。	model:claude-opus-5-5	draft
+對應	ㄉㄨㄟˋ ㄧㄥˋ	動	cf9d9ebe2c89	対応する、相当する、当たる	二つのまとまりを比べたとき、一方のある要素が、もう一方のある要素とちょうど組になる関係にある。地図上の一点が実際の土地の一点に当たる、といった関係をいう。	model:claude-opus-5-5	draft
+麼	˙ㄇㄜ	綴	d3dc725c6b5e	這麼・那麼・甚麼の語尾	「這」「那」「甚」などの後ろに添えて、様子や程度、疑問を表す語をつくる語尾。これだけでは意味をもたず、軽く発音される。	model:claude-opus-5-5	draft
+盥洗	ㄍㄨㄢˋ ㄒㄧˇ	動	d6903fa89ba5	洗面する、顔を洗う	朝起きたときや寝る前などに、水を使って顔まわりを洗いさっぱりとさせ、身支度を整える。	model:claude-opus-5-5	draft
+髮妻	ㄈㄚˇ ㄑㄧ	名	dfbc11548722	最初の妻、初婚の妻	若いころに初めて結婚した妻。	model:claude-opus-5-5	draft
+歸功	ㄍㄨㄟ ㄍㄨㄥ	動	eb697f44ed6f	おかげとする、功績を帰する	うまくいったのは、ある人や団体の働きによるものだとする。	model:claude-opus-5-5	draft
+易燃物	ㄧˋ ㄖㄢˊ ㄨˋ	名	f25bae41064b	燃えやすい物、可燃物、引火しやすい物	火がつきやすく、すぐに燃え広がるおそれのある物。	model:claude-opus-5-5	draft
+夠味	ㄍㄡˋ ㄨㄟˋ	形	f627e5e5141c	味がよく利いた、味がしっかりした、風味の濃い	料理の味や香りが十分に利いていて、満足できるさま。	model:claude-opus-5-5	draft
+衫	ㄕㄢ	名	f85751a83ef1	服、衣服	体に着るものをまとめていう語。	model:claude-opus-5-5	draft
+歷	ㄌㄧˋ	形	f993120f7512	歴代の、これまでの、過去の	今より前の。過ぎ去った時期の。	model:claude-opus-5-5	draft
+罐	ㄍㄨㄢˋ	名	d33c4952eea9	缶、壺	焼き物や金属でできた器。茶葉などをしまっておくのにも、水をくんだり湯を沸かしたり薬を煎じたりするのにも使う。	model:claude-opus-5-5	draft
