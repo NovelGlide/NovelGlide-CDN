@@ -5,9 +5,9 @@
 // → English, and English → 日 / 繁 / 简, which are the same words and senses
 // with an equivalent added to each sense that has one
 // (english_translations.mjs). Each pack is cut into shards of at most
-// MAX_SHARD_BYTES (see shard_key.mjs for the rule and pack_schema.mjs for
-// the file). Each shard is one manifest item with a `shard` field; the app
-// downloads only the shards a lookup needs.
+// 3 MB (see shard_key.mjs for the rule, shard_files.mjs for the build and
+// pack_schema.mjs for the file). Each shard is one manifest item with a `shard`
+// field; the app downloads only the shards a lookup needs.
 //
 // The equivalents from our own data files are checked first
 // (english_translation_checks.mjs): one that fails fails the build. A data
@@ -28,34 +28,27 @@
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import {
-    createReadStream, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync,
+    createReadStream, existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync,
 } from 'node:fs';
 import { resolve } from 'node:path';
 import { createInterface } from 'node:readline';
 import { createGunzip } from 'node:zlib';
 
 import { fillUsIpa, loadCmudict } from './cmudict.mjs';
-import { countPackRows, createPackDb, PACK_FORMAT } from './pack_schema.mjs';
+import { PACK_FORMAT } from './pack_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
 import { checkTranslationRows, isHantWordAccepted } from './english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './english_translations.mjs';
 import { findPackSources } from './pack_sources.mjs';
-import { planShards, toShardKey } from './shard_key.mjs';
+import { buildShardFiles } from './shard_files.mjs';
+import { toShardKey } from './shard_key.mjs';
 
 const DUMP_URL = 'https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz';
 const MAX_DUMP_GZ_BYTES = 2 * 1024 * 1024 * 1024;
 
-export const MAX_SHARD_BYTES = 3 * 1024 * 1024;
-
 // Floors for the whole pair: a parse that silently loses most of the dump
 // fails the build. Measured 2026-12: 618k words, 811k senses.
 export const ENGLISH_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
-
-// The planner's first guess of how large a shard's rows make its file, then
-// shrunk until every built shard fits.
-const FIRST_BUDGET_RATIO = 1.3;
-const BUDGET_SHRINK = 0.85;
-const MAX_ATTEMPTS = 6;
 
 const log = (msg) => console.error(msg);
 const bytes = (text) => Buffer.byteLength(text, 'utf8');
@@ -126,63 +119,25 @@ const toShardRows = (items) => ({
     phrases: items.filter((i) => i.kind === 'phrase').map((i) => i.row),
 });
 
-const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
-
-// Builds every shard of `plan` into `dir`; returns each shard's path and size.
-const buildShards = (plan, dir, meta) => {
-    rmSync(dir, { recursive: true, force: true });
-    mkdirSync(dir, { recursive: true });
-    const built = [];
-    for (const [shard, items] of plan) {
-        const dbPath = resolve(dir, `${shard}.db`);
-        createPackDb(dbPath, { meta: { ...meta, shard }, ...toShardRows(items) });
-        built.push({ shard, dbPath, sizeBytes: statSync(dbPath).size });
-    }
-    return built;
-};
-
 // Builds the shards of `pair` from `parsed` into `outDir`; returns their
-// manifest items and the row totals.
+// manifest items.
 const buildPairShards = ({ pair, parsed, meta, outDir, sources }) => {
-    const items = toPlanItems(parsed);
-    const workShards = resolve(outDir, `.${pair}`);
-    let budget = MAX_SHARD_BYTES * FIRST_BUDGET_RATIO;
-    let built = null;
-    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
-        const plan = planShards(items, (item) => item.size, budget);
-        built = buildShards(plan, workShards, { ...meta, pair });
-        const largest = Math.max(...built.map((b) => b.sizeBytes));
-        log(`    ${pair} attempt ${attempt}: ${built.length} shards, largest ${(largest / 1024 / 1024).toFixed(2)} MB`);
-        if (largest <= MAX_SHARD_BYTES) {
-            break;
-        }
-        if (attempt === MAX_ATTEMPTS) {
-            throw new Error(`${pair}: a shard is still ${largest} bytes after ${MAX_ATTEMPTS} attempts (cap ${MAX_SHARD_BYTES})`);
-        }
-        budget *= BUDGET_SHRINK;
-    }
-
     const [sourceLang, ...gloss] = pair.split('-');
-    const totals = { words: 0, senses: 0, forms: 0, phrases: 0 };
-    const manifest = [];
-    for (const { shard, dbPath, sizeBytes } of built) {
-        const rows = countPackRows(dbPath);
-        for (const key of Object.keys(totals)) {
-            totals[key] += rows[key];
-        }
-        const sha = sha256File(dbPath);
-        const name = `${pair}.${shard}.${sha}.db`;
-        renameSync(dbPath, resolve(outDir, name));
-        manifest.push({ id: `dictionary/${name}`, sha256: sha, sizeBytes, sourceLang, glossLang: gloss.join('-'), shard, sources });
-    }
-    rmSync(workShards, { recursive: true, force: true });
+    const { manifest, totals } = buildShardFiles({
+        pair,
+        sourceLang,
+        glossLang: gloss.join('-'),
+        items: toPlanItems(parsed),
+        toRows: toShardRows,
+        meta,
+        outDir,
+        sources,
+    });
     for (const [key, floor] of Object.entries(ENGLISH_MIN_ROWS)) {
         if (totals[key] < floor) {
             throw new Error(`${pair}: ${totals[key]} ${key} < floor ${floor} (parse regression)`);
         }
     }
-    const totalBytes = manifest.reduce((sum, m) => sum + m.sizeBytes, 0);
-    log(`    ${pair}: ${manifest.length} shards, ${JSON.stringify(totals)}, ${(totalBytes / 1024 / 1024).toFixed(1)} MB`);
     return manifest;
 };
 

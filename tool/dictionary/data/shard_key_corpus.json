@@ -1,5 +1,5 @@
 {
-  "about": "Shared cases for the English shard key (tool/dictionary/lib/shard_key.mjs). The app tests its own copy of the rule against this file.",
+  "about": "Shared cases for the shard keys (tool/dictionary/lib/shard_key.mjs): cases for English words, hashCases for Chinese and Japanese ones. The app tests its own copy of the rules against this file.",
   "keyLength": 5,
   "cases": [
     {
@@ -121,6 +121,96 @@
     {
       "word": "",
       "key": "_____"
+    }
+  ],
+  "hashCases": [
+    {
+      "word": "書",
+      "key": "dsbib"
+    },
+    {
+      "word": "圖書館",
+      "key": "odjxv"
+    },
+    {
+      "word": "图书馆",
+      "key": "gytgp"
+    },
+    {
+      "word": "食べる",
+      "key": "kpliu"
+    },
+    {
+      "word": "喰べる",
+      "key": "oumcs"
+    },
+    {
+      "word": "ほん",
+      "key": "gkfod"
+    },
+    {
+      "word": "ー",
+      "key": "ngoby"
+    },
+    {
+      "word": "々",
+      "key": "fvppf"
+    },
+    {
+      "word": "Ｔシャツ",
+      "key": "aayho"
+    },
+    {
+      "word": "ｔシャツ",
+      "key": "aayho"
+    },
+    {
+      "word": "T恤",
+      "key": "lhnbg"
+    },
+    {
+      "word": "t恤",
+      "key": "lhnbg"
+    },
+    {
+      "word": "卡拉OK",
+      "key": "szhmq"
+    },
+    {
+      "word": "CD",
+      "key": "wsbpj"
+    },
+    {
+      "word": "𠮷",
+      "key": "uaauy"
+    },
+    {
+      "word": "𠮷野家",
+      "key": "galsj"
+    },
+    {
+      "word": "ΑΣ",
+      "key": "rldds"
+    },
+    {
+      "word": "ας",
+      "key": "kdpyk"
+    },
+    {
+      "word": "が",
+      "key": "nnnkg"
+    },
+    {
+      "word": "が",
+      "key": "pswmh"
+    },
+    {
+      "word": "阿Q",
+      "key": "ubqky"
+    },
+    {
+      "word": "3D",
+      "key": "wiqis"
     }
   ]
 }

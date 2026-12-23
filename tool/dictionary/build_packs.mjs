@@ -2,8 +2,10 @@
 // =============================================================================
 // tool/dictionary/build_packs.mjs
 //
-// Builds the Dictionary v2 PACK set — one SQLite db per (sourceLang, glossLang)
-// pair — plus the manifest that a consumer's signed-asset pipeline downloads.
+// Builds the Dictionary v2 PACK set — one per (sourceLang, glossLang) pair, cut
+// into SQLite files of at most 3 MB (shards; lib/shard_files.mjs), one manifest
+// item per shard with a `shard` field — plus the manifest that a consumer's
+// signed-asset pipeline downloads.
 // Replaces the v1 single-bundled-db builder; the packs are download-on-demand
 // build artifacts (never committed), produced at release time + uploaded behind
 // the dictionary asset delegation.
@@ -17,9 +19,9 @@
 //                       comes from the Chinese Wiktionary (简) or CC-CEDICT
 //                       (英). 简→日 waits until every sense is in Japanese)
 //   日→英              (JMdict)
-//   英→英              (English Wiktionary via kaikki.org; cut into shards of at
-//                       most 3 MB, one manifest item per shard with a `shard`
-//                       field: lib/english_packs.mjs, lib/shard_key.mjs)
+//   英→英              (English Wiktionary via kaikki.org; cut by the first letters
+//                       of the headword: lib/english_packs.mjs. The packs above
+//                       are cut by its hash: lib/cjk_shards.mjs)
 //   英→日 · 英→繁 · 英→简 (the same, with an equivalent per sense from our own
 //                       data/translations/ files and Wiktionary's translation
 //                       tables: lib/english_translations.mjs; checked by
@@ -51,10 +53,7 @@
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
-import { createHash } from 'node:crypto';
-import {
-    mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync,
-} from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -63,6 +62,7 @@ import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
+import { buildCjkShards } from './lib/cjk_shards.mjs';
 import {
     buildSimplifier, findMissingHansSenses, findUntranslatedHansSenses, groupHansWords, toHansPackWords,
     toTranslatedHansPackWords,
@@ -74,7 +74,6 @@ import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
     MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toWrittenRows,
 } from './lib/moe_translations.mjs';
-import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
     loadCedict, loadIdioms, loadJmdict, loadMoedict,
@@ -85,8 +84,6 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
 const OUT_DIR = resolve(WORK_DIR, 'dist');
 
-// asset_storage hard ceiling (_maxAssetBytes) — a pack over this can't download.
-const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // Floor row counts — a pack far below signals a parse/join regression (empty or
 // half-built pack) and fails the build closed rather than shipping a stub.
 // Floors are set just under the measured counts. 繁→繁 draws only from the
@@ -355,8 +352,6 @@ const assemblePacks = ({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGl
 
 // ── write + manifest ──────────────────────────────────────────────────────────
 
-const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
-
 const main = async () => {
     log('=== Building Dictionary v2 packs ===');
 
@@ -398,35 +393,21 @@ const main = async () => {
 
     const manifest = [];
     for (const [key, { sourceLang, glossLang, words }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
-        const dbPath = resolve(OUT_DIR, `${key}.db`);
-        createPackDb(dbPath, { meta: { format: PACK_FORMAT, pair: key }, words });
-
-        const rows = countPackRows(dbPath).words;
-        const sizeBytes = statSync(dbPath).size;
-        const floor = MIN_ROWS[key] ?? 0;
-        if (rows < floor) {
-            throw new Error(`pack ${key}: ${rows} rows < floor ${floor} (parse/join regression)`);
-        }
-        if (sizeBytes > MAX_PACK_BYTES) {
-            throw new Error(`pack ${key}: ${sizeBytes} bytes > ${MAX_PACK_BYTES} cap (split needed)`);
-        }
-        const sha = sha256File(dbPath);
-        // Content-address on disk (like build_fonts.sh) so the publish
-        // `aws s3 sync` maps dist 1:1 onto R2 — the file name must equal the
-        // basename a consumer resolves from the manifest id via p.basename(id).
-        const addressedName = `${key}.${sha}.db`;
-        renameSync(dbPath, resolve(OUT_DIR, addressedName));
-        manifest.push({
-            id: `dictionary/${addressedName}`,
-            sha256: sha,
-            sizeBytes,
+        const { manifest: shards, totals } = buildCjkShards({
+            pair: key,
             sourceLang,
             glossLang,
+            words,
+            outDir: OUT_DIR,
             sources: findPackSources(key, sourceLang === 'zh-Hant' && moe.complete.has(glossLang)
                 ? [...new Set([...moe.complete.get(glossLang).rows.values()].map((row) => row.source))]
                 : []),
         });
-        log(`    ${key}: ${rows} rows, ${(sizeBytes / 1024 / 1024).toFixed(1)} MB`);
+        const floor = MIN_ROWS[key] ?? 0;
+        if (totals.words < floor) {
+            throw new Error(`pack ${key}: ${totals.words} rows < floor ${floor} (parse/join regression)`);
+        }
+        manifest.push(...shards);
     }
 
     // Versioned catalog envelope ({version, generation, items}) — the

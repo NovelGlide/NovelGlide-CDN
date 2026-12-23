@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
 import {
-    findShard, KEY_LENGTH, planShards, toShardKey,
+    findShard, HASH_KEY_ALPHABET, KEY_LENGTH, planShards, toHashKey, toShardKey,
 } from '../lib/shard_key.mjs';
 
 const corpus = JSON.parse(readFileSync(new URL('../data/shard_key_corpus.json', import.meta.url), 'utf8'));
@@ -13,6 +13,30 @@ test('every case in the shared corpus gives its key', () => {
     for (const { word, key } of corpus.cases) {
         assert.equal(toShardKey(word), key, word);
     }
+});
+
+test('every hash case in the shared corpus gives its key', () => {
+    for (const { word, key } of corpus.hashCases) {
+        assert.equal(toHashKey(word), key, word);
+        assert.match(key, /^[a-z]{5}$/);
+    }
+});
+
+test('a word and its lower-case spelling have the same hash key', () => {
+    assert.equal(toHashKey('T恤'), toHashKey('t恤'));
+    assert.equal(toHashKey('Ｔシャツ'), toHashKey('ｔシャツ'));
+});
+
+test('hash keys spread words evenly over the first letters', () => {
+    const counts = new Map();
+    for (let code = 0x4e00; code < 0x4e00 + 20000; code += 1) {
+        const first = toHashKey(String.fromCodePoint(code))[0];
+        counts.set(first, (counts.get(first) ?? 0) + 1);
+    }
+    assert.equal(counts.size, HASH_KEY_ALPHABET.length);
+    const average = 20000 / HASH_KEY_ALPHABET.length;
+    assert.ok(Math.max(...counts.values()) < average * 1.2);
+    assert.ok(Math.min(...counts.values()) > average * 0.8);
 });
 
 test('a word finds the longest shard name that prefixes its key', () => {
