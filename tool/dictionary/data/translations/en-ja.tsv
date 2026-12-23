@@ -63303,6 +63303,7 @@ colonial	adj	df9628123f8e	植民地主義の、植民地主義的な	model:claud
 frau	noun	5e2b28d002f3	女性、ドイツ人女性	model:claude-opus-5-6	draft
 Frau	noun	37207cf017d6	〜夫人、〜さん	model:claude-opus-5-6	draft
 watermelon	noun	24b2bd222526	スイカ	model:claude-opus-5-6	draft
+watermelon	noun	581bf9b6788d	社会主義寄りの環境保護論者	model:claude-opus-5-6	draft
 sponsored	adj	53dcb295c647	スポンサー付きの、後援を受けた	model:claude-opus-5-6	draft
 rooftop	noun	37e4283c98ca	屋上、屋根の上	model:claude-opus-5-6	draft
 Athena	noun	1b2d10953b89	家父長制に加担する女	model:claude-opus-5-6	draft
@@ -63524,6 +63525,7 @@ slumber	noun	c1732bfca25f	熟睡、深い眠り	model:claude-opus-5-6	draft
 slumber	noun	080859feb1d4	休眠状態、無活動、惰眠	model:claude-opus-5-6	draft
 homie	noun	37f476316ee9	同郷の仲間、地元のダチ	model:claude-opus-5-6	draft
 homie	noun	6e81445f0cfb	ダチ、仲間、相棒	model:claude-opus-5-6	draft
+homie	noun	399e4d75f579	スラム街の若者、都市貧困地区の若者	model:claude-opus-5-6	draft
 aces	intj	534146f0bd4d	最高、すごい、やった	model:claude-opus-5-6	draft
 sodium	noun	34096c9eee0e	ナトリウム	model:claude-opus-5-6	draft
 sodium	noun	4acf1264f87f	ナトリウム原子	model:claude-opus-5-6	draft
@@ -63624,6 +63626,7 @@ genetically	adv	493a98a3972b	遺伝子的に、遺伝的に	model:claude-opus-5-
 genetically	adv	28ae4be70eed	発生的に、起源の面から	model:claude-opus-5-6	draft
 genetically	adv	0481ab129cb2	系統的に、同系統で	model:claude-opus-5-6	draft
 frying	noun	0b48728d4dee	揚げること、炒めること	model:claude-opus-5-6	draft
+redeem	verb	5a6db688bedc	身代金を払って救い出す	model:claude-opus-5-6	draft
 redeem	verb	72bf7e6a98c9	力ずくで解放する、奪い返す	model:claude-opus-5-6	draft
 ledge	noun	8ff74dbdd8ac	棚状の出っ張り、岩棚、張り出し	model:claude-opus-5-6	draft
 ledge	noun	802f7be98d73	棚	model:claude-opus-5-6	draft
@@ -64357,6 +64360,7 @@ huck	verb	e3d07f27917d	投げつける、放り投げる	model:claude-opus-5-6	d
 huck	verb	33b9fafed9e2	大ジャンプで飛び降りる	model:claude-opus-5-6	draft
 huck	verb	4c6e58c4051d	体を宙に投げ出す	model:claude-opus-5-6	draft
 nausea	noun	a787651394cd	乗り物酔い	model:claude-opus-5-6	draft
+detonate	verb	b7474a4511b9	爆発する	model:claude-opus-5-6	draft
 detonate	verb	3c1af7c4aec7	爆轟する	model:claude-opus-5-6	draft
 inhuman	adj	e4cdc8c05ec6	人間離れした、超人的な	model:claude-opus-5-6	draft
 horsepower	noun	17b15925bf58	馬の力、馬力	model:claude-opus-5-6	draft
@@ -64532,6 +64536,7 @@ haha	verb	7aaa932b58b6	笑う、ハハと笑う	model:claude-opus-5-6	draft
 haha	noun	311564d443c1	隠れ垣、沈め垣	model:claude-opus-5-6	draft
 hopper	noun	5c50932f1b34	跳ねる人、跳ぶもの	model:claude-opus-5-6	draft
 hopper	noun	d183e65c9763	ホッパー、漏斗状の貯蔵器	model:claude-opus-5-6	draft
+hopper	noun	b2e532b395bf	集水器	model:claude-opus-5-6	draft
 banjo	noun	f3550deddfc3	バンジョーに似た楽器	model:claude-opus-5-6	draft
 banjo	noun	14907afd9a9d	フライパン、シャベル、バンジョー形のもの	model:claude-opus-5-6	draft
 camlet	noun	0af6bfcd12d8	キャムレット	model:claude-opus-5-6	draft
@@ -64626,6 +64631,7 @@ quieter	noun	a9626dfdcb29	静かにさせる人、鎮める人	model:claude-opus
 zhou	noun	e873a4e95b1d	粥、中国風粥	model:claude-opus-5-6	draft
 Zhou	noun	b16df5aa384b	周の人々、周人	model:claude-opus-5-6	draft
 historian	noun	f94c0418667d	自分の病歴を語る人	model:claude-opus-5-6	draft
+diplomat	noun	d06b206bb19f	外交家、如才ない人、人付き合いの巧みな人	model:claude-opus-5-6	draft
 wrinkle	noun	e31e49b7aff9	しわ、ひだ	model:claude-opus-5-6	draft
 wrinkle	noun	983cf166f29c	小さな問題点、不具合、難点	model:claude-opus-5-6	draft
 Aryan	noun	784a6b0f0330	アーリア人、非ユダヤ系白人	model:claude-opus-5-6	draft
@@ -64667,9 +64673,11 @@ biggy	noun	64693dcf769b	大きいもの、でかいやつ	model:claude-opus-5-6	
 biggy	noun	cf3dbc3f41df	すごいこと、大ニュース、目玉	model:claude-opus-5-6	draft
 biggy	noun	6b1b3a8eb586	大したこと、大問題	model:claude-opus-5-6	draft
 chewed	adj	3850eea3af00	噛まれた、咀嚼された	model:claude-opus-5-6	draft
+cellular	adj	e0f87c1ed764	セルラー織りの、通気孔のある	model:claude-opus-5-6	draft
 cellular	adj	bb09fb775b03	セルラー方式の、携帯電話の	model:claude-opus-5-6	draft
 indecent	adj	0c38e295328a	下品な、みだらな、無作法な	model:claude-opus-5-6	draft
 indecent	adj	11368e7797da	放送に不適切な、わいせつな	model:claude-opus-5-6	draft
+chai	noun	016d2254285d	ロマの女性	model:claude-opus-5-6	draft
 chai	noun	ebd52030d134	チャイ、お茶、ミルクティー	model:claude-opus-5-6	draft
 chai	noun	006cf7a880fe	ハイ、命を表すユダヤの印	model:claude-opus-5-6	draft
 grammar	noun	6f5b897402fe	文法	model:claude-opus-5-6	draft
@@ -64807,6 +64815,7 @@ thankfully	adv	2f534c76d9c4	幸いにも、ありがたいことに	model:claude
 recreate	verb	72a591a22e45	元気づける、気分を一新させる	model:claude-opus-5-6	draft
 recreate	verb	0e6cd421b476	楽しむ、気晴らしをする	model:claude-opus-5-6	draft
 recreate	verb	57960ca969e1	レクリエーションをする、休養する	model:claude-opus-5-6	draft
+navigate	verb	81696e5d3ca8	航路を決める、誘導する	model:claude-opus-5-6	draft
 navigate	verb	386e4d0c5c6f	道案内をする、ナビをする	model:claude-opus-5-6	draft
 navigate	verb	ccfaf5f7010b	航海する、航行する	model:claude-opus-5-6	draft
 pun	verb	5c8572407e3c	だじゃれを言う、語呂合わせをする	model:claude-opus-5-6	draft
@@ -64858,12 +64867,14 @@ registry	noun	4fd19c116dcc	登記所、登録所	model:claude-opus-5-6	draft
 registry	noun	823c4cb1e325	記録、登録簿、登記簿	model:claude-opus-5-6	draft
 registry	noun	34e43b48b349	登録、登記	model:claude-opus-5-6	draft
 shah	noun	faf031e5732e	シャー、王、国王	model:claude-opus-5-6	draft
+shah	noun	1a2aa15a86f3	シャーフ	model:claude-opus-5-6	draft
 blinking	adj	2dc7ee045067	点滅する、まばたきする	model:claude-opus-5-6	draft
 blinking	adj	d662ee0c17d4	いまいましい、くそったれの	model:claude-opus-5-6	draft
 blinking	noun	e076d16c41bb	点滅、まばたき、明滅	model:claude-opus-5-6	draft
 duo	noun	a9ed23e525d3	二人組、コンビ	model:claude-opus-5-6	draft
 duo	noun	d8667cd2f803	デュオ、二人組	model:claude-opus-5-6	draft
 duo	noun	ad5db622ad45	二人組、ペア	model:claude-opus-5-6	draft
+gymnastics	noun	b8e6ab6694e3	離れ業、曲芸	model:claude-opus-5-6	draft
 jag	noun	e36f5648aef3	とがった突起、ぎざぎざ	model:claude-opus-5-6	draft
 jag	noun	937a7df5d425	破片、かけら	model:claude-opus-5-6	draft
 jag	noun	88eb7589bfbe	かぎ裂き、垂れ布、ほころび	model:claude-opus-5-6	draft
@@ -65024,6 +65035,7 @@ saga	noun	6b92b989e0f1	サガ、北欧の散文物語	model:claude-opus-5-6	draf
 saga	noun	ddb378038429	大河物語、長編物語、長い話	model:claude-opus-5-6	draft
 bullock	noun	05c987a33112	去勢牛	model:claude-opus-5-6	draft
 bullock	verb	cf721b5ee1ff	いじめる、脅しつける	model:claude-opus-5-6	draft
+accord	noun	28c2a4320769	協和、調和	model:claude-opus-5-6	draft
 accord	noun	54b75b270629	調和、一致	model:claude-opus-5-6	draft
 diva	noun	f97dd7fe4785	わがままな女、女王様気取りの人	model:claude-opus-5-6	draft
 diva	noun	6c1a8bf99a49	輝いている人、いい女、最高の女	model:claude-opus-5-6	draft
@@ -65290,6 +65302,7 @@ excellence	noun	854e1044032e	美点、長所、美徳	model:claude-opus-5-6	draf
 latch	verb	bf9cac41c28a	掛け金を掛ける、閉める	model:claude-opus-5-6	draft
 latch	verb	eb311b4df778	つかむ、捕らえる	model:claude-opus-5-6	draft
 latch	verb	46f36d7dd572	ラッチをかける、ラッチで保護する	model:claude-opus-5-6	draft
+dickens	noun	131a64fb568c	悪魔	model:claude-opus-5-6	draft
 dickens	noun	d8d70958b5ad	騒ぎ、騒動	model:claude-opus-5-6	draft
 dickens	noun	fb8cb39562e2	一体全体、一体	model:claude-opus-5-6	draft
 leed	noun	e7ef89d9b742	言語、言葉	model:claude-opus-5-6	draft
@@ -65332,6 +65345,7 @@ puberty	noun	ee30ff690500	成長期、発達期	model:claude-opus-5-6	draft
 puberty	noun	65e55a015c98	思春期	model:claude-opus-5-6	draft
 crumble	verb	ac6d3b591fc0	そぼろ状にする、すり混ぜる	model:claude-opus-5-6	draft
 toots	noun	ce4d10ccc512	ねえちゃん、かわいこちゃん	model:claude-opus-5-6	draft
+toots	noun	504fbff938e6	かわいい人、ねえ君	model:claude-opus-5-6	draft
 toots	noun	bafa08fec3f6	坊や、お嬢ちゃん、いい子	model:claude-opus-5-6	draft
 roscoe	noun	abb6cbd33a21	拳銃、ハジキ、リボルバー	model:claude-opus-5-6	draft
 clot	noun	104af4a73f8b	塊、凝塊	model:claude-opus-5-6	draft
@@ -65570,6 +65584,7 @@ mayhem	noun	89b16899ec3d	身体傷害罪、重傷害	model:claude-opus-5-6	draft
 mayhem	noun	55b2c0514000	身体傷害罪、傷害罪	model:claude-opus-5-6	draft
 mayhem	noun	603a475b2e98	大混乱、大騒ぎ、混沌	model:claude-opus-5-6	draft
 fleeting	adj	2fc945e21d30	逃げ去る、逃げ足の速い	model:claude-opus-5-6	draft
+fleeting	noun	3e956863c1ff	続行列車用の進路保持	model:claude-opus-5-6	draft
 zodiac	noun	4771b297d6d4	黄道帯、獣帯	model:claude-opus-5-6	draft
 zodiac	noun	3bcd232c4854	黄道十二宮、十二星座	model:claude-opus-5-6	draft
 zodiac	noun	0f6ad880b3b2	十二支、干支	model:claude-opus-5-6	draft
@@ -65776,11 +65791,13 @@ fringe	noun	2f7496d388ed	縁、へり	model:claude-opus-5-6	draft
 fringe	noun	218c09703931	周辺、外れ、末端	model:claude-opus-5-6	draft
 radiator	noun	882286eea284	放射体、放熱体	model:claude-opus-5-6	draft
 radiator	noun	a128616e48c2	ラジエーター、放熱器、暖房器	model:claude-opus-5-6	draft
+tolerated	adj	56815702a434	我慢された、耐え忍ばれた	model:claude-opus-5-6	draft
 tolerated	adj	54f30fa31f95	許容された、黙認された	model:claude-opus-5-6	draft
 tor	noun	27ac12d12a4f	岩山、トア	model:claude-opus-5-6	draft
 tor	noun	539e12cb1e6e	頂に岩のある丘、岩山	model:claude-opus-5-6	draft
 clucking	noun	4491ec01a369	コッコッという鳴き声	model:claude-opus-5-6	draft
 clucking	adj	2ceb3a7c757b	くそったれの、いまいましい	model:claude-opus-5-6	draft
+stun	verb	6a37c050790e	スタンショットを打つ	model:claude-opus-5-6	draft
 Reuben	noun	cb884be6a905	ルーベンサンド	model:claude-opus-5-6	draft
 Reuben	noun	92ef189f6733	ルベン族の人、ルベン族	model:claude-opus-5-6	draft
 sombre	adj	62bae4e84de6	薄暗い、暗い、陰気な	model:claude-opus-5-6	draft
@@ -65841,6 +65858,7 @@ jingling	noun	00305fa88e28	チリンチリンという音、ジャラジャラ�
 jingling	noun	85460ad60312	鈴鬼ごっこ	model:claude-opus-5-6	draft
 macaroni	noun	84f1fa7357b4	伊達男、しゃれ者、マカロニ	model:claude-opus-5-6	draft
 macaroni	noun	41c9c5fa0c51	マカロニ銀貨、25セント銀貨	model:claude-opus-5-6	draft
+bulldog	noun	4f8c6afd334e	ブルドッグ	model:claude-opus-5-6	draft
 bulldog	noun	fbe7d2631260	ブルドッグ、イングリッシュブルドッグ	model:claude-opus-5-6	draft
 bulldog	noun	93725e30eb1f	不屈の人、頑固者、粘り強い人	model:claude-opus-5-6	draft
 rigid	adj	f00546cd87bc	頑固な、頭の固い、融通の利かない	model:claude-opus-5-6	draft
@@ -66006,6 +66024,7 @@ muscular	adj	76dc61557798	筋肉の、筋の	model:claude-opus-5-6	draft
 revolting	noun	797e4dd1d98b	反乱、革命、反抗	model:claude-opus-5-6	draft
 revolting	adj	c63dcc31084b	むかつくような、不快極まる、気持ち悪い	model:claude-opus-5-6	draft
 glacier	noun	d569250ff309	万年雪、万年雪の雪渓	model:claude-opus-5-6	draft
+glacier	noun	aed9297a8c7e	のろのろしたもの、進みの遅いもの	model:claude-opus-5-6	draft
 Hiroshima	noun	7b294c1c5ed5	大惨事、大災害	model:claude-opus-5-6	draft
 unborn	adj	b74bff4f239a	まだ生まれていない、胎内の	model:claude-opus-5-6	draft
 unborn	adj	0e2225193076	不生の、始まりのない	model:claude-opus-5-6	draft
@@ -66030,6 +66049,7 @@ Dorian	adj	be57a4925d52	ゲイの、男性同性愛の	model:claude-opus-5-6	dra
 Dorian	adj	5e290ddc7b85	ドリスの	model:claude-opus-5-6	draft
 ogre	noun	6ceaeb24c5ee	冷酷な人、人でなし、鬼	model:claude-opus-5-6	draft
 incision	noun	d545ca4f1d17	切開、切り口、切開創	model:claude-opus-5-6	draft
+incision	noun	7f855db83c70	切開、切り込むこと	model:claude-opus-5-6	draft
 incision	noun	6b9404064402	マイナスのクロス、折り返しのパス	model:claude-opus-5-6	draft
 inquire	verb	5aae60134c27	調査する、問い合わせる、尋ねる	model:claude-opus-5-6	draft
 tampered	adj	fd28d187f79f	改ざんされた、不正に変更された	model:claude-opus-5-6	draft
@@ -66133,6 +66153,7 @@ hoot	noun	ac4948851f99	やじ、嘲りの声、ブーイング	model:claude-opus
 hoot	noun	e9c522a6b8d3	フクロウの鳴き声、ホーホーという声	model:claude-opus-5-6	draft
 hoot	noun	ed46c5afbc01	すごく楽しいこと、すごく面白い人	model:claude-opus-5-6	draft
 holocaust	noun	542e8a68fc05	全焼のいけにえ、燔祭	model:claude-opus-5-6	draft
+holocaust	noun	ab325f14f23b	大きな犠牲、大規模ないけにえ	model:claude-opus-5-6	draft
 holocaust	noun	7d0c3e4ce4b0	焼失、全焼、大火災	model:claude-opus-5-6	draft
 io	noun	12c83cc52fc7	イオメダマヤママユ	model:claude-opus-5-6	draft
 Yao	noun	6a4dbaee59aa	ヤオ族、ヤオ人	model:claude-opus-5-6	draft
@@ -66211,6 +66232,7 @@ fellowship	noun	c8754509fe11	仲間意識、連帯感、親交	model:claude-opus
 thieving	adj	9a3a5a346b09	泥棒の、盗みを働く、手癖の悪い	model:claude-opus-5-6	draft
 thieving	noun	bc19ca753e97	盗み、窃盗	model:claude-opus-5-6	draft
 genre	verb	ba212e0c5770	ジャンル分けする、ジャンルに当てはめる	model:claude-opus-5-6	draft
+unfit	adj	af0d59959fb3	運動不足の、体がなまった	model:claude-opus-5-6	draft
 unfit	adj	9217fc753594	不適当な、不向きな、適さない	model:claude-opus-5-6	draft
 fetus	noun	e639e2fcf8e8	胎児	model:claude-opus-5-6	draft
 lanes	noun	ff9c89bd43aa	ボウリング場	model:claude-opus-5-6	draft
@@ -66308,6 +66330,7 @@ shithole	noun	13bb1682a4b2	クソ野郎、ろくでなし	model:claude-opus-5-6	
 shithole	noun	f54cae22adfd	肥溜め、糞穴	model:claude-opus-5-6	draft
 trolley	noun	4850255a7105	トロリーポール、集電ポール	model:claude-opus-5-6	draft
 trolley	noun	218c1d1ba077	路面電車、市街電車	model:claude-opus-5-6	draft
+trolley	noun	c8b563b1e450	路面電車、路面電車網、ライトレール	model:claude-opus-5-6	draft
 theorist	noun	f6537218444f	理論家	model:claude-opus-5-6	draft
 bowels	noun	a70b5ede85a9	奥底、最深部、内部	model:claude-opus-5-6	draft
 bowels	noun	db4459b593f1	核心、本質、根幹	model:claude-opus-5-6	draft
@@ -66344,6 +66367,7 @@ wiener	noun	6e833962e688	おちんちん、ちんこ	model:claude-opus-5-6	draft
 painless	adj	2a1ba6fda9cf	楽な、簡単な、苦労のない	model:claude-opus-5-6	draft
 eruption	noun	db398577c98a	爆発、噴出	model:claude-opus-5-6	draft
 eruption	noun	ea7172e98877	突然の叫び、突然の発言	model:claude-opus-5-6	draft
+obligated	adj	ee856255690a	義務を負った、約束に縛られた	model:claude-opus-5-6	draft
 obligated	adj	a95f0c733bce	義務がある、義務を負った	model:claude-opus-5-6	draft
 mojo	noun	99159b2aa144	呪文、まじない	model:claude-opus-5-6	draft
 mojo	noun	19e7f69793c2	お守り、魔除け、呪具	model:claude-opus-5-6	draft
@@ -66427,6 +66451,7 @@ spook	noun	0c1f6eeb831b	幽霊、お化け	model:claude-opus-5-6	draft
 spook	noun	d9db2515b035	怖い思い、びっくりすること	model:claude-opus-5-6	draft
 spook	noun	2a499c702f46	スパイ、諜報員	model:claude-opus-5-6	draft
 fertilizer	noun	2bc52256bb43	肥やしになった死体、土に還った死体	model:claude-opus-5-6	draft
+hinge	noun	3249c6352d4a	蝶番、蝶番状の関節	model:claude-opus-5-6	draft
 hinge	noun	d01d3cb88258	切手用ヒンジ	model:claude-opus-5-6	draft
 zhu	noun	5751c4235a4d	銖	model:claude-opus-5-6	draft
 zhu	noun	58257d968b3e	筑	model:claude-opus-5-6	draft
@@ -66523,6 +66548,7 @@ interface	noun	21da3958ccec	界面、境界面	model:claude-opus-5-6	draft
 metals	noun	d6ebf407aed9	線路、鉄道網	model:claude-opus-5-6	draft
 blindness	noun	935e3a7bec8d	無知、無分別、分別のなさ	model:claude-opus-5-6	draft
 thakur	noun	69378fd02a3f	タークル、封建領主	model:claude-opus-5-6	draft
+one-time	adj	7eb54fcf8ac6	かつての、元	model:claude-opus-5-6	draft
 one-time	adj	efb5311a37a8	一度限りの、一回限りの	model:claude-opus-5-6	draft
 one-time	verb	f94eb15726a6	ダイレクトで打つ、ワンタイマーで打つ	model:claude-opus-5-6	draft
 accelerator	noun	5fcb47164b4b	加速させるもの、促進するもの	model:claude-opus-5-6	draft
@@ -66592,6 +66618,7 @@ captioned	adj	f3006a6804b2	字幕付きの、キャプション付きの	model:c
 flawed	adj	0fc4971d4b10	傷のある、欠陥のある、不完全な	model:claude-opus-5-6	draft
 uno	intj	fd7b0c3e3ce1	ウノ	model:claude-opus-5-6	draft
 griff	noun	b98dedf42965	新参者、新来の白人	model:claude-opus-5-6	draft
+griff	noun	6798caf8e891	グリフ	model:claude-opus-5-6	draft
 griff	noun	18288d134955	マリファナ、ハッパ	model:claude-opus-5-6	draft
 scarcely	adv	4a0b5ea80bdc	まず〜ない、おそらく〜ない	model:claude-opus-5-6	draft
 scarcely	adv	2595534070a3	とても〜ない、到底〜ない	model:claude-opus-5-6	draft
@@ -66649,6 +66676,7 @@ boomer	noun	1e15a4174d8c	轟音を立てるもの、ドーンと鳴るもの	mod
 boomer	noun	7de5319dc298	チェーン締め具、チェーンバインダー	model:claude-opus-5-6	draft
 boomer	noun	b3f1e3e3ce59	弾道ミサイル原潜、戦略原潜	model:claude-opus-5-6	draft
 Boomer	noun	aa7a68c33ae8	ブーマー、無主地開放運動家	model:claude-opus-5-6	draft
+hard-on	noun	831e405acdb4	興奮	model:claude-opus-5-6	draft
 abundance	noun	c9e3e4517863	大量、多数、豊富さ	model:claude-opus-5-6	draft
 abundance	noun	738e9b35ed90	豊かさ、裕福、富	model:claude-opus-5-6	draft
 barricade	noun	52c80b5e457d	バリケード、障害物、防壁	model:claude-opus-5-6	draft
@@ -66924,6 +66952,7 @@ foggy	adj	ce8029184061	ぼんやりした、もうろうとした、あいまい
 foggy	adj	5541d5891687	刈り跡の草の茂った、苔に覆われた	model:claude-opus-5-6	draft
 coz	noun	1158d29449df	いとこ、従兄弟	model:claude-opus-5-6	draft
 specialized	adj	0b148b15765b	専門の、専門化した、特化した	model:claude-opus-5-6	draft
+deemed	adj	a1f7f848f2cd	準大学認定の	model:claude-opus-5-6	draft
 reins	noun	9fa0ab648b98	アーチの脇腹、ヴォールトの迫腰	model:claude-opus-5-6	draft
 duet	noun	eddc85b77e92	デュエット、二重唱、二重奏	model:claude-opus-5-6	draft
 duet	noun	13f855158589	二人組、名コンビ、ペア	model:claude-opus-5-6	draft
@@ -66966,6 +66995,7 @@ stakeout	noun	edbaa5b393ea	張り込み	model:claude-opus-5-6	draft
 submission	noun	546291e5898c	提出、投稿	model:claude-opus-5-6	draft
 submission	noun	3d083d100fd2	提出物、投稿作品、応募作	model:claude-opus-5-6	draft
 prostate	adj	b9e156db33ba	前立腺の	model:claude-opus-5-6	draft
+ointment	noun	300f0bcad266	聖油、香油	model:claude-opus-5-6	draft
 sulking	noun	b4cfee7b7cc5	すねること、ふてくされること、不機嫌	model:claude-opus-5-6	draft
 actively	adv	5969fbb94f4d	積極的に、活発に、盛んに	model:claude-opus-5-6	draft
 actively	adv	842b2a9c89e4	能動態で、能動的に	model:claude-opus-5-6	draft
@@ -67037,7 +67067,9 @@ loafer	noun	f81b1e91061d	ローファー	model:claude-opus-5-6	draft
 loafer	noun	7f32be075bf7	ローファー	model:claude-opus-5-6	draft
 wasp	noun	9d39b8b6d5e8	ハチ、狩りバチ、寄生バチ	model:claude-opus-5-6	draft
 wasp	noun	f8070177d70b	スズメバチ、アシナガバチ	model:claude-opus-5-6	draft
+maturity	noun	81025192c2a1	成熟、性成熟、成熟期	model:claude-opus-5-6	draft
 maturity	noun	7f07634cafe4	満期、支払期日、償還期限	model:claude-opus-5-6	draft
+sheikh	noun	429043bde18c	シャイフ、シェイク	model:claude-opus-5-6	draft
 liberate	verb	e7fed24cb1cc	解放する、自由にする、釈放する	model:claude-opus-5-6	draft
 liberate	verb	7e3a13103dd5	解き放つ、解放する	model:claude-opus-5-6	draft
 liberate	verb	c968ebdb5b04	奴隷の身から解放する、解放する	model:claude-opus-5-6	draft
@@ -67237,6 +67269,7 @@ crummy	adj	acafb9c8d0e3	粗末な、ひどい、安っぽい	model:claude-opus-5
 crummy	adj	5f6a93d75a85	パンくずだらけの、くずの多い	model:claude-opus-5-6	draft
 crummy	adj	a6986abe4464	柔らかい、ふわふわの	model:claude-opus-5-6	draft
 coil	noun	6162fc80e9d4	避妊リング、子宮内避妊具	model:claude-opus-5-6	draft
+upbringing	noun	45dd6477b55a	育ち、しつけ	model:claude-opus-5-6	draft
 geronimo	intj	fabf8e473eb4	それーっ、行くぞー	model:claude-opus-5-6	draft
 transmitting	noun	1fa86dde4085	伝達、送信、伝送	model:claude-opus-5-6	draft
 thong	noun	38ae38162af2	革ひも、ひも	model:claude-opus-5-6	draft
@@ -67455,6 +67488,7 @@ complicate	verb	796f3e2ca976	複雑にする、ややこしくする	model:claud
 complicate	verb	84a1b93c8073	合併する、合併症を起こす	model:claude-opus-5-6	draft
 traction	noun	dd7cc6d2cc85	牽引、引っ張ること	model:claude-opus-5-6	draft
 traction	noun	00d97c0da3f4	牽引状態、牽引	model:claude-opus-5-6	draft
+traction	noun	5db00de77e81	グリップ、グリップ力	model:claude-opus-5-6	draft
 lifeguard	noun	758ba8b7fb45	水難救助員、ライフガード、監視員	model:claude-opus-5-6	draft
 lifeguard	noun	badc68cfd850	護衛、近衛兵、親衛隊	model:claude-opus-5-6	draft
 lifeguard	noun	4393bc87c69f	排障器	model:claude-opus-5-6	draft
@@ -67493,6 +67527,7 @@ mockery	noun	812f13580227	あざけり、嘲笑、愚弄	model:claude-opus-5-6	d
 mockery	noun	67728aad92ac	笑いもの、物笑いの種	model:claude-opus-5-6	draft
 mockery	noun	b311683b4b52	茶番、まがい物、猿まね	model:claude-opus-5-6	draft
 migraine	noun	b86c1d5dfc44	片頭痛、偏頭痛	model:claude-opus-5-6	draft
+cedar	noun	0e4ec3e34898	ヒマラヤスギ、シーダー	model:claude-opus-5-6	draft
 cedar	noun	757775f7b61c	ヒノキ科の針葉樹、ビャクシン、スギ	model:claude-opus-5-6	draft
 cedar	noun	5258d62809fa	チャンチン、セドロ	model:claude-opus-5-6	draft
 bends	noun	5c794319d3e0	腰外板	model:claude-opus-5-6	draft
@@ -67805,6 +67840,8 @@ cortex	noun	b91f413c8a36	皮質	model:claude-opus-5-6	draft
 cortex	noun	9c81c1190347	皮層	model:claude-opus-5-6	draft
 cortex	noun	0323d60a902c	自然面、原石面	model:claude-opus-5-6	draft
 ganga	noun	cf647f10b0c4	サケイ	model:claude-opus-5-6	draft
+Valium	noun	69c54cf91e84	ヴァリウム、ジアゼパム	model:claude-opus-5-6	draft
+Valium	noun	2a64da8e921a	ヴァリウム錠、ジアゼパムの錠剤	model:claude-opus-5-6	draft
 berserk	adj	f48a8e81cad8	奇妙な、突拍子もない	model:claude-opus-5-6	draft
 ritz	noun	c74a850c9e1d	豪華さの誇示、派手な見せびらかし	model:claude-opus-5-6	draft
 ritz	verb	82b6ddb45161	気取って振る舞う、豪華さを見せつける	model:claude-opus-5-6	draft
@@ -67851,6 +67888,7 @@ rapper	noun	2819375e82a0	ドアノッカー	model:claude-opus-5-6	draft
 rapper	noun	04fdd319b1fc	合図用の槌、信号用ハンマー	model:claude-opus-5-6	draft
 rapper	noun	d56e7af17162	叩音霊媒、ラップ音の霊媒	model:claude-opus-5-6	draft
 bucky	noun	06e2347805f0	銃、チャカ	model:claude-opus-5-6	draft
+all-time	adj	22816a650c21	史上空前の、空前の	model:claude-opus-5-6	draft
 vogue	noun	c3dc2eea11f2	ヴォーギング、ヴォーグダンス	model:claude-opus-5-6	draft
 squeaky	adj	29a1026e86b9	キーキーいう、きしむ、甲高い	model:claude-opus-5-6	draft
 Aditya	noun	f58f58e33e22	アーディティヤ神群	model:claude-opus-5-6	draft
@@ -68317,6 +68355,7 @@ crazed	adj	2f428f8d1065	狂気じみた、気が狂った	model:claude-opus-5-6	
 crazed	adj	0b3e32489a54	夢中になった、取りつかれた	model:claude-opus-5-6	draft
 crazed	adj	ed23b7b56f8a	ひびの入った、貫入の入った	model:claude-opus-5-6	draft
 Audi	noun	6a7571e4f0c2	アウディの車	model:claude-opus-5-6	draft
+sleet	noun	92b3bc770c82	凍雨	model:claude-opus-5-6	draft
 sleet	noun	6e52a4091cde	臼砲の薬室から砲耳までの部分	model:claude-opus-5-6	draft
 ostrich	noun	3f1fed458376	ダチョウ	model:claude-opus-5-6	draft
 ostrich	noun	4fd5ac7c9c2f	ダチョウ	model:claude-opus-5-6	draft
@@ -68895,6 +68934,7 @@ canopy	noun	72dbcbadf198	張り出し屋根、ひさし、キャノピー	model:
 canopy	noun	de8811dced16	林冠、樹冠	model:claude-opus-5-6	draft
 ridley	noun	2f5a0b509632	ヒメウミガメ	model:claude-opus-5-6	draft
 goof	noun	adb05aa6c719	へま、どじ、間違い	model:claude-opus-5-6	draft
+goof	noun	8a3877eed242	撮影ミス、映像のミス	model:claude-opus-5-6	draft
 goof	noun	53f18cd23dcf	間抜け、おどけ者	model:claude-opus-5-6	draft
 twister	noun	f6396b3465ab	ねじる人、よじる人	model:claude-opus-5-6	draft
 twister	noun	4dbe1f64eb00	撚り継ぎ工、経糸つなぎ工	model:claude-opus-5-6	draft
@@ -68971,6 +69011,7 @@ ether	noun	be3726d218b0	天空、大空、虚空	model:claude-opus-5-6	draft
 ether	noun	57d417d6ab81	エーテル	model:claude-opus-5-6	draft
 Ether	noun	c449c66eb755	イーサ、イーサリアム	model:claude-opus-5-6	draft
 hoodie	noun	c2a7c293badc	フードをかぶった不良	model:claude-opus-5-6	draft
+hoodie	noun	ff3859bc43e5	包皮	model:claude-opus-5-6	draft
 namaste	intj	5b15a1541fa0	ナマステ、こんにちは	model:claude-opus-5-6	draft
 namaste	intj	a8bac8423143	ありがとう	model:claude-opus-5-6	draft
 unison	noun	89c4eec53d7a	同音、ユニゾン、同度	model:claude-opus-5-6	draft
@@ -69263,6 +69304,7 @@ shrewd	adj	bac7b66e6bb7	抜け目ない、世慣れた	model:claude-opus-5-6	dra
 spatter	verb	bb959cb61b7f	点々と覆う、散らばる	model:claude-opus-5-6	draft
 spatter	verb	85e68f86df9c	まき散らす、はねかける	model:claude-opus-5-6	draft
 fillet	noun	ce7e3c8a4c32	細長い片、細帯	model:claude-opus-5-6	draft
+fillet	noun	6973bf70c133	三角シール、隅のシーリング盛り	model:claude-opus-5-6	draft
 fillet	noun	64c2fe90cc44	フィレット、隅の丸み	model:claude-opus-5-6	draft
 locally	adv	736cf876e0d5	場所的に、位置的に	model:claude-opus-5-6	draft
 locally	adv	6adbf22a8835	地元で、近所で	model:claude-opus-5-6	draft
@@ -69407,6 +69449,7 @@ untouchable	adj	d7e93193a627	触れられない、触ることのできない	mo
 untouchable	adj	74dc0db8d40e	無敵の、かなう者のない	model:claude-opus-5-6	draft
 untouchable	noun	506840f81e41	手出しできない大物犯罪者	model:claude-opus-5-6	draft
 trough	noun	41f8ce99994b	細長い容器、槽、桶	model:claude-opus-5-6	draft
+trough	noun	8a9f7c4e6896	洗濯用の流し、洗い桶	model:claude-opus-5-6	draft
 señorita	noun	a4df4f23c906	セニョリータ、ベラ科の小魚	model:claude-opus-5-6	draft
 wither	verb	7263d1d1d6aa	しおれる、枯れる、しぼむ	model:claude-opus-5-6	draft
 wither	verb	f2999cbee561	しおれさせる、枯らす	model:claude-opus-5-6	draft
@@ -69795,6 +69838,7 @@ Clarissa	noun	8ab9255e9133	クララ会の修道女	model:claude-opus-5-6	draft
 Frisbee	noun	0d3d2206d828	フリスビー、フライングディスク	model:claude-opus-5-6	draft
 Frisbee	noun	bee039e75dbc	フリスビー、フライングディスク競技	model:claude-opus-5-6	draft
 defining	adj	1bdb1d73c4b4	決定的な、特徴づける、定義する	model:claude-opus-5-6	draft
+momo	noun	14298752de0b	北東インド人	model:claude-opus-5-6	draft
 momo	noun	275909b6bf89	ばか、間抜け	model:claude-opus-5-6	draft
 cognitive	adj	51a89fad47ec	認知の、認知的な	model:claude-opus-5-6	draft
 cognitive	adj	ab50ce65d2d0	知的な	model:claude-opus-5-6	draft
@@ -70027,6 +70071,7 @@ naught	pron	4c6fd5ec2c50	無、何もないこと	model:claude-opus-5-6	draft
 bane	noun	6c2cfe29c7d2	悩みの種、災いのもと	model:claude-opus-5-6	draft
 bane	noun	9dc4f657ec82	不幸、破滅、苦悩	model:claude-opus-5-6	draft
 merle	noun	f9e0c06890a3	クロウタドリ	model:claude-opus-5-6	draft
+merle	noun	77c304d782c7	クロウタドリ、ブラックバード	model:claude-opus-5-6	draft
 merle	noun	4fc9ad0c8828	マール、大理石模様の毛色	model:claude-opus-5-6	draft
 tribune	noun	acc4add04824	軍団将校、トリブヌス	model:claude-opus-5-6	draft
 tribune	noun	384fc1df3d39	民衆の擁護者、護民者	model:claude-opus-5-6	draft
@@ -70125,6 +70170,7 @@ cordon	noun	3caa00e73c89	コルドン仕立ての木	model:claude-opus-5-6	draft
 freeing	noun	ef342ac4a286	解放、自由にすること	model:claude-opus-5-6	draft
 freeing	adj	a1987dd45f23	解放的な、解放感のある	model:claude-opus-5-6	draft
 suitor	noun	01a790b54524	求婚者	model:claude-opus-5-6	draft
+suitor	noun	ac4e5501c2bb	買収希望者、提携希望者	model:claude-opus-5-6	draft
 suitor	noun	a03431fc4f2a	訴訟当事者、原告	model:claude-opus-5-6	draft
 tangible	adj	4fb2307153c4	触れられる、触知できる、有形の	model:claude-opus-5-6	draft
 tangible	adj	4cd79f92ba22	はっきり感じられる、知覚できる	model:claude-opus-5-6	draft
@@ -70411,6 +70457,7 @@ behavioral	adj	e029c26416f7	行動の、行動に関する	model:claude-opus-5-6
 subtitled	adj	a4d86c0890b5	字幕付きの	model:claude-opus-5-6	draft
 adaptation	noun	5cc33c796098	適応、順応	model:claude-opus-5-6	draft
 adaptation	noun	d32249fdd1dd	適応、変化、調整	model:claude-opus-5-6	draft
+adaptation	noun	47e84c5e164d	形態素の置き換え	model:claude-opus-5-6	draft
 indy	noun	3b70c233af01	独立した組織、独立系	model:claude-opus-5-6	draft
 indy	adj	4e1668ca0a36	独立系の、無所属の、自主制作の	model:claude-opus-5-6	draft
 indy	noun	a72ff2fe29b7	インディカー	model:claude-opus-5-6	draft
@@ -70719,6 +70766,7 @@ ell	noun	baa3e7f751b3	エル、Lの文字	model:claude-opus-5-6	draft
 ell	noun	5b8a78701ed9	L字形の増築部、直角に突き出た棟	model:claude-opus-5-6	draft
 transforming	noun	ccfbc2fef302	変形、変換、変容	model:claude-opus-5-6	draft
 cultured	adj	18e0ec9b26b2	教養のある、洗練された	model:claude-opus-5-6	draft
+cultured	adj	cbe707e498e5	人工的に作られた、養殖の、培養された	model:claude-opus-5-6	draft
 cartridge	noun	47d403236dd2	弾薬筒、実包、弾薬	model:claude-opus-5-6	draft
 cartridge	noun	89272ebc6f31	カートリッジ	model:claude-opus-5-6	draft
 cartridge	noun	588c825e1e6a	水栓カートリッジ、バルブカートリッジ	model:claude-opus-5-6	draft
@@ -70838,6 +70886,7 @@ caveman	noun	59c5ce4225e5	時代遅れの人、原始人	model:claude-opus-5-6	d
 caveman	noun	d3ee52f24aed	野蛮人、粗野な男、がさつな男	model:claude-opus-5-6	draft
 grandeur	noun	df2f3537a3e4	壮大さ、雄大さ、壮麗さ	model:claude-opus-5-6	draft
 grandeur	noun	afd1fefbbbba	高貴さ、気高さ	model:claude-opus-5-6	draft
+deke	noun	54ea246de8c6	フェイント、ディーク	model:claude-opus-5-6	draft
 deke	noun	4efd998337e1	フェイント	model:claude-opus-5-6	draft
 deke	noun	584bfcf018f1	ちょっとした寄り道	model:claude-opus-5-6	draft
 Deke	noun	3c413cfae060	デルタカッパイプシロンの会員	model:claude-opus-5-6	draft
@@ -70915,6 +70964,7 @@ strangulation	noun	19d2e964a9f2	絞殺、首を絞めること、窒息	model:cl
 strangulation	noun	74c1ac87c03e	絞扼、狭窄	model:claude-opus-5-6	draft
 prying	noun	baeb9d6e0a40	詮索、のぞき見	model:claude-opus-5-6	draft
 Hermes	noun	808a1ce254f6	ヘルマ柱像、四角柱の胸像	model:claude-opus-5-6	draft
+two-way	adj	a40791ee8e6c	対面通行の、両方向通行の	model:claude-opus-5-6	draft
 two-way	adj	e5d4c95eaa6e	対面の、両方向の	model:claude-opus-5-6	draft
 two-way	adj	accc637f1bc5	双方向の、送受信両用の	model:claude-opus-5-6	draft
 sphinx	noun	ac89b4c81251	謎めいた人、不可解な人物	model:claude-opus-5-6	draft
@@ -71094,6 +71144,7 @@ publicist	noun	81f7d8d654a3	広報担当者、宣伝係	model:claude-opus-5-6	dr
 publicist	noun	3d2bd34a46f0	政治評論家、政治記者	model:claude-opus-5-6	draft
 insistent	adj	397567d5c002	しつこい、執拗な、強く主張する	model:claude-opus-5-6	draft
 insistent	adj	1b49f425317d	人目を引く、強烈な、目立つ	model:claude-opus-5-6	draft
+insistent	adj	bf9d2f2e4fb4	高い位置についた	model:claude-opus-5-6	draft
 tentacle	noun	5e88540feb1e	触毛、腺毛	model:claude-opus-5-6	draft
 tentacle	noun	34a1613a7447	魔の手、触手	model:claude-opus-5-6	draft
 archangel	noun	0073732d7179	アンゼリカ、アンジェリカ	model:claude-opus-5-6	draft
@@ -71115,10 +71166,12 @@ forty-five	noun	800ea740f761	45口径の銃、45口径の拳銃	model:claude-opu
 timeless	adj	50c6d3f56c26	永遠の、永久の	model:claude-opus-5-6	draft
 timeless	adj	a2200c98cbba	時代を超えた、年を取らない	model:claude-opus-5-6	draft
 timeless	adj	cb3717233bb9	色あせない、不朽の、時代を超えた	model:claude-opus-5-6	draft
+occurrence	noun	39e55cb23045	変化を表す動詞の相	model:claude-opus-5-6	draft
 Pilates	noun	a8e2f03e08b4	ピラティス	model:claude-opus-5-6	draft
 hypocritical	adj	f895434acac6	偽善的な、偽善者の	model:claude-opus-5-6	draft
 sharper	noun	b3714c768031	詐欺師、いかさま師、ペテン師	model:claude-opus-5-6	draft
 resurrected	adj	0929274fa077	復活した、よみがえった	model:claude-opus-5-6	draft
+hearst	noun	5a533de0f553	2年目か3年目の雌鹿	model:claude-opus-5-6	draft
 halve	verb	9df397dc359c	半減させる、半分に減らす	model:claude-opus-5-6	draft
 halve	verb	7af946c0b55c	二等分する、半分に分ける	model:claude-opus-5-6	draft
 halve	verb	b9b1cad6ddb2	半分を占める	model:claude-opus-5-6	draft
@@ -71173,6 +71226,7 @@ snout	noun	a1f7e181d1c9	船首、へさき	model:claude-opus-5-6	draft
 snout	noun	8f56cb722b11	鼻、でか鼻	model:claude-opus-5-6	draft
 rein	noun	38b3b3db1509	制御手段、歯止め、抑制	model:claude-opus-5-6	draft
 rein	verb	6cf4f51125d5	手綱で操る、手綱を引く	model:claude-opus-5-6	draft
+mono	noun	df9fb29b7218	ウイリー、後輪走行	model:claude-opus-5-6	draft
 mono	noun	a0132ac738d8	単品ダイエット	model:claude-opus-5-6	draft
 mono	noun	d4ccc91ecb1f	ヒメツバメウオ科の魚	model:claude-opus-5-6	draft
 Mono	noun	f60b435d1d76	モノ族の人	model:claude-opus-5-6	draft
@@ -71852,6 +71906,7 @@ chatty	adj	e6cd745456e2	冗長な、余計な情報の多い	model:claude-opus-5
 readily	adv	29006d9e7960	快く、進んで、ためらわずに	model:claude-opus-5-6	draft
 readily	adv	10ecbbc98ad8	容易に、簡単に、すぐに	model:claude-opus-5-6	draft
 gunny	noun	6ecc362d85d9	ガニー、黄麻布、ズック	model:claude-opus-5-6	draft
+gunny	noun	a3d7034c2cc9	一等軍曹	model:claude-opus-5-6	draft
 gunny	adj	ac8792a0a6f7	銃のような	model:claude-opus-5-6	draft
 baffled	adj	a31a0439fb2e	困惑した、当惑した、途方に暮れた	model:claude-opus-5-6	draft
 baffled	adj	b09394f8c3fc	バッフル付きの、そらせ板付きの	model:claude-opus-5-6	draft
@@ -72041,6 +72096,7 @@ irritable	adj	cde8360a4478	怒りっぽい、短気な、いらいらしやす�
 irritable	adj	d010ccb38447	被刺激性の、過敏な	model:claude-opus-5-6	draft
 hanger	noun	b83c74dc5933	掛ける人、つるす人、絞首刑執行人	model:claude-opus-5-6	draft
 hanger	noun	7703a4620d62	首つり自殺を図る人	model:claude-opus-5-6	draft
+hanger	noun	2841b3520117	剣のつり帯、剣帯	model:claude-opus-5-6	draft
 neurologist	noun	58198e716b39	神経科医、神経内科医、神経学者	model:claude-opus-5-6	draft
 neurology	noun	7d32a2e45397	神経症状、局所神経徴候、神経脱落症状	model:claude-opus-5-6	draft
 neurology	noun	e69d60ae0001	神経学的所見、神経学的検査結果	model:claude-opus-5-6	draft
@@ -72081,6 +72137,7 @@ stereotype	noun	0240806de72f	鉛版、ステロ版	model:claude-opus-5-6	draft
 raiding	noun	979b89e2ccd9	襲撃、急襲、強制捜査	model:claude-opus-5-6	draft
 sustainable	adj	2adf63b4c614	持続可能な、環境に優しい	model:claude-opus-5-6	draft
 sustainable	noun	a11fa89e7e9c	再生可能エネルギー源	model:claude-opus-5-6	draft
+commissar	noun	c7e45a617d87	政治委員、政治将校	model:claude-opus-5-6	draft
 commissar	noun	3b700f7179e7	党の代弁者、党の宣伝係	model:claude-opus-5-6	draft
 soiled	adj	8515c4b4d2f8	汚れた、汚い、染みのついた	model:claude-opus-5-6	draft
 soiled	adj	5f5fd65dc5b4	便で汚れた、便失禁した	model:claude-opus-5-6	draft
@@ -72367,6 +72424,7 @@ twit	verb	50fa41495864	からかう、なじる	model:claude-opus-5-6	draft
 twit	verb	bce88cdc63ca	無視リストに入れる、無視する	model:claude-opus-5-6	draft
 twit	verb	376fc448a2b6	からかう、冷やかす	model:claude-opus-5-6	draft
 lutz	noun	2ad0a92ea319	ルッツ、ルッツジャンプ	model:claude-opus-5-6	draft
+lutz	noun	aac2c2ba7188	ルッツマーブル	model:claude-opus-5-6	draft
 gopi	noun	fb453477a666	ゴーピー、牧女	model:claude-opus-5-6	draft
 mural	adj	7f40f77c08f1	壁の、壁面の	model:claude-opus-5-6	draft
 mural	adj	bdb03b623fba	壁のような、切り立った	model:claude-opus-5-6	draft
@@ -72460,6 +72518,7 @@ rustic	adj	fba983a8e2e8	粗野な、武骨な	model:claude-opus-5-6	draft
 dislocated	adj	0910373f1ebe	位置のずれた、外れた	model:claude-opus-5-6	draft
 dislocated	adj	9d01edf5a080	切り離された、つながりのない	model:claude-opus-5-6	draft
 mane	noun	030250bf09bb	長い髪、ふさふさした髪	model:claude-opus-5-6	draft
+mane	noun	5906e0c44f95	柄の背の金具	model:claude-opus-5-6	draft
 confessional	adj	d57d0a489216	告白調の、告白的な	model:claude-opus-5-6	draft
 confessional	adj	e7da594ce8de	特定の宗派に属する、信仰告白に基づく	model:claude-opus-5-6	draft
 tagging	noun	d2c94ea1e5ce	タグ付け	model:claude-opus-5-6	draft
@@ -72577,6 +72636,7 @@ balancing	noun	b03fda4153fe	釣り合いを取ること、均衡化	model:claude
 oxen	adj	fe9fb5e2f1c4	牛の、牛のような	model:claude-opus-5-6	draft
 superhuman	noun	7d29cf8caf65	超人、超能力者	model:claude-opus-5-6	draft
 waxed	adj	e5fcc82508ae	ワックスをかけた、ろう引きの	model:claude-opus-5-6	draft
+infested	adj	57a2b6b9da5d	〜がはびこった、〜だらけの	model:claude-opus-5-6	draft
 benz	noun	bc0509d3b849	アンフェタミン	model:claude-opus-5-6	draft
 folklore	noun	b0e27d4256fb	言い伝え、伝承、俗説	model:claude-opus-5-6	draft
 folklore	noun	85eada95f9ac	未発表だが周知の定理	model:claude-opus-5-6	draft
@@ -72638,6 +72698,7 @@ envied	adj	68aa845829bd	羨望の的の、うらやまれる	model:claude-opus-5
 nocturnal	noun	cf2a239c778f	夜型の人、夜行性動物	model:claude-opus-5-6	draft
 cluck	noun	a0f159a8da91	コッコッという鳴き声	model:claude-opus-5-6	draft
 cluck	noun	02007a880ab4	コッコッという音	model:claude-opus-5-6	draft
+cluck	noun	ea7c22966b71	舌打ち、舌を鳴らす音	model:claude-opus-5-6	draft
 clandestine	adj	502a40cb0238	非正規の、正式に認められていない	model:claude-opus-5-6	draft
 smudge	noun	9b3b81349194	汚れ、しみ	model:claude-opus-5-6	draft
 smudge	noun	78622613656f	もうもうたる煙、いぶし煙	model:claude-opus-5-6	draft
@@ -72666,6 +72727,7 @@ harvesting	noun	996bb01dee3e	採取、採集	model:claude-opus-5-6	draft
 disruption	noun	ab1808ddd0e6	中断、途絶、混乱	model:claude-opus-5-6	draft
 disruption	noun	dc1ae4a8cbe8	混乱、騒ぎ	model:claude-opus-5-6	draft
 disruption	noun	21edf4652468	分裂、破裂、断裂	model:claude-opus-5-6	draft
+shellfish	noun	7fa9e60b018c	貝類や甲殻類	model:claude-opus-5-6	draft
 grasping	adj	4b8500ef51ea	強欲な、貪欲な	model:claude-opus-5-6	draft
 grasping	noun	8945b6f3341f	つかむこと、欲しがること	model:claude-opus-5-6	draft
 apostles	noun	f914c4dc8365	上訴移送状	model:claude-opus-5-6	draft
@@ -72781,6 +72843,7 @@ purify	verb	41d698fe1f8b	浄化する、清める、精製する	model:claude-op
 purify	verb	de6a3484eeaf	罪を清める	model:claude-opus-5-6	draft
 purify	verb	0b5d8334f1a9	清くなる、純化する	model:claude-opus-5-6	draft
 transgender	adj	ed7808bd6d14	トランスジェンダーの	model:claude-opus-5-6	draft
+transgender	adj	21d0622de7f7	トランスジェンダーの	model:claude-opus-5-6	draft
 lofty	adj	5a00a30a807a	高慢な、尊大な	model:claude-opus-5-6	draft
 nance	verb	401bfa22479f	なよなよ動く、なよなよ歩く	model:claude-opus-5-6	draft
 nance	noun	de36ba894abf	ナンセ	model:claude-opus-5-6	draft
@@ -73081,6 +73144,7 @@ embezzlement	noun	edf9558d1a37	公金横領	model:claude-opus-5-6	draft
 decapitated	adj	d1776e3e5714	首を切られた、首のない	model:claude-opus-5-6	draft
 banister	noun	fec092614004	手すり子	model:claude-opus-5-6	draft
 banister	verb	4759bdc546f9	手すりを作る	model:claude-opus-5-6	draft
+admittedly	adv	18f3df76151c	確かに、誰もが認めるとおり	model:claude-opus-5-6	draft
 admittedly	adv	f53aeb07dc31	確かに〜だが、なるほど	model:claude-opus-5-6	draft
 gimmick	noun	367a20f1aab4	策略、仕掛け、客寄せの手口	model:claude-opus-5-6	draft
 gimmick	noun	86010ad0bb3c	ギミックコンデンサー	model:claude-opus-5-6	draft
@@ -73440,6 +73504,7 @@ sac	verb	267bd9894654	犠牲にする、捨てる	model:claude-opus-5-6	draft
 sac	noun	0785db228d04	サクリファイス、捨て駒	model:claude-opus-5-6	draft
 sirih	noun	4e449cf8931f	キンマ	model:claude-opus-5-6	draft
 spiritually	adv	3e314865fec6	精神的に、霊的に	model:claude-opus-5-6	draft
+spiritually	adv	08d43b01efa4	雰囲気的には、ノリ的には	model:claude-opus-5-6	draft
 recreational	adj	3994dddda5a2	娯楽の、気晴らしの、レクリエーションの	model:claude-opus-5-6	draft
 forwarding	noun	f6639864877f	転送、回送	model:claude-opus-5-6	draft
 tetanus	noun	5b8167fe47ce	強縮、テタヌス	model:claude-opus-5-6	draft
@@ -73694,12 +73759,14 @@ Blockhead	noun	05af4f880f67	ニュー・キッズのファン	model:claude-opus-
 sealing	adj	135ea166dcde	密封用の、密閉用の	model:claude-opus-5-6	draft
 sealing	noun	4b17c59ccb59	密封、封をすること、封印	model:claude-opus-5-6	draft
 sealing	noun	288d916ba099	アザラシ猟	model:claude-opus-5-6	draft
+inter alios	phrase	a88214e7aa38	ほかの人々の中で、他の者とともに	model:claude-opus-5-6	draft
 annihilated	adj	4c2dcc4bd896	全滅した、壊滅した	model:claude-opus-5-6	draft
 annihilated	adj	d5dbf70d0a4b	べろべろに酔った、泥酔した	model:claude-opus-5-6	draft
 glover	noun	4a0e0f484866	手袋職人、手袋商	model:claude-opus-5-6	draft
 glover	noun	7f68ef2f970c	光る手袋のダンサー、グローバー	model:claude-opus-5-6	draft
 Glover	noun	8999cd06153c	ヨービル・タウンの関係者	model:claude-opus-5-6	draft
 overloaded	adj	518b8a01094c	荷を積みすぎた、過積載の	model:claude-opus-5-6	draft
+overloaded	adj	e135efb6b57e	多義的な	model:claude-opus-5-6	draft
 overloaded	adj	60a8d5e642ef	多重定義された、オーバーロードされた	model:claude-opus-5-6	draft
 narc	noun	2af72a7771d1	麻薬捜査官、麻薬取締官	model:claude-opus-5-6	draft
 narc	verb	987472f6e35f	窒素酔いになる	model:claude-opus-5-6	draft
@@ -73758,6 +73825,7 @@ nerdy	adj	d8b611c5a6fc	オタクっぽい、オタクの	model:claude-opus-5-6	d
 nerdy	adj	4c21bc034e9d	オタク向けの、マニアックな	model:claude-opus-5-6	draft
 nourishment	noun	f9c5c489ecb3	栄養補給、養うこと、栄養	model:claude-opus-5-6	draft
 sender	noun	0702974b4b1b	送信機、送信装置	model:claude-opus-5-6	draft
+gull	noun	96a9702075ee	シロチョウの一種	model:claude-opus-5-6	draft
 gull	noun	dd00eeaa0322	ぺてん、詐欺	model:claude-opus-5-6	draft
 argentine	adj	73dcf388abce	銀の、銀のような	model:claude-opus-5-6	draft
 argentine	noun	d47aa2b160b7	ニギス	model:claude-opus-5-6	draft
@@ -74017,6 +74085,7 @@ checkout	noun	53eb2a224aac	レジ	model:claude-opus-5-6	draft
 jobless	adj	86de6bb926fb	失業中の、無職の、仕事のない	model:claude-opus-5-6	draft
 jobless	adj	9dd83633ccd4	暇人の、暇を持て余した	model:claude-opus-5-6	draft
 rhea	noun	556a39052197	カラムシ、ラミー	model:claude-opus-5-6	draft
+dotted	adj	7584d1fe962d	点線の	model:claude-opus-5-6	draft
 dotted	adj	dbf50cd0fb24	ドット付きの、点を含む	model:claude-opus-5-6	draft
 dotted	adj	c53b8069b747	付点の、付点付きの	model:claude-opus-5-6	draft
 tarot	noun	afebe8f86c23	タロットカード、タロット	model:claude-opus-5-6	draft
@@ -74487,6 +74556,7 @@ brainless	adj	9a533eb9127f	脳のない	model:claude-opus-5-6	draft
 brainless	adj	985fd811a360	頭を使わない、単調な	model:claude-opus-5-6	draft
 maniacally	adv	bb177197be77	狂ったように、半狂乱で	model:claude-opus-5-6	draft
 nuh-uh	intj	f18028246b89	ううん、違うよ、やだ	model:claude-opus-5-6	draft
+bourne	noun	becf9c810b41	小川、季節的に流れる小川	model:claude-opus-5-6	draft
 pellet	noun	c6532fee0074	小さな粒、小球、ペレット	model:claude-opus-5-6	draft
 pellet	noun	7846312099d6	空気銃の弾、エアガンの弾	model:claude-opus-5-6	draft
 pellet	noun	49fd41047bb5	ペリット、ペレット	model:claude-opus-5-6	draft
@@ -74529,6 +74599,7 @@ angelic	adj	a7d4e70444ed	天使の、天使のような	model:claude-opus-5-6	dr
 angelic	adj	331b68546615	天使のような、清らかな、愛らしい	model:claude-opus-5-6	draft
 angelic	adj	84313423604a	アンゲリカ酸の	model:claude-opus-5-6	draft
 Angelic	noun	54bced0dd422	聖パウロ天使修道女会の修道女	model:claude-opus-5-6	draft
+midsummer	noun	b077c46a216b	夏至の頃	model:claude-opus-5-6	draft
 midsummer	noun	6797b3f9690c	夏の初日、夏至	model:claude-opus-5-6	draft
 snowflake	noun	4517d99fd226	スノーフレーク、スズランスイセン	model:claude-opus-5-6	draft
 snowflake	noun	269ba2d81d96	ユキホオジロ	model:claude-opus-5-6	draft
@@ -74826,6 +74897,7 @@ lament	noun	7034a69ef913	哀歌、悲歌、挽歌	model:claude-opus-5-6	draft
 essentials	noun	46f13127937f	要点、基本、基礎知識	model:claude-opus-5-6	draft
 Weatherman	noun	1f5c7436d128	ウェザーマンの一員	model:claude-opus-5-6	draft
 Ebola	noun	35c24fd408fa	エボラウイルス、エボラ	model:claude-opus-5-6	draft
+turnip	noun	41f7677db5f0	カブ	model:claude-opus-5-6	draft
 turnip	noun	268f7e44b39f	ルタバガ、スウェーデンカブ	model:claude-opus-5-6	draft
 turnip	noun	5d4587602603	大根	model:claude-opus-5-6	draft
 galilee	noun	8e45a08a11a4	教会入口の間、玄関廊、ガリラヤ	model:claude-opus-5-6	draft
@@ -74949,6 +75021,7 @@ thunderbolt	noun	ff882d7c03ef	激しい非難、威嚇、弾劾	model:claude-opu
 bleacher	noun	98fb9c67a0c5	漂白する人、漂白剤	model:claude-opus-5-6	draft
 bleacher	noun	7ccc03a48240	屋外観覧席、外野席、スタンド席	model:claude-opus-5-6	draft
 bleacher	noun	a9a020dbccfa	階段状の観客席、ひな壇の観覧席	model:claude-opus-5-6	draft
+autopilot	noun	775ee1aa470a	惰性、無意識に動いている状態	model:claude-opus-5-6	draft
 autopilot	verb	39a7c8db8073	自動走行する、自動運転する	model:claude-opus-5-6	draft
 tidying	noun	261401a5b6e4	片付け、整理整頓	model:claude-opus-5-6	draft
 gummy	adj	06d994d488fb	歯茎の見える、歯のない	model:claude-opus-5-6	draft
@@ -75123,6 +75196,7 @@ snoopy	adj	2f2e1fb6ef36	詮索好きな、かぎ回る	model:claude-opus-5-6	dra
 fixer	noun	036e1dedc8df	フィクサー、黒幕、もみ消し屋	model:claude-opus-5-6	draft
 fixer	noun	c2d9096fc08f	手続き代行屋、手続きの仲介人	model:claude-opus-5-6	draft
 segregation	noun	7106868777b4	分離、分別、区分け	model:claude-opus-5-6	draft
+segregation	noun	7fb622db1f8e	隔離、人種隔離、分離政策	model:claude-opus-5-6	draft
 segregation	noun	c4d986c8f4cb	分離、対立遺伝子の分離	model:claude-opus-5-6	draft
 tempest	noun	8dfc59c22734	大騒ぎ、騒動、激動	model:claude-opus-5-6	draft
 tempest	verb	c8b35d65c10b	かき乱す、騒がせる	model:claude-opus-5-6	draft
@@ -75137,6 +75211,7 @@ iguana	noun	97c322c69521	グリーンイグアナ、イグアナ	model:claude-op
 iguana	noun	4aa9481d0ef3	イグアナ、イグアナ属のトカゲ	model:claude-opus-5-6	draft
 pogue	noun	98104b3aee6b	キス、口づけ	model:claude-opus-5-6	draft
 pogue	noun	8d9ec81524ec	財布、金	model:claude-opus-5-6	draft
+pogue	noun	8fd1e6b4656f	受け役の若い男、若いウケ	model:claude-opus-5-6	draft
 exiting	noun	ac32cf98f253	退出、退場、出ていくこと	model:claude-opus-5-6	draft
 cavendish	noun	26ffe634b186	板たばこ、キャベンディッシュ	model:claude-opus-5-6	draft
 Cavendish	noun	ac5e3f8a8968	キャベンディッシュバナナ	model:claude-opus-5-6	draft
@@ -75166,6 +75241,7 @@ policing	noun	f8d31a4bfb66	監視、取り締まり、規制	model:claude-opus-5
 policing	noun	035d8c0aad14	警察の巡回、パトロール	model:claude-opus-5-6	draft
 policing	noun	0c1c6089b940	治安維持、警備	model:claude-opus-5-6	draft
 playbook	noun	00f7eea896ac	脚本集、戯曲集、台本	model:claude-opus-5-6	draft
+playbook	noun	36ca510bc18b	遊びの本	model:claude-opus-5-6	draft
 playbook	noun	d2d50e4851ca	プレーブック、作戦集、戦術書	model:claude-opus-5-6	draft
 versatile	adj	b166b2ad8499	多才な、何でもこなす、多芸な	model:claude-opus-5-6	draft
 versatile	adj	eaf221192ccd	変わりやすい、気まぐれな、移り気な	model:claude-opus-5-6	draft
@@ -75202,6 +75278,7 @@ rube	noun	8d5593c99171	世間知らず、無教養な人、間抜け	model:claud
 choo-choo	noun	507608cc7ac7	汽車ポッポ、シュッポッポ	model:claude-opus-5-6	draft
 banshee	noun	5597267c44ef	口やかましい女、がみがみ女	model:claude-opus-5-6	draft
 mistreat	verb	c840b8aa0cb4	虐待する、ひどい扱いをする、酷使する	model:claude-opus-5-6	draft
+mistreat	verb	7e1d3adb014d	誤った治療をする	model:claude-opus-5-6	draft
 referendum	noun	d162848fcdbe	審判、評価、信任投票	model:claude-opus-5-6	draft
 sacrament	noun	e7704cf0b935	聖餐、聖体の秘跡、聖餐式	model:claude-opus-5-6	draft
 sacrament	noun	df7049b6bdd8	聖体、聖別されたパン	model:claude-opus-5-6	draft
@@ -75224,6 +75301,7 @@ statistical	adj	a2f2643e7bb5	統計の、統計的な、統計学の	model:claud
 warhol	noun	828beb02d4bd	15分間の名声	model:claude-opus-5-6	draft
 uplifting	adj	634b74108564	気分を高揚させる、元気の出る	model:claude-opus-5-6	draft
 uplifting	noun	a8c3a862bd2b	持ち上げること、隆起	model:claude-opus-5-6	draft
+blanco	verb	fd46424bb2b2	白色塗料で磨く	model:claude-opus-5-6	draft
 complement	noun	7c527d985c96	全数、総数	model:claude-opus-5-6	draft
 complement	noun	cb57820a751e	乗組員定数、全乗組員	model:claude-opus-5-6	draft
 complement	noun	13fdaaa941e9	余角	model:claude-opus-5-6	draft
@@ -75512,6 +75590,7 @@ conform	verb	97732775a146	合わせる、同調する	model:claude-opus-5-6	draf
 conform	verb	832ad6301c4d	適合する、準拠する	model:claude-opus-5-6	draft
 Comanche	noun	6d52537564c6	コマンチ族、コマンチ族の人	model:claude-opus-5-6	draft
 Comanche	noun	874caf4968ae	コマンチ、軽飛行機コマンチ	model:claude-opus-5-6	draft
+Comanche	noun	dfab277d0269	コマンチ、RAH-66コマンチ	model:claude-opus-5-6	draft
 miserably	adv	6c37d051cfbb	惨めに、悲惨に、ひどく	model:claude-opus-5-6	draft
 ingest	verb	7f0826c8193a	摂取する、飲み込む	model:claude-opus-5-6	draft
 ingest	verb	05f0ec250963	吸い込む	model:claude-opus-5-6	draft
@@ -75726,6 +75805,7 @@ vane	noun	fc33480086b5	羽弁	model:claude-opus-5-6	draft
 U-boat	noun	449643583b41	Uボート、ドイツ潜水艦	model:claude-opus-5-6	draft
 U-boat	noun	5f9b80a0951c	U字型台車、細長い運搬台車	model:claude-opus-5-6	draft
 U-boat	noun	50d965c7b88f	GE製U形ディーゼル機関車	model:claude-opus-5-6	draft
+clasp	noun	8806a1a2bbb2	記章のクラスプ、綬に付ける金属章	model:claude-opus-5-6	draft
 clasp	noun	bc60764706d7	握り、抱擁、握手	model:claude-opus-5-6	draft
 precarious	adj	480e76e15a3b	不安定な、危うい、危険な	model:claude-opus-5-6	draft
 precarious	adj	2f8f37a49812	他人の意思に左右される、不確定な	model:claude-opus-5-6	draft
@@ -75982,6 +76062,7 @@ puma	noun	65345313723e	ピューマ、クーガー、アメリカライオン	mo
 puma	noun	f3123692e385	ピューマ属の動物	model:claude-opus-5-6	draft
 puma	noun	38c97ba25183	年下好きの女、若い肉食系女性	model:claude-opus-5-6	draft
 Puma	noun	e4a302860bec	プーマの靴、プーマ製品	model:claude-opus-5-6	draft
+blimp	noun	eea5f9ec8ada	大型気球、大型バルーン	model:claude-opus-5-6	draft
 blimp	noun	c27990e89e3a	デブ、太っちょ	model:claude-opus-5-6	draft
 Blimp	noun	51bd4972c1e3	頑迷な保守主義者、反動的な人	model:claude-opus-5-6	draft
 prickly	adj	8725f02981ee	とげだらけの、とげのある	model:claude-opus-5-6	draft
@@ -76089,6 +76170,7 @@ sabbatical	adj	9236852f9048	安息日の	model:claude-opus-5-6	draft
 sabbatical	adj	93a75ec8bd35	研究休暇の、サバティカルの	model:claude-opus-5-6	draft
 sabbatical	noun	5cc02ca1bcab	長期休暇、サバティカル、研究休暇	model:claude-opus-5-6	draft
 Sabbatical	adj	609e72a0593d	安息日の	model:claude-opus-5-6	draft
+industrialist	noun	78e238d9cbd1	インダストリアルの音楽家、インダストリアルの愛好者	model:claude-opus-5-6	draft
 craftsmanship	noun	feea7d95ef26	職人技、技能、腕前	model:claude-opus-5-6	draft
 craftsmanship	noun	b6306e4659a6	細工、作品、手仕事	model:claude-opus-5-6	draft
 bard	noun	6658cebab8f4	詩人	model:claude-opus-5-6	draft
@@ -76379,9 +76461,11 @@ spud	noun	927e66c73c30	両ねじ短管、両ねじナット	model:claude-opus-5-
 decaying	noun	f81aa3f07046	腐敗、腐朽	model:claude-opus-5-6	draft
 blossoming	noun	c35491f7d3e0	開花	model:claude-opus-5-6	draft
 hacks	intj	cb84ea612d2e	チートだ、チーターだ	model:claude-opus-5-6	draft
+thirds	noun	59242dd49447	2度目のおかわり、3杯目	model:claude-opus-5-6	draft
 thirds	noun	01188354f0e2	寡婦産、寡婦の3分の1の相続分	model:claude-opus-5-6	draft
 infallible	noun	9416da3c29bb	絶対に誤らない人、絶対確実なもの	model:claude-opus-5-6	draft
 infallible	adj	0acda95bca40	絶対確実な、必ず効く	model:claude-opus-5-6	draft
+Infallible	noun	e77da1cf7a6d	無謬者	model:claude-opus-5-6	draft
 incarceration	noun	00eca686b719	絞扼	model:claude-opus-5-6	draft
 incarceration	noun	15e61a9223c7	嵌頓	model:claude-opus-5-6	draft
 conveyor	noun	6b289490ad4c	運搬人、運び手、伝達者	model:claude-opus-5-6	draft
@@ -76433,6 +76517,7 @@ enforcer	noun	a63e03743c8d	執行者、執行人	model:claude-opus-5-6	draft
 enforcer	noun	4c88e5b2a393	用心棒、取り立て屋	model:claude-opus-5-6	draft
 enforcer	noun	5290cf12214e	締め役、制裁役	model:claude-opus-5-6	draft
 trumpeting	noun	a781472891bc	トランペットを吹くこと、吹聴	model:claude-opus-5-6	draft
+trumpeting	noun	2ab8c44e40e0	立坑の壁裏の溝	model:claude-opus-5-6	draft
 crouch	verb	ac69fa956e62	ぺこぺこする、かがみ込む、平伏する	model:claude-opus-5-6	draft
 crouch	noun	687fb6635752	しゃがんだ姿勢、かがんだ姿勢	model:claude-opus-5-6	draft
 whacking	adj	bdf9142200aa	ばかでかい、とてつもなく大きい	model:claude-opus-5-6	draft
@@ -76456,6 +76541,7 @@ supremacy	noun	985a5bbc947d	覇権、支配権、優位	model:claude-opus-5-6	dr
 supremacy	noun	fee9bda66172	至上主義	model:claude-opus-5-6	draft
 prism	noun	fa2cbf545ddd	角柱、プリズム	model:claude-opus-5-6	draft
 prism	noun	32b3df9298c5	角柱状の土工	model:claude-opus-5-6	draft
+prism	noun	1b70ab6272b6	柱状結晶、角柱状の結晶	model:claude-opus-5-6	draft
 soulful	adj	1e353dfff4b0	感情豊かな、熱のこもった	model:claude-opus-5-6	draft
 soulful	adj	0c380503c15c	魂のこもった、情感あふれる	model:claude-opus-5-6	draft
 soulful	noun	3ce15820de90	心を満たす量	model:claude-opus-5-6	draft
@@ -76541,6 +76627,7 @@ monstrosity	noun	b8b57e7bceaf	奇形、奇形の生物	model:claude-opus-5-6	dra
 monstrosity	noun	f764284f5f56	奇怪さ、醜悪さ	model:claude-opus-5-6	draft
 strides	noun	34129fb20053	ズボン	model:claude-opus-5-6	draft
 veritable	adj	a038d9c3dfe0	本物の、真の、正真正銘の	model:claude-opus-5-6	draft
+veritable	adj	32b464367e4d	全くの、紛れもない	model:claude-opus-5-6	draft
 exempt	adj	391ce782ca75	免除された、免れた	model:claude-opus-5-6	draft
 exempt	adj	ffbdaec61109	残業手当の対象外の	model:claude-opus-5-6	draft
 exempt	noun	1b5f88ca8520	免除された人、免除者	model:claude-opus-5-6	draft
@@ -76552,6 +76639,7 @@ Ozzie	adj	c346c19f8de9	オーストラリアの	model:claude-opus-5-6	draft
 wildcat	noun	f449ffbe9e45	ボブキャット、オオヤマネコ	model:claude-opus-5-6	draft
 wildcat	noun	ad253e28edb1	野良猫、野生化した猫	model:claude-opus-5-6	draft
 differential	adj	5d3799063e18	差の、差異の	model:claude-opus-5-6	draft
+differential	adj	68b34f3b70e0	差に応じた、差を生む	model:claude-opus-5-6	draft
 differential	adj	6bc4503777c9	差動の	model:claude-opus-5-6	draft
 degradation	noun	b5ed772b2cbf	降格、格下げ、左遷	model:claude-opus-5-6	draft
 degradation	noun	6071a7ea0c4e	堕落、零落、屈辱	model:claude-opus-5-6	draft
@@ -77249,6 +77337,7 @@ hundredth	noun	976bdac5c82c	100番目の人、100番目のもの	model:claude-op
 hundredth	noun	458c0c02ce3d	100分の1	model:claude-opus-5-6	draft
 vino	noun	ea919ff3f2a3	ワイン	model:claude-opus-5-6	draft
 flicker	noun	7e7c86ce76c1	ちらつき、揺らめき、明滅	model:claude-opus-5-6	draft
+flicker	noun	d66f2d937f07	一瞬、一瞬の表れ	model:claude-opus-5-6	draft
 weirdness	noun	b7b9c5856e2f	奇妙さ、不気味さ	model:claude-opus-5-6	draft
 weirdness	noun	13390fd3b57b	奇妙なこと、変な行動	model:claude-opus-5-6	draft
 downed	adj	7431991ef750	撃墜された、墜落した、倒された	model:claude-opus-5-6	draft
@@ -77304,6 +77393,7 @@ plentiful	adj	3d1683adcdda	実り豊かな、多産の	model:claude-opus-5-6	dra
 kingpin	noun	4b6861f67728	キングピン	model:claude-opus-5-6	draft
 kingpin	noun	fd6ce3676c9a	キングピン、連結ピン	model:claude-opus-5-6	draft
 kingpin	noun	f7f2c90ae434	親玉、黒幕、中心人物	model:claude-opus-5-6	draft
+Gull	noun	67c69f5067f5	トーキーの選手、トーキーのファン	model:claude-opus-5-6	draft
 existential	adj	3a1740f61595	存在の、存在に関する	model:claude-opus-5-6	draft
 existential	adj	f153c7c78276	存亡に関わる、存在そのものに関わる	model:claude-opus-5-6	draft
 existential	adj	6775fcc4f9f7	存在を示す、存在を主張する	model:claude-opus-5-6	draft
@@ -77442,6 +77532,7 @@ smooch	verb	0ab47b669f9b	キスする、いちゃつく	model:claude-opus-5-6	dr
 incapacitated	adj	af138e88bf70	動けなくなった、行動不能の	model:claude-opus-5-6	draft
 gar	noun	8924c153eb58	ガー、ガーパイク	model:claude-opus-5-6	draft
 gar	noun	6845ce3eee4e	ダツ	model:claude-opus-5-6	draft
+precede	verb	a3dc1dbb425e	〜に前置きを付ける	model:claude-opus-5-6	draft
 precede	verb	24518812b5d4	〜より上位である、〜に優先する	model:claude-opus-5-6	draft
 imperialism	noun	b44f01f82a93	帝国主義	model:claude-opus-5-6	draft
 imperialism	noun	acee3ae452b0	帝国主義、覇権主義	model:claude-opus-5-6	draft
@@ -77887,6 +77978,7 @@ discourse	noun	54ef43444fc0	会話、対話、談話	model:claude-opus-5-6	draft
 overcoming	noun	96085687ec58	克服、乗り越えること	model:claude-opus-5-6	draft
 philanthropist	noun	b9a8f7852021	博愛主義者、博愛家	model:claude-opus-5-6	draft
 philanthropist	noun	f1243a2416f2	慈善家、篤志家	model:claude-opus-5-6	draft
+expanse	noun	b62fb091e88b	広がり、広大な空間	model:claude-opus-5-6	draft
 expanse	noun	891c940bbb85	広がり、伸び	model:claude-opus-5-6	draft
 yow	intj	0ac841ee64d6	痛っ、いてっ	model:claude-opus-5-6	draft
 yow	intj	c83ec601c7f6	うわっ、ひゃあ	model:claude-opus-5-6	draft
@@ -77898,6 +77990,7 @@ buzzard	noun	94913d62fff1	偏屈じじい、くそじじい	model:claude-opus-5-
 expectancy	noun	115a9aae2d1f	期待、見込み	model:claude-opus-5-6	draft
 expectancy	noun	763d2e5dcd45	期待されること、見込まれること	model:claude-opus-5-6	draft
 expectancy	noun	c42c06424a38	将来権、期待権	model:claude-opus-5-6	draft
+dazzled	adj	3026bdf79c2e	目がくらんだ	model:claude-opus-5-6	draft
 dazzled	adj	3f298f81c4f4	ダズル迷彩の	model:claude-opus-5-6	draft
 waller	noun	908c75016e4d	壁職人、塀を築く人	model:claude-opus-5-6	draft
 waller	noun	9c866f1b5075	寝床、ねぐら	model:claude-opus-5-6	draft
@@ -78015,6 +78108,7 @@ perversion	noun	d4814693eeee	歪曲、曲解、逸脱	model:claude-opus-5-6	draf
 disbelief	noun	e571c6a5dbe5	不信、信じられないこと、疑念	model:claude-opus-5-6	draft
 disbelief	noun	edbfe0f595e3	驚き、驚愕	model:claude-opus-5-6	draft
 disbelief	noun	a4653416d654	信仰の喪失、信じなくなること	model:claude-opus-5-6	draft
+racehorse	noun	040480eea17a	コンギオポドゥス属の魚	model:claude-opus-5-6	draft
 shadowy	adj	7debed1554ca	陰になった、薄暗い	model:claude-opus-5-6	draft
 shadowy	adj	f0b743b90e7e	謎めいた、得体の知れない、影のある	model:claude-opus-5-6	draft
 shadowy	adj	f0ccde895793	ぼんやりした、かすかな、おぼろげな	model:claude-opus-5-6	draft
@@ -78100,6 +78194,7 @@ rancid	adj	e1b019dcd95a	不快な、ひどく嫌な	model:claude-opus-5-6	draft
 Balthazar	noun	31c05b90777f	バルタザール、12リットル入り大瓶	model:claude-opus-5-6	draft
 Velcro	verb	ae8c4f0f3ec3	マジックテープで留める	model:claude-opus-5-6	draft
 emit	verb	bd74c87a7ef6	放出される、出る、発せられる	model:claude-opus-5-6	draft
+emit	verb	ca45879dbbe8	生成する、出力する	model:claude-opus-5-6	draft
 wherein	adv	e28023a7f03f	どのように、どの点で	model:claude-opus-5-6	draft
 wherein	conj	5f79ce4e2edb	そこで、その中で	model:claude-opus-5-6	draft
 wherein	conj	15ce80189b1f	その間に、〜する間に	model:claude-opus-5-6	draft
@@ -78192,6 +78287,7 @@ squint	verb	3abc67e3ec6f	斜視である	model:claude-opus-5-6	draft
 honky	noun	838391bf1d3e	白んぼ、白人野郎	model:claude-opus-5-6	draft
 sediment	verb	3f393d5e325d	沈殿させる、堆積させる	model:claude-opus-5-6	draft
 sediment	verb	deaf6e950df7	沈殿する、堆積する	model:claude-opus-5-6	draft
+brava	noun	af6894a9ecbc	ブラーヴァの掛け声、ブラボーの掛け声	model:claude-opus-5-6	draft
 apparel	noun	8c20f0008a2e	衣服、衣料品、アパレル	model:claude-opus-5-6	draft
 apparel	noun	46edbd50616d	外観、装い、様相	model:claude-opus-5-6	draft
 apparel	noun	6c4129657f28	祭服の飾り刺繍	model:claude-opus-5-6	draft
@@ -78224,6 +78320,7 @@ constituency	noun	fc6ea3dae1fb	選挙区の有権者、有権者	model:claude-op
 constituency	noun	22469a14d578	選挙区の住民	model:claude-opus-5-6	draft
 hitchhiking	noun	83a3c1a85b50	ヒッチハイク	model:claude-opus-5-6	draft
 hitchhiking	noun	e4bf01a1e6b0	遺伝的ヒッチハイキング、ヒッチハイク効果	model:claude-opus-5-6	draft
+gouge	noun	84f0ca42ea20	丸ごて	model:claude-opus-5-6	draft
 gouge	noun	33555f326374	抜き型、打ち抜き具	model:claude-opus-5-6	draft
 stigma	noun	c1c8e2045c36	汚名、恥辱、不名誉	model:claude-opus-5-6	draft
 stigma	noun	4d2cb85f2e51	烙印、焼き印	model:claude-opus-5-6	draft
@@ -78516,6 +78613,7 @@ paprika	noun	263006903f2a	パプリカの品種	model:claude-opus-5-6	draft
 sharif	noun	a75a38d25810	シャリーフ	model:claude-opus-5-6	draft
 adjutant	noun	b40ed2183a2f	助手、補佐	model:claude-opus-5-6	draft
 adjutant	noun	709387f980da	副官	model:claude-opus-5-6	draft
+furlough	noun	5c3067c9ac91	休暇、一時帰宅、一時出所	model:claude-opus-5-6	draft
 furlough	noun	47fb7edf9be6	一時帰国休暇、帰国休暇	model:claude-opus-5-6	draft
 furlough	noun	bd714b2d16ea	休暇許可証	model:claude-opus-5-6	draft
 nefarious	adj	70d0fdb31da6	極悪な、悪辣な、邪悪な	model:claude-opus-5-6	draft
@@ -78820,6 +78918,7 @@ feline	adj	80a93e46a982	猫のような、しなやかな	model:claude-opus-5-6	
 feline	noun	853859c0b18f	猫、ネコ科の動物	model:claude-opus-5-6	draft
 ramus	noun	0fd8b39536b9	小枝、若枝	model:claude-opus-5-6	draft
 ramus	noun	0069e63277f8	枝、分枝	model:claude-opus-5-6	draft
+ramus	noun	3072c8f64b0a	羽枝の軸	model:claude-opus-5-6	draft
 tuan	noun	a8e94920e280	ファスコガーレ	model:claude-opus-5-6	draft
 mindful	adj	ea4554c28c54	気を配る、注意している、意識している	model:claude-opus-5-6	draft
 mindful	adj	c52840bc30b5	マインドフルな、今ここに意識を向けた	model:claude-opus-5-6	draft
@@ -78873,6 +78972,7 @@ circuitry	noun	c6e6f8c28924	神経回路、脳の回路	model:claude-opus-5-6	dr
 hideaway	noun	37499d32f5cb	隠れ家、潜伏場所	model:claude-opus-5-6	draft
 hideaway	adj	ef3eef6382f7	収納式の、隠せる	model:claude-opus-5-6	draft
 confederacy	noun	dff7659c23e4	同盟、連合	model:claude-opus-5-6	draft
+confederacy	noun	3d612bdfb5c5	国家連合	model:claude-opus-5-6	draft
 confederacy	noun	c887c9076257	部族連合、部族同盟	model:claude-opus-5-6	draft
 terrify	verb	b1c38a5008c5	怖がらせる、おびえさせる、震え上がらせる	model:claude-opus-5-6	draft
 terrify	verb	de86f1775428	脅す、脅しつける、威嚇する	model:claude-opus-5-6	draft
@@ -79038,6 +79138,7 @@ illustration	noun	9cd650eb56fe	例証、例示、説明	model:claude-opus-5-6	dr
 illustration	noun	0bb6475cdfa0	明らかにされた状態、例証	model:claude-opus-5-6	draft
 dismembered	adj	b0177c053f2d	手足を切断された、ばらばらにされた	model:claude-opus-5-6	draft
 first-degree	adj	9d2eb55f3ae7	第一級の	model:claude-opus-5-6	draft
+first-degree	adj	fd736110dedd	第一度の、Ⅰ度の	model:claude-opus-5-6	draft
 laughable	adj	8399a3fd4e93	ばかばかしい、笑止千万な、お話にならない	model:claude-opus-5-6	draft
 lemur	noun	92cd349d23e2	ワオキツネザル、キツネザル	model:claude-opus-5-6	draft
 unification	noun	0e2298d558f3	統一、一体化、統合	model:claude-opus-5-6	draft
@@ -79219,6 +79320,7 @@ esquire	noun	3f352aa2cd39	弁護士	model:claude-opus-5-6	draft
 esquire	noun	e3d2eb9b7249	郷士、エスクワイア	model:claude-opus-5-6	draft
 esquire	noun	1264d6c3df4a	殿、様	model:claude-opus-5-6	draft
 nitrous	adj	6995071f47b1	硝石の、硝石質の	model:claude-opus-5-6	draft
+nitrous	adj	fedbfd9b0ad5	窒素の、亜硝酸の	model:claude-opus-5-6	draft
 nitrous	adj	77fe802e37ba	亜硝酸の	model:claude-opus-5-6	draft
 cascade	noun	4c6e07c17425	小滝、滝、連なった滝	model:claude-opus-5-6	draft
 cascade	noun	44342a8276e8	滝のように連なるもの、連鎖	model:claude-opus-5-6	draft
@@ -79690,6 +79792,7 @@ lasso	noun	ac9d11d128b5	投げ縄、投縄	model:claude-opus-5-6	draft
 lasso	noun	e467f6223b02	投げ縄ツール、なげなわツール	model:claude-opus-5-6	draft
 lasso	verb	3c46810fd69f	投げ縄で捕まえる	model:claude-opus-5-6	draft
 recourse	noun	4db1edfb648c	助けを求めること、相談	model:claude-opus-5-6	draft
+recourse	noun	f010476a3706	頼ること、頼みとすること	model:claude-opus-5-6	draft
 mediator	noun	18ff0b4271db	調停者、仲介者、仲裁人	model:claude-opus-5-6	draft
 mediator	noun	1810f7ea73d4	メディエーター、伝達物質、媒介物質	model:claude-opus-5-6	draft
 v-fib	verb	e341c0058104	心室細動を起こす	model:claude-opus-5-6	draft
@@ -79750,6 +79853,7 @@ priory	noun	95080c8467d2	小修道院	model:claude-opus-5-6	draft
 overdrive	verb	cf8e8b5130ee	酷使する、過度に駆り立てる	model:claude-opus-5-6	draft
 overdrive	noun	c02b3ef5e484	オーバードライブ	model:claude-opus-5-6	draft
 overdrive	noun	7c29ff759a9e	フル稼働、過熱状態、猛烈な活動	model:claude-opus-5-6	draft
+innuendo	noun	368f1a83bad5	性的なほのめかし、きわどい冗談	model:claude-opus-5-6	draft
 innuendo	noun	7220aea1bc4b	暗示的論法、結論をほのめかす論法	model:claude-opus-5-6	draft
 Molotov	verb	141ed5eec4bb	火炎瓶を投げつける	model:claude-opus-5-6	draft
 wheeled	adj	a4e45cfdcc01	車輪のついた、車輪付きの、車付きの	model:claude-opus-5-6	draft
@@ -80015,6 +80119,7 @@ och	intj	5921290c9bb5	ああ、まあ、いやいや	model:claude-opus-5-6	draft
 och	intj	1ab9672414cc	ああ、ああもう、おや	model:claude-opus-5-6	draft
 squirming	noun	e7a0e93dfb78	身もだえ、もじもじすること、のたくり	model:claude-opus-5-6	draft
 stewed	adj	2fba65eeb189	煮込んだ、とろ火で煮た、シチューにした	model:claude-opus-5-6	draft
+stewed	adj	6e95f797d2f9	出すぎて渋い、渋くなった	model:claude-opus-5-6	draft
 stewed	adj	1545062408fa	酔っ払った、へべれけの	model:claude-opus-5-6	draft
 absinthe	noun	104d67261004	苦しみ、悲しみ、苦い思い	model:claude-opus-5-6	draft
 definitively	adv	b048c0e4a196	決定的に、最終的に、はっきりと	model:claude-opus-5-6	draft
@@ -80228,6 +80333,7 @@ leach	noun	dc8f5e898e1b	中世のゼリー状の菓子	model:claude-opus-5-6	dra
 circumcision	noun	98f43660980e	割礼、包皮切除、環状切除術	model:claude-opus-5-6	draft
 circumcision	noun	9036c73db120	ユダヤ教の割礼、割礼	model:claude-opus-5-6	draft
 circumcision	noun	bd031c17720f	包皮切開、割礼	model:claude-opus-5-6	draft
+frak	verb	2e08256e3ac2	ヤる	model:claude-opus-5-6	draft
 broomstick	noun	50175ee11d81	魔法のほうき、空飛ぶほうき	model:claude-opus-5-6	draft
 broomstick	noun	ff70dd048eeb	操縦桿	model:claude-opus-5-6	draft
 stamping	noun	76d8b4a8da63	足踏み、足を踏み鳴らす音	model:claude-opus-5-6	draft
@@ -80333,6 +80439,7 @@ deviation	noun	fd7639e14f3a	過ち、背反、逸脱	model:claude-opus-5-6	draft
 self-absorbed	adj	ccf83dd1e942	自己中心的な、自分のことしか頭にない	model:claude-opus-5-6	draft
 grope	verb	5df432f43b18	痴漢をする、体をまさぐる	model:claude-opus-5-6	draft
 caprice	noun	87cb7b43c3b4	気まぐれ、思いつき、出来心	model:claude-opus-5-6	draft
+caprice	noun	226d0cde6775	つかの間の恋、火遊び	model:claude-opus-5-6	draft
 caprice	noun	c8c1f51bc125	急変、気まぐれな変化	model:claude-opus-5-6	draft
 rubbers	noun	9641fdb66ecc	羊の皮膚病、羊の疥癬	model:claude-opus-5-6	draft
 womanhood	noun	19f291ef634f	女性であること、大人の女性であること	model:claude-opus-5-6	draft
@@ -80478,6 +80585,7 @@ filial	adj	2d370ad92f23	雑種世代の、後代の	model:claude-opus-5-6	draft
 pagoda	noun	5e281f77a8c2	仏塔、パゴダ、ストゥーパ	model:claude-opus-5-6	draft
 pagoda	noun	57816c8daefc	多層塔、多重塔、塔	model:claude-opus-5-6	draft
 pagoda	noun	9b98e933b975	パゴダ金貨、パゴダ	model:claude-opus-5-6	draft
+stalemate	noun	322d7e66031d	引き分け	model:claude-opus-5-6	draft
 pamper	verb	1affee6c50c4	美食をさせる、ごちそう攻めにする	model:claude-opus-5-6	draft
 pamper	verb	e4633fec6d6c	おむつをはかせる	model:claude-opus-5-6	draft
 subtext	noun	114da7f1bf32	言外の意味、裏の意味、サブテキスト	model:claude-opus-5-6	draft
@@ -80541,6 +80649,7 @@ reactive	adj	15585bb38fc4	リアクタンスの、無効の	model:claude-opus-5-
 gasket	noun	d2c51cc1061f	括帆索、帆を縛る索	model:claude-opus-5-6	draft
 gasket	noun	9a18d9d5cbaf	ガスケット、パッキン	model:claude-opus-5-6	draft
 deviate	verb	de629989525a	外れる、逸脱する、それる	model:claude-opus-5-6	draft
+deviate	verb	7c7cae2ed829	そらす、逸脱させる	model:claude-opus-5-6	draft
 speakerphone	noun	a64025407950	スピーカーフォン、会議用電話機	model:claude-opus-5-6	draft
 speakerphone	noun	05b363da2b20	スピーカーフォン、電話の拡声器	model:claude-opus-5-6	draft
 speakerphone	noun	2f7d138c6cb5	スピーカー機能、スピーカー通話	model:claude-opus-5-6	draft
@@ -81033,6 +81142,7 @@ butt crack	noun	5b51a4d1c471	尻の割れ目	model:claude-opus-5-6	draft
 crack down	verb	6c951f87889c	厳しく取り締まる、弾圧する	model:claude-opus-5-6	draft
 death threat	noun	f869075745f7	殺害予告、殺しの脅迫	model:claude-opus-5-6	draft
 physical change	noun	5b6ff24f7de3	物理変化、物理的変化	model:claude-opus-5-6	draft
+physical science	noun	fd1c83657176	物理科学	model:claude-opus-5-6	draft
 First Nation	noun	8e960654b50c	先住民族の共同体、先住民の集落	model:claude-opus-5-6	draft
 First Nation	noun	5f0d2075ab4c	オーストラリア先住民族、先住民の部族	model:claude-opus-5-6	draft
 open source	noun	3bdb67fdd918	公開情報	model:claude-opus-5-6	draft
@@ -81067,6 +81177,7 @@ prime of life	noun	9731b7f33afc	壮年期、働き盛り、男盛り	model:claud
 prime suspect	noun	ff7898141d1c	第一容疑者、最重要容疑者	model:claude-opus-5-6	draft
 prime time	noun	19c9e0ade309	最盛期、書き入れ時	model:claude-opus-5-6	draft
 prime time	noun	defb13bb003e	本格的な段階、一般に通用する段階	model:claude-opus-5-6	draft
+talent show	noun	5956af5646c9	タレントショー、演芸会	model:claude-opus-5-6	draft
 attention whore	noun	d8f2b75b2bfe	かまってちゃん、目立ちたがり屋	model:claude-opus-5-6	draft
 attention whore	verb	5353bf884949	かまってアピールをする、過剰に注目を求める	model:claude-opus-5-6	draft
 baby grand piano	noun	4ff63e123744	小型グランドピアノ、ベビーグランドピアノ	model:claude-opus-5-6	draft
@@ -81120,6 +81231,7 @@ play by ear	verb	e4746cd4016e	臨機応変にやる、ぶっつけ本番でや�
 base metal	noun	7ec911f71201	卑金属	model:claude-opus-5-6	draft
 base metal	noun	6d0f55740b28	母材	model:claude-opus-5-6	draft
 base metal	noun	2b25120c36ab	卑金属、安価な金属	model:claude-opus-5-6	draft
+black metal	noun	f6e562002388	鉄、鉄類	model:claude-opus-5-6	draft
 black metal	noun	42b55ed35cca	悪魔主義的メタル、ブラックメタル	model:claude-opus-5-6	draft
 heavy metal	noun	34afea4c8000	重金属	model:claude-opus-5-6	draft
 heavy metal	noun	f0af60f15034	ヘビーメタル、ヘビメタ	model:claude-opus-5-6	draft
@@ -81328,6 +81440,7 @@ training wheel	noun	9795ecac50a9	照準用ハンドル車、旋回ハンドル	m
 water wheel	noun	fbdbbb5cdbd1	水車、揚水水車	model:claude-opus-5-6	draft
 bear fruit	verb	0a4ac202ac81	実がなる、実を結ぶ	model:claude-opus-5-6	draft
 fruit fly	noun	bc222db4d637	ゲイの男性とつるむ女、おこげ	model:claude-opus-5-6	draft
+star fruit	noun	96361ad7856c	オモダカ科の水草、ダマソニウム	model:claude-opus-5-6	draft
 human sacrifice	noun	b50aeaa637fa	いけにえ、人身御供	model:claude-opus-5-6	draft
 shooting range	noun	e54087d5db6f	射程、射程距離	model:claude-opus-5-6	draft
 radio button	noun	61ea1c4314fb	選局ボタン	model:claude-opus-5-6	draft
@@ -81399,6 +81512,7 @@ water lily	noun	a2471e042a5b	アサザ	model:claude-opus-5-6	draft
 water lily	noun	d913751d67c5	ハス	model:claude-opus-5-6	draft
 white water lily	noun	9ce5d59cfb67	セイヨウスイレン、白スイレン	model:claude-opus-5-6	draft
 white water lily	noun	76010110b1c6	ヨザキスイレン、エジプトスイレン	model:claude-opus-5-6	draft
+white water lily	noun	ada5ce5a5a5f	夜咲きスイレン	model:claude-opus-5-6	draft
 wall newspaper	noun	5a23d0c78d0f	壁新聞	model:claude-opus-5-6	draft
 death sentence	noun	57b36865cbbd	死刑宣告、命取り	model:claude-opus-5-6	draft
 leading edge	noun	07b753305ac2	先端、前縁	model:claude-opus-5-6	draft
@@ -81411,6 +81525,7 @@ shadow play	noun	fa73b8fb76c1	影絵芝居、影絵劇	model:claude-opus-5-6	dra
 warrant officer	noun	0815c5b61ad7	令状執行官	model:claude-opus-5-6	draft
 elevator music	noun	66408a955883	エレベーター音楽、当たり障りのないBGM	model:claude-opus-5-6	draft
 Kingdom Hall	noun	ad6134f2e353	王国会館	model:claude-opus-5-6	draft
+hard shoulder	noun	73e087617f97	路肩、ハードショルダー	model:claude-opus-5-6	draft
 cold wave	noun	b5bf7be9e38b	コールドパーマ	model:claude-opus-5-6	draft
 shock wave	noun	21584b134f58	衝撃、激震、衝撃波	model:claude-opus-5-6	draft
 square wave	noun	7db7c0683776	矩形波、方形波	model:claude-opus-5-6	draft
@@ -81583,6 +81698,7 @@ sick bay	noun	6950f3107a31	医務室、保健室	model:claude-opus-5-6	draft
 slip of the pen	noun	2454200cad34	書き間違い、誤記	model:claude-opus-5-6	draft
 in detail	prep_phrase	183c2751c786	各個撃破で、各個に	model:claude-opus-5-6	draft
 background check	noun	98586f46c835	身元調査、経歴調査、身辺調査	model:claude-opus-5-6	draft
+garbage time	noun	11793e9fb2ea	ガベージタイム	model:claude-opus-5-6	draft
 panic buying	noun	efdb98f5edec	パニック買い、買い占め、買いだめ	model:claude-opus-5-6	draft
 black belt	noun	0d60b017b608	黒帯、有段者	model:claude-opus-5-6	draft
 black belt	noun	a8215e2ceb8e	達人の腕前、名人芸	model:claude-opus-5-6	draft
@@ -81719,6 +81835,7 @@ tone number	noun	fc7a43935792	声調番号、声調の数字	model:claude-opus-5
 tone of voice	noun	d9cf2965cb36	口調、語調、声の調子	model:claude-opus-5-6	draft
 G major	noun	2ac392ccf901	ト長調の主和音、Gメジャーコード	model:claude-opus-5-6	draft
 G major	noun	5147f9ba5667	Gメジャー、Gメジャー加工	model:claude-opus-5-6	draft
+demand letter	noun	160aafde22e3	催告書、督促状	model:claude-opus-5-6	draft
 drama queen	noun	2ae72a244515	悲劇のヒロイン気取り、大げさな人	model:claude-opus-5-6	draft
 drama queen	verb	77fbf06f5864	大げさに騒ぐ、悲劇のヒロインを演じる	model:claude-opus-5-6	draft
 adult education	noun	e1a83c56d5c6	成人教育	model:claude-opus-5-6	draft
@@ -81872,6 +81989,7 @@ cheat code	noun	ed96d735916b	裏技、近道	model:claude-opus-5-6	draft
 cheat on	verb	cdb14435b8bf	カンニングする、不正をする	model:claude-opus-5-6	draft
 bottle cap	noun	c4713b2365d8	シロシベ属のキノコ、マジックマッシュルーム	model:claude-opus-5-6	draft
 death cap	noun	e4d5b439653b	デスキャップ、危険なコンデンサー	model:claude-opus-5-6	draft
+ice cap	noun	82cfd655e892	氷嚢	model:claude-opus-5-6	draft
 thinking cap	noun	ff86cdb9b53d	熟考モード、集中して考えること	model:claude-opus-5-6	draft
 wet wipe	noun	9fef9f466879	うざいやつ、むかつくやつ	model:claude-opus-5-6	draft
 wipe off	verb	65319392be2c	拭き取る、拭く	model:claude-opus-5-6	draft
@@ -82124,6 +82242,7 @@ cash flow	noun	bb95986f87d0	キャッシュフロー、現金収支、資金繰�
 cash flow	noun	ba6cba57dc80	キャッシュフロー計算書	model:claude-opus-5-6	draft
 go with the flow	verb	91d129fcb92f	流れに身を任せる、周りに合わせる	model:claude-opus-5-6	draft
 sample point	noun	6e70b3b56045	標本点	model:claude-opus-5-6	draft
+landing strip	noun	e98bef2e5a45	縦長に残した陰毛	model:claude-opus-5-6	draft
 landing strip	noun	26f3961ab6c0	テープ止め帯、おむつの前面テープ	model:claude-opus-5-6	draft
 strip search	noun	7a70677bff36	裸にして行う身体検査、全裸検査	model:claude-opus-5-6	draft
 strip search	noun	726de37ef699	漫画の検索、コマ漫画検索	model:claude-opus-5-6	draft
@@ -82586,6 +82705,7 @@ snarl	noun	be3e7b2911b5	交通渋滞、渋滞	model:claude-opus-5-6	draft
 ethnic	noun	38aa09f9b72c	少数民族の人、外国系の人	model:claude-opus-5-6	draft
 ethnic	noun	597c66052428	市民の呼称、民族名	model:claude-opus-5-6	draft
 exterior	noun	f22a5c07f3d8	外側、外面、外部	model:claude-opus-5-6	draft
+exterior	noun	b8ec6bacc58f	外国、国外	model:claude-opus-5-6	draft
 exterior	noun	2c76fff52b2e	屋外シーン、野外撮影	model:claude-opus-5-6	draft
 duppy	verb	0dd117397e40	見事にやってのける、圧倒する	model:claude-opus-5-6	draft
 dissolve	noun	2bee1e73223b	ディゾルブ、オーバーラップ	model:claude-opus-5-6	draft
@@ -82773,6 +82893,7 @@ hardcore	noun	facfd3f8cee3	ギャングスタ・ラップ	model:claude-opus-5-6	
 hardcore	adv	82cbf4d6ffa2	激しく、猛烈に、徹底的に	model:claude-opus-5-6	draft
 export	verb	95df29829705	運び去る、持ち去る	model:claude-opus-5-6	draft
 export	verb	ca23cad864f9	海外に広める、輸出する	model:claude-opus-5-6	draft
+sling	noun	2ec152990a1b	投石器、投石ひも	model:claude-opus-5-6	draft
 sling	noun	fb28338eebe4	三角巾、つり包帯	model:claude-opus-5-6	draft
 sling	noun	5edfa448d6d7	抱っこひも、スリング	model:claude-opus-5-6	draft
 checkmate	noun	453be2af775c	完敗、万事休す、詰み	model:claude-opus-5-6	draft
@@ -82802,6 +82923,7 @@ stomp	noun	b3a8efddecea	ドシンと踏みつけること、強い足踏み	mode
 stomp	noun	44ca64c76c7a	ストンプ、足を踏み鳴らすダンス	model:claude-opus-5-6	draft
 stomp	noun	ace30beed639	ストンプ	model:claude-opus-5-6	draft
 freelance	verb	a56b4be85cda	フリーで働く、フリーランスで働く	model:claude-opus-5-6	draft
+freelance	verb	9ce9fda8038c	フリーで請け負う	model:claude-opus-5-6	draft
 cylinder	verb	333504b8f9dd	つや出しする、ローラーで圧する	model:claude-opus-5-6	draft
 pouch	verb	35995473ae6f	袋に入れる、懐に入れる	model:claude-opus-5-6	draft
 pouch	verb	21fa6d328fae	外交行嚢で送る、袋に入れて運ぶ	model:claude-opus-5-6	draft
@@ -83145,6 +83267,7 @@ ulcer	verb	0d18f2ced509	潰瘍になる、潰瘍化する	model:claude-opus-5-6	
 volatile	noun	ed3c9e9d0ff3	揮発性物質、揮発性化合物	model:claude-opus-5-6	draft
 volatile	noun	4ad4a89b7d30	揮発性変数、volatile変数	model:claude-opus-5-6	draft
 beneficial	noun	e66385c31192	有益なもの、ためになるもの	model:claude-opus-5-6	draft
+Iranian	noun	26612bf96d5c	イラン系の人	model:claude-opus-5-6	draft
 sled	verb	7001f60d9be0	そりに乗る、そりで滑る	model:claude-opus-5-6	draft
 sled	verb	dd57fd886375	そりで運ぶ	model:claude-opus-5-6	draft
 hoop	verb	b686eecef81c	たがをはめる、輪で締める	model:claude-opus-5-6	draft
@@ -83333,6 +83456,7 @@ bias	adj	4a1aa0cfc6b2	バイアスの、斜め裁ちの	model:claude-opus-5-6	dr
 bias	adj	6dcccd0bb87b	偏った、偏見のある	model:claude-opus-5-6	draft
 bias	adv	edbb1763b2c8	斜めに、バイアスに	model:claude-opus-5-6	draft
 overrun	noun	a725e23755a7	超過、オーバーラン	model:claude-opus-5-6	draft
+overrun	noun	420b307b3f0e	次行への送り	model:claude-opus-5-6	draft
 overrun	noun	95a8c017eb84	超過分、超過額、超過量	model:claude-opus-5-6	draft
 sook	noun	11a92886679e	泣き虫、弱虫、意気地なし	model:claude-opus-5-6	draft
 sook	noun	6cd4b9524fad	すねること、愚痴	model:claude-opus-5-6	draft
@@ -83430,6 +83554,7 @@ toil	verb	3b1c77b27e0b	骨折って働く、せっせと働く	model:claude-opus
 toil	verb	91cd8b6f9dac	苦労する、悪戦苦闘する	model:claude-opus-5-6	draft
 toil	verb	3e6bb83f47d5	苦労して成し遂げる、苦労して耕す	model:claude-opus-5-6	draft
 Orthodox	noun	d7daf9a1ef72	正教徒、正教会の信者	model:claude-opus-5-6	draft
+bland	noun	0a1a3aa90db8	乳清飲料、発酵乳清の飲み物	model:claude-opus-5-6	draft
 ancestral	noun	4b52340929fc	年老いた親族、年配の身内	model:claude-opus-5-6	draft
 relish	verb	140e41dfab30	風味を付ける、味を引き立てる	model:claude-opus-5-6	draft
 relish	verb	66da9fa1560c	楽しむ、享受する、満喫する	model:claude-opus-5-6	draft
@@ -83619,6 +83744,7 @@ reload	noun	3f5a05d0e7c8	再装填弾、リロード弾	model:claude-opus-5-6	dr
 reload	noun	f669ec4f389b	かけ直した曲、リロード	model:claude-opus-5-6	draft
 fluke	noun	83c3dd6340aa	ナツビラメ	model:claude-opus-5-6	draft
 fluke	noun	edfd6891f799	吸虫	model:claude-opus-5-6	draft
+sash	noun	5cea1d42673d	窓サッシ、可動窓枠	model:claude-opus-5-6	draft
 sash	verb	57b60168964d	窓枠を付ける、サッシを取り付ける	model:claude-opus-5-6	draft
 sprint	verb	56a26f1369bf	全力疾走する、全速力で走る、スプリントする	model:claude-opus-5-6	draft
 gage	noun	9e57ce876052	マリファナ、大麻	model:claude-opus-5-6	draft
@@ -83710,6 +83836,7 @@ vat	verb	4b9cf740a7f5	桶で混ぜ合わせる、ブレンドする	model:claude
 vat	adj	02048ebde5d9	建染めの、バット染料の	model:claude-opus-5-6	draft
 porky	noun	b07fe5338466	目、おめめ	model:claude-opus-5-6	draft
 porky	noun	be32ca94ff24	ヤマアラシ	model:claude-opus-5-6	draft
+revoke	noun	34a451f6f677	リボーク、マストフォロー違反	model:claude-opus-5-6	draft
 revoke	noun	85da1a8c8cc5	反則、うっかり違反	model:claude-opus-5-6	draft
 milkshake	verb	ee2d2d27f749	重曹液を与える、アルカリ剤を投与する	model:claude-opus-5-6	draft
 milkshake	verb	d96e99124cd4	ミルクシェイクを投げつける	model:claude-opus-5-6	draft
@@ -84035,6 +84162,7 @@ plump	adv	ee2b8e399059	真っすぐに、いきなり、まともに	model:claud
 plump	noun	3d1329079db4	ドシン、ドスン	model:claude-opus-5-6	draft
 plump	noun	1d12e71a6696	鳥の群れ、カモの群れ	model:claude-opus-5-6	draft
 sear	verb	5a5a702d81b9	無感覚にする、麻痺させる	model:claude-opus-5-6	draft
+sear	noun	7d2941aa9768	やけどの跡、焼き跡	model:claude-opus-5-6	draft
 sear	noun	5700582c2cca	逆鉤、シアー	model:claude-opus-5-6	draft
 seminary	adj	fa2474339fd6	種子の	model:claude-opus-5-6	draft
 moonshine	verb	291988a270b0	酒を密造する、密造酒を造る	model:claude-opus-5-6	draft
@@ -84053,6 +84181,7 @@ lavatory	adj	c58760921deb	洗浄の、洗い清める	model:claude-opus-5-6	draf
 fluff	verb	464d233018bb	ふわふわにする、毛を逆立てる	model:claude-opus-5-6	draft
 fluff	verb	7cfb4e96edcc	ふわふわになる、ふっくら膨らむ	model:claude-opus-5-6	draft
 fluff	verb	507313a0072e	ふわりと漂う、ふわふわ動く	model:claude-opus-5-6	draft
+cannonball	verb	a7e52c02b6fe	膝を抱えて飛び込む	model:claude-opus-5-6	draft
 cannonball	verb	3e4133683fc1	猛スピードで突っ走る、疾走する	model:claude-opus-5-6	draft
 head-on	adv	1d91e461870f	真っ向から、正面から	model:claude-opus-5-6	draft
 head-on	noun	44293c746255	正面衝突	model:claude-opus-5-6	draft
@@ -85144,6 +85273,7 @@ clout	verb	d2027d064f60	布を当てる、継ぎを当てる	model:claude-opus-5
 clout	verb	c242dedc6328	鋲を打つ	model:claude-opus-5-6	draft
 scruffy	noun	d88008c009cf	ホッキョクギツネ	model:claude-opus-5-6	draft
 flagship	verb	ad3fdd3b81b1	旗艦となる、主力となる	model:claude-opus-5-6	draft
+backfire	verb	3fc946bd2e64	逆火を起こす	model:claude-opus-5-6	draft
 backfire	verb	008c519b75ec	バックファイアを起こす、逆火を起こす	model:claude-opus-5-6	draft
 backfire	verb	9920f593291d	裏目に出る	model:claude-opus-5-6	draft
 sicko	adj	cfdbd64ea54a	変態の、異常な	model:claude-opus-5-6	draft
@@ -85223,6 +85353,7 @@ empowered	noun	0b5243896a91	権限を与えられた人、力を得た人	model:
 dimple	verb	cad0c73b9711	くぼませる、へこませる	model:claude-opus-5-6	draft
 dimple	verb	8dd9a7eeeba7	えくぼを作る、えくぼを見せる	model:claude-opus-5-6	draft
 dimple	verb	b8f6b01b4e83	くぼみができる、へこむ	model:claude-opus-5-6	draft
+astral	noun	81b13b10df86	アストラル界の存在、霊的存在	model:claude-opus-5-6	draft
 airship	verb	a44b316c6504	空輸する	model:claude-opus-5-6	draft
 sic	verb	3d3b5ac19599	けしかける	model:claude-opus-5-6	draft
 sic	verb	91fb37944cc5	襲いかかる、攻撃する、追いかける	model:claude-opus-5-6	draft
@@ -85260,6 +85391,7 @@ mistrust	verb	e7c2b47c10ab	〜ではないかと疑う、怪しむ	model:claude-
 curd	verb	f5bcadc619c7	凝固する、凝乳になる	model:claude-opus-5-6	draft
 curd	verb	60f4a435f040	凝固させる、固まらせる	model:claude-opus-5-6	draft
 rouse	noun	15d6ac54a151	喚起、刺激、騒ぎ	model:claude-opus-5-6	draft
+rouse	noun	576e1880e434	羽を震わせること	model:claude-opus-5-6	draft
 rouse	noun	3660015b6980	起床ラッパ	model:claude-opus-5-6	draft
 shimmy	verb	1a356ebd96c9	シミーを踊る、肩を揺すって踊る	model:claude-opus-5-6	draft
 shimmy	verb	bd448b94a05d	よじ登る	model:claude-opus-5-6	draft
@@ -85307,6 +85439,7 @@ burlesque	noun	2ffc5b20d2dc	戯画、滑稽な模倣、茶番	model:claude-opus-
 burlesque	verb	56cb65745322	パロディー化する、戯画化する	model:claude-opus-5-6	draft
 burlesque	verb	1cf8c3f83ec8	茶化す、笑いものにする	model:claude-opus-5-6	draft
 eavesdrop	noun	e703711cf7af	雨垂れの落ちる所、軒下	model:claude-opus-5-6	draft
+eavesdrop	noun	71a377f08d1e	盗み聞き用の穴	model:claude-opus-5-6	draft
 nomad	adj	8bc19f94b5f3	遊牧の、放浪の	model:claude-opus-5-6	draft
 snotty	noun	5af6c5be4fd6	ユウレイクラゲ、キタユウレイクラゲ	model:claude-opus-5-6	draft
 snotty	noun	2de155ffcd93	海軍士官候補生	model:claude-opus-5-6	draft
@@ -85383,6 +85516,7 @@ swish	intj	55258f3edb2b	ヒュッ、シュッ、ビュン	model:claude-opus-5-6	
 swish	intj	cc96672bf168	シュパッ、スパッ	model:claude-opus-5-6	draft
 ligature	verb	3ec08d96e1d2	結紮する、縛る	model:claude-opus-5-6	draft
 prose	verb	5f0b64dbc223	長々と退屈に書く、くどくど述べる	model:claude-opus-5-6	draft
+eep	noun	b3cc2475f4b8	おねんね	model:claude-opus-5-6	draft
 eep	verb	a9f4680f7f50	おねんねする、ねんねする	model:claude-opus-5-6	draft
 montage	verb	68c1c728439d	モンタージュにする	model:claude-opus-5-6	draft
 hilt	verb	05152cb19ddb	根元まで挿入する、奥まで入れる	model:claude-opus-5-6	draft
@@ -85420,6 +85554,7 @@ singsong	adj	9a8a39d6cd22	歌うような、抑揚のある、単調な節の	mo
 singsong	verb	23c6097fa3b4	歌うように言う、節をつけて話す	model:claude-opus-5-6	draft
 advisory	noun	f804a49337a0	注意報	model:claude-opus-5-6	draft
 advisory	noun	fa7c0b0a7043	指導、助言者による監督	model:claude-opus-5-6	draft
+crippling	noun	a2c49944e0b9	障害を負わせること	model:claude-opus-5-6	draft
 bungee	verb	21f4a21b16e2	バンジージャンプをする	model:claude-opus-5-6	draft
 deviant	noun	11469083073a	デヴィアントアートの会員	model:claude-opus-5-6	draft
 jib	noun	9323f43d3840	ジブ、クレーンの腕	model:claude-opus-5-6	draft
@@ -85842,6 +85977,7 @@ anvil	verb	f2beb7790146	鍛造する、鍛え上げる、金床で打つ	model:c
 baroque	noun	037227eeaa83	バロック様式、華麗な装飾様式	model:claude-opus-5-6	draft
 jangle	noun	acbb38c31daf	ジャラジャラ鳴る音、ガチャガチャいう音	model:claude-opus-5-6	draft
 jangle	noun	7b0716ea2c03	騒がしい話し声、がやがやいう声	model:claude-opus-5-6	draft
+jangle	noun	645d3563f798	ジャングリーなギター音	model:claude-opus-5-6	draft
 tweedle	noun	fea135700f48	キーキーいう音、バイオリンの音	model:claude-opus-5-6	draft
 tweedle	noun	dcf9de310b4a	偽宝石詐欺	model:claude-opus-5-6	draft
 mariachi	noun	f6bae25ba475	マリアッチ楽団、マリアッチ	model:claude-opus-5-6	draft
@@ -85878,6 +86014,7 @@ debit	verb	5ae2b7eb9e25	借方に記入する、引き落とす	model:claude-opu
 debit	adj	68964cf6f564	引き落としの、口座引き落としの	model:claude-opus-5-6	draft
 debit	adj	1fa59135a3b1	デビットカードの、デビットの	model:claude-opus-5-6	draft
 cinematic	noun	e1968be6dfcb	シネマティックトレーラー、ムービー	model:claude-opus-5-6	draft
+repellent	noun	83f095ca0421	撥水剤、防水剤、防汚剤	model:claude-opus-5-6	draft
 narcotic	adj	56e436e7d3ad	麻酔性の、催眠性の	model:claude-opus-5-6	draft
 sleek	adv	ffd497cb81b0	巧みに、すいすいと	model:claude-opus-5-6	draft
 sleek	verb	5c5e05faf876	滑らかにする、つやを出す、磨く	model:claude-opus-5-6	draft
@@ -86206,6 +86343,7 @@ suppress	verb	bfd61f6e1089	止める、せき止める	model:claude-opus-5-6	dra
 suppress	verb	4368690d0d6f	証拠から排除する	model:claude-opus-5-6	draft
 suppress	verb	5523985c75a6	抑制する、除去する	model:claude-opus-5-6	draft
 suppress	verb	2e6513e4f89e	制圧する	model:claude-opus-5-6	draft
+encouragement	noun	a4ef176e98e6	勇気づけられる思い、心強さ	model:claude-opus-5-6	draft
 posting	noun	6487fc2a1d49	投稿、書き込み	model:claude-opus-5-6	draft
 posting	noun	2e52c5bc8e35	配属先、赴任地、任期	model:claude-opus-5-6	draft
 sizzling	adj	dd78627254cc	見事な、白熱した、すごい	model:claude-opus-5-6	draft
@@ -86445,6 +86583,7 @@ munch	noun	e7fa678149f8	BDSM愛好者の交流会	model:claude-opus-5-6	draft
 munch	noun	8583ce2bf36d	すぐ口でする人	model:claude-opus-5-6	draft
 stag	noun	cca770fa1a4d	去勢の遅れた雄牛、去勢の遅れた雄羊	model:claude-opus-5-6	draft
 stag	noun	a370e0458ea0	場外仲買人、非会員の株屋	model:claude-opus-5-6	draft
+stag	noun	0f120ef38f3a	新規株の利ざや稼ぎをする人	model:claude-opus-5-6	draft
 stag	noun	8a86457cdfdd	独身男性、女性を同伴しない男	model:claude-opus-5-6	draft
 stag	noun	e6037db96e8e	独身さよならパーティー、バチェラーパーティー	model:claude-opus-5-6	draft
 stag	noun	6720713b563b	寝取らせ夫、妻を他人に抱かせる夫	model:claude-opus-5-6	draft
@@ -86649,6 +86788,7 @@ rung	noun	1e0027e74d87	荷車の支柱、こん棒	model:claude-opus-5-6	draft
 rung	noun	4dc719963813	舵輪の取っ手	model:claude-opus-5-6	draft
 rung	noun	15947b2fa64d	ピン歯車のピン	model:claude-opus-5-6	draft
 poll	noun	8d8ca624329d	投票結果、投票総数	model:claude-opus-5-6	draft
+poll	noun	71aff1c18bbd	頭、頭頂部	model:claude-opus-5-6	draft
 poll	noun	7fbf152ba273	群衆、人の群れ	model:claude-opus-5-6	draft
 poll	noun	f92c92dff095	斧の背、槌の頭	model:claude-opus-5-6	draft
 poll	noun	85b95c356146	チャブ	model:claude-opus-5-6	draft
@@ -86682,6 +86822,7 @@ missionary	noun	7d96566e0324	正常位	model:claude-opus-5-6	draft
 missionary	noun	8e0bfdf30f37	正常位でのセックス	model:claude-opus-5-6	draft
 infinity	noun	6539de2ed329	無限遠	model:claude-opus-5-6	draft
 infinity	noun	e7dc2c2db8ae	無限大記号	model:claude-opus-5-6	draft
+moist	adj	3195c7874fe2	湿潤な、分泌物で湿った	model:claude-opus-5-6	draft
 moist	adj	9f0fbe723a44	湿性の	model:claude-opus-5-6	draft
 moist	adj	842ad8ea4f2f	湿の、湿った	model:claude-opus-5-6	draft
 sham	noun	11b273a6b179	装飾用枕カバー、枕カバー	model:claude-opus-5-6	draft
@@ -86798,6 +86939,7 @@ constitutional	adj	42f49d683d77	立憲の、立憲君主の	model:claude-opus-5-
 recital	noun	dd4ae45d9a1d	前文、説明条項	model:claude-opus-5-6	draft
 covenant	verb	55e769eff16a	契約する、約定する	model:claude-opus-5-6	draft
 cloudy	adj	3441175783ce	クラウドの	model:claude-opus-5-6	draft
+cloudy	adj	a99dc70e0aa3	雲模様の	model:claude-opus-5-6	draft
 helper	noun	f7ecc1e59fa1	補助機関車、補機	model:claude-opus-5-6	draft
 helper	noun	a863bac5ac57	覚醒剤、アンフェタミン錠	model:claude-opus-5-6	draft
 casing	noun	eb594a8bf2eb	大文字小文字の状態、大文字小文字の別	model:claude-opus-5-6	draft
@@ -86874,6 +87016,7 @@ scramble	noun	f61fbc0f304f	争奪戦、奪い合い	model:claude-opus-5-6	draft
 scramble	noun	58853726a3e1	スクランブル	model:claude-opus-5-6	draft
 scramble	noun	996132a600ba	スクランブル、寄せワンパット	model:claude-opus-5-6	draft
 scramble	noun	a916287c6863	スクランブル方式	model:claude-opus-5-6	draft
+scramble	noun	04500eccd1f5	具入りスクランブルエッグ	model:claude-opus-5-6	draft
 scramble	noun	f190e222de22	奴隷の競り市、奴隷市場	model:claude-opus-5-6	draft
 caste	noun	01abad47bf32	階級、カースト	model:claude-opus-5-6	draft
 wedge	noun	44636c31d2b8	迫石	model:claude-opus-5-6	draft
@@ -86953,6 +87096,7 @@ circumstantial	adj	6ac859b0bf90	仰々しい、儀式ばった	model:claude-opus
 smear	verb	cdb52144831c	汚す、べったり付く	model:claude-opus-5-6	draft
 smear	verb	7be5283b57b6	中傷する、名誉を傷つける	model:claude-opus-5-6	draft
 smear	verb	01bca6ea6f92	こすってにじませる、こすって汚す	model:claude-opus-5-6	draft
+smear	verb	9021a7a1a561	にじむ、汚れる	model:claude-opus-5-6	draft
 smear	verb	088ff28c005b	塗りつけて書く、塗りつけて描く	model:claude-opus-5-6	draft
 smear	verb	50dd630aec44	塗る、塗りたくる	model:claude-opus-5-6	draft
 smear	verb	b35c0a1a60f4	こすりつける、なすりつける	model:claude-opus-5-6	draft
@@ -87139,6 +87283,7 @@ jag	noun	a51b8bc488eb	切れ込み、裂け目	model:claude-opus-5-6	draft
 jag	noun	627788eca952	注射	model:claude-opus-5-6	draft
 jag	noun	a50f7511a760	酔うほどの酒量、したたか飲める量	model:claude-opus-5-6	draft
 jag	noun	aa4354a159b8	どんちゃん騒ぎ、飲み騒ぎ、耽溺	model:claude-opus-5-6	draft
+jag	noun	f2ec9d7ae503	発作、ひとしきり続くこと	model:claude-opus-5-6	draft
 jag	noun	2d240a5d1a97	荷車一台分、トラック一台分	model:claude-opus-5-6	draft
 attachment	noun	aab45d778630	付属品、アタッチメント	model:claude-opus-5-6	draft
 attachment	noun	35730ffca845	留め具、取り付け具、接続部	model:claude-opus-5-6	draft
@@ -87247,6 +87392,7 @@ dyke	verb	567ba6f6dfc9	水路をさらう	model:claude-opus-5-6	draft
 dyke	verb	2b161ae3d903	水路に浸す	model:claude-opus-5-6	draft
 dyke	noun	2db17daa8497	レズ、男っぽいレズ	model:claude-opus-5-6	draft
 dyke	noun	d0730a4519b9	レズ	model:claude-opus-5-6	draft
+dyke	noun	0342f24fa67b	男みたいな女、おとこおんな	model:claude-opus-5-6	draft
 bailiff	noun	39100c98d880	廷吏、法廷警備官	model:claude-opus-5-6	draft
 bailiff	noun	bc9406868e17	執行官、執達吏	model:claude-opus-5-6	draft
 bailiff	noun	a7e2a4c58a1b	ハンドレッドの長、郡代官	model:claude-opus-5-6	draft
@@ -87671,6 +87817,7 @@ mound	noun	dc5932b7d3d5	宝珠、十字架付き宝珠	model:claude-opus-5-6	dra
 mound	noun	3bf5972d687d	恥丘	model:claude-opus-5-6	draft
 mound	noun	6aa0e0399c68	おっぱい、乳房	model:claude-opus-5-6	draft
 mound	noun	7e6f4134057c	山、大盛り	model:claude-opus-5-6	draft
+nemesis	noun	aa633907b0ed	正反対の人物、対極の存在	model:claude-opus-5-6	draft
 nemesis	noun	5fa49f282cb1	因果応報、応報	model:claude-opus-5-6	draft
 nemesis	noun	24a968d3eeaf	天罰、報い	model:claude-opus-5-6	draft
 rocker	noun	f478ab5a8847	下付きのブレーヴェ	model:claude-opus-5-6	draft
@@ -87781,6 +87928,7 @@ coupon	noun	ddb4302a272a	公認証書、推薦状	model:claude-opus-5-6	draft
 coupon	noun	8d55d1a7f8b4	顔、つら	model:claude-opus-5-6	draft
 coupon	noun	08eafdf3a2d3	試験片、テストピース	model:claude-opus-5-6	draft
 giddy	adj	ec478d1a7226	浮ついた、軽薄な	model:claude-opus-5-6	draft
+giddy	adj	740b64b5a755	まったくの	model:claude-opus-5-6	draft
 giddy	adj	dfa9387bdb51	有頂天の、浮かれた	model:claude-opus-5-6	draft
 neuter	adj	92f63f93211b	無性の、中性の	model:claude-opus-5-6	draft
 neuter	adj	48a441a70e95	性を感じさせない、中性的な	model:claude-opus-5-6	draft
@@ -87872,6 +88020,7 @@ cot	noun	29f3b0b65691	指サック、覆い	model:claude-opus-5-6	draft
 cot	noun	d0e85fe72ffc	おまんこ、膣	model:claude-opus-5-6	draft
 mortar	noun	0e91cbdab166	臼、叩解用の臼	model:claude-opus-5-6	draft
 mortar	verb	8250455f0ddb	迫撃砲で攻撃する	model:claude-opus-5-6	draft
+friction	noun	d8b4e146a1e6	使いにくさ、使い勝手の悪さ	model:claude-opus-5-6	draft
 friction	noun	25febc414383	摩擦、衝突	model:claude-opus-5-6	draft
 veer	verb	9cd9331ad808	針路を変える、下手回しする	model:claude-opus-5-6	draft
 veer	verb	9d1c889b1008	向きを変える、転回させる	model:claude-opus-5-6	draft
@@ -88362,7 +88511,9 @@ hoop	noun	32ffd898a2f3	フープダンス、フラフープダンス	model:claud
 hoop	noun	19ca8fb2f0db	大きなスイング、大きな変化	model:claude-opus-5-6	draft
 hoop	noun	909bdd156cdd	フープ、輪	model:claude-opus-5-6	draft
 hoop	noun	ec716891d021	フープ、フープの演技	model:claude-opus-5-6	draft
+hoop	noun	4623b4bafefb	叫び声、大声、ヒューという咳の音	model:claude-opus-5-6	draft
 hoop	verb	afe2a6aab42a	大声で叫ぶ、わめく	model:claude-opus-5-6	draft
+hoop	verb	8b042076963b	ヒューと息を吸い込む	model:claude-opus-5-6	draft
 slab	noun	81b2320705f8	背板	model:claude-opus-5-6	draft
 slab	noun	e1362654d285	帆のたるみ	model:claude-opus-5-6	draft
 slab	noun	23e6ae9030ae	大波、巨大な波	model:claude-opus-5-6	draft
@@ -88411,6 +88562,7 @@ plough	verb	114953a1bade	溝を作る、畝を作る、溝をつける	model:cla
 plough	verb	a45ed572c419	波を切って進む、かき分けて進む	model:claude-opus-5-6	draft
 plough	verb	376d22d457a3	裁断する、縁を裁ち落とす	model:claude-opus-5-6	draft
 plough	verb	4330b24ebaba	溝を彫る、溝を切る	model:claude-opus-5-6	draft
+plough	verb	2fd6b2cb728b	激しく突く、突きまくる	model:claude-opus-5-6	draft
 tanker	noun	e365f08a1128	空中消火機、消防機	model:claude-opus-5-6	draft
 tanker	noun	23b2300ff40d	タンク車	model:claude-opus-5-6	draft
 tanker	noun	c23f12513b05	戦車兵、戦車乗員	model:claude-opus-5-6	draft
@@ -88626,6 +88778,7 @@ runt	noun	c7bcdb0e8ad5	取るに足りない人、小物、雑魚	model:claude-o
 runt	noun	c04c662c4ed9	ラントフレーム、ラント	model:claude-opus-5-6	draft
 runt	noun	ce5d4bd20fc8	段落末に残った一語、最終行に孤立した語	model:claude-opus-5-6	draft
 runt	noun	eb768e69016d	ラント種の鳩	model:claude-opus-5-6	draft
+runt	noun	5d39975eb14a	弓	model:claude-opus-5-6	draft
 pavilion	noun	c9431a851ccd	病棟、別館、別棟	model:claude-opus-5-6	draft
 pavilion	noun	cb22a6239320	パビリオン	model:claude-opus-5-6	draft
 pavilion	noun	a633aeb42b0e	耳介	model:claude-opus-5-6	draft
@@ -88859,6 +89012,7 @@ rapper	noun	9f78799bc90e	昇降合図器、坑内信号器	model:claude-opus-5-6
 rapper	noun	56ae27a96374	大うそ、真っ赤なうそ	model:claude-opus-5-6	draft
 rapper	noun	340d59ce1b83	大声の悪態、大声の罵り	model:claude-opus-5-6	draft
 vogue	noun	e5f8ab361a54	たばこ	model:claude-opus-5-6	draft
+privy	noun	fb24a5e81b91	利害関係人	model:claude-opus-5-6	draft
 hoist	verb	b1a58e10b049	持ち上がる、引き上げられる	model:claude-opus-5-6	draft
 hoist	verb	aed43683a2cd	ループの外へ移す、巻き上げる	model:claude-opus-5-6	draft
 hoist	verb	c0f5fb0f72e5	盗む、かっぱらう	model:claude-opus-5-6	draft
@@ -89069,6 +89223,7 @@ afloat	adj	7fd771513c71	水浸しの、冠水した	model:claude-opus-5-6	draft
 afloat	adj	e85ee17cccca	満ちた、あふれた、覆われた	model:claude-opus-5-6	draft
 afloat	adj	e8f4f0c42043	破綻を免れた、何とかやっていける	model:claude-opus-5-6	draft
 afloat	adj	ae3be8a0f1a8	広まっている、流布している	model:claude-opus-5-6	draft
+iconic	adj	f72fdbb0dc1c	類像的な、図像的な	model:claude-opus-5-6	draft
 constructive	adj	fd284a8b6bed	推定上の、擬制の	model:claude-opus-5-6	draft
 mast	noun	9e2b4a3586e2	マステロン、ドロスタノロン	model:claude-opus-5-6	draft
 clubhouse	noun	ebf3942981e3	ホールアウト、ラウンド終了	model:claude-opus-5-6	draft
@@ -89167,6 +89322,7 @@ sketchy	adj	2bd34e8dc952	怪しげな、雑な、当てにならない	model:cla
 sketchy	adj	984920fbe012	怪しい、うさんくさい	model:claude-opus-5-6	draft
 sketchy	adj	89462b870427	不気味な、気味の悪い	model:claude-opus-5-6	draft
 sketchy	adj	a601af9f6a08	やばい、危なそうな	model:claude-opus-5-6	draft
+billing	noun	72f81b7cda26	クレジット、出演者としての掲載	model:claude-opus-5-6	draft
 migration	noun	7fd751694600	遊走、細胞遊走	model:claude-opus-5-6	draft
 brig	noun	970cfb6b48e5	准将	model:claude-opus-5-6	draft
 grasshopper	noun	e31cd50f7fec	グラスホッパー	model:claude-opus-5-6	draft
@@ -89185,6 +89341,7 @@ orient	verb	59d9ec09c124	自分の位置を確かめる、方角を確かめる	
 orient	verb	3d2ab9a0bf82	慣れさせる、順応させる	model:claude-opus-5-6	draft
 orient	verb	ce933d4c457e	向ける、方向づける	model:claude-opus-5-6	draft
 orient	verb	e82eca168b89	向きを変える	model:claude-opus-5-6	draft
+friar	noun	e07b12ff49d0	食用のトウゴロウイワシ類	model:claude-opus-5-6	draft
 hardened	adj	e0db5057577c	常習的な、筋金入りの	model:claude-opus-5-6	draft
 hardened	adj	52bef0c20e39	防御を強化した、堅固な	model:claude-opus-5-6	draft
 lockup	noun	033c1f40cf2b	フリーズ、ハングアップ	model:claude-opus-5-6	draft
@@ -89293,6 +89450,7 @@ twister	noun	2940da684ce9	竜巻	model:claude-opus-5-6	draft
 twister	noun	cb3a3b81d985	大梁、桁	model:claude-opus-5-6	draft
 twister	noun	a243e32a88a9	内もも	model:claude-opus-5-6	draft
 twister	noun	f2c971e402d4	ペテン師、悪党	model:claude-opus-5-6	draft
+twister	noun	bab2fd3d1460	アメイロトンボ	model:claude-opus-5-6	draft
 twister	noun	dafe0910fca0	ツイスター、ツイスターゲーム	model:claude-opus-5-6	draft
 airway	noun	170d467e0121	通気坑道、風道	model:claude-opus-5-6	draft
 reckoning	noun	04037eaee37a	清算、精算	model:claude-opus-5-6	draft
@@ -89450,6 +89608,8 @@ enigma	noun	c5bac52339ec	不可解さ、謎めいていること	model:claude-op
 enigma	noun	0554a71fd22f	謎めいた文体、難解な文学様式	model:claude-opus-5-6	draft
 enigma	noun	e6916df1c368	エニグマタンパク質	model:claude-opus-5-6	draft
 enigma	noun	ce1664c98988	タラウドショウビン	model:claude-opus-5-6	draft
+enigma	noun	b92f10a652cd	バッタの一種	model:claude-opus-5-6	draft
+enigma	noun	a64b91966f73	ヤガの一種	model:claude-opus-5-6	draft
 Albanian	noun	a3b3d54b2da7	オールバニー市民、オールバニー出身者	model:claude-opus-5-6	draft
 writ	noun	d193957670d2	権力、強制力、支配力	model:claude-opus-5-6	draft
 developer	noun	bf315ab050b6	顕色剤	model:claude-opus-5-6	draft
@@ -89535,6 +89695,7 @@ quad	noun	2ca85f601485	クアッドコプター、ドローン	model:claude-opus
 quad	noun	74b6807a9219	クアドルペル	model:claude-opus-5-6	draft
 quad	verb	e76e3947b7ea	四輪バギーに乗る	model:claude-opus-5-6	draft
 benign	adj	241a1b5d0075	良性の	model:claude-opus-5-6	draft
+gnome	noun	ba7eb42c6486	ロッキースズメフクロウ	model:claude-opus-5-6	draft
 gnome	noun	edc0c2a8cfbd	ノームの置物、庭に置く小人の像	model:claude-opus-5-6	draft
 gnome	noun	cd61517b5d93	ノーム、小型のブルースターター	model:claude-opus-5-6	draft
 gnome	noun	e1bf420bfd6c	銀行家、国際的な銀行家	model:claude-opus-5-6	draft
@@ -89573,8 +89734,10 @@ slop	verb	4cde197a0699	ぬかるみを歩く、泥道をバシャバシャ進む
 slop	noun	10b783eb0faf	ポリ公、おまわり	model:claude-opus-5-6	draft
 cobbler	noun	f18e0750ba5a	敷石職人、石畳職人	model:claude-opus-5-6	draft
 cobbler	noun	5a19b4537127	オーストラリアゴンズイ	model:claude-opus-5-6	draft
+cobbler	noun	fbc57d40d502	オーストラリアのハオコゼ類	model:claude-opus-5-6	draft
 cobbler	noun	d42ee990c349	バサ	model:claude-opus-5-6	draft
 cobbler	noun	5b7ca84cbb76	パンガシウス、パンガスナマズ	model:claude-opus-5-6	draft
+cobbler	noun	9e28081c6abd	ヤガの一種	model:claude-opus-5-6	draft
 cobbler	noun	e30900abf6cb	サツ、おまわり	model:claude-opus-5-6	draft
 cobbler	noun	51faec7f15d2	コブラー	model:claude-opus-5-6	draft
 cobbler	noun	5be07bd0bbd7	きんたま、タマ	model:claude-opus-5-6	draft
@@ -89875,6 +90038,7 @@ bowler	noun	34e21944ed0e	山高帽、山高帽子	model:claude-opus-5-6	draft
 bot	noun	79e2c9e22acd	ボット、CPUキャラ	model:claude-opus-5-6	draft
 bot	noun	b1fa8e0517f9	下手くそ、雑魚	model:claude-opus-5-6	draft
 bot	noun	ad4bd7dd7c91	思考停止した人、ばか	model:claude-opus-5-6	draft
+jagger	noun	ea00a93d414d	歯付き鑿、櫛刃鑿	model:claude-opus-5-6	draft
 jagger	noun	e03c48039a80	とげ	model:claude-opus-5-6	draft
 jagger	noun	790eec74a40b	雄ジャガーと雌トラの雑種	model:claude-opus-5-6	draft
 reek	noun	ad15c9ce103f	丘、山	model:claude-opus-5-6	draft
@@ -90532,6 +90696,8 @@ diligence	noun	1c76f99ffc19	差し押さえ手続き、強制執行、召喚手�
 advancement	noun	e650519c88b0	前払い、前貸し、前渡し金	model:claude-opus-5-6	draft
 advancement	noun	efe8fca61425	生前贈与、相続分の前渡し	model:claude-opus-5-6	draft
 cavalier	adj	ff2c69f15df8	王党派の	model:claude-opus-5-6	draft
+cavalier	noun	4edfcba06355	割礼していない男	model:claude-opus-5-6	draft
+cavalier	noun	5671a5666a35	稜堡上の高い砲台	model:claude-opus-5-6	draft
 buoy	verb	74c98daf4b02	元気づける、励ます、勢いづける	model:claude-opus-5-6	draft
 graphics	noun	890d598e4a43	グラフィックス、画像、映像	model:claude-opus-5-6	draft
 huntsman	noun	bd04d52eabf4	アシダカグモ	model:claude-opus-5-6	draft
@@ -90922,6 +91088,7 @@ berth	verb	d3d72928d1ea	寝台に寝る、寝泊まりする	model:claude-opus-5
 stoner	noun	97688c4259c8	〜ストーンの体重の人、〜ストーンの物	model:claude-opus-5-6	draft
 hitter	noun	63da38150925	〜安打試合	model:claude-opus-5-6	draft
 hitter	noun	213082e956eb	三十一点	model:claude-opus-5-6	draft
+clipping	noun	ddfc3e5e499d	短縮、省略	model:claude-opus-5-6	draft
 clipping	noun	f4f232820fea	短縮語、略語、省略形	model:claude-opus-5-6	draft
 clipping	noun	8dea1ca8879d	クリッピング、信号の頭打ち	model:claude-opus-5-6	draft
 clipping	noun	89b321f79620	クリッピング、切り抜き	model:claude-opus-5-6	draft
@@ -91081,6 +91248,7 @@ silo	noun	b1a854caedfe	サイロ、連携の悪い孤立したシステム	model
 silo	noun	c0aa8dfbe745	同じ意見で固まった集団、閉鎖的な集団	model:claude-opus-5-6	draft
 silo	noun	9732947581ac	サイロ、サイロオブジェクト	model:claude-opus-5-6	draft
 levy	verb	359c84a600e9	召集する、徴募する、徴兵する	model:claude-opus-5-6	draft
+levy	verb	87dcdad3cfef	包囲を解く	model:claude-opus-5-6	draft
 levy	verb	f783c080e42a	築く、建てる、建設する	model:claude-opus-5-6	draft
 levy	noun	137f8534efff	物納税、現物税	model:claude-opus-5-6	draft
 levy	noun	fffc35d80865	徴発品、徴発物資	model:claude-opus-5-6	draft
@@ -91129,6 +91297,7 @@ cuckold	noun	3dbf137ec23a	カワハギの一種	model:claude-opus-5-6	draft
 uneven	adj	3eb185f66eec	むらのある、出来にばらつきのある	model:claude-opus-5-6	draft
 blip	noun	59906ea2197f	ブリップ	model:claude-opus-5-6	draft
 blip	verb	2b7f844ad9b9	アクセルをあおる、空ぶかしする	model:claude-opus-5-6	draft
+indulgence	noun	29dfc2ca2bc6	ささやかな贅沢、望みをかなえること	model:claude-opus-5-6	draft
 indulgence	noun	61ed2fe86340	楽しみ、道楽、贅沢	model:claude-opus-5-6	draft
 indulgence	noun	743e9b890c65	恩恵、甘やかし、満足	model:claude-opus-5-6	draft
 indulgence	noun	bd410dbcf6ca	免償、贖宥、免罪	model:claude-opus-5-6	draft
@@ -91197,6 +91366,7 @@ hooded	adj	75d119d7affe	頭巾状の部分のある、冠毛のある	model:clau
 hooded	adj	b466da6e8c4b	フーデッド柄の	model:claude-opus-5-6	draft
 hooded	adj	6685df28547d	フード付きの	model:claude-opus-5-6	draft
 hooded	adj	13f0fa3cd55e	まぶたの垂れた、まぶたの厚い	model:claude-opus-5-6	draft
+hooded	adj	a84b22d806f0	割礼していない	model:claude-opus-5-6	draft
 rapture	verb	77c9998fb545	うっとりと語る、熱狂的に話す	model:claude-opus-5-6	draft
 grate	verb	2972cb4291b4	神経に障る、いらいらさせる	model:claude-opus-5-6	draft
 grate	verb	bb2de47e2cb1	いら立たせる、不快にさせる	model:claude-opus-5-6	draft
@@ -91227,6 +91397,7 @@ cryptic	adj	94404d65b725	隠蔽の、外見で区別できない	model:claude-op
 cryptic	adj	c944b697c11c	洞穴に棲む、隠れて棲む	model:claude-opus-5-6	draft
 pounce	noun	5b2bd6cc0484	穴あけ器、押し型	model:claude-opus-5-6	draft
 pounce	noun	7ffd7c39c001	アイレット刺繍の布	model:claude-opus-5-6	draft
+pounce	noun	cc59dd0cb1aa	山跳ね	model:claude-opus-5-6	draft
 pounce	verb	1b356ce7cf87	飛びつく、すかさず捉える	model:claude-opus-5-6	draft
 pounce	verb	25be26f64722	爪でつかむ、爪で突き刺す	model:claude-opus-5-6	draft
 pounce	verb	2c5409cd2ac1	穴をあける、打ち抜く	model:claude-opus-5-6	draft
@@ -91543,6 +91714,7 @@ topping	noun	0c4897789c00	毛鉤の尾	model:claude-opus-5-6	draft
 manifestation	noun	b3f3abdcddb7	衝突防止マーク、ガラスの装飾模様	model:claude-opus-5-6	draft
 manifestation	noun	6869df1d0360	デモ、示威運動	model:claude-opus-5-6	draft
 manifestation	noun	38c377f89c6d	引き寄せ、願望実現	model:claude-opus-5-6	draft
+moat	noun	a89b50f34daa	晴天域の輪、弱雨域の輪	model:claude-opus-5-6	draft
 catalyst	noun	afe3b981537b	触媒コンバーター	model:claude-opus-5-6	draft
 catalyst	noun	6535d53e2776	魔法の触媒	model:claude-opus-5-6	draft
 checkout	noun	05dce317e41b	決済、購入手続き	model:claude-opus-5-6	draft
@@ -91839,6 +92011,7 @@ ticker	noun	e7a1a0b81e37	ビールの飲み比べ愛好家	model:claude-opus-5-6
 locust	noun	4e675f54ec31	セミ	model:claude-opus-5-6	draft
 locust	noun	bacf6a57a3d3	大陸の人、中国本土人	model:claude-opus-5-6	draft
 matador	noun	84a1375bb2d2	マタドール	model:claude-opus-5-6	draft
+hospitable	adj	5147282e1420	生存に適した、住みやすい	model:claude-opus-5-6	draft
 sociable	noun	ebbaf4fa43b4	S字形の二人掛け椅子	model:claude-opus-5-6	draft
 sociable	noun	b60127243917	懇親会、親睦会	model:claude-opus-5-6	draft
 bazooka	noun	264e74a37788	おっぱい、巨乳	model:claude-opus-5-6	draft
@@ -91895,6 +92068,7 @@ gourd	noun	c490100f5329	いかさまサイコロ	model:claude-opus-5-6	draft
 gourd	noun	0a5e9a40d2e5	頭	model:claude-opus-5-6	draft
 tier	noun	63f0105640f4	山並み、連山	model:claude-opus-5-6	draft
 tier	noun	f3e690b8d3cc	段、コマの列	model:claude-opus-5-6	draft
+elevate	verb	3e87a2bacefc	高める、高い地位に就ける	model:claude-opus-5-6	draft
 elevate	verb	1d12663d16dd	価値を高める、格上げする	model:claude-opus-5-6	draft
 elevate	verb	8767a8d978c3	高める、向上させる	model:claude-opus-5-6	draft
 elevate	verb	e4431eb0f114	上昇させる、高める	model:claude-opus-5-6	draft
@@ -91926,6 +92100,7 @@ stinger	noun	24fef8f09bda	スティンガー、バーナー症候群	model:claud
 stinger	noun	345882b48daa	ジングル、局名告知	model:claude-opus-5-6	draft
 stinger	noun	775b2b2b6329	おまけ映像、エンドロール後の場面	model:claude-opus-5-6	draft
 stinger	noun	c54741126602	ゴム弾手榴弾	model:claude-opus-5-6	draft
+stinger	noun	4c22df4441b6	スティンガー、強調の短い楽句	model:claude-opus-5-6	draft
 stinger	noun	bf822571a43a	行進曲の締めの一音	model:claude-opus-5-6	draft
 stinger	noun	f4028135b5b1	延長コード	model:claude-opus-5-6	draft
 stinger	noun	d9c4079217e0	イラクサ	model:claude-opus-5-6	draft
@@ -91933,6 +92108,7 @@ stinger	noun	00f719f86fcf	オーストラリアウンバチクラゲ	model:claud
 stinger	noun	dfec1fa655bf	手製の湯沸かし器	model:claude-opus-5-6	draft
 pinnacle	noun	6ba235cb8c3b	小尖塔、ピナクル	model:claude-opus-5-6	draft
 trotter	noun	b83569c9b37b	足	model:claude-opus-5-6	draft
+trotter	noun	8204ff5d3c01	仕立屋の御用聞き	model:claude-opus-5-6	draft
 parchment	noun	afdcd85ab3a4	硫酸紙、パーチメント紙	model:claude-opus-5-6	draft
 parchment	noun	53b427224d29	羊皮紙色、クリーム色	model:claude-opus-5-6	draft
 parchment	noun	fa2670b60d10	内果皮、パーチメント	model:claude-opus-5-6	draft
@@ -91945,6 +92121,7 @@ tuba	noun	47433ea486ab	デリス、トバ	model:claude-opus-5-6	draft
 tuba	noun	573075b8fca5	ヤシ酒、トゥバ	model:claude-opus-5-6	draft
 kiosk	noun	d7dd29ed5372	あずまや、キョシュク	model:claude-opus-5-6	draft
 jugular	adj	863b7dd3543e	ジャグリングの	model:claude-opus-5-6	draft
+ravage	verb	c2d26b78bc79	激しく抱く	model:claude-opus-5-6	draft
 ravage	verb	fc022c20bbc1	犯す、強姦する	model:claude-opus-5-6	draft
 usage	noun	dca6b24c2747	語法、慣用	model:claude-opus-5-6	draft
 usage	noun	30fc54289cf8	言葉遣い、語法	model:claude-opus-5-6	draft
@@ -92225,6 +92402,7 @@ corona	noun	54b5a8fbae6a	栄冠、冠	model:claude-opus-5-6	draft
 corona	noun	17bd6feda01e	コロナウイルス、新型コロナ	model:claude-opus-5-6	draft
 corona	noun	d79d2a47006c	コロナ、新型コロナ感染症	model:claude-opus-5-6	draft
 corona	noun	a544ed8ec295	冠状連作ソネット、ソネット・コロナ	model:claude-opus-5-6	draft
+corona	noun	f7bd38d8d5a7	コロナ	model:claude-opus-5-6	draft
 rune	noun	94bd404688a1	神秘的な記号、魔法の文字、ルーン文字	model:claude-opus-5-6	draft
 rune	noun	3b17d05bbc39	呪文、神秘的な詩歌	model:claude-opus-5-6	draft
 rune	noun	5ae0a2bbde98	ルーン、rune型	model:claude-opus-5-6	draft
@@ -92400,6 +92578,7 @@ ballast	noun	c638f7d13fd3	押さえ材、重し	model:claude-opus-5-6	draft
 ballast	noun	038b46609d44	バラスト、道床の砂利	model:claude-opus-5-6	draft
 ballast	noun	2c2ec9133897	安定器	model:claude-opus-5-6	draft
 ballast	noun	452df157bac7	安定させるもの、心の支え、重し	model:claude-opus-5-6	draft
+configuration	noun	4d545fad9c7f	電子配置	model:claude-opus-5-6	draft
 configuration	noun	7c1947b3270c	配置、点と直線の配置	model:claude-opus-5-6	draft
 configuration	noun	083154ad8709	設定、構成、環境設定	model:claude-opus-5-6	draft
 configuration	noun	493ce25eff8d	設定、環境設定、構成作業	model:claude-opus-5-6	draft
@@ -92878,6 +93057,7 @@ scaffold	noun	7326aa7515b3	足場、骨格、足場材	model:claude-opus-5-6	dra
 scaffold	noun	9c843263c6d2	足場かけ、学習の足場、学習支援	model:claude-opus-5-6	draft
 scaffold	verb	4646e57fa9b2	足場をかける、学習を支援する	model:claude-opus-5-6	draft
 tripod	noun	e6ae2b2983ac	巨根の男、巨根	model:claude-opus-5-6	draft
+mullet	noun	a9f49e905190	サッカー科の淡水魚、ヌメリゴイ類	model:claude-opus-5-6	draft
 mullet	noun	aa45290f5bd9	レッドホース	model:claude-opus-5-6	draft
 mullet	noun	0abc6dd7502f	ばか、あほう	model:claude-opus-5-6	draft
 mullet	noun	6e388904bb82	流行かぶれ、追従者	model:claude-opus-5-6	draft
@@ -92901,6 +93081,7 @@ cob	noun	c9eac03abc7e	塊、かけら	model:claude-opus-5-6	draft
 cob	noun	488a14f4cfdb	丸パン	model:claude-opus-5-6	draft
 cob	noun	f700c0bd796e	荒壁土、コブ、土壁材	model:claude-opus-5-6	draft
 cob	noun	32b4963a8f3f	コッブ種の馬、がっしりした短足の馬	model:claude-opus-5-6	draft
+cob	noun	766b88c5ee98	スペインの打刻貨幣	model:claude-opus-5-6	draft
 cob	noun	3044eb7ff5c2	クモ	model:claude-opus-5-6	draft
 cob	noun	4a100e638b4d	カジカ	model:claude-opus-5-6	draft
 cob	noun	0fef9eb387f4	オオニベ	model:claude-opus-5-6	draft
@@ -92943,6 +93124,7 @@ custodian	noun	36a686a6dac7	守護者、番人、保護者	model:claude-opus-5-6
 custodian	noun	696dbabc47e0	用務員、清掃員、管理人	model:claude-opus-5-6	draft
 handover	noun	9039e70307bf	ハンドオーバー、衛星管制の引き継ぎ	model:claude-opus-5-6	draft
 handover	noun	5f1c6857b866	引き渡し、受け渡し	model:claude-opus-5-6	draft
+manhole	noun	9b5d9551a395	トランス男性の膣	model:claude-opus-5-6	draft
 clipper	noun	0fbcb4f08231	アルバータ・クリッパー	model:claude-opus-5-6	draft
 clipper	noun	c223e4436884	トラフタテハ	model:claude-opus-5-6	draft
 clipper	noun	9879a832453a	クリッパ回路、振幅制限回路	model:claude-opus-5-6	draft
@@ -93007,6 +93189,7 @@ sludge	noun	146b8422587a	氷泥、砕け氷、氷塊の浮遊層	model:claude-op
 sludge	noun	c73a4215c4ac	煩雑な手続き、お役所的な手間	model:claude-opus-5-6	draft
 contaminate	verb	e20e51b72e92	感染させる、汚染する	model:claude-opus-5-6	draft
 discriminate	verb	53acf22edc00	差別する	model:claude-opus-5-6	draft
+enclosure	noun	a3970921d89d	囲い込み、囲うこと	model:claude-opus-5-6	draft
 enclosure	noun	5bbf400485c9	知的財産の囲い込み、囲い込み	model:claude-opus-5-6	draft
 enclosure	noun	0c4d0386527e	囲い込み、エンクロージャー	model:claude-opus-5-6	draft
 enclosure	noun	e7d7a4aa3129	禁域、修道院の禁域	model:claude-opus-5-6	draft
@@ -93121,6 +93304,7 @@ lander	noun	bb3b5715f8d0	不法移民	model:claude-opus-5-6	draft
 lander	noun	8ba43c27f0df	ランディングページ	model:claude-opus-5-6	draft
 lander	noun	2a9e30bb7c0f	〜の国の人、〜地方の人	model:claude-opus-5-6	draft
 glider	noun	2bca108aabcb	滑空動物	model:claude-opus-5-6	draft
+glider	noun	9a436ea0dc9d	家具の脚キャップ、グライド	model:claude-opus-5-6	draft
 glider	noun	e65aee09bec5	ブランコ椅子、ガーデンブランコ	model:claude-opus-5-6	draft
 glider	noun	e766b528ca76	グライダー	model:claude-opus-5-6	draft
 glider	noun	033c245407d8	宇宙船、グライダー	model:claude-opus-5-6	draft
@@ -93172,6 +93356,7 @@ solitaire	noun	7c046485affe	一粒石、一粒ダイヤ	model:claude-opus-5-6	dr
 squint	verb	1623067320b5	ほのめかす、それとなく関わる	model:claude-opus-5-6	draft
 squint	verb	54bfe2d79626	斜めになる、傾いている	model:claude-opus-5-6	draft
 squint	verb	fed6a41de44a	斜めに向ける、斜視にする	model:claude-opus-5-6	draft
+squint	verb	6e8d402d9ca4	横目で見る、疑いの目で見る	model:claude-opus-5-6	draft
 squint	noun	bca4c60a94ce	聖堂の祭壇遥拝窓	model:claude-opus-5-6	draft
 squint	noun	f50d6d7d03e7	スクイント角、ビームの偏角	model:claude-opus-5-6	draft
 squint	noun	39009a66287b	祭壇をのぞく斜めの窓、祭壇遥拝窓	model:claude-opus-5-6	draft
@@ -93409,6 +93594,7 @@ snapper	noun	9576d75df8cf	落ち、決めぜりふ	model:claude-opus-5-6	draft
 snapper	noun	fd78748d4ae0	早期の党大会招集の支持者	model:claude-opus-5-6	draft
 snapper	noun	a5b1b4b5930c	つまずき	model:claude-opus-5-6	draft
 snapper	noun	babc7c3f2273	過ち、しくじり、失態	model:claude-opus-5-6	draft
+wheeze	noun	7dabb7efd4f0	傑作な話、面白いもの	model:claude-opus-5-6	draft
 wheeze	noun	84dccb16a3fe	ゼーゼーいう音、ヒューヒューいう音	model:claude-opus-5-6	draft
 tote	noun	fb09f8fe37b9	鉋の取っ手、鉋の握り	model:claude-opus-5-6	draft
 tote	noun	a2c5284c83d6	賭け金表示器、トータリゼーター	model:claude-opus-5-6	draft
