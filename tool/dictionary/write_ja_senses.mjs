@@ -203,9 +203,10 @@ const submit = (runDir) => {
     const { problems } = findAnswerProblems(state, index, text, readContext());
     if (problems.length > 0) {
         console.log(problems.join('\n'));
-    } else if (option === '--last') {
-        console.log('ok');
-    } else {
+        return;
+    }
+    console.log('ok, saved');
+    if (option !== '--last') {
         printNextRequest(runDir, state, state.chunks[index].kind);
     }
 };
