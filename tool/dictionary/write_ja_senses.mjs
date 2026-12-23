@@ -27,8 +27,8 @@
 //       takes the answers and writes the next step's requests. Repeat until it
 //       says done.
 //   node tool/dictionary/write_ja_senses.mjs apply <run> --model <model id>
-//       adds the accepted rows to data/translations/ja*.tsv and lists the
-//       senses that failed every round.
+//       adds the accepted rows that data/translations/ja*.tsv doesn't have
+//       yet, at any step, and lists the senses that failed every round.
 //
 // A run's folder holds the guide of each step (write.md, review.md), the
 // requests (<step><round>/<kind>/<i>.txt) and the answers (the same name with
@@ -233,9 +233,6 @@ const next = (runDir) => {
 
 const apply = (runDir) => {
     const state = readState(runDir);
-    if (state.step !== Step.Done) {
-        throw new Error(`the run is still at ${state.step}${state.round}`);
-    }
     const lines = listAcceptedLines(state, `model:${readArg('model')}`);
     for (const [name, header] of Object.entries(JA_FILES)) {
         const path = resolve(TRANSLATIONS_DIR, `${name}.tsv`);
