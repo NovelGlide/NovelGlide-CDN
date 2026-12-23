@@ -9,18 +9,13 @@
 //   • 繁 has no character only Simplified uses, 简 none only Traditional
 //     uses. Detected, never converted: 繁 is never made from 简.
 //   • 繁 has no mainland term from data/taiwan_terms.tsv.
-//   • 繁 is a word of the 教育部 dictionaries (簡編本, 重編本, 成語典). A
-//     reviewed row may skip this one: a person has checked a word the
-//     dictionaries do not list (a new loanword, a phrase).
+//   • A Wiktionary 繁 equivalent is a word of the 教育部 dictionaries
+//     (簡編本, 重編本, 成語典). A row of our own may hold a word they do not
+//     list (a new loanword, a phrase): it was reviewed before it was added.
 //   • Every equivalent is at most toMaxEquivalentChars(pair) long: an
 //     equivalent is a word or a short phrase, not a definition. English
 //     (zh-Hant-en) spells a phrase with more letters than Chinese or
 //     Japanese, so it gets a longer limit.
-//
-// A model's answer is a list of up to three equivalents. A 繁 word the
-// 教育部 dictionaries do not list is dropped from it rather than failing it
-// (keepListedEquivalents): what is kept is still all listed, and the answer
-// fails only when nothing is left or a kept word breaks another check.
 // =============================================================================
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -34,8 +29,6 @@ export const MAX_ENGLISH_EQUIVALENT_CHARS = 40;
 
 // The longest equivalent `pair` allows, in characters.
 export const toMaxEquivalentChars = (pair) => (pair.endsWith('-en') ? MAX_ENGLISH_EQUIVALENT_CHARS : MAX_EQUIVALENT_CHARS);
-
-export const NOT_A_MOE_WORD = 'not a word of the 教育部 dictionaries (needs review)';
 
 // The characters only one script uses, from CC-CEDICT's paired forms: a
 // character that differs between a word's Traditional and Simplified form
@@ -99,9 +92,8 @@ export const findMainlandTerms = (text, terms) => terms.filter(({ mainland, exce
 });
 
 // What is wrong with one equivalent, as a list of reasons ([] when nothing).
-// `context` is { charSets, taiwanTerms, moeWords }; `isReviewed` lets a 繁
-// word the 教育部 dictionaries do not list through.
-export const checkEquivalent = (pair, word, context, isReviewed) => {
+// `context` is { charSets, taiwanTerms }.
+export const checkEquivalent = (pair, word, context) => {
     const problems = [];
     const maxChars = toMaxEquivalentChars(pair);
     if ([...word].length > maxChars) {
@@ -121,37 +113,21 @@ export const checkEquivalent = (pair, word, context, isReviewed) => {
         for (const term of findMainlandTerms(word, context.taiwanTerms)) {
             problems.push(`mainland term ${term.mainland} (Taiwan: ${term.taiwan})`);
         }
-        if (!isReviewed && !context.moeWords.has(word)) {
-            problems.push(NOT_A_MOE_WORD);
-        }
     }
     return problems;
 };
 
-// A model's equivalents without the ones whose only problem is that the
-// 教育部 dictionaries do not list them, and what the others break, one line
-// per problem. Every equivalent is dropped when none is listed: the answer
-// then has nothing to show and the caller treats it as no answer.
-export const keepListedEquivalents = (pair, words, context) => {
-    const kept = [];
-    const problems = [];
-    for (const word of words) {
-        const found = checkEquivalent(pair, word, context, false);
-        if (found.length === 1 && found[0] === NOT_A_MOE_WORD) {
-            continue;
-        }
-        kept.push(word);
-        problems.push(...found.map((problem) => `"${word}": ${problem}`));
-    }
-    return { kept, problems };
-};
+// Whether a 繁 equivalent from Wiktionary, which nobody has reviewed, may be
+// shown: a word of the 教育部 dictionaries (`moeWords`) that passes the checks.
+export const isHantWordAccepted = (word, moeWords, context) => moeWords.has(word)
+    && checkEquivalent('en-zh-Hant', word, context).length === 0;
 
 // Checks every row of a data file; returns one line per problem.
 export const checkTranslationRows = (pair, rows, context) => {
     const failures = [];
     for (const row of rows.values()) {
         for (const word of row.equivalents) {
-            for (const problem of checkEquivalent(pair, word, context, row.status === 'reviewed')) {
+            for (const problem of checkEquivalent(pair, word, context)) {
                 failures.push(`${pair} ${row.headword} (${row.pos}, ${row.key}) "${word}": ${problem}`);
             }
         }

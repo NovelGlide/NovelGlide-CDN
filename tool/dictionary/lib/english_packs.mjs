@@ -37,7 +37,7 @@ import { createGunzip } from 'node:zlib';
 import { fillUsIpa, loadCmudict } from './cmudict.mjs';
 import { countPackRows, createPackDb, PACK_FORMAT } from './pack_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
-import { checkEquivalent, checkTranslationRows } from './english_translation_checks.mjs';
+import { checkTranslationRows, isHantWordAccepted } from './english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './english_translations.mjs';
 import { findPackSources } from './pack_sources.mjs';
 import { planShards, toShardKey } from './shard_key.mjs';
@@ -244,7 +244,7 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) 
     };
     const manifest = buildPairShards({ pair: 'en-en', parsed, meta, outDir, sources: findPackSources('en-en') });
 
-    const isHantAccepted = (word) => checkEquivalent('en-zh-Hant', word, checkContext, false).length === 0;
+    const isHantAccepted = (word) => isHantWordAccepted(word, checkContext.moeWords, checkContext);
     for (const pair of TRANSLATION_PAIRS) {
         const added = addEquivalents(pair, parsed.words, ownRowsByPair.get(pair), isHantAccepted);
         const senses = parsed.words.reduce((n, w) => n + w.senses.length, 0);

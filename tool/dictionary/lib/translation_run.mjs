@@ -25,7 +25,7 @@
 //   done.    A model passes a language at PASS_RATE.
 // =============================================================================
 
-import { keepListedEquivalents } from './english_translation_checks.mjs';
+import { checkEquivalent } from './english_translation_checks.mjs';
 import {
     isMoePair, MAX_ALLUSION_CHARS, MAX_DEFINITION_CHARS, toMoeAllusionLine, toMoeTranslationLine,
 } from './moe_translations.mjs';
@@ -53,7 +53,6 @@ const NO_ANSWER = 'no answer';
 export const readCheckContext = (json) => ({
     charSets: { hantOnly: new Set(json.hantOnly), hansOnly: new Set(json.hansOnly) },
     taiwanTerms: json.taiwanTerms,
-    moeWords: new Set(json.moeWords),
 });
 
 export const createRunState = ({ pair, mode, items, writeModels, reviewModel }) => ({
@@ -134,16 +133,14 @@ export const toBatchParams = (state, planned) => planned.chunks.map((chunk) => {
     return buildJudgeParams(state.pair, chunk);
 });
 
-// A written answer after the checks: the equivalents kept (a 繁 word the
-// 教育部 dictionaries do not list is dropped) and what is wrong with them,
-// '' when nothing is. An answer left with nothing is no answer.
-const checkAnswer = (pair, written, context) => {
-    const { kept, problems } = keepListedEquivalents(pair, written, context);
-    const dropped = written.filter((word) => !kept.includes(word));
-    if (kept.length === 0) {
-        return { equivalents: kept, dropped, problem: NO_ANSWER };
+// What the checks find wrong with a written answer, '' when nothing is.
+const checkAnswer = (pair, equivalents, context) => {
+    if (equivalents.length === 0) {
+        return NO_ANSWER;
     }
-    return { equivalents: kept, dropped, problem: problems.join('; ') };
+    return equivalents
+        .flatMap((word) => checkEquivalent(pair, word, context).map((problem) => `"${word}": ${problem}`))
+        .join('; ');
 };
 
 const HAN = /\p{Script=Han}/u;
@@ -180,8 +177,8 @@ const takeWriteAnswers = (state, answers, context, final) => {
     const isMoe = isMoePair(state.pair);
     for (const id of answers.ids) {
         const entry = answers.get(id);
-        const checked = checkAnswer(state.pair, readEquivalents(entry), context);
-        const result = { equivalents: checked.equivalents, problem: checked.problem };
+        const equivalents = readEquivalents(entry);
+        const result = { equivalents, problem: checkAnswer(state.pair, equivalents, context) };
         if (isMoe) {
             const item = state.items.find((it) => it.id === id);
             result.definition = readDefinition(entry);
@@ -215,14 +212,15 @@ const takeReviewAnswers = (state, answers, final) => {
 const takeBlindWrites = (state, model, answers, context) => {
     for (const id of answers.ids) {
         const item = state.items.find((it) => it.id === id);
-        const { equivalents, dropped, problem } = checkAnswer(state.pair, readEquivalents(answers.get(id)), context);
+        const equivalents = readEquivalents(answers.get(id));
+        const problem = checkAnswer(state.pair, equivalents, context);
         let verdict = 'judge';
         if (problem !== '') {
             verdict = equivalents.length ? 'failedChecks' : 'noAnswer';
         } else if (isReferenceMatch(equivalents, item.reference)) {
             verdict = 'match';
         }
-        state.blind[model][id] = { equivalents, dropped, verdict, problem };
+        state.blind[model][id] = { equivalents, verdict, problem };
     }
 };
 
@@ -328,7 +326,7 @@ export const summarizeBlindTest = (state) => Object.fromEntries(state.writeModel
             judged.push({
                 headword: item.headword, pos: item.pos, definition: item.definition,
                 reference: item.reference, equivalents: answer?.equivalents ?? [],
-                dropped: answer?.dropped ?? [], verdict,
+                verdict,
             });
         }
     }
