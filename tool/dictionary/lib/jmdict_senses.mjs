@@ -145,11 +145,17 @@ export const findMainWord = (entry, frequency) => {
         .sort((a, b) => a.rank - b.rank || Number(b.isPreferred) - Number(a.isPreferred))[0]?.word;
 };
 
-// The words of every entry, common first: a stable order, so entries nothing
-// ranks keep JMdict's.
+// How far down its entry's list a word's form stands: 本 is the first form of
+// ほん and the second of もと.
+const findFormPlace = (entry, { form }) => Math.max(entry.kanji.indexOf(form), entry.kana.indexOf(form));
+
+// The words of every entry, common first. Of two as common, the one whose form
+// its entry lists earlier; then in JMdict's order.
 export const listRankedWords = (entries, frequency) => entries
-    .flatMap((entry) => listEntryWords(entry).map((word) => ({ ...word, rank: rankWord(word, frequency) })))
-    .sort((a, b) => a.rank - b.rank);
+    .flatMap((entry) => listEntryWords(entry).map((word) => ({
+        ...word, rank: rankWord(word, frequency), place: findFormPlace(entry, word),
+    })))
+    .sort((a, b) => a.rank - b.rank || a.place - b.place);
 
 // A frequency list, one `word count` per line, most frequent first.
 export const parseFrequencyList = (text) => new Map(text.split('\n')

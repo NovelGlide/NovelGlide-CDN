@@ -39,33 +39,39 @@ const listStepItems = (state) => {
 const planChunks = (state) => {
     const items = listStepItems(state);
     const chunks = state.step === Step.Write ? chunkForWrite(items) : chunkForReview(items);
-    state.chunks = chunks.map((chunk) => chunk.map((item) => item.key));
+    state.chunks = chunks.map((chunk) => ({ kind: chunk.kind, keys: chunk.items.map((item) => item.key) }));
 };
 
-export const createJaRun = (items) => {
+// `results` holds what is known of some items already, such as an answer that
+// was written but not reviewed; the others are to be written.
+export const createJaRun = (items, results = {}) => {
     const state = {
         step: Step.Write,
         round: 1,
         items,
         // key → { outcome, answer?, problem? }
-        results: Object.fromEntries(items.map((item) => [item.key, { outcome: Outcome.Pending }])),
-        // The senses of each request of the current step, as keys.
+        results: Object.fromEntries(items.map((item) => [item.key, results[item.key] ?? { outcome: Outcome.Pending }])),
+        // The requests of the current step: [{ kind, keys }], by sense key.
         chunks: [],
     };
+    if (itemsWith(state, Outcome.Written).length > 0) {
+        state.step = Step.Review;
+    }
     planChunks(state);
     return state;
 };
 
-// The request texts of the current step, one per chunk.
-export const buildRequests = (state) => {
+// The request texts of the current step, one per chunk. `simplify` is that of
+// buildTextSimplifier (ja_simplifier.mjs).
+export const buildRequests = (state, simplify) => {
     const byKey = new Map(listStepItems(state).map((item) => [item.key, item]));
     const build = state.step === Step.Write ? buildJaWriteRequest : buildJaReviewRequest;
-    return state.chunks.map((keys) => build(keys.map((key) => byKey.get(key))));
+    return state.chunks.map(({ keys }) => build(keys.map((key) => byKey.get(key)), simplify));
 };
 
 const readAnswer = (state, index, text) => {
     const byKey = new Map(state.items.map((item) => [item.key, item]));
-    const chunk = state.chunks[index].map((key) => byKey.get(key));
+    const chunk = state.chunks[index].keys.map((key) => byKey.get(key));
     const entries = (state.step === Step.Write ? readJaWriteAnswer : readJaReviewAnswer)(text, chunk);
     return chunk.map((item, i) => ({ item, entry: entries[i] }));
 };
@@ -79,7 +85,7 @@ export const findAnswerProblems = (state, index, text, context) => {
     } catch (error) {
         return { isUsable: false, problems: [error.message] };
     }
-    const missing = answers.flatMap(({ entry }, i) => (entry === null ? [`${i + 1}: no answer`] : []));
+    const missing = answers.flatMap(({ entry }, i) => (entry === null ? [`${i + 1}: no whole answer`] : []));
     if (missing.length > 0 || state.step !== Step.Write) {
         return { isUsable: missing.length === 0, problems: missing };
     }

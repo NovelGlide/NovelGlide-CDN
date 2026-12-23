@@ -1,9 +1,10 @@
 // =============================================================================
 // tool/dictionary/lib/ja_worklist.mjs
 //
-// The senses of the 日 packs that have no row of ours yet, common words first,
-// as the items a run writes (ja_run.mjs).
+// The senses of the 日 packs, common words first, as the items a run writes
+// (ja_run.mjs), and which of them the next run takes.
 // =============================================================================
+import { TRANSLATION_SEPARATOR } from './english_translations.mjs';
 import { findMainWord, isSearchOnly, rankWord } from './jmdict_senses.mjs';
 
 const MAX_FORMS = 6;
@@ -42,10 +43,58 @@ const toItems = (entry, best) => {
     }));
 };
 
-// The senses with no row in every one of `files` (Maps by key).
-export const buildJaItems = ({ entries, frequency, files }) => entries
+export const buildJaItems = ({ entries, frequency }) => entries
     .map((entry) => ({ entry, best: findMainWord(entry, frequency) }))
     .filter(({ best }) => best !== undefined)
     .sort((a, b) => rankWord(a.best, frequency) - rankWord(b.best, frequency))
-    .flatMap(({ entry, best }) => toItems(entry, best))
-    .filter((item) => !files.every((rows) => rows.has(item.key)));
+    .flatMap(({ entry, best }) => toItems(entry, best));
+
+const toMeaningId = ({ pos, meaning, note }) => [pos.join(','), meaning, note].join('\t');
+const splitWords = (cell) => cell.split(TRANSLATION_SEPARATOR).filter((word) => word !== '');
+
+// The next senses to write: the first `count` or so of `items` that have no
+// row in `files` ({ <file name>: Map(key → row) }) and are not in `taken`,
+// whole entries, and only those `isWanted` lets through.
+//
+// Many words have one sense with the very meaning of another word's. Only the
+// first of them is taken; once it has a row, a later run takes the others with
+// that row's text as `twin`, so they cost an example each.
+export const pickJaItems = ({ items, files, taken, count, isWanted = () => true }) => {
+    const hasRow = (item) => Object.values(files).every((rows) => rows.has(item.key));
+    const senseCounts = new Map();
+    for (const { seq } of items) {
+        senseCounts.set(seq, (senseCounts.get(seq) ?? 0) + 1);
+    }
+    const isAlone = (item) => senseCounts.get(item.seq) === 1;
+    const twins = new Map();
+    for (const item of items.filter((candidate) => isAlone(candidate) && hasRow(candidate))) {
+        const [ja, hant, hans] = ['ja', 'ja-zh-Hant', 'ja-zh-Hans'].map((name) => files[name].get(item.key));
+        twins.set(toMeaningId(item), {
+            ja: ja.definition,
+            hant: splitWords(hant.translation),
+            hantDefinition: hant.definition,
+            hans: splitWords(hans.translation),
+            hansDefinition: hans.definition,
+        });
+    }
+    const open = new Set(items.filter((item) => isAlone(item) && taken.has(item.key)).map(toMeaningId));
+    const picked = [];
+    for (const item of items) {
+        if (picked.length >= count && picked.at(-1).seq !== item.seq) {
+            break;
+        }
+        const id = toMeaningId(item);
+        if (hasRow(item) || taken.has(item.key) || (isAlone(item) && open.has(id)) || !isWanted(item)) {
+            continue;
+        }
+        if (!isAlone(item)) {
+            picked.push(item);
+        } else if (twins.has(id)) {
+            picked.push({ ...item, twin: twins.get(id) });
+        } else {
+            open.add(id);
+            picked.push(item);
+        }
+    }
+    return picked;
+};

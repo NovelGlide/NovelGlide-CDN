@@ -80,6 +80,15 @@ test('words are ranked by JMdict\'s marks first, then by the frequency list', ()
         ['いえ', 'や', 'ねこ', 'めのう', 'うち']);
 });
 
+test('of two words as common, the one whose entry lists the form earlier comes first', () => {
+    const entries = [
+        parseOne(1, [toKanji('元'), toKanji('本'), toKana('もと')], [{ gloss: ['origin'] }]),
+        parseOne(2, [toKanji('本'), toKana('ほん')], [{ gloss: ['book'] }]),
+    ];
+    const words = listRankedWords(entries, parseFrequencyList('本 90\n')).filter((word) => word.headword === '本');
+    assert.deepEqual(words.map((word) => word.readings[0]), ['ほん', 'もと']);
+});
+
 test('the main word is the common form, or the kana when the first sense is usually written so', () => {
     const forms = [toKanji('有難う'), toKana('ありがとう')];
     const find = (sense, frequency) => findMainWord(parseOne(1, forms, [sense]), frequency).headword;

@@ -140,10 +140,14 @@ written again. The build logs how many senses have a row and how many rows match
 no sense.
 
 `write_ja_senses.mjs` writes the missing rows, common words first. It calls no
-API: it saves requests as files, and Claude Code subagents, or any model that
-reads files, leave the answers beside them. A second agent reviews what the first
-one wrote, after the automatic checks (`lib/ja_checks.mjs`), and what fails
-either is written again with the reason. Its header lists the steps.
+API: it saves requests as files, in a folder per kind of word (species, names,
+abbreviations, terms, other words), and Claude Code subagents, or any model that
+can run a command, take one request at a time and submit the answer. A second
+agent reviews what the first one wrote, after the automatic checks
+(`lib/ja_checks.mjs`), and what fails either is written again with the reason.
+Requests and answers are short lines of text, a review names only what it
+rejects, and a word whose one meaning another word already has shares that
+word's reviewed text and gets an example of its own. Its header lists the steps.
 
 ## Licence
 
