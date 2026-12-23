@@ -14,7 +14,7 @@ packs and the brand fonts.
 | `lib/core/asset_signing/` | The manifest and delegation verifier the signing tool checks every chain with. |
 | `tool/asset_signing/` | The signing CLI, fixtures, the live-CDN preflight and the key-custody guard. |
 | `tool/fonts/` | Builds the content-addressed brand fonts and their manifest. `tool/fonts/ui-charset/` holds one committed character list per UI language; the subsets are cut from them. |
-| `tool/dictionary/` | Builds the dictionary packs and the reading maps (own `package.json`; run `npm ci` there first). Each reading-map generator takes `--out <dir>`. `write_hans_senses.mjs` writes the senses of the Simplified Chinese packs (below). `update_hans_glosses.mjs` regenerates `data/zh_wiktionary_hans.tsv`, the 简→简 definitions of the words those senses lack, by hand. `prepare_translation.mjs`, `translate/run_translation.mjs` and `apply_translation.mjs` are the model-written equivalents (below). Its tests: `npm test`. |
+| `tool/dictionary/` | Builds the dictionary packs and the reading maps (own `package.json`; run `npm ci` there first). Each reading-map generator takes `--out <dir>`. `write_hans_senses.mjs` writes the senses of the Simplified Chinese packs (below), and `write_ja_senses.mjs` those of the Japanese packs (below). `update_hans_glosses.mjs` regenerates `data/zh_wiktionary_hans.tsv`, the 简→简 definitions of the words those senses lack, by hand. `prepare_translation.mjs`, `translate/run_translation.mjs` and `apply_translation.mjs` are the model-written equivalents (below). Its tests: `npm test`. |
 | `tool/cdn/` | Removes upload leftovers that no manifest refers to any more. |
 | `library/catalog.json` | The books in the self-hosted library: where each comes from, its categories, and the dates the copyright rule is checked against. |
 | `tool/library/` | Builds the library: EPUBs, covers, OPDS feeds and search indexes (own `package.json`; run `npm ci` there first). See [`tool/library/README.md`](tool/library/README.md). |
@@ -121,10 +121,39 @@ Claude Code subagents, or any model that reads files, leave the answers beside
 them. Its header lists the steps. The build fails until every sense has a row,
 so a pack never ships with gaps.
 
+## Japanese senses
+
+The 日→日, 日→英, 日→繁 and 日→简 packs share one set of words and senses, JMdict's
+(`lib/jmdict_senses.mjs`), with the common words first. 日→英 shows JMdict's
+glosses. The other three show our own text, one row per sense, in
+`tool/dictionary/data/translations/`: `ja.tsv` has a definition and an example
+in Japanese (every pack shows the example), and `ja-zh-Hant.tsv` and
+`ja-zh-Hans.tsv` have the equivalents and a definition, each written in its own
+language and never converted from the other. A sense with no row yet shows
+JMdict's English glosses as its definition, so the packs can ship before every
+sense is written.
+
+A sense's key is a hash of its JMdict entry number and glosses. JMdict changes
+every day and is not pinned: when a sense's glosses are reworded, its row no
+longer matches and the sense goes back to the English glosses until it is
+written again. The build logs how many senses have a row and how many rows match
+no sense.
+
+`write_ja_senses.mjs` writes the missing rows, common words first. It calls no
+API: it saves requests as files, in a folder per kind of word (species, names,
+abbreviations, terms, other words), and Claude Code subagents, or any model that
+can run a command, take one request at a time and submit the answer. A second
+agent reviews what the first one wrote, after the automatic checks
+(`lib/ja_checks.mjs`), and what fails either is written again with the reason.
+Requests and answers are short lines of text, a review names only what it
+rejects, and a word whose one meaning another word already has shares that
+word's reviewed text and gets an example of its own. Its header lists the steps.
+
 ## Licence
 
 The code is licensed under the AGPL-3.0 (see `LICENSE`). The content in
 `cdn-resources/` is not: all rights are reserved there (see
 `cdn-resources/COPYRIGHT.md`). Our own dictionary text, in
-`tool/dictionary/data/translations/zh-Han*.tsv`, is licensed CC BY-SA 4.0.
+`zh-Han*.tsv` and `ja*.tsv` under `tool/dictionary/data/translations/`, is
+licensed CC BY-SA 4.0.
 Third-party data the build downloads keeps its own licence (see `NOTICE`).

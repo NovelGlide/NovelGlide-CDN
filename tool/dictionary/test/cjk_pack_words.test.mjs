@@ -22,20 +22,13 @@ test('中→中: one word per reading row, glosses become definitions', () => {
     ]);
 });
 
-test('中→英 and 日→英: glosses split on ";" into equivalents; kana readings each a reading', () => {
+test('中→英: glosses split on ";" into equivalents', () => {
     assert.deepEqual(toCjkPackWords('zh-Hans', 'en', [
         { surface: '书', readingZhuyin: '', readingPinyin: 'shu1', glosses: 'book; letter\x1d ; ' },
     ]), [{
         headword: '书',
         readings: [{ kind: 'pinyin', text: 'shū' }],
         senses: [{ translation: ['book', 'letter'] }],
-    }]);
-    assert.deepEqual(toCjkPackWords('ja', 'en', [
-        { surface: '本', readingZhuyin: '', readingPinyin: 'ほん\x1dもと', glosses: 'book; volume' },
-    ]), [{
-        headword: '本',
-        readings: [{ kind: 'kana', text: 'ほん' }, { kind: 'kana', text: 'もと' }],
-        senses: [{ translation: ['book', 'volume'] }],
     }]);
 });
 

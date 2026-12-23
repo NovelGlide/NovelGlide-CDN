@@ -32,9 +32,15 @@
 //   forms(form, lemma)       `went` → `go`; the lemma's word may be in another shard
 //   phrases(word, phrase)    `up` → `give up`; the phrase's word may be in another shard
 //
-// Each table has an index on the column a lookup asks by. Rollback journal,
-// not WAL: a pack is opened read-only as one file, so it must not need
-// -wal/-shm sidecars the download never ships.
+// Each table has an index on the column a lookup asks by. In a pack made with
+// `sharesSenses`, `senses` is a view instead: the text of a sense that several
+// words show (a word JMdict spells in five ways is five words) is stored once,
+// in sense_texts, and word_senses names it for each of them. A reader asks both
+// kinds of pack the same questions. A pack with `isCjkText` is stored as UTF-16,
+// where kana and Chinese characters take two bytes instead of three; SQLite
+// converts it, so a reader sees no difference. Rollback journal, not WAL: a
+// pack is opened read-only as one file, so it must not need -wal/-shm sidecars
+// the download never ships.
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { rmSync, writeFileSync } from 'node:fs';
@@ -50,7 +56,7 @@ export const READING_KINDS = Object.freeze(['ipa_us', 'ipa_uk', 'ipa', 'zhuyin',
 // break. A cell of MULTILINE_COLUMNS keeps the blank line between two
 // paragraphs; any other line break becomes a space, as in every other cell.
 const RECORD_SEPARATOR = '\x1e';
-const MULTILINE_COLUMNS = Object.freeze({ senses: [3] });
+const MULTILINE_COLUMNS = Object.freeze({ senses: [3], sense_texts: [2] });
 
 const clean = (v) => String(v ?? '').replace(/[\r\n\x1e\x1f]+/g, ' ').trim();
 const cleanMultiline = (v) => String(v ?? '')
@@ -63,11 +69,63 @@ const toLines = (rows, multiline = []) => rows
     .map((line) => `${line}${RECORD_SEPARATOR}`)
     .join('');
 
+// The senses of `words`: one row per word and sense, or, with `sharesSenses`,
+// each text once and the words that show it. Returns the tables' rows by name.
+const toSenseTables = (words, sharesSenses) => {
+    const senses = words.flatMap((w, i) => w.senses.map((s, ord) => ({
+        place: [i + 1, ord],
+        text: [
+            s.pos ?? '', s.definition ?? '', (s.examples ?? []).join(DICT_GS), s.key ?? '',
+            (s.translation ?? []).join(DICT_GS),
+        ],
+    })));
+    if (!sharesSenses) {
+        return { senses: senses.map(({ place, text }) => [...place, ...text]) };
+    }
+    const texts = new Map();
+    const placed = senses.map(({ place, text }) => {
+        const id = text.join(DICT_FS);
+        if (!texts.has(id)) {
+            texts.set(id, [texts.size + 1, ...text]);
+        }
+        return [...place, texts.get(id)[0]];
+    });
+    return { sense_texts: [...texts.values()], word_senses: placed };
+};
+
+const SENSE_TEXT_COLUMNS = 'pos TEXT NOT NULL, definition TEXT NOT NULL, examples TEXT NOT NULL, sense_key TEXT NOT NULL, translation TEXT NOT NULL';
+
+// The statements that make the tables a word's own rows are in, and those
+// that index them.
+const toWordStatements = (sharesSenses) => (sharesSenses ? {
+    create: [
+        'CREATE TABLE words (headword TEXT NOT NULL, id INTEGER NOT NULL, PRIMARY KEY (headword, id)) WITHOUT ROWID;',
+        'CREATE TABLE readings (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, PRIMARY KEY (word_id, ord)) WITHOUT ROWID;',
+        `CREATE TABLE sense_texts (id INTEGER PRIMARY KEY, ${SENSE_TEXT_COLUMNS});`,
+        'CREATE TABLE word_senses (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, text_id INTEGER NOT NULL, PRIMARY KEY (word_id, ord)) WITHOUT ROWID;',
+        'CREATE VIEW senses AS SELECT word_id, ord, pos, definition, examples, sense_key, translation FROM word_senses JOIN sense_texts ON sense_texts.id = text_id;',
+    ],
+    index: [],
+} : {
+    create: [
+        'CREATE TABLE words (id INTEGER PRIMARY KEY, headword TEXT NOT NULL);',
+        'CREATE TABLE readings (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL);',
+        `CREATE TABLE senses (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, ${SENSE_TEXT_COLUMNS});`,
+    ],
+    index: [
+        'CREATE INDEX idx_words_headword ON words(headword);',
+        'CREATE INDEX idx_readings_word ON readings(word_id);',
+        'CREATE INDEX idx_senses_word ON senses(word_id);',
+    ],
+});
+
 // Writes a pack to `dbPath`. Each word is { headword, readings: [{ kind,
 // text }], senses: [{ pos, definition, examples, key, translation }] }; ids
 // are given here, in order, from 1. A reading with an unknown kind or no text
-// throws: the app shows only the kinds it knows.
-export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [] }) => {
+// throws: the app shows only the kinds it knows. `sharesSenses` is for a pack
+// whose words often have the same senses, `isCjkText` for one whose text is
+// mostly kana and Chinese characters; both only make the file smaller.
+export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sharesSenses = false, isCjkText = false }) => {
     rmSync(dbPath, { force: true });
     for (const word of words) {
         for (const { kind, text } of word.readings) {
@@ -78,12 +136,9 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [] }) 
     }
     const tables = {
         meta: Object.entries(meta).map(([key, value]) => [key, value]),
-        words: words.map((w, i) => [i + 1, w.headword]),
+        words: words.map((w, i) => (sharesSenses ? [w.headword, i + 1] : [i + 1, w.headword])),
         readings: words.flatMap((w, i) => w.readings.map((r, ord) => [i + 1, ord, r.kind, r.text])),
-        senses: words.flatMap((w, i) => w.senses.map((s, ord) => [
-            i + 1, ord, s.pos ?? '', s.definition ?? '', (s.examples ?? []).join(DICT_GS), s.key ?? '',
-            (s.translation ?? []).join(DICT_GS),
-        ])),
+        ...toSenseTables(words, sharesSenses),
         forms: forms.map((f) => [f.form, f.lemma]),
         phrases: phrases.map((p) => [p.word, p.phrase]),
     };
@@ -92,21 +147,20 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [] }) 
         writeFileSync(files[name], rows.length === 0 ? '' : toLines(rows, MULTILINE_COLUMNS[name]));
     }
     const importIf = (name) => (tables[name].length === 0 ? '' : `.import "${files[name]}" ${name}`);
+    const wordStatements = toWordStatements(sharesSenses);
     const script = [
+        // Fixed by the first table, so it comes before everything.
+        ...(isCjkText ? ["PRAGMA encoding='UTF-16le';"] : []),
         'PRAGMA synchronous=OFF;',
         'PRAGMA journal_mode=DELETE;',
         'CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);',
-        'CREATE TABLE words (id INTEGER PRIMARY KEY, headword TEXT NOT NULL);',
-        'CREATE TABLE readings (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL);',
-        'CREATE TABLE senses (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, pos TEXT NOT NULL, definition TEXT NOT NULL, examples TEXT NOT NULL, sense_key TEXT NOT NULL, translation TEXT NOT NULL);',
+        ...wordStatements.create,
         'CREATE TABLE forms (form TEXT NOT NULL, lemma TEXT NOT NULL);',
         'CREATE TABLE phrases (word TEXT NOT NULL, phrase TEXT NOT NULL);',
         '.mode ascii',
         `.separator "${DICT_FS}" "${RECORD_SEPARATOR}"`,
         ...Object.keys(tables).map(importIf),
-        'CREATE INDEX idx_words_headword ON words(headword);',
-        'CREATE INDEX idx_readings_word ON readings(word_id);',
-        'CREATE INDEX idx_senses_word ON senses(word_id);',
+        ...wordStatements.index,
         'CREATE INDEX idx_forms_form ON forms(form);',
         'CREATE INDEX idx_phrases_word ON phrases(word);',
         'VACUUM;',

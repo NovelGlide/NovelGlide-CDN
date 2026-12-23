@@ -16,7 +16,11 @@
 //                       繁→英 and 繁→日 rows of the same sense. A word they lack
 //                       comes from the Chinese Wiktionary (简) or CC-CEDICT
 //                       (英). 简→日 waits until every sense is in Japanese)
-//   日→英              (JMdict)
+//   日→日 · 日→英 · 日→繁 · 日→简 (JMdict's words and senses, common words first:
+//                       lib/jmdict_senses.mjs; 英 = its glosses, the others =
+//                       our own definitions, equivalents and examples:
+//                       lib/ja_senses.mjs. A sense with no row of ours yet
+//                       shows JMdict's English glosses)
 //   英→英              (English Wiktionary via kaikki.org; cut into shards of at
 //                       most 3 MB, one manifest item per shard with a `shard`
 //                       field: lib/english_packs.mjs, lib/shard_key.mjs)
@@ -41,7 +45,9 @@
 //     tool/dictionary/data/zh_wiktionary_hans.tsv (update_hans_glosses.mjs).
 //   • 繁 universe = 教育部 簡編本 ∪ 成語典; 简→英 universe = our rows ∪
 //     CC-CEDICT simp; 简→简 universe = our rows ∪ the Wiktionary file;
-//     简→日 universe = our rows; ja = JMdict.
+//     简→日 universe = our rows; ja = JMdict, for all four packs.
+//   • 日 words are ordered by JMdict's own marks and the FrequencyWords list,
+//     because the app shows the first of the words that share a spelling.
 //   • 繁 reading = 教育部 注音 + 漢語拼音 (verbatim). 简 reading = CC-CEDICT 大陸
 //     拼音 (numbered, verbatim — accented formatting is a deferred ticket).
 //
@@ -68,6 +74,9 @@ import {
     toTranslatedHansPackWords,
 } from './lib/hans_pack_words.mjs';
 import { HANS_NAME, readHansFile } from './lib/hans_senses.mjs';
+import { toJaPackWords } from './lib/ja_pack_words.mjs';
+import { readJaFile } from './lib/ja_senses.mjs';
+import { listRankedWords } from './lib/jmdict_senses.mjs';
 import { mergeIdiomWords, removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
@@ -77,7 +86,7 @@ import {
 import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
-    loadCedict, loadIdioms, loadJmdict, loadMoedict,
+    loadCedict, loadIdioms, loadJaFrequency, loadJmdictEntries, loadMoedict,
 } from './lib/sources.mjs';
 import { findPackSources } from './lib/pack_sources.mjs';
 
@@ -94,7 +103,7 @@ const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // → a tight floor pins the idiom UNION (a dropped-idiom regression falls to ~45k).
 // 简→简 and 简→日 read committed files, so their counts only move with those.
 // 简→英 is CC-CEDICT and our own words: under its floor, ours are missing.
-// The CC-CEDICT-bound packs (繁→英, 简→英, ja) get looser
+// The packs bound to CC-CEDICT (繁→英, 简→英) and JMdict (日) get looser
 // floors that tolerate an upstream refresh while still catching an empty /
 // half-built pack.
 const MIN_ROWS = {
@@ -104,7 +113,10 @@ const MIN_ROWS = {
     'zh-Hans-zh-Hans': 70000,
     'zh-Hans-en': 130000,
     'zh-Hans-ja': 45000,
-    'ja-en': 100000,
+    'ja-en': 300000,
+    'ja-ja': 300000,
+    'ja-zh-Hant': 300000,
+    'ja-zh-Hans': 300000,
 };
 
 // 成語典 reading blank-rate ceiling (fail-closed). A 本調 whose syllable count ≠
@@ -252,17 +264,43 @@ const loadHansWords = (words, posRows, cedict) => {
     return packs;
 };
 
+// The words of the 日 packs: Map(glossLang → words). A row whose key no JMdict
+// sense has any more is only counted: JMdict changes every day, and the sense
+// it was written for is on the worklist of write_ja_senses.mjs again.
+const loadJaWords = () => {
+    const entries = loadJmdictEntries();
+    const words = listRankedWords(entries, loadJaFrequency());
+    const keys = new Set(entries.flatMap((entry) => entry.senses.map((sense) => sense.key)));
+    log(`    ${entries.length} entries, ${words.length} words, ${keys.size} senses`);
+    const readRows = (name) => {
+        const rows = readJaFile(name);
+        const matched = [...rows.keys()].filter((key) => keys.has(key)).length;
+        log(`    ${name}: ${matched} of ${keys.size} senses have our row; ${rows.size - matched} rows match no sense`);
+        return rows;
+    };
+    const examples = readRows('ja');
+    const rowsByLang = new Map([
+        ['en', new Map()], ['ja', examples], ['zh-Hant', readRows('ja-zh-Hant')], ['zh-Hans', readRows('ja-zh-Hans')],
+    ]);
+    return new Map([...rowsByLang].map(([glossLang, rows]) => [
+        glossLang, toJaPackWords({ words, glossLang, rows, examples }),
+    ]));
+};
+
 // Build every CJK pack's words from the parsed sources. Returns
 // Map<packKey, { sourceLang, glossLang, words }> in the shape of
 // pack_schema.mjs. Rows from the older sources ({ surface, readingZhuyin,
 // readingPinyin, glosses }) go through cjk_pack_words.mjs; the 教育部 words
 // through moe_pack_words.mjs.
-const assemblePacks = ({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGlosses }) => {
+const assemblePacks = ({ moedict, moe, idioms, cedict, jaWords, hansWords, hansGlosses }) => {
     const packs = new Map();
     const addWords = (sourceLang, glossLang, words) => {
         const key = packKey(sourceLang, glossLang);
         const pack = packs.get(key) ?? { sourceLang, glossLang, words: [] };
-        pack.words.push(...words);
+        // One by one: a 日 pack has more words than a call may have arguments.
+        for (const word of words) {
+            pack.words.push(word);
+        }
         packs.set(key, pack);
     };
     const add = (sourceLang, glossLang, record) => addWords(
@@ -345,9 +383,9 @@ const assemblePacks = ({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGl
         addHansFiller('zh-Hans', record);
     }
 
-    // ja-source pack — JMdict surfaces; reading = かな ('|'-joined) in the pinyin slot.
-    for (const { surface, kana, glosses } of jmdict) {
-        add('ja', 'en', { surface, readingZhuyin: '', readingPinyin: kana, glosses });
+    // 日 — the same words and senses in every gloss language.
+    for (const [glossLang, words] of jaWords) {
+        addWords('ja', glossLang, words);
     }
 
     return packs;
@@ -383,23 +421,29 @@ const main = async () => {
     log('--- NovelGlide 简 senses');
     const hansWords = loadHansWords(moe.words, moe.posRows, cedict);
 
-    log('--- JMdict');
-    const jmdict = loadJmdict();
-    log(`    ${jmdict.length} surface rows`);
+    log('--- JMdict and NovelGlide 日 senses');
+    const jaWords = loadJaWords();
 
     log('--- Chinese Wiktionary (简→简 words we have no row for, committed file)');
     const hansGlosses = readHansGlosses();
     log(`    ${hansGlosses.length} senses`);
 
     // Assemble + write each pack; collect manifest rows.
-    const packs = assemblePacks({ moedict, moe, idioms, cedict, jmdict, hansWords, hansGlosses });
+    const packs = assemblePacks({ moedict, moe, idioms, cedict, jaWords, hansWords, hansGlosses });
     rmSync(OUT_DIR, { recursive: true, force: true });
     mkdirSync(OUT_DIR, { recursive: true });
 
     const manifest = [];
     for (const [key, { sourceLang, glossLang, words }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
         const dbPath = resolve(OUT_DIR, `${key}.db`);
-        createPackDb(dbPath, { meta: { format: PACK_FORMAT, pair: key }, words });
+        createPackDb(dbPath, {
+            meta: { format: PACK_FORMAT, pair: key },
+            words,
+            // The spellings of a Japanese word are words of their own.
+            sharesSenses: sourceLang === 'ja',
+            // 日→英 is mostly English, which UTF-16 would make larger.
+            isCjkText: sourceLang === 'ja' && glossLang !== 'en',
+        });
 
         const rows = countPackRows(dbPath).words;
         const sizeBytes = statSync(dbPath).size;
