@@ -83,10 +83,9 @@ Wiktionary already gives, before a language is written: a model is used for a
 language only at 95% correct. A row becomes `reviewed` only after a person
 has checked it.
 
-Equivalents that aren't ready are sorted into two folders beside
-`data/translations/`, which the build doesn't read. `data/unreviewed/<pair>.tsv`
-holds the rows waiting for review, and `data/rejected/<pair>.tsv` the rows that
-failed it and need a rewrite. A row moves to `data/translations/` once it passes.
+`tool/dictionary/data/rejected/<pair>.tsv` holds the rows that failed their review
+and need a rewrite. The build doesn't read them. A row moves to
+`data/translations/` once it passes.
 
 ## Signing tool
 
