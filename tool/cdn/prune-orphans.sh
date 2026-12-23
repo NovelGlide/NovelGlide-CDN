@@ -119,7 +119,7 @@ KEYS="$(aws s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix "$FOLDER" \
           --endpoint-url "$R2_ENDPOINT" --query 'Contents[].Key' --output text 2>/dev/null)"
 [ "$KEYS" != "None" ] || KEYS=""
 
-orphans=0; kept=0
+orphans=0; kept=0; failed=0
 for key in $KEYS; do
   case "$key" in *"$SUFFIX") ;; *) continue ;; esac   # only content-addressed blobs
   # At a bucket's root, only the root is the folder: never a key in a subfolder.
@@ -130,9 +130,10 @@ for key in $KEYS; do
   fi
   orphans=$((orphans + 1))
   if [ "$COMMIT" -eq 1 ]; then
-    if aws s3 rm "s3://$R2_BUCKET/$key" --endpoint-url "$R2_ENDPOINT" --no-progress; then
+    if aws s3 rm "s3://$R2_BUCKET/$key" --endpoint-url "$R2_ENDPOINT" --only-show-errors; then
       echo "  deleted: $key"
     else
+      failed=$((failed + 1))
       echo "::warning::failed to delete $key"
     fi
   else
@@ -140,5 +141,9 @@ for key in $KEYS; do
   fi
 done
 
-verb="would prune"; [ "$COMMIT" -eq 1 ] && verb="pruned"
-echo "prune: $NAMESPACE — kept $kept, $verb $orphans orphan(s)$([ "$COMMIT" -eq 1 ] || echo ' (dry-run; pass --commit to delete)')"
+if [ "$COMMIT" -eq 0 ]; then
+  echo "prune: $NAMESPACE — kept $kept, would prune $orphans orphan(s) (dry-run; pass --commit to delete)"
+  exit 0
+fi
+echo "prune: $NAMESPACE — kept $kept, pruned $((orphans - failed)) of $orphans orphan(s)"
+[ "$failed" -eq 0 ] || die "$failed orphan(s) could not be deleted"
