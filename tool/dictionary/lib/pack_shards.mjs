@@ -45,14 +45,15 @@ const MAX_ATTEMPTS = 6;
 const log = (msg) => console.error(msg);
 const toMegabytes = (size) => (size / 1024 / 1024).toFixed(2);
 const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
-const countBytes = (text) => Buffer.byteLength(text, 'utf8');
+// A sense lists only the columns it has, as createPackDb allows.
+const countBytes = (text) => Buffer.byteLength(text ?? '', 'utf8');
 const sumSizes = (list, sizeOf) => list.reduce((sum, item) => sum + sizeOf(item), 0);
 
 // Roughly what a word's rows take in the file.
 const estimateWordSize = (word) => 24 + countBytes(word.headword) * 2
     + sumSizes(word.readings, (reading) => countBytes(reading.text))
     + sumSizes(word.senses, (sense) => 30 + countBytes(sense.pos) + countBytes(sense.definition)
-        + sumSizes(sense.examples, countBytes)
+        + sumSizes(sense.examples ?? [], countBytes)
         + sumSizes(sense.translation ?? [], (text) => countBytes(text) + 1));
 
 // The same for a row of two texts, a form or a phrase.

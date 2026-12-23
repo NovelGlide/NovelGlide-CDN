@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
 import { test } from 'node:test';
 
+import { toCjkPackWords } from '../lib/cjk_pack_words.mjs';
 import { buildPackShards } from '../lib/pack_shards.mjs';
 import { SQLITE3 } from '../lib/schema.mjs';
 import { findShard, toHashKey, toSpellingKey } from '../lib/shard_key.mjs';
@@ -93,4 +94,13 @@ test('the meta table holds the format, what the caller adds, the pair and the sh
 test('a pack with fewer rows than its floor fails the build', () => withOutDir((outDir) => {
     assert.throws(() => build(outDir, WORDS, { minRows: { words: WORDS.length + 1 } }), /300 words < floor 301/);
     assert.equal(build(outDir, WORDS, { minRows: { words: WORDS.length } }).totals.words, WORDS.length);
+}));
+
+test('a word from any source is cut, though its senses have only some columns', () => withOutDir((outDir) => {
+    const words = [
+        ...toCjkPackWords('zh-Hant', 'zh-Hant', [{ surface: '書', readingZhuyin: 'ㄕㄨ', readingPinyin: 'shū', glosses: '著作' }]),
+        ...toCjkPackWords('zh-Hant', 'en', [{ surface: '圖', readingZhuyin: '', readingPinyin: '', glosses: 'picture' }]),
+    ];
+    const { totals } = build(outDir, words);
+    assert.deepEqual([totals.words, totals.senses], [2, 2]);
 }));
