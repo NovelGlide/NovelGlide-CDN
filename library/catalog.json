@@ -41,31 +41,38 @@
   "categories": [
     {
       "id": "short-stories",
-      "label": { "ja": "短編小説", "zh-Hant": "短篇小說", "zh-Hans": "短篇小说", "en": "Short Stories" }
+      "label": { "ja": "短編小説", "zh-Hant": "短篇小說", "zh-Hans": "短篇小说", "en": "Short Stories" },
+      "photo": { "author": "Ben White", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Open_book_(Unsplash).jpg" }
     },
     {
       "id": "novels",
-      "label": { "ja": "長編小説", "zh-Hant": "長篇小說", "zh-Hans": "长篇小说", "en": "Novels" }
+      "label": { "ja": "長編小説", "zh-Hant": "長篇小說", "zh-Hans": "长篇小说", "en": "Novels" },
+      "photo": { "author": "Eli Francis", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Old_books_(Unsplash).jpg" }
     },
     {
       "id": "childrens",
-      "label": { "ja": "童話", "zh-Hant": "童話", "zh-Hans": "童话", "en": "Children's" }
+      "label": { "ja": "童話", "zh-Hant": "童話", "zh-Hans": "童话", "en": "Children's" },
+      "photo": { "author": "Sven Scheuermeier", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Balloons_over_Bagan_(Unsplash).jpg" }
     },
     {
       "id": "mystery",
-      "label": { "ja": "推理", "zh-Hant": "推理", "zh-Hans": "推理", "en": "Mystery" }
+      "label": { "ja": "推理", "zh-Hant": "推理", "zh-Hans": "推理", "en": "Mystery" },
+      "photo": { "author": "W.carter", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Trees_around_Brastad_soccer_arena_in_fog_(4).jpg" }
     },
     {
       "id": "essays",
-      "label": { "ja": "随筆", "zh-Hant": "散文", "zh-Hans": "散文", "en": "Essays" }
+      "label": { "ja": "随筆", "zh-Hant": "散文", "zh-Hans": "散文", "en": "Essays" },
+      "photo": { "author": "Aaron Burden", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Fountain_pen_on_a_journal_(Unsplash).jpg" }
     },
     {
       "id": "poetry",
-      "label": { "ja": "詩", "zh-Hant": "詩詞", "zh-Hans": "诗词", "en": "Poetry" }
+      "label": { "ja": "詩", "zh-Hant": "詩詞", "zh-Hans": "诗词", "en": "Poetry" },
+      "photo": { "author": "Simon Launay", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Cherry_Blossom_(Unsplash).jpg" }
     },
     {
       "id": "classics",
-      "label": { "ja": "古典", "zh-Hant": "古典小說", "zh-Hans": "古典小说", "en": "Classics" }
+      "label": { "ja": "古典", "zh-Hant": "古典小說", "zh-Hans": "古典小说", "en": "Classics" },
+      "photo": { "author": "Ch. Maderthoner", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:Old_Books_02.JPG" }
     }
   ],
   "authors": {

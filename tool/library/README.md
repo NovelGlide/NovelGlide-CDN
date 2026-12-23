@@ -55,6 +55,16 @@ presumed dead; 17 U.S.C. 302(e)).
 A book with `"starter": true` is listed first and in `opds/<lang>/starter.xml`.
 `categories` are OPDS facets; their labels are in `categories`.
 
+## Category photos
+
+The app shows a category's photo behind its name. To add or replace one, save
+it as `library/categories/<id>.jpg` (720 × 288, its subject on the right: the
+name covers the left) and give the category a `photo` in `library/catalog.json`
+with its `author`, its `licence` and the page it came from (`source`). The
+build takes only `CC0-1.0`, because the photos are served worldwide without a
+credit. A category without a photo shows its plain colour. The feeds give the
+address in the facet link's `ng:image` (namespace `urn:novelglide:library`).
+
 ## Output
 
 ```
@@ -65,6 +75,7 @@ dist/opds/<lang>/category/<id>.xml   one list per category (facet)
 dist/opds/<lang>/author/<id>.xml     one list per author (facet)
 dist/books/<lang>/<id>.epub
 dist/covers/<lang>/<id>.jpg
+dist/categories/<id>.jpg             the categories' photos
 dist/search/<lang>.json              what the Worker searches
 dist/library.json                    build report (not uploaded)
 ```

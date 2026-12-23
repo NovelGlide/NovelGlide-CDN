@@ -17,10 +17,11 @@ const LANGUAGE_PATTERN = LANGUAGES.join('|');
 const FEED = new RegExp(`^opds/(?:index|(?:${LANGUAGE_PATTERN})/(?:[a-z0-9]+(?:-[a-z0-9]+)*/)?[a-z0-9]+(?:-[a-z0-9]+)*)\\.xml$`);
 const BOOK = new RegExp(`^books/(${LANGUAGE_PATTERN})/([a-z0-9]+(?:-[a-z0-9]+)*)\\.epub$`);
 const COVER = new RegExp(`^covers/(?:${LANGUAGE_PATTERN})/[a-z0-9]+(?:-[a-z0-9]+)*\\.jpg$`);
+const CATEGORY_PHOTO = /^categories\/[a-z0-9]+(?:-[a-z0-9]+)*\.jpg$/;
 const SEARCH = new RegExp(`^opds/(${LANGUAGE_PATTERN})/search$`);
 
 const FEED_TYPE = 'application/atom+xml;profile=opds-catalog;charset=utf-8';
-// Feeds change when the library is rebuilt; books and covers rarely do.
+// Feeds change when the library is rebuilt; books, covers and photos rarely do.
 const FEED_MAX_AGE = 10 * 60;
 const FILE_MAX_AGE = 24 * 60 * 60;
 
@@ -39,6 +40,9 @@ export class RouteFinder {
         }
         if (COVER.test(path)) {
             return new FileRoute(RouteKind.Cover, path, 'image/jpeg', FILE_MAX_AGE);
+        }
+        if (CATEGORY_PHOTO.test(path)) {
+            return new FileRoute(RouteKind.CategoryPhoto, path, 'image/jpeg', FILE_MAX_AGE);
         }
         const search = SEARCH.exec(path);
         if (search) {
