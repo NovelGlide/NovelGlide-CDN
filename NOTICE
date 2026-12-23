@@ -72,6 +72,10 @@ not apply to it.
     Ebooks does not have; its licence and every mention of its name are
     removed, as its licence requires for a changed text.
 
+* Category photos (library/categories/*.jpg) -- from Wikimedia Commons, each
+  dedicated to the public domain by its author (CC0 1.0) and cropped here.
+  library/catalog.json names the author and the source page of each one.
+
 * OpenCC (https://github.com/BYVoid/OpenCC) -- Apache License 2.0. Used at
   build time only, to convert the Chinese books' script and the Chinese
   Wiktionary definitions to Simplified Chinese.

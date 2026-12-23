@@ -9,6 +9,7 @@
 //
 //   dist/books/<lang>/<id>.epub
 //   dist/covers/<lang>/<id>.jpg
+//   dist/categories/<id>.jpg    the categories' photos, from library/categories/
 //   dist/opds/…                 (see lib/opds.mjs)
 //   dist/search/<lang>.json
 //   dist/library.json           what was built, from which source revision
@@ -17,7 +18,7 @@
 //
 // Needs opencc (Chinese books) and Chromium for Playwright (covers).
 // =============================================================================
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
@@ -156,10 +157,21 @@ class LibraryBuild {
         } finally {
             await context.covers.closeAsync();
         }
+        this.copyCategoryPhotos(options, catalog);
         this.writeOutput(options.out, 'opds/index.xml', opdsWriter.writeRootFeed({ catalog, languages, updated }));
         this.writeOutput(options.out, 'library.json', `${JSON.stringify(context.report, null, 2)}\n`);
         const total = context.report.books.reduce((sum, book) => sum + book.epubBytes, 0);
         console.log(`${context.report.books.length} books, ${(total / 1024 / 1024).toFixed(1)} MB of EPUB in ${options.out}`);
+    }
+
+    // A photo the catalog names but the repository lacks fails the build.
+    copyCategoryPhotos(options, catalog) {
+        for (const { id } of catalog.categories.filter((category) => category.photo)) {
+            const path = opdsWriter.toCategoryPhotoPath(id);
+            const target = join(options.out, path);
+            mkdirSync(dirname(target), { recursive: true });
+            copyFileSync(join(dirname(options.catalog), path), target);
+        }
     }
 
     // Builds every book of one language, then its feeds and search index.

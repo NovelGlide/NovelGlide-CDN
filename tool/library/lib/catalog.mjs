@@ -20,6 +20,9 @@
 // is presumed to have died long enough ago (17 U.S.C. 302(e)).
 //
 // A book that fails any of them fails the build.
+//
+// A category's photo is served worldwide too, so it must be CC0 and name its
+// author and the page it came from.
 import { readFileSync } from 'node:fs';
 import { LibraryBuildError } from './library_build_error.mjs';
 
@@ -32,6 +35,7 @@ const LAST_US_PUBLICATION_YEAR = 1930;
 const LAST_URAA_SAFE_DEATH_YEAR = 1945;
 const LAST_PUBLICATION_YEAR_FOR_UNKNOWN_DEATH = 1905;
 const URAA_SAFE_COUNTRIES = Object.freeze(['JP', 'CN', 'TW']);
+const PHOTO_LICENCE = 'CC0-1.0';
 const LANGUAGE_STRINGS = Object.freeze(['title', 'subtitle', 'all', 'starter', 'categoryGroup', 'authorGroup', 'searchTitle']);
 
 export class LibraryCatalog {
@@ -103,6 +107,21 @@ export class LibraryCatalog {
             if (!category.label?.[language]) {
                 report(`no ${language} label`);
             }
+        }
+        if ('photo' in category) {
+            this.checkCategoryPhoto(category.photo, report);
+        }
+    }
+
+    checkCategoryPhoto(photo, report) {
+        if (photo?.licence !== PHOTO_LICENCE) {
+            report(`photo licence must be ${PHOTO_LICENCE}`);
+        }
+        if (!photo?.author) {
+            report('photo has no author');
+        }
+        if (!URL.canParse(photo?.source ?? '')) {
+            report('photo source must be the address of the page it came from');
         }
     }
 

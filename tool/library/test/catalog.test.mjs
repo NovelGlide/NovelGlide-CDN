@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { describe, it } from 'node:test';
 
 import { libraryCatalog } from '../lib/catalog.mjs';
@@ -26,6 +27,23 @@ describe('catalog', () => {
         for (const language of ['ja', 'zh-Hant', 'zh-Hans', 'en']) {
             assert.ok(libraryCatalog.listEditions(catalog, language).length > 0, language);
         }
+    });
+
+    it('every committed category photo has its file', () => {
+        for (const { id, photo } of libraryCatalog.readCatalog(CATALOG).categories) {
+            assert.ok(!photo || existsSync(new URL(`../../../library/categories/${id}.jpg`, import.meta.url)), id);
+        }
+    });
+
+    it('refuses a category photo that is not CC0 or does not say where it is from', () => {
+        const catalog = minimal();
+        catalog.categories[0].photo = { author: 'a', licence: 'CC0-1.0', source: 'https://example.org/a' };
+        assert.doesNotThrow(() => libraryCatalog.checkCatalog(catalog));
+        catalog.categories[0].photo = { licence: 'CC-BY-4.0', source: 'a page' };
+        assert.throws(
+            () => libraryCatalog.checkCatalog(catalog),
+            (error) => /photo licence must be CC0-1.0/.test(error.message) && /photo has no author/.test(error.message) && /photo source/.test(error.message),
+        );
     });
 
     it('accepts a minimal catalog', () => {
