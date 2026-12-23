@@ -1,13 +1,11 @@
 // =============================================================================
-// tool/dictionary/lib/english_packs.mjs
+// tool/dictionary/lib/english_wiktionary.mjs
 //
-// Builds the English packs from kaikki.org's English Wiktionary dump: English
-// → English, and English → 日 / 繁 / 简, which are the same words and senses
-// with an equivalent added to each sense that has one
-// (english_translations.mjs). Each pack is cut into shards of at most
-// 3 MB (see shard_key.mjs for the rule, shard_files.mjs for the build and
-// pack_schema.mjs for the file). Each shard is one manifest item with a `shard`
-// field; the app downloads only the shards a lookup needs.
+// Reads the words of the packs whose book language is English from kaikki.org's
+// English Wiktionary dump: English → English, and English → 日 / 繁 / 简, which
+// are the same words and senses with an equivalent added to each sense that has
+// one (english_translations.mjs). pack_shards.mjs writes them, as it does every
+// other pack.
 //
 // The equivalents from our own data files are checked first
 // (english_translation_checks.mjs): one that fails fails the build. A data
@@ -17,13 +15,6 @@
 // kaikki.org replaces the dump every week under the same address and keeps no
 // old ones, so the build uses the dump of the day and writes its
 // Last-Modified date and sha256 into every shard's meta table.
-//
-// What goes into which shard:
-//   • a word, its IPA and senses → the shard of its headword;
-//   • a form row (`went` → `go`) → the shard of the form;
-//   • a phrase row (`up` → `give up`) → the shard of the word.
-// So one lookup reads the shard of the tapped word first, and the shard of
-// the lemma or the phrase after it when that is another one.
 // =============================================================================
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -35,23 +26,15 @@ import { createInterface } from 'node:readline';
 import { createGunzip } from 'node:zlib';
 
 import { fillUsIpa, loadCmudict } from './cmudict.mjs';
-import { PACK_FORMAT } from './pack_schema.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
 import { checkTranslationRows, isHantWordAccepted } from './english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './english_translations.mjs';
 import { findPackSources } from './pack_sources.mjs';
-import { buildShardFiles } from './shard_files.mjs';
-import { toShardKey } from './shard_key.mjs';
 
 const DUMP_URL = 'https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz';
 const MAX_DUMP_GZ_BYTES = 2 * 1024 * 1024 * 1024;
 
-// Floors for the whole pair: a parse that silently loses most of the dump
-// fails the build. Measured 2026-12: 618k words, 811k senses.
-export const ENGLISH_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
-
 const log = (msg) => console.error(msg);
-const bytes = (text) => Buffer.byteLength(text, 'utf8');
 
 export const fetchEnglishDump = (workDir) => {
     const dir = resolve(workDir, 'kaikki_en');
@@ -89,21 +72,6 @@ export const readDumpAsync = async (path) => {
     return { stats, ...collector.finish() };
 };
 
-// Every row as a plan item: its shard key and an estimate of its bytes.
-const toPlanItems = ({ words, forms, phrases }) => [
-    ...words.map((word) => ({
-        kind: 'word',
-        key: toShardKey(word.headword),
-        row: word,
-        size: 24 + bytes(word.headword) * 2 + bytes(word.ipaUs) + bytes(word.ipaUk) + bytes(word.ipaOther)
-            + word.senses.reduce((sum, s) => sum + 30 + bytes(s.pos) + bytes(s.definition)
-                + s.examples.reduce((n, e) => n + bytes(e), 0)
-                + (s.translation ?? []).reduce((n, t) => n + bytes(t) + 1, 0), 0),
-    })),
-    ...forms.map((row) => ({ kind: 'form', key: toShardKey(row.form), row, size: 12 + (bytes(row.form) + bytes(row.lemma)) * 2 })),
-    ...phrases.map((row) => ({ kind: 'phrase', key: toShardKey(row.word), row, size: 12 + (bytes(row.word) + bytes(row.phrase)) * 2 })),
-];
-
 // A parsed word in the pack's shape: its IPA as readings, US and UK first.
 export const toPackWord = (word) => ({
     headword: word.headword,
@@ -112,34 +80,6 @@ export const toPackWord = (word) => ({
     ].filter(([, text]) => text !== '').map(([kind, text]) => ({ kind, text })),
     senses: word.senses,
 });
-
-const toShardRows = (items) => ({
-    words: items.filter((i) => i.kind === 'word').map((i) => toPackWord(i.row)),
-    forms: items.filter((i) => i.kind === 'form').map((i) => i.row),
-    phrases: items.filter((i) => i.kind === 'phrase').map((i) => i.row),
-});
-
-// Builds the shards of `pair` from `parsed` into `outDir`; returns their
-// manifest items.
-const buildPairShards = ({ pair, parsed, meta, outDir, sources }) => {
-    const [sourceLang, ...gloss] = pair.split('-');
-    const { manifest, totals } = buildShardFiles({
-        pair,
-        sourceLang,
-        glossLang: gloss.join('-'),
-        items: toPlanItems(parsed),
-        toRows: toShardRows,
-        meta,
-        outDir,
-        sources,
-    });
-    for (const [key, floor] of Object.entries(ENGLISH_MIN_ROWS)) {
-        if (totals[key] < floor) {
-            throw new Error(`${pair}: ${totals[key]} ${key} < floor ${floor} (parse regression)`);
-        }
-    }
-    return manifest;
-};
 
 // The words of `pair`: every word and sense of `words`, each sense with the
 // equivalents it has in that pair. Returns the words, the sources the
@@ -168,10 +108,11 @@ export const addEquivalents = (pair, words, ownRows, isHantAccepted) => {
     return { words: withEquivalents, usedSources, sensesWithEquivalents, unmatched };
 };
 
-// Builds the English packs into `outDir` and returns their manifest items.
-// `checkContext` is what english_translation_checks.mjs needs: the script
-// character sets, the Taiwan terms and the 教育部 words.
-export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) => {
+// Yields the packs one by one, each as buildPackShards takes it: the words of
+// all four at once would not fit in memory. `checkContext` is what
+// english_translation_checks.mjs needs: the script character sets, the Taiwan
+// terms and the 教育部 words.
+export async function* readEnglishPacksAsync({ workDir, checkContext }) {
     log('--- English Wiktionary (kaikki.org)');
     const failures = [];
     const ownRowsByPair = new Map();
@@ -191,13 +132,19 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) 
     log(`    ${JSON.stringify(parsed.stats)}`);
     log(`    US IPA from CMUdict for ${fillUsIpa(parsed.words, loadCmudict(workDir))} words Wiktionary gives none`);
 
-    const meta = {
-        format: PACK_FORMAT,
-        source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
-        dump_last_modified: dump.lastModified,
-        dump_sha256: dump.sha256,
+    const shared = {
+        sourceLang: 'en',
+        forms: parsed.forms,
+        phrases: parsed.phrases,
+        meta: {
+            source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
+            dump_last_modified: dump.lastModified,
+            dump_sha256: dump.sha256,
+        },
     };
-    const manifest = buildPairShards({ pair: 'en-en', parsed, meta, outDir, sources: findPackSources('en-en') });
+    yield {
+        ...shared, pair: 'en-en', glossLang: 'en', words: parsed.words.map(toPackWord), sources: findPackSources('en-en'),
+    };
 
     const isHantAccepted = (word) => isHantWordAccepted(word, checkContext.moeWords, checkContext);
     for (const pair of TRANSLATION_PAIRS) {
@@ -207,13 +154,12 @@ export const buildEnglishPacksAsync = async ({ workDir, outDir, checkContext }) 
         for (const row of added.unmatched) {
             log(`    ${pair}: data row matches no sense, move or delete it: ${row.headword} (${row.pos}, ${row.key})`);
         }
-        manifest.push(...buildPairShards({
+        yield {
+            ...shared,
             pair,
-            parsed: { ...parsed, words: added.words },
-            meta,
-            outDir,
+            glossLang: pair.slice('en-'.length),
+            words: added.words.map(toPackWord),
             sources: findPackSources(pair, added.usedSources),
-        }));
+        };
     }
-    return manifest;
-};
+}

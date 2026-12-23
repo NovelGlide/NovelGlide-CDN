@@ -5,14 +5,16 @@
 // The app runs the same rule, so the two must agree; the shared cases are in
 // tool/dictionary/data/shard_key_corpus.json, which the app's tests read too.
 //
-// The key of an English word (toShardKey): Unicode NFKD, combining marks dropped, lower-cased, every
-// character that is not a–z replaced by `_`, then padded with `_` to
-// KEY_LENGTH characters (cut there if longer).
+// The rule goes by the source language (findKeyRule). An English word is keyed
+// by its spelling (toSpellingKey): Unicode NFKD, combining marks dropped,
+// lower-cased, every character that is not a–z replaced by `_`, then padded
+// with `_` to KEY_LENGTH characters (cut there if longer).
 //
 //   Éclair  → eclai          s       → s____
 //   don't   → don_t          12th    → __th_
 //
-// The key of a Chinese or Japanese word (toHashKey) comes from a hash: SHA-256
+// A word of any other language, Chinese and Japanese today, is keyed by its
+// hash (toHashKey): SHA-256
 // of the word in lower case (UTF-8), its first four bytes as a big-endian
 // number, modulo 26^KEY_LENGTH, written in base 26 with the digits a–z, the
 // highest first. Words by first character would make very uneven shards. Lower
@@ -28,10 +30,10 @@
 import { createHash } from 'node:crypto';
 
 export const KEY_LENGTH = 5;
-export const KEY_ALPHABET = '_abcdefghijklmnopqrstuvwxyz';
+export const SPELLING_KEY_ALPHABET = '_abcdefghijklmnopqrstuvwxyz';
 export const HASH_KEY_ALPHABET = 'abcdefghijklmnopqrstuvwxyz';
 
-export const toShardKey = (word) => {
+export const toSpellingKey = (word) => {
     const folded = word
         .normalize('NFKD')
         .replace(/\p{M}+/gu, '')
@@ -58,6 +60,12 @@ export const toHashKey = (word) => {
     return key;
 };
 
+// How the words of a source language get their shard key, and the characters a
+// key can start with.
+export const findKeyRule = (sourceLang) => (sourceLang === 'en'
+    ? { toKey: toSpellingKey, firstCharacters: SPELLING_KEY_ALPHABET }
+    : { toKey: toHashKey, firstCharacters: HASH_KEY_ALPHABET });
+
 // The name of the shard `key` belongs to: the longest name that prefixes it.
 export const findShard = (key, names) => {
     let best = null;
@@ -81,7 +89,7 @@ export const findShard = (key, names) => {
 // name left empty is dropped). A name
 // KEY_LENGTH long is never cut, and the caller's size check decides. Returns a
 // Map of name → items, sorted by name.
-export const planShards = (items, sizeOf, budget, firstCharacters = KEY_ALPHABET) => {
+export const planShards = (items, sizeOf, budget, firstCharacters) => {
     const shards = new Map();
     const total = (group) => group.reduce((sum, item) => sum + sizeOf(item), 0);
     const cut = (name, group) => {

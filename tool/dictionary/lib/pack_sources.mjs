@@ -53,7 +53,13 @@ const SOURCES = new Map([
     ['zh-Hans-en', [NOVELGLIDE, CC_CEDICT]],
     ['zh-Hans-zh-Hans', [NOVELGLIDE, WIKTIONARY, CC_CEDICT]],
     ['zh-Hans-ja', [NOVELGLIDE, CC_CEDICT]],
-    ['ja-en', [JMDICT]],
+    // JMdict gives every 日 pack its words, readings and senses, and its
+    // English glosses where a sense has no text of ours yet. The examples are
+    // ours in 日→英 too.
+    ['ja-en', [JMDICT, NOVELGLIDE]],
+    ['ja-ja', [JMDICT, NOVELGLIDE]],
+    ['ja-zh-Hant', [JMDICT, NOVELGLIDE]],
+    ['ja-zh-Hans', [JMDICT, NOVELGLIDE]],
     ['en-en', [WIKTIONARY, CMUDICT]],
 ]);
 

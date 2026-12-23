@@ -39,6 +39,43 @@ test('a shard holds its words with senses, forms and phrases, and each table has
     }
 });
 
+test('a pack that shares senses, or is stored as UTF-16, answers the same questions', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'pack-'));
+    try {
+        const bridge = { pos: '名詞', definition: '川を渡る\n\nもの。', examples: ['橋を渡る。'], key: 'aaaaaaaaaaaa', translation: ['橋', '橋梁'] };
+        const words = [['橋', 'はし'], ['梁', 'はし'], ['橋', 'きょう']].map(([headword, text], i) => ({
+            headword, readings: [{ kind: 'kana', text }], senses: i === 2 ? [{ definition: '脳の一部。' }, bridge] : [bridge],
+        }));
+        const lookUp = (name, options) => {
+            const db = join(dir, name);
+            createPackDb(db, { meta: { format: '3' }, words, ...options });
+            const query = (sql) => execFileSync(SQLITE3, [db, sql]).toString();
+            return {
+                counts: countPackRows(db),
+                found: [
+                    query("SELECT id, headword FROM words WHERE headword = '橋' ORDER BY id;"),
+                    query('SELECT word_id, kind, text FROM readings WHERE word_id = 3 ORDER BY ord;'),
+                    query('SELECT word_id, pos, definition, examples, sense_key, translation FROM senses WHERE word_id = 3 ORDER BY ord;'),
+                ],
+                encoding: query('PRAGMA encoding;').trim(),
+                texts: options.sharesSenses ? query('SELECT count(*) FROM sense_texts;').trim() : '',
+            };
+        };
+        const plain = lookUp('plain.db', {});
+        const shared = lookUp('shared.db', { sharesSenses: true });
+        const utf16 = lookUp('utf16.db', { sharesSenses: true, isCjkText: true });
+        assert.match(plain.found[2], /川を渡る\n\nもの。/);
+        for (const pack of [shared, utf16]) {
+            assert.deepEqual(pack.found, plain.found);
+            assert.deepEqual(pack.counts, plain.counts);
+            assert.equal(pack.texts, '2');
+        }
+        assert.deepEqual([plain, shared, utf16].map((pack) => pack.encoding), ['UTF-8', 'UTF-8', 'UTF-16le']);
+    } finally {
+        rmSync(dir, { recursive: true, force: true });
+    }
+});
+
 test('an empty table is created and left empty', () => {
     const dir = mkdtempSync(join(tmpdir(), 'en-shard-'));
     const db = join(dir, 'x.db');

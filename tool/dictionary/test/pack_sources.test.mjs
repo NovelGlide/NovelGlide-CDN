@@ -3,7 +3,10 @@ import { test } from 'node:test';
 
 import { findPackSources } from '../lib/pack_sources.mjs';
 
-const PACKS = ['zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'zh-Hans-ja', 'ja-en', 'en-en'];
+const PACKS = [
+    'zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'zh-Hans-ja', 'ja-ja', 'ja-en',
+    'ja-zh-Hant', 'ja-zh-Hans', 'en-en',
+];
 
 test('every pack the build makes lists its sources, each with a name, a licence and an https url', () => {
     for (const key of PACKS) {
@@ -42,6 +45,12 @@ test('an English → 日 / 繁 / 简 pack lists Wiktionary and CMUdict, then whe
         ['Wiktionary', 'CMUdict', 'JMdict', 'NovelGlide']);
     assert.deepEqual(names(findPackSources('en-zh-Hans', ['cc-cedict', 'ejdict'])), ['Wiktionary', 'CMUdict', 'CC-CEDICT', 'EJDict-hand']);
     assert.throws(() => findPackSources('en-zh-Hant', ['somewhere']), /somewhere/);
+});
+
+test('every 日 pack lists JMdict, then our own text', () => {
+    for (const key of PACKS.filter((pack) => pack.startsWith('ja-'))) {
+        assert.deepEqual(findPackSources(key).map((s) => s.name), ['JMdict', 'NovelGlide'], key);
+    }
 });
 
 test('a translated 繁 pack lists 教育部, then the translations\' source', () => {
