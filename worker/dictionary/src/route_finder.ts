@@ -5,8 +5,8 @@
 //   /manifest.json        the packs on offer, rewritten on each publish
 //   /<pair>.<sha256>.db   a pack, named after its content, never changed
 //   /<pair>.<shard>.<sha256>.db
-//                         one shard of a pack; a shard is one to five of a–z
-//                         and _
+//                         one shard of a pack cut by headword (the English
+//                         packs); a shard is one to five of a–z and _
 //
 // A pair is two language tags, such as zh-Hant-en or ja-en.
 import { DictionaryRoute } from './dictionary_route.ts';
