@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { addEquivalents, toPackWord } from '../lib/english_packs.mjs';
+import { addEquivalents, toPackWord } from '../lib/english_wiktionary.mjs';
 
 const words = [
     {

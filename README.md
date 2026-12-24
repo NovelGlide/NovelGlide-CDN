@@ -32,11 +32,15 @@ bucket that only the dictionary Worker reads, and it serves them only to app
 builds that pass App Check. The signed dictionary packs already on the CDN stay
 there, unchanged, for the app versions that read them.
 
-The English pack is cut into shards of at most 3 MB by the first letters of
-the headword, so the app downloads only the shards a lookup needs. Each shard
-is one manifest item with a `shard` field naming its key prefix; the rule is in
-`tool/dictionary/lib/shard_key.mjs`, and `tool/dictionary/data/shard_key_corpus.json`
-holds the cases the app checks its own copy of the rule against.
+Every pack is cut into shards of at most 3 MB, so the app downloads only the
+shards a lookup needs. One builder writes every pair
+(`tool/dictionary/lib/pack_shards.mjs`); only the key differs: an English word's
+shard comes from its first letters, a Chinese or Japanese word's from its hash,
+which keeps the shards about the same size. Each shard is one manifest item with
+a `shard` field naming its key prefix; the rules are in
+`tool/dictionary/lib/shard_key.mjs`, and
+`tool/dictionary/data/shard_key_corpus.json` holds the cases the app checks its
+own copy of them against.
 
 Every manifest item also carries `sources`: the name, licence and licence
 page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`),

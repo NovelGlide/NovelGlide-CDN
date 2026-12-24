@@ -14,7 +14,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 
-import { fetchEnglishDump, readDumpAsync } from './english_packs.mjs';
+import { fetchEnglishDump, readDumpAsync } from './english_wiktionary.mjs';
 
 const FREQUENCY_COMMIT = '525f9b560de45753a5ea01069454e72e9aa541c6';
 const FREQUENCY_URL = `https://raw.githubusercontent.com/hermitdave/FrequencyWords/${FREQUENCY_COMMIT}/content/2018/en/en_50k.txt`;
