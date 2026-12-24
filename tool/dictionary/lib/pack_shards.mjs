@@ -21,9 +21,9 @@
 //
 // A shard's bytes depend only on its rows and on `meta`, so a shard nothing
 // changed in keeps its name in the next build and no device downloads it again.
-// That's why a pack whose sources are not dated in it (every Chinese and
-// Japanese one) puts no build or source date in `meta`. `estimateWordSize`
-// decides where a large shard is cut, so changing it renames published files.
+// That's why `meta` never holds a build or source date, nor a source file's
+// hash. `estimateWordSize` decides where a large shard is cut, so changing it
+// renames published files.
 // =============================================================================
 import { createHash } from 'node:crypto';
 import {

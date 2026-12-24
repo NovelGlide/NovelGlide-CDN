@@ -13,8 +13,9 @@
 // rewords definitions, and moving the row to the new sense is a person's job.
 //
 // kaikki.org replaces the dump every week under the same address and keeps no
-// old ones, so the build uses the dump of the day and writes its
-// Last-Modified date and sha256 into every shard's meta table.
+// old ones, so the build uses the dump of the day and logs its Last-Modified
+// date and sha256. Neither goes into a shard: they change every week, and would
+// rename every file, the ones whose words didn't change included.
 // =============================================================================
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -138,8 +139,6 @@ export async function* readEnglishPacksAsync({ workDir, checkContext }) {
         phrases: parsed.phrases,
         meta: {
             source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
-            dump_last_modified: dump.lastModified,
-            dump_sha256: dump.sha256,
         },
     };
     yield {
