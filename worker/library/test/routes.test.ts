@@ -29,6 +29,14 @@ describe('findRoute', () => {
         assert.equal(cover.contentType, 'image/jpeg');
     });
 
+    it("serves a category's photo", () => {
+        const photo = routeFinder.findRoute('/categories/short-stories.jpg');
+        assert.ok(photo instanceof FileRoute);
+        assert.equal(photo.kind, RouteKind.CategoryPhoto);
+        assert.equal(photo.key, 'categories/short-stories.jpg');
+        assert.equal(photo.contentType, 'image/jpeg');
+    });
+
     it('routes a search by language', () => {
         const route = routeFinder.findRoute('/opds/zh-Hant/search');
         assert.ok(route instanceof SearchRoute);
@@ -47,6 +55,8 @@ describe('findRoute', () => {
             '/books/ja/Rashomon.epub',
             '/opds/ja/a/b/c.xml',
             '/covers/ja/x.png',
+            '/categories/x.png',
+            '/categories/ja/x.jpg',
             '/opds/ja/search/extra',
         ]) {
             assert.equal(routeFinder.findRoute(path), null, path);

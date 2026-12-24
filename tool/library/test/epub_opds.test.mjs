@@ -87,7 +87,7 @@ const catalog = {
     languages: { ja: { title: 'NovelGlide 精選', subtitle: 's', all: 'すべて', starter: 'はじめて', categoryGroup: 'ジャンル', authorGroup: '作家', searchTitle: '検索結果' } },
     categories: [
         { id: 'short-stories', label: { ja: '短編小説' } },
-        { id: 'novels', label: { ja: '長編小説' } },
+        { id: 'novels', label: { ja: '長編小説' }, photo: { author: 'a', licence: 'CC0-1.0', source: 'https://example.org/a' } },
         { id: 'poetry', label: { ja: '詩' } },
     ],
     authors: { a: { name: { ja: '芥川龍之介' }, reading: 'あくたがわ', country: 'JP', died: 1927 }, b: { name: { ja: '夏目漱石' }, country: 'JP', died: 1916 } },
@@ -135,6 +135,13 @@ describe('OPDS feeds', () => {
         assert.doesNotMatch(category, /title="詩"/);
         assert.ok(files.has('opds/ja/author/a.xml'));
         assert.doesNotMatch(category, /こころ/);
+    });
+
+    it('gives the address of a category photo, and none for a category without one', () => {
+        const index = feeds().files.get('opds/ja/index.xml');
+        assert.match(index, /xmlns:ng="urn:novelglide:library"/);
+        assert.match(index, /title="長編小説" opds:facetGroup="ジャンル" thr:count="1" ng:image="{{LIBRARY_BASE}}\/categories\/novels.jpg"\/>/);
+        assert.match(index, /title="短編小説" opds:facetGroup="ジャンル" thr:count="1"\/>/);
     });
 
     it('pages long lists with rel="next" only', () => {

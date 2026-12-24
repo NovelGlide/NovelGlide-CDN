@@ -12,6 +12,8 @@
 //
 // Categories and authors are OPDS facets (opds:facetGroup, opds:activeFacet);
 // every list carries the same facets, with the one it shows marked active.
+// A category with a photo gives its address in the facet link's ng:image, an
+// extension attribute OPDS readers that don't know it pass over.
 // Each book has one open-access application/epub+zip link and its cover, plus
 // dc:language and dc:issued.
 //
@@ -27,6 +29,7 @@ export const PAGE_SIZE = 50;
 const ACQUISITION = 'application/atom+xml;profile=opds-catalog;kind=acquisition';
 const NAVIGATION = 'application/atom+xml;profile=opds-catalog;kind=navigation';
 const FACET = 'http://opds-spec.org/facet';
+const LIBRARY_NAMESPACE = 'urn:novelglide:library';
 const CATEGORY_SCHEME = 'urn:novelglide:library:category';
 const LANGUAGE_NAMES = Object.freeze({ ja: '日本語', 'zh-Hant': '正體中文', 'zh-Hans': '简体中文', en: 'English' });
 
@@ -37,6 +40,10 @@ export class OpdsWriter {
 
     toCoverPath(language, id) {
         return `covers/${language}/${id}.jpg`;
+    }
+
+    toCategoryPhotoPath(id) {
+        return `categories/${id}.jpg`;
     }
 
     toFeedPath(language, name) {
@@ -84,7 +91,7 @@ export class OpdsWriter {
     writeFeed({ id, title, updated, links, entries, language }) {
         return [
             '<?xml version="1.0" encoding="utf-8"?>',
-            `<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:thr="http://purl.org/syndication/thread/1.0" xml:lang="${language}">`,
+            `<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog" xmlns:thr="http://purl.org/syndication/thread/1.0" xmlns:ng="${LIBRARY_NAMESPACE}" xml:lang="${language}">`,
             `<id>${id}</id>`,
             `<title>${xhtmlWriter.escapeText(title)}</title>`,
             `<updated>${updated}</updated>`,
@@ -143,6 +150,7 @@ export class OpdsWriter {
                     strings.categoryGroup,
                     active === `category/${category.id}`,
                     editions.filter(({ book }) => book.categories.includes(category.id)).length,
+                    category.photo ? this.toUrl(this.toCategoryPhotoPath(category.id)) : null,
                 ),
             ),
             ...authors.map((author) =>
@@ -195,8 +203,8 @@ export class OpdsWriter {
         });
     }
 
-    writeFacet(href, title, group, active, count) {
-        return `<link rel="${FACET}" href="${xhtmlWriter.escapeAttribute(href)}" type="${ACQUISITION}" title="${xhtmlWriter.escapeAttribute(title)}" opds:facetGroup="${xhtmlWriter.escapeAttribute(group)}"${active ? ' opds:activeFacet="true"' : ''} thr:count="${count}"/>`;
+    writeFacet(href, title, group, active, count, image = null) {
+        return `<link rel="${FACET}" href="${xhtmlWriter.escapeAttribute(href)}" type="${ACQUISITION}" title="${xhtmlWriter.escapeAttribute(title)}" opds:facetGroup="${xhtmlWriter.escapeAttribute(group)}"${active ? ' opds:activeFacet="true"' : ''} thr:count="${count}"${image ? ` ng:image="${xhtmlWriter.escapeAttribute(image)}"` : ''}/>`;
     }
 
     paginate(list) {
