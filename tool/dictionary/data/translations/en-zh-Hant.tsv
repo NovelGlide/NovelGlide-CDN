@@ -157230,3 +157230,766 @@ antagonist	noun	3ae7414a4ceb	挑釁者、惹人反感的人	model:claude-opus-5-
 antagonist	noun	298c64413d92	拮抗劑	model:claude-opus-5-6	draft
 antagonist	noun	f092d4606d06	反派、對立角色	model:claude-opus-5-6	draft
 antagonist	noun	7637ca5419f6	拮抗肌	model:claude-opus-5-6	draft
+formaldehyde	noun	66b418d464f5	甲醛	model:claude-opus-5-6	draft
+myxomatosis	noun	a041e226fbd1	兔黏液瘤病	model:claude-opus-5-6	draft
+myxomatosis	noun	ef31b06b6106	黏液瘤病	model:claude-opus-5-6	draft
+moat	noun	3149cffeb029	護城河、壕溝	model:claude-opus-5-6	draft
+brine	noun	9fba11e22ab4	海、海水	model:claude-opus-5-6	draft
+brine	verb	6e04bd3e335c	用鹽水醃漬、鹽漬	model:claude-opus-5-6	draft
+cot	noun	2b664535e239	行軍床、摺疊床	model:claude-opus-5-6	draft
+bustier	noun	50e0443f9e79	馬甲上衣、無肩帶緊身上衣	model:claude-opus-5-6	draft
+deciduous	adj	9a5b93318adb	脫落性	model:claude-opus-5-6	draft
+deciduous	adj	3bdbe48445d2	落葉、落葉性	model:claude-opus-5-6	draft
+deciduous	adj	e9cf107ef1fc	短暫、轉瞬即逝	model:claude-opus-5-6	draft
+doppelganger	noun	d7cf2f22976b	邪惡分身、邪惡雙胞胎	model:claude-opus-5-6	draft
+doppelganger	noun	d52d24727174	變形怪	model:claude-opus-5-6	draft
+pretext	noun	33163bf4187d	藉口、託辭	model:claude-opus-5-6	draft
+honeycomb	noun	65d16c19d86b	蜂窩狀物	model:claude-opus-5-6	draft
+honeycomb	noun	f228aaf3a987	空間堆砌、蜂巢體	model:claude-opus-5-6	draft
+honeycomb	noun	cb8a6dbcbf7a	蜂巢狀紋理、蜂巢狀表面	model:claude-opus-5-6	draft
+honeycomb	noun	a19bf82257a4	蜂巢材料、蜂巢芯材	model:claude-opus-5-6	draft
+honeycomb	noun	3be5f8bcc29f	甜美的事物、美好的事物	model:claude-opus-5-6	draft
+honeycomb	noun	379b2c8ed0dd	蜂巢糖、蜂窩糖	model:claude-opus-5-6	draft
+honeycomb	verb	530a2705c9d8	使布滿孔洞、使千瘡百孔	model:claude-opus-5-6	draft
+honeycomb	verb	c1911b7b40b5	蛀空、鑽滿孔道	model:claude-opus-5-6	draft
+honeycomb	verb	662d7093d36b	飾以蜂巢圖案	model:claude-opus-5-6	draft
+honeycomb	verb	1b6df6d5d430	侵蝕、從內部削弱	model:claude-opus-5-6	draft
+honeycomb	verb	086fcdd036ec	飾以蜂巢狀裝飾	model:claude-opus-5-6	draft
+informatics	noun	d0f2078b39ec	資訊科學、電腦科學	model:claude-opus-5-6	draft
+ersatz	adj	9cf80f6c8d9f	代用、仿造	model:claude-opus-5-6	draft
+ersatz	noun	d64d06cab695	代用品、仿製品	model:claude-opus-5-6	draft
+tea cosy	noun	a830d6997928	茶壺保溫罩、茶壺套	model:claude-opus-5-6	draft
+puce	noun	94723d2d4143	紫褐色、暗紫紅色	model:claude-opus-5-6	draft
+puce	adj	e32c947fe81b	紫褐色、暗紫紅色	model:claude-opus-5-6	draft
+clitoris	noun	d4e55af9b8e6	陰蒂、陰核	model:claude-opus-5-6	draft
+great	adj	40c8d758a74e	重大、重要	model:claude-opus-5-6	draft
+lexeme	noun	35c4e184ddaa	詞位、語彙素	model:claude-opus-5-6	draft
+lexeme	noun	2181090c8164	詞形集合	model:claude-opus-5-6	draft
+lexeme	noun	555f438a7620	詞目、代表詞形	model:claude-opus-5-6	draft
+lexical	adj	1032c9fe2a57	詞彙	model:claude-opus-5-6	draft
+lexical	adj	3bc644bf33a7	辭典、辭典編纂	model:claude-opus-5-6	draft
+lexical	adj	4c5f90c6c39b	實詞、實義	model:claude-opus-5-6	draft
+lexical	adj	c4a88eb5d846	字典序、依字母順序	model:claude-opus-5-6	draft
+lounge	noun	4e2c1cf98c6c	酒廊、酒吧	model:claude-opus-5-6	draft
+dugong	noun	e4a43549eb26	儒艮科動物、儒艮	model:claude-opus-5-6	draft
+LARP	noun	5f6547172e73	實境角色扮演遊戲	model:claude-opus-5-6	draft
+LARP	noun	ac155228255f	裝腔作勢、妄想	model:claude-opus-5-6	draft
+LARP	noun	2b9bc221a2ce	假扮者、裝模作樣的人	model:claude-opus-5-6	draft
+LARP	verb	933f701dd6d8	假扮、裝模作樣、自欺	model:claude-opus-5-6	draft
+LARP	verb	c94a8d2d040c	作秀式挪用、膚淺模仿	model:claude-opus-5-6	draft
+biweekly	adj	a77db5f03b22	兩週一次、雙週	model:claude-opus-5-6	draft
+biweekly	adj	14b0c4f3dc1e	每週兩次、一週兩次	model:claude-opus-5-6	draft
+biweekly	adv	6e7ffd16f852	每兩週一次、每隔一週	model:claude-opus-5-6	draft
+biweekly	adv	f91616963690	每週兩次、一週兩次	model:claude-opus-5-6	draft
+biweekly	noun	418cee02d166	雙週刊	model:claude-opus-5-6	draft
+annual	noun	2d8f5a2146a0	一年生植物	model:claude-opus-5-6	draft
+bicentennial	adj	90fa918e5180	兩百週年	model:claude-opus-5-6	draft
+bicentennial	adj	4cd30e56b3b8	每兩百年一次	model:claude-opus-5-6	draft
+bicentennial	noun	a72d6d550d15	兩百週年、兩百週年紀念	model:claude-opus-5-6	draft
+carburetor	noun	c80176606fff	化油器	model:claude-opus-5-6	draft
+earthworm	noun	25274ec1ce15	蚯蚓	model:claude-opus-5-6	draft
+earthworm	noun	c493718db03e	卑鄙小人、卑躬屈膝的人	model:claude-opus-5-6	draft
+tea leaf	noun	1ab79fbc2c21	小偷、賊	model:claude-opus-5-6	draft
+Yorkshire pudding	noun	5cf5202f0196	約克夏布丁	model:claude-opus-5-6	draft
+toad in the hole	noun	06fc27e1e2d9	麵糊烤香腸、香腸約克夏布丁	model:claude-opus-5-6	draft
+toad in the hole	noun	31e2b9e453bb	吐司洞煎蛋	model:claude-opus-5-6	draft
+timbre	noun	787775422f90	音高、音調	model:claude-opus-5-6	draft
+timbre	noun	60cc3e1c4a98	盔飾、冠飾	model:claude-opus-5-6	draft
+Bengali	adj	57385ea7a9d8	孟加拉、孟加拉人	model:claude-opus-5-6	draft
+Cebuano	adj	f4d73aab6a83	宿霧語、宿霧人	model:claude-opus-5-6	draft
+Marathi	noun	3c6b0f60e004	馬拉地人、馬拉塔人	model:claude-opus-5-6	draft
+Marathi	adj	fe2e398a1f2e	馬拉地語、馬拉地人	model:claude-opus-5-6	draft
+Sinhalese	adj	f8c0bf80cdd1	僧伽羅人、僧伽羅語	model:claude-opus-5-6	draft
+Sinhalese	noun	a426c25b9640	僧伽羅人	model:claude-opus-5-6	draft
+Sinhalese	noun	d75e6965acc6	僧伽羅語	model:claude-opus-5-6	draft
+local	noun	a7d5ff9600a0	當地人、本地人	model:claude-opus-5-6	draft
+duststorm	noun	467c26c09ecd	沙塵暴、塵暴	model:claude-opus-5-6	draft
+accounting cost	noun	7914e6bbe57b	會計成本	model:claude-opus-5-6	draft
+ecologist	noun	23850acf2fd3	生態學家	model:claude-opus-5-6	draft
+ecologist	noun	f33e3ee38c17	環保人士、環保主義者	model:claude-opus-5-6	draft
+ellipsis	noun	d5a7f700f830	省略、省略法	model:claude-opus-5-6	draft
+ellipsis	noun	42bb17834b4b	省略、省略手法	model:claude-opus-5-6	draft
+formula	noun	895d340818cd	化學式	model:claude-opus-5-6	draft
+stratum	noun	eb05c29483eb	層	model:claude-opus-5-6	draft
+stratum	noun	cc46a4f894d3	地層、岩層	model:claude-opus-5-6	draft
+stratum	noun	29ed52aaba8e	大氣分層、氣層	model:claude-opus-5-6	draft
+stratum	noun	8f9413883745	組織層、層	model:claude-opus-5-6	draft
+stratum	noun	1cfedeaea7e9	階層、社會階層	model:claude-opus-5-6	draft
+stratum	noun	4d530d5dff8c	植被層、植物層次	model:claude-opus-5-6	draft
+stratum	noun	6650d49dc6f2	時鐘層級、層級	model:claude-opus-5-6	draft
+stratum	noun	733eaaf8ac02	語言層、歷史層次	model:claude-opus-5-6	draft
+synthesis	noun	43bf9c2aaf84	合成、波形合成	model:claude-opus-5-6	draft
+synthesis	noun	c72fc0b31866	演繹、演繹推理	model:claude-opus-5-6	draft
+synthesis	noun	ec6bee4ae9da	合、綜合	model:claude-opus-5-6	draft
+synthesis	noun	6b45576734ff	綜合研判、整合	model:claude-opus-5-6	draft
+synthesis	noun	94c743cf702f	巧妙編排、文句布局	model:claude-opus-5-6	draft
+synthesis	noun	6787dbafa549	造句、組句	model:claude-opus-5-6	draft
+synthesis	noun	2e00e2c45cc7	接合、癒合	model:claude-opus-5-6	draft
+synthesis	noun	5122dbf2f8b8	古羅馬宴會服、餐袍	model:claude-opus-5-6	draft
+synopsis	noun	60790fd13b31	概論、綜覽	model:claude-opus-5-6	draft
+synopsis	noun	cb1871cbe5de	祈禱書、平信徒祈禱書	model:claude-opus-5-6	draft
+pons	noun	d18f15ca8c9b	橋狀組織、橋	model:claude-opus-5-6	draft
+pons	noun	81651f406805	橋腦、腦橋	model:claude-opus-5-6	draft
+sagitta	noun	04e37c9582f4	拱心石、拱頂石	model:claude-opus-5-6	draft
+sagitta	noun	d06851ad8780	矢耳石、矢狀石	model:claude-opus-5-6	draft
+sagitta	noun	7de1377b9470	箭蟲	model:claude-opus-5-6	draft
+hippie	noun	d00f4da3e671	嬉皮、邋遢鬼	model:claude-opus-5-6	draft
+harpe	noun	bb574165cae4	鐮形刀、鐮形劍	model:claude-opus-5-6	draft
+abend	noun	c0ede4c8cdc0	異常終止、異常結束	model:claude-opus-5-6	draft
+abend	noun	ae55050a6d8d	提前終止、中止	model:claude-opus-5-6	draft
+abend	verb	54208f5644d3	異常終止、異常結束	model:claude-opus-5-6	draft
+heuristic	adj	6212060546d1	啟發式、憑經驗法則	model:claude-opus-5-6	draft
+heuristic	adj	8425e461d852	啟發式	model:claude-opus-5-6	draft
+heuristic	adj	ee5043dc3826	啟發式、啟發性	model:claude-opus-5-6	draft
+heuristic	noun	465278fb43c1	啟發法、啟發式方法	model:claude-opus-5-6	draft
+heuristic	noun	62f157a45d40	啟發法、啟發術	model:claude-opus-5-6	draft
+heuristic	noun	244ca1d4d08f	啟發式演算法	model:claude-opus-5-6	draft
+flatulence	noun	b50547b0011e	放屁、排氣	model:claude-opus-5-6	draft
+nudism	noun	2eead8188cf7	裸體主義、天體主義	model:claude-opus-5-6	draft
+naturism	noun	cc24f0602826	天體主義、裸體主義	model:claude-opus-5-6	draft
+naturism	noun	c0b3f559ae88	自然崇拜	model:claude-opus-5-6	draft
+quantitative	adj	11d473fe82a7	量化、定量	model:claude-opus-5-6	draft
+quantitative	adj	2cc5f2f33a1d	定量、量化	model:claude-opus-5-6	draft
+quantitative	adj	9ddb7b460f07	定量	model:claude-opus-5-6	draft
+statistics	noun	23e2f83aea70	統計學	model:claude-opus-5-6	draft
+semester	noun	741ed18841d9	學期	model:claude-opus-5-6	draft
+interlanguage	noun	8763a8e605fc	中介語	model:claude-opus-5-6	draft
+interlanguage	noun	7b05cc68976a	通用語、共通語	model:claude-opus-5-6	draft
+interlanguage	noun	9a3a5b07ded3	皮欽語、克里奧爾語	model:claude-opus-5-6	draft
+pyrotechnic	adj	977cd6af55ca	煙火	model:claude-opus-5-6	draft
+pyrotechnic	adj	81a387b8d195	用火、火法	model:claude-opus-5-6	draft
+pyrotechnic	adj	0b392361150c	如煙火般、似煙火	model:claude-opus-5-6	draft
+pyrophobia	noun	4231ddb831a2	恐火症、懼火症	model:claude-opus-5-6	draft
+centaur	noun	be2676ef024d	半人馬小行星、半人馬天體	model:claude-opus-5-6	draft
+centaur	noun	3d408313bb7c	人機棋隊、人機組合	model:claude-opus-5-6	draft
+centaur	noun	5a2f9c244ba3	人機搭檔、人機協作組合	model:claude-opus-5-6	draft
+canon	noun	79d9ae70efdf	卡農	model:claude-opus-5-6	draft
+sabre	noun	5eb170e6a24e	軍刀、馬刀	model:claude-opus-5-6	draft
+sabre	noun	1e11d013a3c7	軍刀	model:claude-opus-5-6	draft
+viper	noun	653b123e87ff	蝰蛇、毒蛇	model:claude-opus-5-6	draft
+wasp	noun	4551445d89d1	黃蜂、胡蜂	model:claude-opus-5-6	draft
+lammergeier	noun	ba37e8ca1b24	胡兀鷲	model:claude-opus-5-6	draft
+cygnet	noun	ec1558c9ce41	小天鵝、天鵝幼雛	model:claude-opus-5-6	draft
+wether	noun	d40f193c8f93	閹山羊、去勢公山羊	model:claude-opus-5-6	draft
+wether	noun	3c0328956d69	閹公羊、羯羊	model:claude-opus-5-6	draft
+wether	verb	b3ec3a1835a9	閹割、去勢	model:claude-opus-5-6	draft
+scale	noun	b578abfc4b45	比例尺、縮尺	model:claude-opus-5-6	draft
+IP address	noun	af553139771f	IP位址、網際網路協定位址	model:claude-opus-5-6	draft
+dray	noun	e1b1ddfa3783	雪橇、拖橇	model:claude-opus-5-6	draft
+dray	verb	604ad4fca0d4	用馬車運送	model:claude-opus-5-6	draft
+disseminate	verb	e9330630f19d	傳播、散布	model:claude-opus-5-6	draft
+pokeweed	noun	bd17998d6237	美洲商陸、垂序商陸	model:claude-opus-5-6	draft
+lattice	noun	1e0bba732f7c	格柵、格子架	model:claude-opus-5-6	draft
+lattice	noun	f8bdb6092b4a	格紋、方格紋	model:claude-opus-5-6	draft
+lattice	noun	8928986f8605	晶格、點陣	model:claude-opus-5-6	draft
+lattice	noun	9ff0b7cd18d0	音律網格	model:claude-opus-5-6	draft
+lattice	noun	174c72323698	格	model:claude-opus-5-6	draft
+lattice	noun	3bb9af5434fa	格	model:claude-opus-5-6	draft
+lattice	noun	47577f128086	格	model:claude-opus-5-6	draft
+lattice	verb	9bf45d493f26	編成格子狀	model:claude-opus-5-6	draft
+lattice	verb	f8022dfabdf1	裝上格柵	model:claude-opus-5-6	draft
+first-degree murder	noun	c86aa5460c2f	一級謀殺	model:claude-opus-5-6	draft
+first-degree murder	noun	31084f4ed7ba	一級謀殺	model:claude-opus-5-6	draft
+bark	noun	3521459a41a4	樹皮	model:claude-opus-5-6	draft
+marine	noun	d2b7297a5685	海軍陸戰隊	model:claude-opus-5-6	draft
+thumbnail	noun	577b6fd9eedc	拇指指甲、大拇指指甲	model:claude-opus-5-6	draft
+thumbnail	noun	0e954f02570e	草圖、小草圖	model:claude-opus-5-6	draft
+thumbnail	noun	00735b7093ac	縮圖	model:claude-opus-5-6	draft
+thumbnail	noun	bbe8adc03954	縮圖、預覽圖	model:claude-opus-5-6	draft
+thumbnail	verb	39881a43499d	簡述、扼要描述	model:claude-opus-5-6	draft
+thumbnail	verb	3306331983a3	製作縮圖	model:claude-opus-5-6	draft
+light bulb	noun	a878edc50f16	燈泡、燈管	model:claude-opus-5-6	draft
+light bulb	noun	7b95ef43e51f	靈光一閃、頓悟	model:claude-opus-5-6	draft
+countable	adj	1e4bd5f32e16	可數、可計數	model:claude-opus-5-6	draft
+countable	adj	705cd6ca061a	可數	model:claude-opus-5-6	draft
+countable	adj	998570e0c69a	可數無限	model:claude-opus-5-6	draft
+countable	noun	20e6e5b00a04	可數名詞	model:claude-opus-5-6	draft
+penchant	noun	3a58b9005e99	類似比齊克的紙牌遊戲	model:claude-opus-5-6	draft
+penchant	noun	fff60cc9837e	不同花色的Q和J組合	model:claude-opus-5-6	draft
+vulcanize	verb	b0cdaeda81f6	硫化、使硫化	model:claude-opus-5-6	draft
+vulcanize	verb	b385cf247b6c	硫化	model:claude-opus-5-6	draft
+semiannual	adj	e583e40a3137	半年一次、一年兩次	model:claude-opus-5-6	draft
+semiannual	noun	357e4e6801d7	半年一次的事物、半年刊	model:claude-opus-5-6	draft
+lion cub	noun	f04aa6ab575b	小獅子、幼獅	model:claude-opus-5-6	draft
+tiger cub	noun	a5f3239220ae	小老虎、幼虎	model:claude-opus-5-6	draft
+liger	noun	7f0ddb95bd26	獅虎	model:claude-opus-5-6	draft
+seismology	noun	1c4286816ba3	地震學	model:claude-opus-5-6	draft
+abstract noun	noun	5829214b87d1	抽象名詞	model:claude-opus-5-6	draft
+apophenia	noun	84c4013dddc7	幻想性錯覺、關聯妄想	model:claude-opus-5-6	draft
+glottal stop	noun	76283b747bd0	喉塞音符號	model:claude-opus-5-6	draft
+glottal stop	noun	28387d425b6a	母音連續	model:claude-opus-5-6	draft
+allegory	noun	5c794d8b9247	象徵	model:claude-opus-5-6	draft
+allegory	noun	dcce2c382683	關係範疇的推廣	model:claude-opus-5-6	draft
+pea	noun	18a77cee8665	豌豆	model:claude-opus-5-6	draft
+like two peas in a pod	prep_phrase	23f5d9630f3c	一模一樣、天生一對	model:claude-opus-5-6	draft
+geography	noun	3ec0e2048fd4	地理學、地理	model:claude-opus-5-6	draft
+non sequitur	noun	f675cbbfc069	突兀轉折、莫名其妙的情節	model:claude-opus-5-6	draft
+non sequitur	noun	56160df4407e	不合邏輯的推論、推論謬誤	model:claude-opus-5-6	draft
+non sequitur	noun	2b30f1de2675	前後不連貫的話、答非所問	model:claude-opus-5-6	draft
+non sequitur	noun	7e69dc442762	無厘頭笑話	model:claude-opus-5-6	draft
+serif	noun	d50e7c40e2ec	襯線、字腳	model:claude-opus-5-6	draft
+serif	adj	8432aef2c129	有襯線、襯線體	model:claude-opus-5-6	draft
+incubus	noun	a240be587c9b	重擔、沉重負擔	model:claude-opus-5-6	draft
+incubus	noun	2a22131a9f35	蚜繭蜂、寄生蜂	model:claude-opus-5-6	draft
+pie-eyed	adj	ff805da89f80	瞪大眼睛、目瞪口呆	model:claude-opus-5-6	draft
+pie-eyed	adj	cac034607a24	爛醉、酩酊大醉	model:claude-opus-5-6	draft
+pejorative	adj	9464707fca47	貶義、輕蔑	model:claude-opus-5-6	draft
+pejorative	noun	30ab22176227	貶義詞、貶詞	model:claude-opus-5-6	draft
+apiary	noun	c037cbee75ba	養蜂場	model:claude-opus-5-6	draft
+recursion	noun	d1dbaa7dfb1b	重現、反覆	model:claude-opus-5-6	draft
+recursion	noun	fe7898cc0a38	遞迴	model:claude-opus-5-6	draft
+recursion	noun	8e230ff2be7a	遞迴、遞迴呼叫	model:claude-opus-5-6	draft
+recursive	adj	7b80afd2d22f	自我指涉、遞迴	model:claude-opus-5-6	draft
+recursive	adj	047df85e091f	遞迴	model:claude-opus-5-6	draft
+recursive	adj	485bf332ec4a	遞迴	model:claude-opus-5-6	draft
+recursive	adj	6e51f3fcde13	可計算、遞迴	model:claude-opus-5-6	draft
+recursive	adj	d900d36decaf	遞迴、可判定	model:claude-opus-5-6	draft
+hendecagon	noun	9ead66bfeaeb	十一邊形	model:claude-opus-5-6	draft
+labium	noun	9d012a0514d1	下唇	model:claude-opus-5-6	draft
+labium	noun	49ff7d20f8ec	唇狀部、唇瓣	model:claude-opus-5-6	draft
+labium	noun	15755893035d	唇口	model:claude-opus-5-6	draft
+three-point shot	noun	c736f548d7bd	三分球、三分投籃	model:claude-opus-5-6	draft
+wolf cub	noun	b832719512ab	幼狼、小狼	model:claude-opus-5-6	draft
+drawbridge	noun	77f13910a51f	封閉心態、排外傾向	model:claude-opus-5-6	draft
+nymph	noun	4d655d0b892e	若蟲、稚蟲	model:claude-opus-5-6	draft
+connect	verb	24121c7aa6dc	接通、接上	model:claude-opus-5-6	draft
+seize the day	verb	92932c0b1d54	及時行樂、活在當下	model:claude-opus-5-6	draft
+seize the day	verb	7fb92a503ee1	把握今天、充實過今天	model:claude-opus-5-6	draft
+seize the day	verb	dd97a6fbd7b8	全力投入今天、把握今天	model:claude-opus-5-6	draft
+calque	noun	a8f04835641a	借譯詞、仿譯詞	model:claude-opus-5-6	draft
+calque	verb	a5d02c6b3a0d	借譯、仿譯	model:claude-opus-5-6	draft
+chickadee	noun	d8053c771185	山雀、北美山雀	model:claude-opus-5-6	draft
+chickadee	noun	54717c02dc33	小寶貝、親愛的	model:claude-opus-5-6	draft
+squeegee	noun	dcf0c589e411	橡皮刮刀、刮刀	model:claude-opus-5-6	draft
+squeegee	noun	abc1258c051e	長柄刮水器、長柄刮刀	model:claude-opus-5-6	draft
+squeegee	noun	a2cc93f777e3	玻璃刮刀、刮水器	model:claude-opus-5-6	draft
+squeegee	noun	6ba9ba2c2a2a	甲板刮水器	model:claude-opus-5-6	draft
+squeegee	noun	9f3532f5c3fe	馬拉清道車	model:claude-opus-5-6	draft
+squeegee	noun	d46eebf328bb	照片刮水器、擠水滾筒	model:claude-opus-5-6	draft
+squeegee	noun	38385d49799f	網印刮刀、刮刀	model:claude-opus-5-6	draft
+squeegee	noun	403bc2eeaf4c	強行洗車窗討錢的人	model:claude-opus-5-6	draft
+squeegee	verb	797dba2ae5a0	用刮刀刮、用刮刀抹平	model:claude-opus-5-6	draft
+squeegee	verb	c72661608a0c	使用刮刀	model:claude-opus-5-6	draft
+bolide	noun	48f789572568	火流星、火球	model:claude-opus-5-6	draft
+bolide	noun	6657aab4272c	撞擊地球的天體	model:claude-opus-5-6	draft
+bolide	noun	8e8a49192932	火球	model:claude-opus-5-6	draft
+acquiescence	noun	04f1e887c078	默許、默從	model:claude-opus-5-6	draft
+massif	noun	6b49c374b9f3	山塊、主山體	model:claude-opus-5-6	draft
+massif	noun	40ab0047deb0	地塊、斷塊	model:claude-opus-5-6	draft
+acumen	noun	e41462102fbf	漸尖頭、尖端	model:claude-opus-5-6	draft
+acumen	noun	d1b9182c1144	骨突	model:claude-opus-5-6	draft
+adhesive	noun	a7f894254a4e	黏著劑、接著劑	model:claude-opus-5-6	draft
+imp	verb	2ef9f0728870	接羽、修補羽毛	model:claude-opus-5-6	draft
+imp	verb	6d7f5a4fcf93	賦予翅膀、使展翅高飛	model:claude-opus-5-6	draft
+imp	verb	14e2c003659c	接長、增補、加強	model:claude-opus-5-6	draft
+imp	noun	3623f677014d	袋獾寶寶、幼袋獾	model:claude-opus-5-6	draft
+imp	noun	3d91a7b225c3	林肯城隊球迷	model:claude-opus-5-6	draft
+imp	noun	7b90d956aa0f	MUD管理員、MUD站長	model:claude-opus-5-6	draft
+phishing	noun	267a1c9fdfd1	網路釣魚	model:claude-opus-5-6	draft
+phishing	noun	4c546891b727	冒名入侵、化名規避安全機制	model:claude-opus-5-6	draft
+advantage	noun	dd21eafb32fa	優勢、占先	model:claude-opus-5-6	draft
+affluent	noun	c631b1d51fcf	支流	model:claude-opus-5-6	draft
+affluent	adj	c6b4ab095caf	支流	model:claude-opus-5-6	draft
+-er	suffix	51c387cda30a	者、員、器	model:claude-opus-5-6	draft
+-er	suffix	4c8fb7e2e52b	可被…的人或物	model:claude-opus-5-6	draft
+-er	suffix	a0f5b0f551cf	師、家、員	model:claude-opus-5-6	draft
+-er	suffix	5709133cfb92	…的人、…的事物	model:claude-opus-5-6	draft
+-er	suffix	20ce78ec6550	…的人、者	model:claude-opus-5-6	draft
+-er	suffix	bdb0b41ff70a	論者、主義者、派	model:claude-opus-5-6	draft
+-er	suffix	086e30d370bc	用於…之物、與…有關之物	model:claude-opus-5-6	draft
+-er	suffix	66cd60452487	超…的事物	model:claude-opus-5-6	draft
+-er	suffix	bf37ef8d7e58	人、…居民	model:claude-opus-5-6	draft
+-er	suffix	60e32342684b	…居民、人	model:claude-opus-5-6	draft
+-er	suffix	28ef2216e7d5	更、較	model:claude-opus-5-6	draft
+-er	suffix	7a33de401e29	更、較	model:claude-opus-5-6	draft
+-er	suffix	92b15687a314	反覆、不斷	model:claude-opus-5-6	draft
+-er	suffix	5efc6e9e9f24	…之舉、…行為	model:claude-opus-5-6	draft
+-er	suffix	6cb245790cc0	小	model:claude-opus-5-6	draft
+-er	suffix	d8c5a41d8324	俗語字尾	model:claude-opus-5-6	draft
+-er	suffix	3698e295fa00	兒	model:claude-opus-5-6	draft
+née	adj	ba1b98e9db1c	娘家姓、本姓	model:claude-opus-5-6	draft
+née	adj	3595c8ce6361	原名、舊名	model:claude-opus-5-6	draft
+stratification	noun	203c7b6821af	成層作用、層理形成	model:claude-opus-5-6	draft
+stratification	noun	cb6e69a5bbf8	聲部層疊、音樂織度分層	model:claude-opus-5-6	draft
+stratification	noun	b293a5325596	垂直分層、成層現象	model:claude-opus-5-6	draft
+stratification	noun	f46bcec31056	層積處理、低溫層積	model:claude-opus-5-6	draft
+stratification	noun	88b65ab7af5a	分類、分層	model:claude-opus-5-6	draft
+interpolation	noun	85d9122fe2d7	插入、插入樂句	model:claude-opus-5-6	draft
+interpolation	noun	a45c90f08541	內插法、插值	model:claude-opus-5-6	draft
+interpolation	noun	9186a35de116	插值、字串插值	model:claude-opus-5-6	draft
+interpolation	noun	1ff8e62684c1	插入文字、竄入文字	model:claude-opus-5-6	draft
+interpolation	noun	e08e6be89a5d	旋律引用、重新演奏	model:claude-opus-5-6	draft
+pitch simultaneity	noun	a1b69c8b6c46	同時音響、同時發聲的音	model:claude-opus-5-6	draft
+dissolution	noun	6fcd02ab0f59	分解、瓦解	model:claude-opus-5-6	draft
+dissolution	noun	842475e8caff	溶解	model:claude-opus-5-6	draft
+dissolution	noun	2ecee3b00a06	放蕩、荒淫	model:claude-opus-5-6	draft
+cassava	noun	dd860d0fe6ab	木薯、樹薯	model:claude-opus-5-6	draft
+cassava	noun	4cbb7e719449	木薯、樹薯	model:claude-opus-5-6	draft
+cassava	noun	961a428c1755	木薯粉、樹薯粉	model:claude-opus-5-6	draft
+maniple	noun	9ef5e6cc2b96	中隊、支隊	model:claude-opus-5-6	draft
+maniple	noun	1ba1f79c925c	手帶	model:claude-opus-5-6	draft
+maraud	verb	1dca0f448f5a	四處劫掠、流竄搶劫	model:claude-opus-5-6	draft
+maraud	verb	c32bf53e3d2c	四處侵襲、橫行	model:claude-opus-5-6	draft
+tangram	noun	fd8701affcad	七巧板	model:claude-opus-5-6	draft
+Wikiholic	noun	3bb3fa133f81	維基成癮者、維基狂	model:claude-opus-5-6	draft
+buttermilk	noun	6f1a66877cf1	白脫牛奶、酪乳	model:claude-opus-5-6	draft
+marigold	noun	814c3f428bd4	金盞花	model:claude-opus-5-6	draft
+marigold	noun	58df7a656e07	萬壽菊、孔雀草	model:claude-opus-5-6	draft
+thrush	noun	b40a0f93556e	女歌手	model:claude-opus-5-6	draft
+thrush	noun	273890893b96	鵝口瘡、念珠菌感染	model:claude-opus-5-6	draft
+pepper	noun	3e00f37503a8	胡椒、胡椒科植物	model:claude-opus-5-6	draft
+pepper	noun	c41573d42f85	胡椒、黑胡椒	model:claude-opus-5-6	draft
+bacteriophage	noun	071b319f91ed	噬菌體	model:claude-opus-5-6	draft
+purr	verb	3033d5778d1b	嬌聲說、嬌媚低語	model:claude-opus-5-6	draft
+purr	verb	a66000f3b217	發出呼嚕聲、發出愉悅低吟	model:claude-opus-5-6	draft
+purr	verb	65b7b53003ba	津津樂道、開心讚嘆	model:claude-opus-5-6	draft
+purr	verb	f4be4dfc6f77	低沉作響、低鳴	model:claude-opus-5-6	draft
+purr	noun	ec3d61c11134	呼嚕聲	model:claude-opus-5-6	draft
+purr	noun	b77db4a3c93d	嬌聲、嬌媚低吟	model:claude-opus-5-6	draft
+purr	noun	ebc888edcf86	低鳴聲、低沉引擎聲	model:claude-opus-5-6	draft
+purr	intj	0b9bf707f32c	呼嚕呼嚕	model:claude-opus-5-6	draft
+chattel	noun	38cc9607df54	奴隸	model:claude-opus-5-6	draft
+materialism	noun	2a2943dc5e33	物質主義、拜金主義	model:claude-opus-5-6	draft
+callus	noun	0811f050a4fd	骨痂	model:claude-opus-5-6	draft
+callus	noun	b65d5d3bd843	癒傷組織、癒合組織	model:claude-opus-5-6	draft
+callus	noun	65ee9a756cfe	唇瓣肉突、胼胝體	model:claude-opus-5-6	draft
+callus	noun	1c6946a8d68f	基盤	model:claude-opus-5-6	draft
+callus	noun	885bd219e79c	額胛	model:claude-opus-5-6	draft
+callus	verb	719fa82cdab3	長繭、結繭	model:claude-opus-5-6	draft
+agate	noun	292663a3f383	十四分之一英吋	model:claude-opus-5-6	draft
+agate	noun	be6068ac02bc	瑪瑙拋光器、瑪瑙刀	model:claude-opus-5-6	draft
+agate	noun	013d6979de47	瑪瑙彈珠	model:claude-opus-5-6	draft
+agate	noun	9c0b179d8f29	蛋蛋、睪丸	model:claude-opus-5-6	draft
+aggravate	verb	a4b4b58d948f	加重、使更嚴重	model:claude-opus-5-6	draft
+aggravate	verb	1331555b6bc4	使惡化、加劇	model:claude-opus-5-6	draft
+agonize	verb	510aa64ab47d	極度痛苦、痛苦掙扎	model:claude-opus-5-6	draft
+agonize	verb	2fb57c5c349e	苦苦掙扎、奮力拚搏	model:claude-opus-5-6	draft
+agonize	verb	b9ec02dba861	使極度痛苦、折磨	model:claude-opus-5-6	draft
+agonize	verb	3a5eded8e124	活化受體、促效	model:claude-opus-5-6	draft
+akimbo	adj	4e14fb496eb8	雙腿外張、張腿屈膝	model:claude-opus-5-6	draft
+akimbo	adv	5bdf85a15b16	雙手叉腰	model:claude-opus-5-6	draft
+akimbo	adv	48d6aa8099b0	雙手各持一把、雙持	model:claude-opus-5-6	draft
+akimbo	verb	6726489dca89	雙持	model:claude-opus-5-6	draft
+interval	noun	a88dccfd1ee8	音程	model:claude-opus-5-6	draft
+cuticle	noun	28dbe6853240	甘皮、指緣硬皮	model:claude-opus-5-6	draft
+cuticle	noun	6b10cd32e834	角質、死皮	model:claude-opus-5-6	draft
+cuticle	noun	24c18fb5e7fa	角皮、角質層	model:claude-opus-5-6	draft
+cuticle	noun	2f5e17f890f8	角質層	model:claude-opus-5-6	draft
+cuticle	noun	2d647b283482	薄膜、薄皮	model:claude-opus-5-6	draft
+cuticle	noun	706d3e4bac79	蛋殼角質層、蛋殼保護膜	model:claude-opus-5-6	draft
+instant coffee	noun	e2756eb4407f	即溶咖啡	model:claude-opus-5-6	draft
+monasticism	noun	3508460e994c	修道生活、隱修制度	model:claude-opus-5-6	draft
+bumblebee	noun	e28bb9f8eac3	熊蜂	model:claude-opus-5-6	draft
+alibi	noun	b9ab09927c45	不在場證明	model:claude-opus-5-6	draft
+alkali	noun	d7a0fa3a7e42	鹽鹼物質	model:claude-opus-5-6	draft
+meerkat	noun	d72a8811baa9	狐獴	model:claude-opus-5-6	draft
+silly goose	noun	53f9d9bf0e30	小傻瓜、傻瓜	model:claude-opus-5-6	draft
+goose-step	noun	ab7559834d6e	鵝步、變速假動作	model:claude-opus-5-6	draft
+along	adv	0444547a54b9	向前、往前	model:claude-opus-5-6	draft
+alpine	noun	82100c664a8b	高山植物	model:claude-opus-5-6	draft
+minivet	noun	605fbb206040	山椒鳥	model:claude-opus-5-6	draft
+raison d'être	noun	18dd3921e84a	存在理由、存在意義	model:claude-opus-5-6	draft
+amass	verb	1e8525eda59b	積聚、累積	model:claude-opus-5-6	draft
+amass	verb	9000a4bc08ae	聚集、累積	model:claude-opus-5-6	draft
+impel	verb	f9f1129c5fd9	推動、推進	model:claude-opus-5-6	draft
+Aymara	noun	b450b6900433	艾馬拉人	model:claude-opus-5-6	draft
+knot	noun	bf5d69ebbeb9	腫塊、腫包	model:claude-opus-5-6	draft
+oneirology	noun	b9f236979e1b	夢學、夢境研究	model:claude-opus-5-6	draft
+semiotics	noun	73e549364f39	符號學	model:claude-opus-5-6	draft
+semiotics	noun	846a24508f76	症狀學、症候學	model:claude-opus-5-6	draft
+amiable	adj	75e8f68f6750	和藹可親、親切	model:claude-opus-5-6	draft
+amyl nitrate	noun	d716c83cb784	硝酸戊酯	model:claude-opus-5-6	draft
+analogous	adj	6a4ba932a588	同功	model:claude-opus-5-6	draft
+cursor	noun	d61b33303213	游標	model:claude-opus-5-6	draft
+cursor	noun	623199df38da	游標	model:claude-opus-5-6	draft
+cursor	noun	07291672834e	游標、插入點	model:claude-opus-5-6	draft
+cursor	noun	51cf746de526	迭代器、疊代器	model:claude-opus-5-6	draft
+cursor	verb	fd1215d0d5c3	用方向鍵移動	model:claude-opus-5-6	draft
+crocodile tear	noun	6c246eda509e	鱷魚的眼淚、假惺惺的眼淚	model:claude-opus-5-6	draft
+smorgasbord	noun	9396f7a42dac	大雜燴、包羅萬象的組合	model:claude-opus-5-6	draft
+herpetologist	noun	fca1f3c89696	兩棲爬蟲學家、爬蟲類學家	model:claude-opus-5-6	draft
+philately	noun	2344b6c51fed	集郵學、郵票研究	model:claude-opus-5-6	draft
+numismatics	noun	472505fd8ea5	錢幣學	model:claude-opus-5-6	draft
+numismatics	noun	2430be82cabb	錢幣學、硬幣研究	model:claude-opus-5-6	draft
+numismatics	noun	58201ea4583a	錢幣收藏	model:claude-opus-5-6	draft
+numismatics	noun	d354c36bf953	硬幣收藏、錢幣收藏	model:claude-opus-5-6	draft
+numismatist	noun	640ef7959745	錢幣學家、錢幣收藏家	model:claude-opus-5-6	draft
+katakana	noun	895fe0259a22	片假名、片假名字母	model:claude-opus-5-6	draft
+pidgin	noun	5c262c5c0b37	皮欽語、洋涇浜語	model:claude-opus-5-6	draft
+carillon	noun	921f300fbe12	排鐘、鐘琴	model:claude-opus-5-6	draft
+carillon	noun	d9d9d2980aff	排鐘曲、鐘樂	model:claude-opus-5-6	draft
+carillon	verb	f390b77a5170	演奏排鐘	model:claude-opus-5-6	draft
+carillon	verb	e47782b2f0df	如鐘聲般響起	model:claude-opus-5-6	draft
+kaki	noun	ba101d7c02ca	柿子、日本柿	model:claude-opus-5-6	draft
+kaki	noun	216aeba1188d	好友、死黨	model:claude-opus-5-6	draft
+Serbo-Croatian	noun	493077579f6d	塞爾維亞克羅埃西亞人	model:claude-opus-5-6	draft
+Serbo-Croatian	adj	09c127e3e0df	塞爾維亞克羅埃西亞語	model:claude-opus-5-6	draft
+Tswana	noun	ac88ed6708fe	茨瓦納人	model:claude-opus-5-6	draft
+yin-yang	noun	d81b84ccec21	太極圖、陰陽圖	model:claude-opus-5-6	draft
+yin-yang	noun	e3b789e06a59	私處、下體	model:claude-opus-5-6	draft
+yin-yang	noun	38fb51538422	屁眼、後庭	model:claude-opus-5-6	draft
+multilingual	adj	0e105d524615	多語言、多語	model:claude-opus-5-6	draft
+multilingual	adj	28630fe5b91e	通曉多種語言、會多種語言	model:claude-opus-5-6	draft
+multilingual	noun	173a44131f2c	通曉多種語言的人	model:claude-opus-5-6	draft
+genotype	noun	547d5b616f4a	基因型	model:claude-opus-5-6	draft
+genotype	noun	b6e1f1479d3b	同基因型群體	model:claude-opus-5-6	draft
+genotype	verb	2cf17db6a199	鑑定基因型、測定基因型	model:claude-opus-5-6	draft
+phenotype	noun	bf54e9763ff6	表現型、表型	model:claude-opus-5-6	draft
+phenotype	noun	87559783a0f9	表型特徵、性狀	model:claude-opus-5-6	draft
+phenotype	verb	e61d3cb90a7a	鑑定表型、依表型分類	model:claude-opus-5-6	draft
+leaf-storm	noun	cda7d4c37f29	落葉風暴、落葉旋風	model:claude-opus-5-6	draft
+allele	noun	4bc86b8fe161	對偶基因、等位基因	model:claude-opus-5-6	draft
+vacillate	verb	472415d7cae7	猶豫不決、搖擺不定	model:claude-opus-5-6	draft
+annoyance	noun	c3ca1144dc73	騷擾、煩擾	model:claude-opus-5-6	draft
+annoyance	noun	68fa30e7d121	惱怒、煩躁	model:claude-opus-5-6	draft
+antipathy	noun	971686e359d6	互斥、不相容	model:claude-opus-5-6	draft
+antipathy	noun	aa14cc53e95a	厭惡的對象、眼中釘	model:claude-opus-5-6	draft
+antipathy	noun	a58a24c28ea2	嫁接不親和性	model:claude-opus-5-6	draft
+anthropology	noun	ddb1efc5aef4	神學人類學、人論	model:claude-opus-5-6	draft
+apathetic	adj	3b4ccf3a69f5	對神存在與否漠不關心	model:claude-opus-5-6	draft
+apathetic	noun	91d6484adfb8	冷漠的人、漠不關心的人	model:claude-opus-5-6	draft
+aperture	noun	46069ec35e5b	光圈、孔徑光闌	model:claude-opus-5-6	draft
+aperture	noun	4c6a0ffc7f3b	口徑、孔徑	model:claude-opus-5-6	draft
+aperture	noun	0018fa8cffb6	大口徑天線、碟形天線	model:claude-opus-5-6	draft
+apocrypha	noun	0e16ee582dc9	偽書、偽作	model:claude-opus-5-6	draft
+happy Easter	phrase	72c9967042c9	復活節快樂	model:claude-opus-5-6	draft
+asymmetric	adj	a8414bed68d8	不對稱、非對稱	model:claude-opus-5-6	draft
+asymmetric	adj	c825522766c8	非對稱、非對稱式	model:claude-opus-5-6	draft
+asymmetric	adj	8f3fd236a792	非對稱	model:claude-opus-5-6	draft
+supplementary angles	noun	94390e0ff5ae	補角	model:claude-opus-5-6	draft
+complementary angles	noun	e97de25e8792	餘角	model:claude-opus-5-6	draft
+vertex	noun	9b94d863b4ad	最高點、頂端	model:claude-opus-5-6	draft
+vertex	noun	6771d6e2faf9	頂點	model:claude-opus-5-6	draft
+vertex	noun	92c3acd7d71a	頂點	model:claude-opus-5-6	draft
+vertex	noun	78ca155d47ea	頂點	model:claude-opus-5-6	draft
+vertex	noun	06f5dacc410c	頂點	model:claude-opus-5-6	draft
+vertex	noun	4fb5fc6ebd3d	透鏡頂點、鏡面頂點	model:claude-opus-5-6	draft
+vertex	noun	75967f1fcd5b	交互作用點、作用頂點	model:claude-opus-5-6	draft
+vertex	noun	bd423c1acac9	宿命點	model:claude-opus-5-6	draft
+vertex	noun	59b01e724028	字母底部尖角	model:claude-opus-5-6	draft
+gateau	noun	d54ed59c90a9	奶油蛋糕、法式蛋糕	model:claude-opus-5-6	draft
+anglicise	verb	2a1ec5ba1c6a	使英國化、使英語化	model:claude-opus-5-6	draft
+anglicise	verb	829575a96f5c	配成英語、譯成英語	model:claude-opus-5-6	draft
+anglicise	verb	f2f1185f4871	英國化、英語化	model:claude-opus-5-6	draft
+leaven	noun	fb1440991ed6	引發變化的因素、腐化因素	model:claude-opus-5-6	draft
+leaven	noun	9a156377e87e	有酵物、有酵餅	model:claude-opus-5-6	draft
+leaven	verb	1a235cf41dff	加酵母、加發酵劑	model:claude-opus-5-6	draft
+leaven	verb	37038c581fcf	使發酵、使發起來	model:claude-opus-5-6	draft
+leaven	verb	2768bac9c07b	緩和、調和	model:claude-opus-5-6	draft
+leaven	verb	3db7ffa484bf	滲透、感染	model:claude-opus-5-6	draft
+leaven	verb	119eaf90d5cb	發起來、膨脹	model:claude-opus-5-6	draft
+uracil	noun	32acacd6a11c	尿嘧啶	model:claude-opus-5-6	draft
+adenine	noun	6eacdd15d27f	腺嘌呤	model:claude-opus-5-6	draft
+thymine	noun	04f299b4277b	胸腺嘧啶	model:claude-opus-5-6	draft
+cytosine	noun	c7226fe36817	胞嘧啶	model:claude-opus-5-6	draft
+guanine	noun	5243702b5271	鳥嘌呤	model:claude-opus-5-6	draft
+regicide	noun	18e88b232ae6	弒君	model:claude-opus-5-6	draft
+regicide	noun	9b41dee2ebf2	弒君者	model:claude-opus-5-6	draft
+tone	noun	dbbcafd822f3	全音	model:claude-opus-5-6	draft
+-y	suffix	05c4c11bbcf1	多…、似…	model:claude-opus-5-6	draft
+-y	suffix	80c53b127022	易…、愛…	model:claude-opus-5-6	draft
+-y	suffix	3b776fbc78e0	小…、阿…	model:claude-opus-5-6	draft
+-y	suffix	ef7f15383837	湊音節的字尾	model:claude-opus-5-6	draft
+-y	suffix	9caa42ec6e8d	…的東西、…的人	model:claude-opus-5-6	draft
+-y	suffix	9fde32901530	…的人、…仔	model:claude-opus-5-6	draft
+-y	suffix	f59612fcb855	口語感嘆詞字尾	model:claude-opus-5-6	draft
+-y	suffix	c9a5d2ffae87	兒語動詞字尾	model:claude-opus-5-6	draft
+-y	suffix	32f11e8e3df6	性、度	model:claude-opus-5-6	draft
+-y	suffix	2fe1edc7cb43	地名字尾	model:claude-opus-5-6	draft
+zither	noun	8e2d67e4d58b	齊特琴類樂器、琴	model:claude-opus-5-6	draft
+zither	verb	bde3764ab6d9	彈奏齊特琴	model:claude-opus-5-6	draft
+zither	verb	03d7ead1d5df	發出齊特琴般的聲響	model:claude-opus-5-6	draft
+luxuriant	adj	3bbfbb9efefc	徒長、過度繁茂	model:claude-opus-5-6	draft
+ornament	noun	8f04744966e2	裝飾音	model:claude-opus-5-6	draft
+steppe	noun	20b05e6144e8	草原、乾草原	model:claude-opus-5-6	draft
+bootstrap	noun	1dd14add4b4b	靴襻、拔靴帶	model:claude-opus-5-6	draft
+bootstrap	noun	167966763069	自力更生的方法、自助手段	model:claude-opus-5-6	draft
+bootstrap	noun	70c68f85d027	開機、啟動	model:claude-opus-5-6	draft
+bootstrap	noun	f594f7d57a9f	自舉、自我編譯	model:claude-opus-5-6	draft
+bootstrap	noun	39b993198821	拔靴法、自助抽樣法	model:claude-opus-5-6	draft
+bootstrap	verb	d02c24899662	自力更生、靠自己努力	model:claude-opus-5-6	draft
+bootstrap	verb	add864b7aca9	開機、啟動	model:claude-opus-5-6	draft
+bootstrap	verb	514b478659fa	自舉、自我編譯	model:claude-opus-5-6	draft
+bootstrap	verb	bc5db1d99d9a	從無到有建構、自舉	model:claude-opus-5-6	draft
+bootstrap	verb	4600db45fda0	使用拔靴法	model:claude-opus-5-6	draft
+bootstrap	verb	3a4f007911e3	自我擴展、滾動式發展	model:claude-opus-5-6	draft
+interstitial	noun	e41028065531	插頁式廣告	model:claude-opus-5-6	draft
+interstitial	noun	fb103350f83c	間隙缺陷、間隙原子	model:claude-opus-5-6	draft
+anosmia	noun	598b31237902	嗅覺喪失、失嗅症	model:claude-opus-5-6	draft
+convulsion	noun	7006c0be0908	一陣發作、爆發	model:claude-opus-5-6	draft
+convulsion	noun	1d688e3456bd	動盪、劇變	model:claude-opus-5-6	draft
+convulsion	noun	8a6bcfc5fc82	歇斯底里發作	model:claude-opus-5-6	draft
+trichotillomania	noun	81e3d11feb1e	拔毛症、拔毛癖	model:claude-opus-5-6	draft
+cornucopia	noun	952b6b092bb3	豐饒之角	model:claude-opus-5-6	draft
+cornucopia	noun	73784ac986ee	豐饒之角、角形容器	model:claude-opus-5-6	draft
+catamaran	noun	2b56f1d2e4a1	雙體船	model:claude-opus-5-6	draft
+trimaran	noun	6a0197cb555b	三體船	model:claude-opus-5-6	draft
+agent noun	noun	f8497860d49c	施事名詞、動作者名詞	model:claude-opus-5-6	draft
+initialism	noun	34e25320737d	首字母縮寫詞、字母縮略詞	model:claude-opus-5-6	draft
+initialism	noun	8e59b43eaab2	首字母縮寫法	model:claude-opus-5-6	draft
+syncopation	noun	5afac5c5c943	詞中省音、詞中音省略	model:claude-opus-5-6	draft
+pink-collar	adj	497c218f4417	粉領	model:claude-opus-5-6	draft
+pileus	noun	42c8b06e2686	傘狀體、水母傘部	model:claude-opus-5-6	draft
+pileus	noun	3c010d887950	幞狀雲	model:claude-opus-5-6	draft
+pileus	noun	409bbf636cc8	圓錐形氈帽	model:claude-opus-5-6	draft
+pileus	noun	6d5310d0a74e	頭頂	model:claude-opus-5-6	draft
+binary	noun	cbea4915c4f9	二進位、二進位制	model:claude-opus-5-6	draft
+mega-	prefix	f9de1b668c62	巨大、巨、大	model:claude-opus-5-6	draft
+mega-	prefix	72e6c0c9f733	百萬、2的20次方	model:claude-opus-5-6	draft
+mega-	prefix	6ae928ef5e6f	百萬	model:claude-opus-5-6	draft
+mega-	prefix	cebb74890e3d	超、超級	model:claude-opus-5-6	draft
+anthropomorphic	adj	2ceec481097d	人形、類人	model:claude-opus-5-6	draft
+anthropomorphic	adj	5cfbe1021d0f	擬人化、似人	model:claude-opus-5-6	draft
+anthropomorphic	noun	3602755c855a	擬人化動物、獸人	model:claude-opus-5-6	draft
+hospitalize	verb	d03bba3f7396	送醫住院、收治住院	model:claude-opus-5-6	draft
+hospitalize	verb	bd32250bc890	使住院	model:claude-opus-5-6	draft
+hospitalize	verb	7bb8be120d09	打到住院、打進醫院	model:claude-opus-5-6	draft
+urinal	noun	3307ef902fbe	小便斗	model:claude-opus-5-6	draft
+nerf	verb	62f834aa0ef7	輕撞、輕碰	model:claude-opus-5-6	draft
+nerf	verb	28106831a1cb	削弱、弱化	model:claude-opus-5-6	draft
+nerf	verb	57a8d1fcdeb2	削弱、限縮	model:claude-opus-5-6	draft
+nerf	noun	62243fd38f14	削弱、弱化	model:claude-opus-5-6	draft
+asshole	noun	0cec2c4771cb	屁眼	model:claude-opus-5-6	draft
+exchange	noun	eb13d534fad9	交易所	model:claude-opus-5-6	draft
+uterine	adj	ae4df7ebd484	同母異父	model:claude-opus-5-6	draft
+uterine	noun	468eeb737d4f	同母異父的手足	model:claude-opus-5-6	draft
+snatch	noun	0cb83b465f6a	抓舉	model:claude-opus-5-6	draft
+jabot	noun	c6c99146dfdb	胸前褶邊、胸飾	model:claude-opus-5-6	draft
+micro-	prefix	f62fc1600001	微、微型	model:claude-opus-5-6	draft
+micro-	prefix	5e4e6aad4b1e	微、百萬分之一	model:claude-opus-5-6	draft
+micro-	prefix	bc9e29171471	微國家	model:claude-opus-5-6	draft
+pico-	prefix	3dda6bd2970b	皮、兆分之一	model:claude-opus-5-6	draft
+pico-	prefix	b0f1fba5627b	超微、微微	model:claude-opus-5-6	draft
+naval infantry	noun	400e02b6e5fb	海軍步兵、海軍陸戰隊	model:claude-opus-5-6	draft
+heterosexuality	noun	b4d7831be339	異性戀	model:claude-opus-5-6	draft
+heterosexuality	noun	6fe111b3858d	異性性行為	model:claude-opus-5-6	draft
+lesbianism	noun	952cf0790f8e	女同性戀	model:claude-opus-5-6	draft
+pleonasm	noun	1644c235d954	冗言、贅述	model:claude-opus-5-6	draft
+pleonasm	noun	4adde8516490	贅語、冗詞	model:claude-opus-5-6	draft
+politburo	noun	fd1bbc580220	政治局	model:claude-opus-5-6	draft
+politburo	noun	5787a00c6a68	核心決策層、領導核心	model:claude-opus-5-6	draft
+append	verb	06ab745bf711	附加、附上	model:claude-opus-5-6	draft
+append	verb	2e48c4c627a0	附加、追加	model:claude-opus-5-6	draft
+append	noun	4b8e94001124	附加、追加寫入	model:claude-opus-5-6	draft
+oat	noun	d44f90948531	燕麥	model:claude-opus-5-6	draft
+oat	noun	459c2ff4b044	燕麥、燕麥粒	model:claude-opus-5-6	draft
+oat	noun	494f99fc570c	麥稈笛、麥笛	model:claude-opus-5-6	draft
+oat	noun	ffaedb927d0d	一丁點、一絲	model:claude-opus-5-6	draft
+herbicide	noun	0f4a125eec13	除草劑	model:claude-opus-5-6	draft
+fungicide	noun	dfd9e41c42af	殺真菌劑、殺菌劑	model:claude-opus-5-6	draft
+sigmoid	adj	9e4067d4ff8a	S形、乙狀	model:claude-opus-5-6	draft
+sigmoid	adj	120a15061194	S型、S形	model:claude-opus-5-6	draft
+sigmoid	adj	f17faf396364	乙狀結腸	model:claude-opus-5-6	draft
+green party	noun	c4d7acd83a00	綠黨	model:claude-opus-5-6	draft
+flotsam and jetsam	noun	c973ebbbba2f	沉船漂浮物、船難漂流物	model:claude-opus-5-6	draft
+flotsam and jetsam	noun	1e5a390549cd	海上漂流物、漂浮貨物與投棄貨物	model:claude-opus-5-6	draft
+flotsam and jetsam	noun	ee2cf713855a	零碎雜物、雜七雜八的東西	model:claude-opus-5-6	draft
+flotsam and jetsam	noun	d0dbb99a474d	社會渣滓、社會邊緣人	model:claude-opus-5-6	draft
+imperial system	noun	14411ea76a99	英制、英制單位	model:claude-opus-5-6	draft
+waver	verb	5c12f64bb654	搖曳、飄動	model:claude-opus-5-6	draft
+waver	verb	2b0cb7548b82	徘徊、遊蕩	model:claude-opus-5-6	draft
+waver	verb	f9c04c28da44	猶豫不決、舉棋不定	model:claude-opus-5-6	draft
+waver	verb	f2e51ec220b3	顫抖、發抖	model:claude-opus-5-6	draft
+waver	verb	26aa89ddf7ae	閃爍、搖曳	model:claude-opus-5-6	draft
+waver	verb	01720c3c725e	波動、變動	model:claude-opus-5-6	draft
+waver	noun	cb82b1dbc686	搖擺、擺動	model:claude-opus-5-6	draft
+waver	noun	af470c3afd73	動搖、退縮	model:claude-opus-5-6	draft
+waver	noun	2e7afb8e9236	猶豫、躊躇	model:claude-opus-5-6	draft
+waver	noun	d397722e296c	揮手的人、揮舞者	model:claude-opus-5-6	draft
+waver	noun	952c6d71e798	燙髮師、燙捲髮的美髮師	model:claude-opus-5-6	draft
+waver	noun	d052e42914bd	電捲棒、捲髮器	model:claude-opus-5-6	draft
+waver	noun	118b207fe1d1	往復式勻墨滾筒	model:claude-opus-5-6	draft
+totter	verb	49ea20f75183	蹣跚、搖搖晃晃	model:claude-opus-5-6	draft
+totter	verb	bcda49dfa45e	搖搖欲墜、瀕臨崩潰	model:claude-opus-5-6	draft
+bicephalous	adj	249b9e005743	雙頭	model:claude-opus-5-6	draft
+arithmetic mean	noun	ea2f7b4ac77d	算術平均數	model:claude-opus-5-6	draft
+shilling	noun	3fb6fc86d41d	先令	model:claude-opus-5-6	draft
+crag	noun	3e07cac3a624	嶙峋碎岩、岩塊	model:claude-opus-5-6	draft
+crag	noun	6247ff87b95a	含貝殼砂礫層	model:claude-opus-5-6	draft
+crag	noun	806c0c946765	一種三顆骰子的遊戲	model:claude-opus-5-6	draft
+bob haircut	noun	b2d7deb344fc	鮑伯頭、鮑伯短髮	model:claude-opus-5-6	draft
+duct tape	noun	178b139de787	大力膠帶、布膠帶	model:claude-opus-5-6	draft
+duct tape	verb	89f8d4f2805e	用大力膠帶黏貼	model:claude-opus-5-6	draft
+deep vein thrombosis	noun	9b5ecb9e5687	深部靜脈栓塞、深層靜脈血栓	model:claude-opus-5-6	draft
+botany	noun	30575d1e6d5d	植物學	model:claude-opus-5-6	draft
+anti-	prefix	3b0d9a0fd0bf	抗、防、反	model:claude-opus-5-6	draft
+anti-	prefix	41423cb876be	反、非	model:claude-opus-5-6	draft
+anti-	prefix	309932d04052	逆、反	model:claude-opus-5-6	draft
+anti-	prefix	f0ec442e81ce	對立、偽	model:claude-opus-5-6	draft
+anti-	prefix	4b8e4258399c	反	model:claude-opus-5-6	draft
+anti-	prefix	dafcc22e538d	抗	model:claude-opus-5-6	draft
+deluge	noun	efea1468689b	洪流、大量湧入	model:claude-opus-5-6	draft
+deluge	noun	a910a2bcb145	雨淋系統、雨淋滅火系統	model:claude-opus-5-6	draft
+deluge	verb	a1c45c721a7b	淹沒、使氾濫	model:claude-opus-5-6	draft
+deluge	verb	9273c051c7fa	使應接不暇、使難以招架	model:claude-opus-5-6	draft
+sadomasochism	noun	bc37b9bbff39	性虐戀、施虐受虐	model:claude-opus-5-6	draft
+sadomasochism	noun	ba8903395bb0	施虐受虐癖、虐戀	model:claude-opus-5-6	draft
+ambidextrous	adj	c06ca50fabc2	雙手靈巧、左右開弓	model:claude-opus-5-6	draft
+ambidextrous	adj	c96b61bfe849	左右手通用	model:claude-opus-5-6	draft
+ambidextrous	adj	4c8a8a695cdc	男女通吃、雙性戀	model:claude-opus-5-6	draft
+ambidextrous	adj	307927ca7eee	多才多藝、樣樣精通	model:claude-opus-5-6	draft
+anal sex	noun	b52da910a99f	肛交	model:claude-opus-5-6	draft
+vaginal sex	noun	3d842458433a	陰道性交	model:claude-opus-5-6	draft
+sadism	noun	7c82cf162702	施虐癖、性虐待狂	model:claude-opus-5-6	draft
+sadism	noun	8cdbbf9fd12a	殘虐、殘忍	model:claude-opus-5-6	draft
+masochism	noun	b5f8e275a23c	受虐癖、被虐待狂	model:claude-opus-5-6	draft
+microgram	noun	cf0750acc901	微克	model:claude-opus-5-6	draft
+picogram	noun	b7ef035c4e58	皮克	model:claude-opus-5-6	draft
+inversion	noun	e1142fc79dd8	倒轉、反轉	model:claude-opus-5-6	draft
+inversion	noun	ff308912ba9d	倒置、顛倒	model:claude-opus-5-6	draft
+inversion	noun	8a7ec78e5acb	音程轉位、轉位	model:claude-opus-5-6	draft
+inversion	noun	be49c6236937	和弦轉位、轉位	model:claude-opus-5-6	draft
+inversion	noun	da0bc9c9e6f8	倒影、反行	model:claude-opus-5-6	draft
+inversion	noun	c76001b99717	倒位	model:claude-opus-5-6	draft
+inversion	noun	3e31a24fde5f	逆溫	model:claude-opus-5-6	draft
+inversion	noun	6875e6e67c0f	倒轉軌道、倒轉環圈	model:claude-opus-5-6	draft
+inversion	noun	c878e13387c8	取逆運算	model:claude-opus-5-6	draft
+inversion	noun	88f3701878c0	轉化、蔗糖轉化	model:claude-opus-5-6	draft
+-ous	suffix	953bcc345446	有…、具有…	model:claude-opus-5-6	draft
+-ous	suffix	57ff42b49995	富有…、多…	model:claude-opus-5-6	draft
+-ous	suffix	cf1b51d92275	與…有關、…性	model:claude-opus-5-6	draft
+-ous	suffix	4f82c56ab460	亞	model:claude-opus-5-6	draft
+complex conjugate	noun	826f590908ba	共軛複數	model:claude-opus-5-6	draft
+imaginary number	noun	e0ac38cb3d00	虛數、純虛數	model:claude-opus-5-6	draft
+imaginary number	noun	e0e256994745	虛數	model:claude-opus-5-6	draft
+imaginary part	noun	160ac2e44575	虛部	model:claude-opus-5-6	draft
+declination	noun	894c89aefebc	磁偏角	model:claude-opus-5-6	draft
+declination	noun	40d4c0a772e5	赤緯	model:claude-opus-5-6	draft
+declination	noun	ae1d6f56debf	婉拒、謝絕	model:claude-opus-5-6	draft
+declination	noun	36015205b85f	音高下傾、語調漸降	model:claude-opus-5-6	draft
+declination	noun	13ca20a5e9db	詞尾變化、變格	model:claude-opus-5-6	draft
+pedestrian crossing	noun	72d8f3e21db0	行人穿越道、斑馬線	model:claude-opus-5-6	draft
+monoid	noun	bd5a99a2f5ab	么半群	model:claude-opus-5-6	draft
+monoid	adj	b180236cb972	單一音步	model:claude-opus-5-6	draft
+octahedron	noun	7a97d323e700	八面體	model:claude-opus-5-6	draft
+ADHD	adj	4de116f30aa1	注意力不足過動症、過動症	model:claude-opus-5-6	draft
+ADHD	adj	712050a68840	有過動症、患過動症	model:claude-opus-5-6	draft
+ADHD	verb	305d3d12a6fc	像過動症患者般行事	model:claude-opus-5-6	draft
+rapid eye movement	noun	832edeeb689e	快速動眼、快速眼動	model:claude-opus-5-6	draft
+germicide	noun	12b6d89ee0b2	殺菌劑、消毒劑	model:claude-opus-5-6	draft
+demi-	prefix	7fa5ffaf1e7d	部分、半	model:claude-opus-5-6	draft
+demi-	prefix	587d18030da1	半	model:claude-opus-5-6	draft
+demi-	prefix	963090553283	上半身、前半身	model:claude-opus-5-6	draft
+semi-	prefix	c8c4dd13c9da	半	model:claude-opus-5-6	draft
+semi-	prefix	23290856d612	半、部分	model:claude-opus-5-6	draft
+semi-	prefix	ca73672d308f	準、有點、半	model:claude-opus-5-6	draft
+semibreve	noun	8fff5c8cf080	全音符	model:claude-opus-5-6	draft
+semiquaver	noun	e46b4f2650b4	十六分音符	model:claude-opus-5-6	draft
+demisemiquaver	noun	38fecf1cd913	三十二分音符	model:claude-opus-5-6	draft
+hemidemisemiquaver	noun	156703346f15	六十四分音符	model:claude-opus-5-6	draft
+poly-	prefix	38ca99d8e5d6	聚	model:claude-opus-5-6	draft
+poly-	prefix	8771d44da30f	多重伴侶、多邊戀	model:claude-opus-5-6	draft
+multi-	prefix	d379424b0e09	多	model:claude-opus-5-6	draft
+cacao	noun	095acd6a6dca	可可樹	model:claude-opus-5-6	draft
+cacao	noun	838367a21a25	可可豆	model:claude-opus-5-6	draft
+lower case	noun	dbe47703ff53	小寫、小寫字母	model:claude-opus-5-6	draft
+frogging	noun	b10018ccdec5	盤扣、飾扣	model:claude-opus-5-6	draft
+frogging	noun	3d5243211f0b	拆線、拆掉織片	model:claude-opus-5-6	draft
+plus sign	noun	2ddcea8bf2fe	加號、正號	model:claude-opus-5-6	draft
+minus sign	noun	0617532a5271	減號、負號	model:claude-opus-5-6	draft
+Semitic	adj	782099a00754	閃族、閃米特人	model:claude-opus-5-6	draft
+Semitic	adj	da6ed5df3bad	閃的後裔、閃族	model:claude-opus-5-6	draft
+Semitic	adj	19d5298c166b	猶太人、希伯來人	model:claude-opus-5-6	draft
+Semitic	adj	82c8cc06191f	亞伯拉罕諸教、閃族宗教	model:claude-opus-5-6	draft
+rime	noun	d78728b583b0	薄膜、黏垢	model:claude-opus-5-6	draft
+rime	noun	845f4e913a8d	白髮、鬢霜	model:claude-opus-5-6	draft
+rime	noun	8866d386a7b4	霧凇、霜冰	model:claude-opus-5-6	draft
+rime	noun	84ce5393e24d	霧凇層、霜冰層	model:claude-opus-5-6	draft
+rime	noun	eb9e6e285cf0	寒霧、冷霧	model:claude-opus-5-6	draft
+rime	verb	3f37c5f19103	使覆滿白霜、使結霜	model:claude-opus-5-6	draft
+rime	verb	44d16d0ba869	薄薄覆蓋、使蒙上薄層	model:claude-opus-5-6	draft
+rime	verb	25c67721570b	結霜、覆滿白霜	model:claude-opus-5-6	draft
+rime	noun	58c3a2ed4a97	韻、韻母	model:claude-opus-5-6	draft
+rime	verb	ffe908c52bae	擴孔、鉸孔	model:claude-opus-5-6	draft
+rime	verb	25102acdb55e	清孔、清除內部碎屑	model:claude-opus-5-6	draft
+coda	noun	ff2ae4087c6c	韻尾	model:claude-opus-5-6	draft
+coda	noun	19258b8b5788	尾波	model:claude-opus-5-6	draft
+coda	noun	69655c379f94	尾聲、結尾	model:claude-opus-5-6	draft
+coda	noun	c728b991f000	抹香鯨的喀嗒聲串	model:claude-opus-5-6	draft
+wank	verb	39fecfec1b91	打手槍、自慰	model:claude-opus-5-6	draft
+multiplication sign	noun	61af08ceb667	乘號	model:claude-opus-5-6	draft
+third person	noun	27831ba83283	第三人稱	model:claude-opus-5-6	draft
+first-person plural	noun	71e21de190fa	第一人稱複數	model:claude-opus-5-6	draft
+second-person plural	noun	4d4964f4460d	第二人稱複數	model:claude-opus-5-6	draft
+second-person plural	noun	1cb967122d7c	第二人稱複數代名詞	model:claude-opus-5-6	draft
+second-person plural	noun	3c6ab84b7deb	第二人稱複數所有格	model:claude-opus-5-6	draft
+second-person singular	noun	54be9d42834c	第二人稱單數	model:claude-opus-5-6	draft
+second-person singular	noun	90108d7455b7	第二人稱單數代名詞	model:claude-opus-5-6	draft
+second-person singular	noun	8f578ba192e9	第二人稱單數所有格	model:claude-opus-5-6	draft
+third-person plural	noun	594ea1d4dfa6	第三人稱複數	model:claude-opus-5-6	draft
+third-person plural	noun	7604ea8d6d68	第三人稱複數代名詞	model:claude-opus-5-6	draft
+third-person singular	noun	4d598cf73f79	第三人稱單數	model:claude-opus-5-6	draft
+third-person singular	noun	1a96189994c9	第三人稱單數代名詞	model:claude-opus-5-6	draft
+freezing rain	noun	719d91a34055	凍雨	model:claude-opus-5-6	draft
+accretion disk	noun	02489f9b0527	吸積盤	model:claude-opus-5-6	draft
+arcade	noun	1c2cc1424990	連拱廊、拱廊	model:claude-opus-5-6	draft
+warlock	noun	6f828f30f4ca	男巫、術士	model:claude-opus-5-6	draft
+parameter	noun	d2fc8d1d024a	參數、形式參數	model:claude-opus-5-6	draft
+random number	noun	90482b47d254	亂數、隨機數	model:claude-opus-5-6	draft
+random number	noun	a09b24ea5394	亂數、均勻亂數	model:claude-opus-5-6	draft
+random number	noun	c2646cc258ec	偽亂數、虛擬亂數	model:claude-opus-5-6	draft
+-ish	suffix	244312db5a47	似…、…般	model:claude-opus-5-6	draft
+-ish	suffix	27d0835f8ca4	略…、有點…	model:claude-opus-5-6	draft
+-ish	suffix	c4ee85edddc3	…左右、大約	model:claude-opus-5-6	draft
+-ish	suffix	4ab68788b475	…國、…人、…語	model:claude-opus-5-6	draft
+-ish	suffix	f760703826db	動詞字尾	model:claude-opus-5-6	draft
+-itis	suffix	8ae4eb0a2e6e	炎	model:claude-opus-5-6	draft
+-itis	suffix	d87aac45d3a8	症、病、症候群	model:claude-opus-5-6	draft
+-gon	suffix	56df79d3c7da	邊形、角形	model:claude-opus-5-6	draft
+re-	prefix	9322ccd456fa	再、重新、重	model:claude-opus-5-6	draft
+re-	prefix	9f4865c92937	徹底、完全	model:claude-opus-5-6	draft
+re-	prefix	88207e41ecc4	回、返、向後	model:claude-opus-5-6	draft
+-phobia	suffix	44da756b10eb	恐懼症	model:claude-opus-5-6	draft
+-phobia	suffix	25cc49dde53b	厭惡、仇視、排斥	model:claude-opus-5-6	draft
+-logist	suffix	9b157c782f06	學家、專家	model:claude-opus-5-6	draft
+toaster	noun	3d0a23f7c1c2	烤麵包機、吐司機	model:claude-opus-5-6	draft
+Quidditch	noun	2487ad85c2fe	魁地奇	model:claude-opus-5-6	draft
+millibar	noun	c5e03f175b4d	毫巴	model:claude-opus-5-6	draft
+bar chart	noun	25ba8b337f0a	長條圖	model:claude-opus-5-6	draft
+cyber-	prefix	685f1674e198	網路、網際、電腦	model:claude-opus-5-6	draft
+extra-	prefix	2248493f3690	…之外、外、超出	model:claude-opus-5-6	draft
+taxation	noun	e7ab4310371e	稅收	model:claude-opus-5-6	draft
+perfect number	noun	d9d216f5e1b1	完全數、完美數	model:claude-opus-5-6	draft
+deficient number	noun	94b621b12bc7	虧數、不足數	model:claude-opus-5-6	draft
+furlong	noun	6102b6458888	平方弗隆、十英畝	model:claude-opus-5-6	draft
+furlong	noun	7aac8d32b35a	斯塔德	model:claude-opus-5-6	draft
+component	noun	c77444657cd6	零件、組件、元件	model:claude-opus-5-6	draft
+ice cube	noun	1a10468ce7da	冰塊、方冰塊	model:claude-opus-5-6	draft
+crepe	noun	4006a530152b	縐紗、縐綢	model:claude-opus-5-6	draft
+chapter	noun	93b6ad5a2ffa	分會、分部	model:claude-opus-5-6	draft
+astronomical unit	noun	c782d17d9e09	天文單位	model:claude-opus-5-6	draft
+boob job	noun	2def0ec1bfde	隆乳、隆胸	model:claude-opus-5-6	draft
+boob job	noun	54b1e8025a30	乳交	model:claude-opus-5-6	draft
+tablespoon	noun	96ac0d4a840d	大湯匙、分菜匙	model:claude-opus-5-6	draft
+tablespoon	noun	08dd9b81a030	大匙、湯匙	model:claude-opus-5-6	draft
+teaspoon	verb	fddf4d1371f9	用茶匙舀	model:claude-opus-5-6	draft
+ladle	noun	5a45034882b5	盛鋼桶、鑄桶	model:claude-opus-5-6	draft
+ladle	noun	dd3d93bcce8e	水車葉片、水輪葉片	model:claude-opus-5-6	draft
+ladle	noun	d631d431a8da	火砲掏藥勺	model:claude-opus-5-6	draft
+ladle	noun	3266ffd82b4a	砲彈搬運環	model:claude-opus-5-6	draft
+chessboard	noun	1b49fd7b7863	棋盤、西洋棋盤	model:claude-opus-5-6	draft
+microsecond	noun	def0edc8f8bc	微秒	model:claude-opus-5-6	draft
+femtosecond	noun	eed92570d957	飛秒	model:claude-opus-5-6	draft
+attosecond	noun	6302e8bdb391	阿秒	model:claude-opus-5-6	draft
+zeptosecond	noun	a093c3a64eab	介秒	model:claude-opus-5-6	draft
+tenure	noun	854bf41fe2c4	持有期間、保有期間	model:claude-opus-5-6	draft
+adze	noun	21e3d8208401	錛子、手斧	model:claude-opus-5-6	draft
+adze	verb	17ad832b2e73	用錛子削	model:claude-opus-5-6	draft
+crown prince	noun	94f271a1a52a	接班人、太子爺	model:claude-opus-5-6	draft
+blue-collar	noun	4d12679d0b8a	藍領、藍領工人	model:claude-opus-5-6	draft
+shawarma	noun	81a2c62983a7	沙威瑪	model:claude-opus-5-6	draft
+inkwell	noun	d10b304b4d71	墨水瓶、墨水壺	model:claude-opus-5-6	draft
+inkwell	noun	e432bfdb0972	墨水管、墨囊	model:claude-opus-5-6	draft
+New Year's resolution	noun	37b607d2445a	新年新希望、新年決心	model:claude-opus-5-6	draft
+neo-	prefix	24c62d5e5959	新、當代	model:claude-opus-5-6	draft
+neo-	prefix	fccf9001eb4d	新	model:claude-opus-5-6	draft
+neo-	prefix	94e0f79e4693	新	model:claude-opus-5-6	draft
+neo-	prefix	d330c23d5586	人造、再造	model:claude-opus-5-6	draft
+necro-	prefix	9bb98a3a489c	死亡、壞死	model:claude-opus-5-6	draft
+concentration camp	noun	91f8b15d0fc1	部隊集結營地	model:claude-opus-5-6	draft
+concentration camp	noun	6e2f0a166e1c	集中營	model:claude-opus-5-6	draft
+concentration camp	noun	ea8ca629910c	人間煉獄、集中營	model:claude-opus-5-6	draft
+-ly	suffix	0e19813a246d	似…、如…般	model:claude-opus-5-6	draft
+-ly	suffix	4fa2043788c4	每、每隔	model:claude-opus-5-6	draft
+-ly	suffix	25be968f2ae2	地、然	model:claude-opus-5-6	draft
+-ly	suffix	ae5608264f86	品牌名字尾	model:claude-opus-5-6	draft
