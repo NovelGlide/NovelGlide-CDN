@@ -59,11 +59,15 @@ const estimateWordSize = (word) => 24 + countBytes(word.headword) * 2
 // The same for a row of two texts, a form or a phrase.
 const estimatePairSize = (first, second) => 12 + (countBytes(first) + countBytes(second)) * 2;
 
+// A form row may also say how the two relate.
+const estimateFormSize = (form) => estimatePairSize(form.form, form.lemma)
+    + sumSizes([form.kind, form.pos, form.note], countBytes);
+
 // Every row as a plan item: the table it goes in, its shard key and an
 // estimate of its bytes.
 const toPlanItems = ({ words, forms, phrases }, toKey) => [
     ...words.map((row) => ({ table: 'words', key: toKey(row.headword), row, size: estimateWordSize(row) })),
-    ...forms.map((row) => ({ table: 'forms', key: toKey(row.form), row, size: estimatePairSize(row.form, row.lemma) })),
+    ...forms.map((row) => ({ table: 'forms', key: toKey(row.form), row, size: estimateFormSize(row) })),
     ...phrases.map((row) => ({ table: 'phrases', key: toKey(row.word), row, size: estimatePairSize(row.word, row.phrase) })),
 ];
 

@@ -39,7 +39,8 @@ export const loadEnglishWordsAsync = async (workDir) => {
     const wordsByHeadword = new Map(parsed.words.map((w) => [w.headword, w]));
     const lemmaOf = new Map();
     for (const { form, lemma } of parsed.forms) {
-        lemmaOf.set(form, [...(lemmaOf.get(form) ?? []), lemma]);
+        // A form can have several rows for one lemma.
+        lemmaOf.set(form, [...new Set([...(lemmaOf.get(form) ?? []), lemma])]);
     }
     return { wordsByHeadword, lemmaOf };
 };

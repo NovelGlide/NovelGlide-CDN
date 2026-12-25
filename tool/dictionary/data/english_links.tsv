@@ -1,0 +1,2158 @@
+# How the commonest English words relate to the headwords Wiktionary links them to,
+# read one by one: form<TAB>lemma<TAB>kind, sorted. See lib/english_links.mjs.
+#   inflection  went → go
+#   regional    the same word spelled for another region: colour → color
+#   other       anything else: give → gyve
+#   none        not a link: the dump split a phrase, or turned one round (good → better)
+'cause	because	other
+'cause	becuz	other
+'ll	will	other
+'m	'em	other
+'ve	have	other
+90s	1890s	other
+90s	1990s	other
+90s	nineties	other
+a	-a	other
+a	A	other
+a	a.m.	other
+a	and	other
+a	annum	other
+a	of	other
+a	to	other
+a-	-a	other
+a-	ab-	other
+a-	ad-	other
+a-	an-	other
+a-	on-	other
+a-	y-	other
+a.m.	ad modum	other
+a.m.	ante meridiem	other
+ache	ach	other
+ache	aitch	other
+act	act of parliament	other
+act	actually	other
+ad	advertisement	other
+ad	advertiser	other
+ad	advertising	other
+admiral	emir	other
+adopt	adoptable	other
+advice	advise	other
+advise	advice	other
+advisor	adviser	other
+afternoon	good afternoon	other
+ah	I	other
+aid	aide	other
+ain	ayin	other
+ain	own	other
+airplane	aeroplane	regional
+al	all	other
+ally	alley	other
+alpha	Alpha	other
+alpha	alpha layer	other
+alpha	alphabet	other
+alpha	alphabetical	other
+alright	all right	other
+alter	altar	other
+altogether	all together	other
+among	amongst	other
+ana	anna	other
+anchor	anker	other
+and	onde	other
+annoying	annoyance	other
+anyway	anyways	other
+anyways	anyway	other
+apologies	my apologies	other
+apple	Adam's apple	other
+apple	apple of the eye	other
+apple	apple-green	other
+apply	appley	other
+approach	approach shot	other
+ar	ah	other
+ar	arr	other
+arabic	gum arabic	other
+arctic	Arctic	other
+ariel	aerial	other
+around	round	other
+arrow	ever	other
+art	be	other
+art	ert	other
+article	genuine article	other
+artistic	autistic	other
+ash	aush	other
+ash	æsc	other
+ass	arse	regional
+assembly	assembly language	other
+asset	assets	other
+asshole	arsehole	regional
+asshole	ash-hole	other
+at	@	other
+at	att	other
+attack	heart attack	other
+au	arbitrary unit	other
+au	astronomical unit	other
+august	auguste	other
+auntie	aunt	other
+auto	automatic	other
+auto	automobile	other
+away	aweigh	other
+awesome	awesomeness	other
+aww	aw	other
+axe	ask	other
+ay	a	other
+ay	aye	other
+ay	eh	other
+ay	ey	other
+aye	ay	other
+aye	eh	other
+b	B	other
+b	be	other
+b	born	other
+ba	bathroom	other
+back	backstroke	other
+background	backgrind	other
+background	background radiation	other
+backup	back up	other
+bad	bid	other
+bam	bampot	other
+band	*band	other
+band	band cell	other
+band	band government	other
+band	bandy	other
+band	bind	other
+band	marching band	other
+bandit	banditti	other
+bang	bangs	other
+bang	bhang	other
+banged	bhanged	other
+barb	barbarian	other
+barbie	barbecue	other
+bare	bear	other
+bark	barque	other
+barking	barking mad	other
+bars	parallel bars	other
+bars	uneven bars	other
+base	base leg	other
+base	bass	other
+based	computer-based	none
+basket	basket of goods	other
+bass	bast	other
+bat	baht	other
+bat	battery	other
+bat	batty	other
+bath	bathroom	other
+battle	battel	other
+battle	battle buddy	other
+be	by	other
+beach	bitch	other
+beacon	web beacon	other
+bean	JavaBean	other
+bean	toe bean	other
+bear	ber	other
+bear	bere	other
+beat	beatscript	none
+beaver	Beaver	other
+beaver	bevor	other
+because	becuz	other
+beck	beak	other
+bed	bedroom	other
+bee	be	other
+been	bee	other
+been	bein	other
+been	bene	other
+beer	be-er	other
+beetle	Beetle	other
+beetle	betel	other
+beg	beginning	other
+beg	bey	other
+behaviour	behavior	regional
+bell	bell-end	other
+bells	bell-bottoms	other
+ben	bene	other
+ben	bin	other
+bench	bentsh	other
+benjamin	Benjamin	other
+benny	Benny	other
+benny	bene	other
+best	we'll	none
+bet	beth	other
+beta	beta male	other
+beta	betta	other
+better	bettor	other
+better	had better	other
+better	we'll	none
+bible	Bible	other
+bible	pitch bible	other
+big	bigg	other
+bike	bicycle	other
+bike	motorbike	other
+bike	village bike	other
+bin	been	other
+bin	being	other
+bin	ben	other
+bin	binary	other
+bin	ibn	other
+bin	loony bin	other
+birth	berth	other
+bit	bit part	other
+bite	sound bite	other
+blackout	black out	other
+blade	blade server	other
+blade	razor blade	other
+blank	blank cartridge	other
+blind	blende	other
+block	bloc	other
+blog	Blog	other
+bloke	blike	other
+blond	blonde	other
+blonde	blond	other
+blood	Blood	other
+blood	blud	other
+bloody	bloody mary	other
+blouse	blouze	other
+blouse	blowze	other
+blue	blewed	other
+bo	best of	other
+bo	boh	other
+board	blackboard	other
+bomb	bomb ship	other
+bomb	boom	other
+bomber	bomber jacket	other
+bomber	graffiti bomber	other
+bone	trombone	other
+bong	Britbong	other
+bong	bing	other
+bong	boong	other
+bong	bung	other
+boo	bo	other
+boo	boh	other
+book	bake	other
+book	bookjacket	other
+boom	sonic boom	other
+booty	bootee	other
+bore	bare	other
+born	burn	other
+bottom	bottom quark	other
+bout	bought	other
+bow	bao	other
+bow	bough	other
+bow	bow-wow	other
+box	box lacrosse	other
+box	gearbox	other
+box	horsebox	other
+box	signal box	other
+box	squeeze box	other
+box	stashbox	other
+boxer	boxers	other
+bp	base pair	other
+bp	basis point	other
+bra	bro	other
+brad	braid	other
+brag	three card brag	other
+brake	break	other
+brass	braza	other
+bread	braid	other
+break	brake	other
+break	breakpoint	other
+breath	breathe	other
+breathe	bread	other
+breed	half-breed	other
+breeze	brize	other
+brett	Brett	other
+brief	briefs	other
+brody	brodie	other
+broom	bream	other
+broom	brrm	other
+broom	vroom	other
+brute	bruit	other
+bubble	travel bubble	other
+buck	billy goat	other
+buck	boke	other
+buck	buck dance	other
+buck	buckshot	other
+buddha	Buddha	other
+buffalo	American buffalo	other
+buffalo	buffalo robe	other
+bug	bog	other
+bugger	bougar	other
+building	pro-build	none
+built	pro-build	none
+bull	bullseye	other
+bull	bullshit	other
+bullet	bullet chess	other
+bullet	bullet vibrator	other
+bun	bunny	other
+bunker	bunker oil	other
+burger	burgher	other
+burke	berk	other
+burned	burnt	other
+burnt	burned	other
+business	stage business	other
+busy	bizzie	other
+but	butt	other
+by	bye	other
+by	set store by	none
+bye	bee	other
+bye	boy	other
+bye	by	other
+bye	goodbye	other
+c	C	other
+c	see	other
+c	speed of light	other
+cab	Cab	other
+cab	Cabernet Sauvignon	other
+cab	cabinet file	other
+cable	cable television	other
+caesar	Caesar	other
+cafe	café	other
+cage	roll cage	other
+cake	have one's cake and eat it too	other
+cake	piece of cake	other
+cal	calculator	other
+cal	calendar	other
+cal	caliber	other
+cal	calibration	other
+cal	calorie	other
+call	call option	other
+call	caul	other
+calm	qualm	other
+cam	kam	other
+came	coom	other
+camp	campus	other
+camp	clamp	other
+camp	corpse camp	other
+camp	kemp	other
+can	can haz	none
+can	khan	other
+cannon	canon	other
+canvas	canvass	other
+cap	capture	other
+cap	kapp	other
+car	cat	other
+carbon	carbon dioxide	other
+carbon	carbon fiber	other
+card	cardinal	other
+card	chard	other
+card	compass card	other
+card	report card	other
+cardinal	cardinal flower	other
+cardinal	cardinal number	other
+cardinal	cardinal numeral	other
+cardinal	cardinal tetra	other
+carl	carle	other
+carl	carling	other
+carriage	railway carriage	other
+carrier	aircraft carrier	other
+carrier	carrier bag	other
+cart	kart	other
+cast	caste	other
+cat	cat-o'-nine-tails	other
+cat	catalytic converter	other
+cat	catamaran	other
+cat	catapult	other
+cat	category	other
+cat	catfish	other
+catholic	Catholic	other
+cattle	cattle beast	other
+cattle	cattle truck	other
+caught	cotch	other
+cause	'cause	other
+cause	because	other
+ceiling	absolute ceiling	other
+cell	cel	other
+cellar	celure	other
+cellphone	cell phone	regional
+cent	center	other
+cent	centigrade	other
+cent	century	other
+center	centre	regional
+centre	center	regional
+certificate	public key certificate	other
+cha	charisma	other
+cha	ja	other
+cha	you	other
+chad	Chad	other
+chair	chairperson	other
+chair	electric chair	other
+chamber	chamber pot	other
+chambers	chamber pot	other
+champ	champion	other
+champ	championship	other
+champagne	champaign	other
+champagne	champaine	other
+champion	champaine	other
+champion	champian	other
+chan	khan	other
+chap	chapter	other
+chap	cheap	other
+chap	chop	other
+chat	chaat	other
+che	ch-	other
+che	ich	other
+check	chick	other
+cheer	chair	other
+cheque	chequy	other
+chicken	chick	other
+child	childe	other
+chilly	chili	other
+china	China root	other
+choice	axiom of choice	other
+chop	cheap	other
+chops	chopse	other
+chuck	woodchuck	other
+circle	words	none
+circuit	circuit court	other
+clamoring	clamouring	regional
+class	classtime	none
+classical	classical chess	other
+classical	classical music	other
+classy	khalasi	other
+click	clique	other
+click	clutch	other
+click	klick	other
+client	client state	other
+cliff	clef	other
+clip	clepe	other
+clock	cluck	other
+closet	closet case	other
+closet	closet of ease	other
+clothes	cloth	other
+clubs	clumps	other
+clue	clew	other
+co	company	other
+cocky	cockatoo farmer	other
+cocoa	coco	other
+code	cod	other
+coin	cryptocoin	other
+coke	Coke	other
+cole	coal	other
+collapse	batting collapse	other
+collision	collision detection	other
+collision	naming collision	other
+color	colour	regional
+colour	color	regional
+com	comedy	other
+com	command	other
+com	commercial	other
+com	committee	other
+com	common	other
+com	communication	other
+com	community	other
+com	company	other
+comb	combe	other
+comb	combination	other
+comb	coomb	other
+combine	combine harvester	other
+combined	Nordic combined	other
+combined	alpine combined	other
+come	comma	other
+come	cum	other
+comeback	come back	other
+committee	kameti	other
+communication	nonverbal communication	other
+compliment	complement	other
+compound	compound exercise	other
+computer	computer-based	none
+con	conn	other
+con	consolidated	other
+con	consolidation	other
+con	constitution	other
+confident	confidant	other
+connection	connexion	other
+console	video game console	other
+contempt	contempt factor	other
+contents	table of contents	other
+convenience	public convenience	other
+cookie	fortune cookie	other
+cool	kool	other
+cooler	air cooler	other
+coop	co-op	other
+cooper	coper	other
+coral	corral	other
+cord	chord	other
+core	cor	other
+core	core memory	other
+corn	corncob	other
+corps	corpse	other
+cory	corey	other
+cos	'cause	other
+cos	because	other
+cos	co's	other
+cos	coss	other
+cos	coz	other
+couch	couch grass	other
+council	church council	other
+country	country music	other
+coup	coop	other
+course	of course	other
+courtesy	curtsey	other
+cowboy	cowboy pool	other
+crab	carabiner	other
+crab	crab angle	other
+craig	crag	other
+crane	cran	other
+crank	crankshaft	other
+crap	crappy	other
+crap	craps	other
+crappy	crap	other
+crash	gatecrash	other
+crawl	kraal	other
+creator	content creator	other
+crew	crow	other
+crew	cry	other
+crossing	pedestrian crossing	other
+crow	cro	other
+crowd	crwth	other
+crown	crow	other
+crude	crude oil	other
+cruel	crewel	other
+cruise	cruse	other
+crust	crust punk	other
+cuckoo	coo-coo	other
+cuckoo	ku ku jiao	other
+cult	kvlt	other
+culture	archaeological culture	other
+curb	curb stomp	other
+curb	kerb	regional
+curious	bi-curious	other
+current	electric current	other
+curry	quarry	other
+cut	cut off at the pass	none
+cuts	cut off at the pass	none
+cutting	cut off at the pass	none
+cuz	'cause	other
+cuz	because	other
+cuz	becuz	other
+cuz	cous	other
+d	D	other
+d	already	other
+d	declared	other
+d	dimensional	other
+d	down	other
+d	the	other
+da	the	other
+dad	daad	other
+damned	I'll be damned	other
+dan	than	other
+dance	electronic dance music	other
+dang	ding	other
+danish	Danish	other
+dash	dashboard	other
+data	mobile data	other
+de	dee	other
+de	do	other
+de	the	other
+dead	deadlift	other
+dean	dene	other
+decent	descent	other
+deck	dek	other
+deck	slide deck	other
+deck	tape deck	other
+dee	D	other
+dee	de	other
+dee	do	other
+defence	defense	regional
+defense	defence	regional
+del	delegate	other
+del	delegation	other
+del	delete	other
+delete	Delete	other
+democratic	Democratic	other
+demon	daemon	other
+den	dene	other
+den	denier	other
+den	then	other
+dentist	Dengist	other
+desert	dessert	other
+desk	mixing desk	other
+dev	daeva	other
+dev	developer	other
+dev	development	other
+dev	device	other
+devil	devil seam	other
+dewey	dewy	other
+die	dye	other
+digital	digital watch	other
+ding	bing	other
+ding	ting	other
+disc	disk	regional
+disc	flying disc	other
+disco	discotheque	other
+disease	dis-ease	other
+disk	disc	regional
+disk	floppy disk	other
+disk	hard disk	other
+ditch	deech	other
+dive	daeva	other
+dive	diva	other
+do	ditto	other
+do	hairdo	other
+doc	doctorate	other
+dock	scene-dock	other
+dodge	dad	other
+doe	do	other
+doe	though	other
+doll	dal	other
+dolly	dolly shop	other
+don	don't	other
+done	dhoni	other
+done	doe	other
+done	methadone	other
+doom	p(doom)	other
+dorm	dormitory	other
+dose	doze	other
+dot	dotfile	other
+dot	dotty	other
+dots	dotty	other
+douche	douchebag	other
+dough	doogh	other
+dough	doughboy	other
+dove	love dove	other
+drag	dragon	other
+drake	drakefly	other
+drake	firedrake	other
+drawer	draw	other
+drawer	drawers	other
+dress	cross-dress	other
+dress	dress rehearsal	other
+drop	drop kick	other
+drop	drop shot	other
+drop	drop target	other
+drop	drop-back	other
+drove	dreve	other
+drug	drag	other
+drug	drugstore	other
+drunken	drink	other
+duck	architectural duck	other
+dug	dog	other
+dutch	Dutch	other
+dying	dye	other
+e	E	other
+eager	eagre	other
+earn	ern	other
+earn	erne	other
+east	oast	other
+echo	echocardiogram	other
+echo	echocardiography	other
+eerie	eyrie	other
+effect	affect	other
+eh	leh	other
+eight	ait	other
+eight	eighth	other
+eight	eyot	other
+eight	ight	other
+el	ell	other
+elder	helder	other
+elementary	elementary school	other
+elf	Christmas elf	other
+em	'em	other
+em	e	other
+em	ey	other
+em	um	other
+email	email address	other
+emerge	emerg	other
+empire	Empire	other
+empress	impress	other
+english	English	other
+enter	Enter	other
+enter	inter	other
+envelope	envelop	other
+erm	um	other
+es	as	other
+es	ess	other
+es	is	other
+estate	estate car	other
+ethel	athel	other
+everyday	every day	other
+everything	everything bagel	other
+ew	yew	other
+ex	exhibition	other
+exam	examination	other
+exchange	exchange contracts	other
+exchange	exchange of contracts	other
+extend	extent	other
+extension	extension cord	other
+extension	file extension	other
+extension	hair extension	other
+eye	i	other
+eye	private eye	other
+f	F	other
+f	feminine	other
+f	fuck	other
+fa	for	other
+facebook	Facebook	other
+facility	credit facility	other
+faggot	fagot	other
+faith	by my faith	other
+faith	in faith	other
+fang	vang	other
+fast	FAST	other
+fast	stand fast	other
+fat	phat	other
+favour	favor	regional
+fax	facts	other
+fax	fax machine	other
+feature	feature film	other
+fed	federate	other
+fed	federation	other
+feedback	feed back	other
+feel	feal	other
+feel	feels	other
+feel	fele	other
+fell	fele	other
+fella	fellow	other
+fellow	fella	other
+feng	fum	other
+fi	fiction	other
+fi	fidelity	other
+field	fielder	other
+figures	it figures	other
+file	file cabinet	other
+fill	fill light	other
+fill	thill	other
+finals	final approach	other
+finger	finger pier	other
+fire	housefire	none
+fishy	fish	other
+fist	feist	other
+fit	fight	other
+fixed	faxed	other
+flash	camera flash	other
+flash	flash memory	other
+flash	hook flash	other
+flat	flat ride	other
+flat	flat water	other
+flavor	flavour	regional
+flee	flay	other
+flew	flay	other
+flour	flower	other
+flower	flour	other
+flown	flow	other
+flush	fledge	other
+flush	flush left and right	other
+fly	flay	other
+fly	fly route	other
+fly	flye	other
+fly	flywheel	other
+fly	vly	other
+folk	folk music	other
+foot	cubic foot	other
+foot	square foot	other
+fork	fuck	other
+formal	formal hall	other
+formula	infant formula	other
+forward	foreword	other
+founded	find	other
+four	fure	other
+franco	Franco	other
+frank	franc	other
+frankenstein	Frankenstein	other
+freak	freck	other
+freak	freke	other
+freak	fuck	other
+free	free kick	other
+free	freestyle	other
+free	three	other
+freeze	frieze	other
+fries	French fries	other
+frog	frogg	other
+fry	fries	other
+fu	-fu	other
+fu	flux unit	other
+fu	fuck you	other
+fucked	fucked up	other
+fucking	-fucking-	other
+funeral	funereal	other
+fur	for	other
+fur	fure	other
+further	furthest	other
+further	upcountry	none
+fuse	fuze	other
+g	G	other
+g	gangster	other
+g	good	other
+g	gram	other
+g	grand	other
+g	grin	other
+gal	gallon	other
+gal	girl	other
+gallery	gallery forest	other
+game	video game	other
+gang	gan	other
+gang	gangue	other
+gang	gong	other
+gap	gup	other
+gas	gas pedal	other
+gate	geat	other
+gay	geg	other
+gear	landing gear	other
+gee	grand	other
+gee	gravity	other
+general	general anesthesia	other
+general	general anesthetic	other
+general	general election	other
+general	general insurance	other
+get	git	other
+getting	get up off	none
+ghost	ghost pepper	other
+ghost	ghostwriter	other
+gig	gigabyte	other
+gin	blackgin	none
+girl	grill	other
+give	gyve	other
+glance	glance coal	other
+glass	fibreglass	other
+go	go jump in the lake	none
+goat	GOAT	other
+goat	gote	other
+god	God	other
+god	oh my God	other
+goddammit	goddamn	other
+goddamn	goddam	other
+goddamn	goddamned	other
+gods	oh my gods	other
+gonna	be going to	other
+good	better	none
+goodnight	good night	other
+goodnight	good-night	other
+goods	goods train	other
+google	googol	other
+got	get up off	none
+got	git	other
+gotta	got	other
+gotten	get up off	none
+gotten	git	other
+government	government name	other
+grain	groan	other
+granny	granny knot	other
+gray	gray out	other
+great	set store by	none
+greater	greatly	other
+greek	Greek	other
+green	green room	other
+grey	gray	regional
+grill	girl	other
+grind	grindcore	other
+grip	grippe	other
+grip	pistol grip	other
+grocery	groceries	other
+growth	economic growth	other
+guilt	gilt	other
+gun	gin	other
+gut	kut	other
+guv	gov	other
+gym	gymnasium	other
+gym	gymnastics	other
+gypsy	Gypsy	other
+h	H	other
+h	heroin	other
+h	hexadecimal	other
+h	hit	other
+h	home phone	other
+h	hour	other
+ha	a	other
+ha-ha	ha ha	other
+ha-ha	haha	other
+hack	heck	other
+had	hade	other
+had	hode	other
+hah	ha	other
+hah	heh	other
+hah	huh	other
+half	half-dollar	other
+ham	home	other
+hamburger	hamburger button	other
+hammer	hammer headline	other
+han	have	other
+hang	Hang	other
+harbour	harbor	regional
+hardware	hardware store	other
+hart	heart	other
+hat	hit	other
+haul	haul video	other
+have	can haz	none
+haven	have	other
+hay	haye	other
+hay	he	other
+hay	hey	other
+he	himself	none
+head	headline	other
+heads	headphones	other
+heal	hele	other
+heard	herd	other
+hee	he	other
+heel	hele	other
+heh	eh	other
+her	hoo	other
+her	she	inflection
+heroin	heroine	other
+heroine	heroin	other
+hers	hoo	other
+hers	she	inflection
+herself	himself	other
+herself	hoo	other
+herself	itself	other
+herself	she	inflection
+hey	he	other
+hey	heigh	other
+hi	heigh	other
+hi	high	other
+high	hie	other
+high	high school	other
+him	he	inflection
+himself	he	inflection
+himself	herself	other
+himself	itself	other
+his	he	inflection
+his	hes	other
+his	it	other
+hit	it	other
+hitch	hitchhike	other
+hiya	haiya	other
+hm	hmm	other
+hm	how much	other
+ho	hoe	other
+ho	whore	other
+hockey	hawkey	other
+hockey	oche	other
+hole	whole	other
+hollow	hollo	other
+home	hjem	other
+home	home directory	other
+homecoming	harvest homecoming	other
+homemade	homemake	other
+homo	homosexual	other
+hon	hern	other
+hon	hoon	other
+hong	hang	other
+honking	honkin'	other
+honour	honor	regional
+hoo	how	other
+hoo	she	other
+hoo	whoo	other
+hooker	hookah	other
+hooray	Hooray Henry	other
+hooray	hurrah	other
+horse	HORSE	other
+hose	halse	other
+house	housefire	none
+house	housekey	none
+house	houss	other
+hum	hmm	other
+hum	um	other
+humble	hummel	other
+i	I	other
+i	eye	other
+i	wheelstanding	none
+i-	a-	other
+i-	in-	other
+i-	y-	other
+id	id.	other
+id	ide	other
+illegal	illegal immigrant	other
+impress	impresa	other
+in	inch	other
+in	set store by	none
+income	ancome	other
+industrial	industrial music	other
+industrial	industrial piercing	other
+innit	isn't	other
+innit	isn't it	other
+instrument	flight instrument	other
+intended	for all intents and purposes	none
+intense	for all intents and purposes	none
+is	i's	other
+is	us	other
+island	kitchen island	other
+it	It	other
+it	itself	none
+item	item girl	other
+itself	herself	other
+itself	himself	other
+itself	it	inflection
+j	J	other
+j	just	other
+jacket	bookjacket	other
+jam	jamb	other
+jane	Jane	other
+jane	jean	other
+jazz	jizz	other
+jean	jeans	other
+jeep	jeepney	other
+jelly	jelly coconut	other
+jerk	soda jerk	other
+jerry	Jerry	other
+jess	jet	other
+jess	just	other
+jew	Jew	other
+jill	gill	other
+jim	gym	other
+jim	jeem	other
+jin	jinn	other
+joe	Joe	other
+joe	jo	other
+joey	joey word	other
+joint	join	other
+jolly	jolly boat	other
+jump	jump cut	other
+jump	jump-start	other
+jumper	smokejumper	other
+jun	jeon	other
+junk	junk email	other
+just	joust	other
+k	K	other
+kang	kangaroo	other
+kang	king	other
+kat	gat	other
+kat	khat	other
+kay	'kay	other
+kay	cay	other
+keep	set store by	none
+kelly	colly	other
+ketchup	tomato ketchup	other
+kettle	kettle of fish	other
+kettle	kiddle	other
+key	cay	other
+key	chromakey	other
+key	housekey	none
+key	quay	other
+keys	kill oneself	none
+khan	kawn	other
+kick	kickdrum	other
+kill	kiln	other
+kin	can	other
+kin	k'in	other
+kin	kinesiology	other
+kin	qin	other
+kinda	kind	other
+kinda	kind of	other
+king	qing	other
+know	knowe	other
+l	L	other
+l	leaf	other
+l	line	other
+l	lol	other
+la	lah	other
+la	lane	other
+lack	lakh	other
+ladies	ladies'	other
+lady	Lady	other
+lame	lames	other
+lamp	limp	other
+lap	laparoscopic	other
+lap	laparoscopy	other
+lap	laparotomy	other
+late	lait	other
+law	la	other
+law	lave	other
+lay	lai	other
+lay	lea	other
+lay	lig	other
+lay	lye	other
+lead	led	other
+league	rugby league	other
+lean	lain	other
+lease	leese	other
+leather	fruit leather	other
+lee	lew	other
+lee	li	other
+leg	foreleg	other
+leg	lege	other
+lemon	leman	other
+leo	leotard	other
+lesbian	Lesbian	other
+less	let's	other
+letter	litter	other
+letter	varsity letter	other
+li	B-flat	other
+liberal	liberalminded	none
+licence	license	regional
+license	driver's license	other
+lid	eyelid	other
+lightning	lightening	other
+limb	limb of Satan	other
+lime	lyam	other
+line	agate line	other
+line	line of battle	other
+line	pick-up line	other
+ling	linguistics	other
+link	hyperlink	other
+lip	lipstick	other
+lipstick	lipstick lesbian	other
+lit	literature	other
+little	little go	other
+lo	hello	other
+lo	liao	other
+lo	location	other
+lo	lol	other
+lo	loo	other
+lo	lor	other
+lo	low	other
+load	viral load	other
+local	local anesthetic	other
+local	local train	other
+lodge	porter's lodge	other
+loft	pigeon loft	other
+logan	lagan	other
+long	long bond paper	other
+long	long vacation	other
+long	longitude	other
+loop	loup	other
+loose	lose	other
+loot	lieutenant	other
+lose	loos	other
+losing	lozenge	other
+loss	lost	other
+lotus	lotus position	other
+love	Love	other
+love	lofe	other
+lover	loafer	other
+lover	louver	other
+loving	fucking	other
+low	laugh	other
+lower	lour	other
+lu	loo	other
+lump	limp	other
+lure	lur	other
+m	M	other
+m	make	other
+m	masculine	other
+m	measure	other
+m	meter	other
+m	mile	other
+m	million	other
+m	minim	other
+m	minute	other
+m	month	other
+ma	Ma	other
+ma	mah	other
+ma	my	other
+mac	macaroni	other
+mac	mackintosh	other
+machine	masheen	other
+mad	made	other
+madonna	Madonna	other
+magnet	magnet link	other
+maiden	Maiden	other
+main	main course	other
+main	mainline	other
+main	mainsail	other
+maintenance	maintenance medicine	other
+major	mair	other
+major	major interval	other
+major	major key	other
+major	major premise	other
+major	major scale	other
+major	major suit	other
+major	major term	other
+major	mayor	other
+make-up	make up	other
+make-up	makeup	other
+makeup	make up	other
+mall	malle	other
+mall	mawle	other
+mam	ma'am	other
+mam	mom	other
+mam	mum	other
+mamma	mama	other
+man	maund	other
+manhattan	Manhattan	other
+marc	mark	other
+marco	Marco	other
+marge	marg	other
+marge	margarine	other
+mark	march	other
+mark	murk	other
+marker	discourse marker	other
+marquis	marquess	other
+martin	marten	other
+martini	Martini	other
+marvellous	marvelous	regional
+marvelous	marvellous	regional
+master	Master	other
+master	master key	other
+master	stablemaster	none
+masters	master's degree	other
+mat	material	other
+mat	matinee	other
+mat	matrix	other
+mat	matte	other
+mate	checkmate	other
+mate	maté	other
+math	matha	other
+math	mathematics	other
+matty	matie	other
+max	maximum	other
+mayor	mayor of the palace	other
+me	I	inflection
+me	my	other
+med	median	other
+med	medical	other
+med	medicate	other
+med	medicine	other
+med	might	other
+media	multimedia	other
+medic	medick	other
+meg	megabyte	other
+meg	megahertz	other
+meg	megajoule	other
+melt	milt	other
+member	remember	other
+mere	mair	other
+mere	mayor	other
+meter	metre	regional
+method	method air	other
+mi	minor	other
+mic	mike	other
+mickey	Mickey	other
+mickey	Mickey Bliss	other
+mickey	Mickey Mouse	other
+microwave	microwave oven	other
+mike	microgram	other
+mill	mil	other
+min	minimum	other
+min	minute	other
+mina	myna	other
+mine	I	inflection
+mine	mien	other
+mini	miniature	other
+mini	minicomputer	other
+mini	miniskirt	other
+minor	graph minor	other
+minor	minor interval	other
+minor	minor league	other
+minor	minor penalty	other
+minor	minor point	other
+minor	minor premise	other
+minor	minor suit	other
+minor	minor term	other
+mint	mint condition	other
+mirror	mirror match	other
+misses	missus	other
+missy	misy	other
+mist	miss	other
+mister	master	other
+mistress	master	other
+mistress	mister	other
+mo	moment	other
+mo	more	other
+mob	mobile phone	other
+mobile	mobile phone	other
+mock	mock examination	other
+moe	mo	other
+moe	moa	other
+moe	moo	other
+moe	more	other
+moe	mow	other
+mold	mole	other
+mole	moll	other
+molly	mali	other
+molly	malley	other
+mom	mum	regional
+moment	moment of force	other
+momma	mama	other
+mommy	mummy	regional
+mon	come on	other
+monument	Monument	other
+more	mores	other
+morning	good morning	other
+most	almost	other
+mother	moth-er	other
+motive	motif	other
+mouth	mouth the words	other
+movement	bowel movement	other
+much	set store by	none
+mud	MUD	other
+muffin	MUFFIN	other
+mum	ma'am	other
+mum	mom	regional
+murder	felony murder	other
+must	mote	other
+must	musth	other
+mustard	mustard gas	other
+my	I	inflection
+myself	I	inflection
+n	N	other
+n	and	other
+n	neuter	other
+n	north	other
+n	noun	other
+nails	hard as nails	other
+name	nyem	other
+nan	naan	other
+nan	nana	other
+nan	nanna	other
+nana	nanna	other
+nana	nanner	other
+napoleon	Napoleon bigarreau	other
+napoleon	Napoleon boot	other
+napoleon	Napoleon brandy	other
+napoleon	Napoleon cake	other
+napoleon	Napoleon gun	other
+napoleon	Napoleon slice	other
+napoleon	double napoleon	other
+napoleon	nap	other
+nat	natatorium	other
+nat	nationalist	other
+nat	natural	other
+native	Native	other
+nay	ney	other
+near	neer	other
+neat	net	other
+neighbourhood	neighborhood	regional
+net	nyet	other
+nick	nickname	other
+nigga	nigger	other
+nigger	niggeress	other
+night	good night	other
+non	none	other
+none	nones	other
+noodle	pool noodle	other
+noon	nun	other
+nor	NOR	other
+not	NOT	other
+not	note	other
+not	nott	other
+note	bent as a two bob	none
+notebook	notebook computer	other
+now	know	other
+numbers	numbers game	other
+nun	nothing	other
+nursery	nursery cannon	other
+nut	nuth	other
+o	O	other
+o	a	other
+o	of	other
+o	oh	other
+o	omicron	other
+o	over	other
+of	've	other
+offence	offense	regional
+offer	off	other
+office	inquest of office	other
+oh	o	other
+oh	oh my Lord	other
+oi	oy	other
+ol	old	other
+old	olds	other
+on	set store by	none
+once	ounce	other
+one	!	other
+ones	one's	other
+onion	Onion	other
+onion	flaming onion	other
+onto	on to	other
+oooh	ooh	other
+op	op art	other
+op	operation	other
+op	operator	other
+op	opinion	other
+op	opp	other
+op	opponent	other
+optimistic	overoptimistic	none
+or	OR	other
+ordinary	Ordinary	other
+organ	organ pipe cactus	other
+organization	organisation	regional
+organize	organise	regional
+ouch	ouche	other
+our	we	inflection
+ours	we	inflection
+ourselves	we	inflection
+outta	out of	other
+over	over the left shoulder	other
+overtime	over time	other
+own	owe	other
+ox	oxygen	other
+p	P	other
+p	p.m.	other
+p	penny sterling	other
+p	per	other
+p	piss	other
+p	post	other
+p	pretty	other
+p	probability	other
+p	progressive scan	other
+p	proton	other
+p	purl	other
+p.m.	PM	other
+p.m.	palm muting	other
+p.m.	post meridiem	other
+packing	meatpacking	other
+pad	keypad	other
+pad	mouse pad	other
+page	memory page	other
+pageant	beauty pageant	other
+pal	paul	other
+palmer	palmerworm	other
+pam	palmo	other
+pan	hardpan	other
+pan	paan	other
+pan	pantograph	other
+pan	salt pan	other
+pan	steelpan	other
+panda	giant panda	other
+panda	panda car	other
+panic	Panic	other
+panic	kernel panic	other
+paper	newspaper	other
+paper	wallpaper	other
+paper	wrapping paper	other
+parade	programme parade	other
+parish	perish	other
+parlor	beauty parlor	other
+parole	parol	other
+past	pass	other
+pat	patent	other
+pat	pattern	other
+patty	patté	other
+paul	pawl	other
+pause	Pause	other
+pawn	paan	other
+pawn	pwn	other
+payback	pay back	other
+peak	peag	other
+peak	peak trans	other
+peak	pique	other
+pearl	tapioca pearl	other
+peek	pique	other
+peel	peal	other
+peep	Peep	other
+peg	clothes peg	other
+pen	pan	other
+pen	vapor pen	other
+pencil	power of the pencil	other
+penguin	pinguin	other
+pet	petition	other
+phantom	phantom power	other
+phase	faze	other
+phew	pew	other
+pick	pick 'em	other
+pickup	pick up	other
+pickup	pickup truck	other
+pie	pi	other
+pie	pye-dog	other
+piece	peece	other
+pig	pigg	other
+pike	turnpike	other
+pin	peen	other
+pin	pind	other
+ping	bing	other
+pink	pinko	other
+pinky	pinkie	other
+piper	pepper	other
+pit	dish pit	other
+pitcher	picture	other
+pity	what a pity	other
+plain	plane	other
+plane	airplane	other
+planning	planning permission	other
+platform	car platform	other
+platform	platform shoe	other
+play	plaw	other
+plug	fireplug	other
+plug	plugg	other
+plug	spark plug	other
+pod	isopod	other
+pod	podcast	other
+point	percentage point	other
+point	point man	other
+pole	pole position	other
+pole	poll	other
+police	policy	other
+police	polity	other
+polo	Polo	other
+pony	Sony pony	other
+pony	pone	other
+poo	-poo	other
+poo	pooh	other
+poo	shampoo	other
+pool	swimming pool	other
+poor	poor cod	other
+pop	freeze pop	other
+pop	pop-pop	other
+pope	pop	other
+port	Porto	other
+pot	potbelly	other
+pot	potion	other
+pot	potshot	other
+pot	pott	other
+pound	pound-force	other
+pour	pore	other
+pow	poll	other
+pow	powder	other
+powder	powder blue	other
+powder	powder snow	other
+practice	practise	regional
+practise	practice	regional
+pray	pray tell	other
+prep	preposition	other
+presence	presence chamber	other
+present	presend	other
+president	precedent	other
+pressure	blood pressure	other
+pride	Pride	other
+prime	prime lens	other
+principle	principal	other
+printed	3D printed	other
+prize	price	other
+prize	prise	other
+product	beauty product	other
+profit	profit à prendre	other
+programme	program	regional
+prop	propellant	other
+prop	proposition player	other
+prophecy	prophesy	other
+proposition	preposition	other
+prove	proof	other
+proving	proofing	other
+psych	psyche	other
+psych	psychedelic	other
+psych	psychedelic rock	other
+psych	psychiatrist	other
+psych	psychiatry	other
+psych	psychic	other
+psych	psychologist	other
+psych	psychology	other
+pub	publication	other
+pub	publisher	other
+punch	punch above one's weight	other
+punk	punk rock	other
+punk	punk rocker	other
+punk	punx	other
+pure	puer	other
+purple	purple drank	other
+pussy	pursy	other
+put	put option	other
+put	set store by	none
+puzzle	puzzle-peg	other
+q	Q	other
+q	question	other
+quantum	quantum computing	other
+queen	drag queen	other
+queen	queen olive	other
+queen	queen post	other
+r	R	other
+r	our	other
+r.	rare	other
+r.	revision	other
+r.	right	other
+r.	river	other
+r.	royal	other
+r.	ruble	other
+r.	rule	other
+r.	℞	other
+race	raze	other
+rack	arak	other
+radiation	electromagnetic radiation	other
+raft	reave	other
+rain	rean	other
+rain	reign	other
+raise	raze	other
+ram	rambo	other
+ran	rin	other
+randy	randan	other
+rap	rope	other
+rapid	rapid chess	other
+rare	rear	other
+rat	muskrat	other
+rattle	rottol	other
+rattling	ratline	other
+raven	ravin	other
+ray	re	other
+ray	wroo	other
+re	age regressor	other
+re	reinsurance	other
+re	rematch	other
+reach	retch	other
+reach	riichi	other
+read	rede	other
+read	reed	other
+realise	realize	regional
+really	re-ally	other
+record	phonograph record	other
+recorder	record	other
+recover	re-cover	other
+red	redd	other
+red	rede	other
+reed	reed instrument	other
+reg	registration number	other
+reg	regular	other
+region	administrative region	other
+region	regional municipality	other
+register	cash register	other
+registration	registration number	other
+relative	relatively	other
+relay	re-lay	other
+relief	relief teacher	other
+remember	re-member	other
+remote	remote control	other
+rep	repeat	other
+rep	repertory	other
+rep	repetition	other
+rep	replica	other
+rep	report	other
+rep	representation	other
+rep	representative	other
+rep	reputation	other
+republican	Republican	other
+resident	rezident	other
+resign	re-sign	other
+resolve	re-solve	other
+resort	re-sort	other
+retire	retyre	other
+retreat	re-treat	other
+reverse	reverse-engineer	other
+ri	li	other
+ribbon	ribband	other
+rid	ride	other
+ride	ride cymbal	other
+ride	rith	other
+rig	ridge	other
+ring	ringpiece	other
+ring	webring	other
+rio	riyo	other
+rio	ryō	other
+rip	RIP	other
+rip	high quality rip	other
+rip	ripsaw	other
+rise	pay rise	other
+rise	rice	other
+risky	risqué	other
+rock	roc	other
+rode	road	other
+rogue	rouge	other
+rolling	rolling in it	other
+romantic	Romantic	other
+ron	around	other
+ron	round	other
+room	roum	other
+round	around	other
+route	root	other
+rover	Rover	other
+rover	roverback	none
+row	cornrow	other
+ruby	Ruby	other
+rug	rug pull	other
+rug	rughead	other
+ruin	ruined orgasm	other
+run	rin	other
+s	S	other
+s	scruple	other
+s	second	other
+s	strange quark	other
+sack	sac	other
+sack	sag	other
+sad	saad	other
+saint	Saint	other
+sake	saké	other
+sal	sial	other
+sally	sallee	other
+saloon	salon	other
+sammy	sammie	other
+sand	sandpiper	other
+sandy	pecan sandy	other
+sang	sheng	other
+sarge	sergeant	other
+sat	satellite	other
+sat	satisfactory	other
+sat	satisfied	other
+sat	satori	other
+sat	satoshi	other
+sat	saturated	other
+sauce	source	other
+sausage	sausage roll	other
+scarf	scurf	other
+scene	demoscene	other
+science	scion	other
+scooter	scoter	other
+scotch	Scotch	other
+scotch	Scotch tape	other
+scrap	shrap	other
+screen	screen pass	other
+script	prescription	other
+scrub	scrubs	other
+seal	seel	other
+sec	second	other
+sec	secretary	other
+secondary	secondary colour	other
+section	Caesarean section	other
+see	cee	other
+seed	see	other
+seen	sin	other
+seize	seise	other
+selection	natural selection	other
+send	scend	other
+sent	scent	other
+session	jam session	other
+set	sett	other
+setup	set up	other
+sex	sect	other
+shack	shag	other
+shack	shalk	other
+shame	what a shame	other
+sharp	sharp-sharp	other
+sharp	sharpie	other
+she	herself	none
+shed	woodshed	other
+sheep	shoop	other
+sheer	shear	other
+sheet	shit	other
+sheila	shaila	other
+sheila	shayla	other
+shelf	shelve	other
+shhh	shh	other
+shift	Shift	other
+ship	relationship	other
+shit	shite	other
+shock	shuck	other
+shoo	she	other
+shore	sure	other
+short	sell short	other
+short	short bond paper	other
+shortcut	keyboard shortcut	other
+shorty	shortie	other
+shot	shoti	other
+shove	shave	other
+shovel	shovel hat	other
+shut	shot	other
+shuttle	shuttle bus	other
+sick	sic	other
+sigh	sie	other
+sin	sinh	other
+sincerely	yours sincerely	other
+sink	cinque	other
+sip	seep	other
+sir	sie	other
+sit	babysit	other
+sit	situation	other
+size	chili size	other
+size	sice	other
+skate	ice skate	other
+skate	roller skate	other
+skate	skite	other
+skeleton	skeleton in the closet	other
+skin	drumskin	other
+skin	skin up	other
+skin	skinhead	other
+skip	skipper	other
+skipper	skip	other
+skull	school	other
+skull	scull	other
+sky	sky blue	other
+slack	slacks	other
+slick	schlich	other
+slick	sleek	other
+slight	slicht	other
+slim	sling	other
+slip	sideslip	other
+slot	slot machine	other
+smart	smart money	other
+smart	supersmart	none
+snake	black snake	other
+snake	snake game	other
+snap	Snap	other
+snap	Snapchat	other
+snaps	schnapps	other
+sneak	sneak preview	other
+snow	marine snow	other
+so	sol	other
+so	someone	other
+social	social media	other
+social	social security	other
+social	social security number	other
+social	social studies	other
+sock	gun sock	other
+sock	sock puppet	other
+sock	socket	other
+sock	soke	other
+sock	windsock	other
+sol	solidarity	other
+solar	solar energy	other
+solar	solar power	other
+solitary	solitaire	other
+solitary	solitary confinement	other
+soo	sow	other
+soul	sowl	other
+soup	sup	other
+soviet	Soviet	other
+spaghetti	spaghetti code	other
+spaghetti	spaghetti western	other
+speak	speaker point	other
+spear	speer	other
+spell	spale	other
+spice	spouse	other
+spider	spyder	other
+spin	spinnaker	other
+spine	dendritic spine	other
+spoiled	spoilt	other
+spoke	spaik	other
+spoon	spoom	other
+spring	mid-spring	none
+spring	sprain	other
+spring	spring tide	other
+spring	strain	other
+squad	squad truck	other
+square	square meal	other
+st	state	other
+st	stitch	other
+st	stone	other
+st	store	other
+stab	established	other
+stab	establishment	other
+stable	stablemaster	none
+staff	staph	other
+stand	tavern stand	other
+standard	standard poodle	other
+star	starr	other
+start	Start	other
+stash	stache	other
+stash	tache	other
+steak	steck	other
+steal	stale	other
+steel	stale	other
+stella	Stella	other
+stem	steem	other
+stem	stemme	other
+sterling	starling	other
+sterling	sterling silver	other
+steve	STEVE	other
+still	styll	other
+stock	film stock	other
+stool	stole	other
+stop	full stop	other
+storm	storm window	other
+story	storey	other
+story	user story	other
+story	what's the story	other
+straight	stretch	other
+straw	strew	other
+stray	stray bullet	other
+stress	distress	other
+stretch	stretch limousine	other
+stripper	stripper plate	other
+stroke	strike	other
+stubborn	stubborn disease	other
+stud	student	other
+stunt	publicity stunt	other
+style	stile	other
+sub	subaltern	other
+sub	subcontractor	other
+sub	subeditor	other
+sub	subject	other
+sub	subliminal	other
+sub	submarine	other
+sub	submarine sandwich	other
+sub	submersible	other
+sub	submission	other
+sub	submissive	other
+sub	subordinate	other
+sub	subreddit	other
+sub	subroutine	other
+sub	subscription	other
+sub	substitute	other
+sub	subtitle	other
+sub	subwoofer	other
+submarine	submarine sandwich	other
+substitute	substitute good	other
+succeed	secede	other
+suck	sook	other
+sum	som	other
+sum	some	other
+sum	something	other
+summit	summat	other
+sun	sunn	other
+sunshine	orange sunshine	other
+super	superannuation	other
+super	supercomputer	other
+super	superhero	other
+super	superhive	other
+super	superimpose	other
+super	superintendent	other
+super	supernaturalist	other
+super	supernumerary	other
+super	supersmart	none
+super	supertanker	other
+super	supervisor	other
+supply	supplely	other
+support	support position	other
+swat	swot	other
+sweep	sweeps	other
+swine	sow	other
+swinging	swingeing	other
+t	T	other
+t	time	other
+t	tomin	other
+t	tonne	other
+t-shirt	T-shirt	other
+t.	t	other
+t.	tabula	other
+ta	to	other
+tails	tailcoat	other
+take	tak	other
+take	tyek	other
+tale	tael	other
+tales	tallit	other
+tame	tameh	other
+tammy	tamis	other
+tang	tongue	other
+tank	tank top	other
+tap	tap dance	other
+tape	red tape	other
+task	taisch	other
+taste	tasty	other
+tattoo	tat	other
+te	B-flat	other
+team	teem	other
+tears	in tears	other
+tech	technical foul	other
+tech	technical rehearsal	other
+technical	technical foul	other
+technical	technical rehearsal	other
+technical	technical school	other
+teddy	teddy bear	other
+teen	tind	other
+teeth	teethe	other
+telephone	telephone call	other
+tender	water tender	other
+terrorism	tourism	other
+terrorist	tourist	other
+test	Test	other
+test	testosterone	other
+text	text message	other
+thank	thanks	other
+thats	that's	other
+the	thee	other
+the	they	other
+the-	theo-	other
+thee	the	other
+thee	thou	inflection
+their	there	other
+their	they	inflection
+theirs	they	inflection
+them	they	inflection
+themselves	herself	other
+themselves	him/herself	other
+themselves	himself	other
+themselves	itself	other
+themselves	they	inflection
+then	than	other
+there	their	other
+they	he or she	other
+they	he/she	other
+they	it	other
+they	s/he	other
+they	she/he	other
+thick	thilk	other
+thing	ting	other
+think	thought	other
+third	third gear	other
+thor	thors	none
+thorough	through	other
+thou	thee	other
+thou	though	other
+thou	ye	other
+though	thought	other
+three	three-pointer	other
+thrill	thirl	other
+throat	station throat	other
+throw	throe	other
+thus	thuris	other
+til	teel	other
+til	teil	other
+til	till	other
+time	classtime	none
+tire	tyre	regional
+tired	tyred	other
+tits	the tits	other
+to	too	other
+toll	tell	other
+toll	tole	other
+tom	tom-tom	other
+tong	tongue	other
+tongue	tung	other
+top	topswarm	other
+torch	blowtorch	other
+torch	electric torch	other
+torch	torch drive	other
+tore	torus	other
+towards	toward	regional
+toy	sex toy	other
+toy	toy dog	other
+track	caterpillar track	other
+track	trackshoe	other
+trade	trade paperback	other
+traditional	traditional grip	other
+tramp	trampoline	other
+transfer	language transfer	other
+transfer	transfer student	other
+traps	trappings	other
+travel	travail	other
+traveled	travelled	regional
+traveling	travelling	regional
+travelled	traveled	regional
+travelling	traveling	regional
+tray	trey	other
+treasury	digital-asset treasury company	other
+treasury	treasury department	other
+tree	TREE	other
+tree	three	other
+tribute	cum tribute	other
+triple	triple combination engine	other
+trunk	swimming trunks	other
+tube	speaking tube	other
+tuck	Mach tuck	other
+turtle	turtle head	other
+twist	hair twist	other
+twitter	Twitter	other
+two	two shot	other
+u	U	other
+u	underwater	other
+u	you	other
+uh	a	other
+uh-uh	huh-uh	other
+uh-uh	unh-uh	other
+underground	undergrind	other
+undo	undue	other
+unit	international unit	other
+us	we	inflection
+v	V	other
+v	venturi	other
+v	versus	other
+v	very	other
+v.	verb	other
+v.	version	other
+v.	verst	other
+v.	versus	other
+v.	very	other
+v.	victim	other
+v.	vide	other
+vacuum	vacuum cleaner	other
+val	well	other
+van	vanguard	other
+variety	algebraic variety	other
+vault	walt	other
+ve	we	other
+vent	ventilation	other
+verse	worse	other
+vice	vice squad	other
+vice	vise	other
+vile	vila	other
+villain	villein	other
+w	W	other
+w	win	other
+w	with	other
+wade	woad	other
+wagon	dinner wagon	other
+wagon	paddy wagon	other
+wagon	station wagon	other
+wait	wait state	other
+walker	waulker	other
+wall	well	other
+wally	whally	other
+wan	one	other
+wan	win	other
+wang	whang	other
+warner	warrener	other
+warrant	warrant officer	other
+waste	waist	other
+wave	waive	other
+wear	weir	other
+wee	we	other
+wee	whee	other
+weed	duckweed	other
+weight	free weight	other
+weight	wecht	other
+welcome	you're welcome	other
+well	better	none
+went	gan	other
+were	wer	other
+wet	wat	other
+wet	whet	other
+whack	wack	other
+wheat	wheat bread	other
+wheel	weel	other
+whew	phew	other
+while	wile	other
+whipped	pussywhipped	other
+white	white bread	other
+whoa	wo	other
+whom	who	inflection
+whose	who	inflection
+whose	who's	other
+why	wye	other
+wide	exomewide	none
+wig	wigg	other
+wild	weald	other
+willy	willow	other
+win	wynn	other
+wind	wind power	other
+wisdom	wisdom tooth	other
+wit	with	other
+with	withe	other
+wo	waw	other
+wo	woe	other
+wo	woo	other
+wo	wough	other
+won	wone	other
+woo	whoo	other
+woo	woo woo	other
+wood	wode	other
+woody	woodie	other
+word	worth	other
+would	I would	other
+wow	woo	other
+wrap	rap	other
+wrapped	rapt	other
+wrestling	professional wrestling	other
+wretch	retch	other
+wright	write	other
+x	X	other
+y	Y	other
+y	why	other
+y	year	other
+y	yes	other
+y	youth	other
+ya	hyah	other
+ya	ja	other
+ya	yeah	other
+ya	you	other
+ya	your	other
+ya	yuh	other
+yah	ya	other
+yah	you	other
+yankee	Yankee	other
+yard	cubic yard	other
+yard	square yard	other
+yay	yayo	other
+yay	yea	other
+ye	the	other
+ye	yeah	other
+ye	yee	other
+ye	yersel	other
+ye	you	other
+yea	ya	other
+yea	yay	other
+yea	yeah	other
+yeah	ya	other
+yeah	year	other
+year	hear	other
+year	here	other
+yo	YO	other
+yo	yarnover	other
+yo	yoleven	other
+yo	you	other
+yo	your	other
+yo	yue	other
+york	yorga	other
+you	u	other
+you	yourself	none
+your	you	inflection
+yours	you	inflection
+yourself	you	inflection
+yourself	yourselves	none
+yu	you	other
+yummy	yummy mummy	other
+yup	yuppie	other
+z	Z	other
+zip	zip code	other
+zoo	zoophile	other
