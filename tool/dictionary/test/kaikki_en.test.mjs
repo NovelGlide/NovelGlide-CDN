@@ -162,6 +162,19 @@ test('what a word without senses points at counts as the word itself', () => {
     assert.deepEqual(out.forms, [{ form: 'labor', lemma: 'labour', kind: 'regional', pos: '', note: '' }]);
 });
 
+test('a word without senses that inflects another keeps its other links apart', () => {
+    const out = collect([
+        { word: 'tank', pos: 'noun', senses: [{ glosses: ['A container.'] }] },
+        { word: 'thanks', pos: 'intj', senses: [{ glosses: ['Thank you.'] }] },
+        { word: 'tanks', pos: 'noun', senses: [{ glosses: ['plural of tank'], tags: ['form-of', 'plural'], form_of: [{ word: 'tank' }] }] },
+        { word: 'tanks', pos: 'intj', senses: [{ glosses: ['Pronunciation spelling of thanks.'], tags: ['alt-of', 'pronunciation-spelling'], alt_of: [{ word: 'thanks' }] }] },
+    ]);
+    assert.deepEqual(out.forms, [
+        { form: 'tanks', lemma: 'tank', kind: 'inflection', pos: '', note: '' },
+        { form: 'tanks', lemma: 'thanks', kind: 'other', pos: 'intj', note: 'Pronunciation spelling of thanks.' },
+    ]);
+});
+
 test('a word is regional by its present-day senses only, and not when it has none', () => {
     const out = collect([
         { word: 'pictures', pos: 'noun', senses: [{ glosses: ['(UK, Ireland) cinema'] }, { glosses: ['(obsolete) A play.'], tags: ['obsolete'] }] },

@@ -12,6 +12,7 @@
 90s	1890s	other
 90s	1990s	other
 90s	nineties	other
+I	my	other
 a	-a	other
 a	A	other
 a	a.m.	other
@@ -80,6 +81,7 @@ article	genuine article	other
 artistic	autistic	other
 ash	aush	other
 ash	æsc	other
+ashamed	ashame	other
 ass	arse	regional
 assembly	assembly language	other
 asset	assets	other
@@ -139,7 +141,9 @@ bass	bast	other
 bat	baht	other
 bat	battery	other
 bat	batty	other
+bates	bate	other
 bath	bathroom	other
+batteries	batterie	other
 battle	battel	other
 battle	battle buddy	other
 be	by	other
@@ -167,6 +171,7 @@ beg	bey	other
 behaviour	behavior	regional
 bell	bell-end	other
 bells	bell-bottoms	other
+beloved	belove	other
 ben	bene	other
 ben	bin	other
 bench	bentsh	other
@@ -257,6 +262,7 @@ breath	breathe	other
 breathe	bread	other
 breed	half-breed	other
 breeze	brize	other
+brent	bren	other
 brett	Brett	other
 brief	briefs	other
 brody	brodie	other
@@ -317,6 +323,7 @@ call	caul	other
 calm	qualm	other
 cam	kam	other
 came	coom	other
+came	cum	other
 camp	campus	other
 camp	clamp	other
 camp	corpse camp	other
@@ -340,6 +347,7 @@ cardinal	cardinal numeral	other
 cardinal	cardinal tetra	other
 carl	carle	other
 carl	carling	other
+carmen	carman	other
 carriage	railway carriage	other
 carrier	aircraft carrier	other
 carrier	carrier bag	other
@@ -354,10 +362,12 @@ cat	catfish	other
 catholic	Catholic	other
 cattle	cattle beast	other
 cattle	cattle truck	other
+cattle	cow	other
 caught	cotch	other
 cause	'cause	other
 cause	because	other
 ceiling	absolute ceiling	other
+ceiling	ceil	other
 cell	cel	other
 cellar	celure	other
 cellphone	cell phone	regional
@@ -382,6 +392,7 @@ champagne	champaine	other
 champion	champaine	other
 champion	champian	other
 chan	khan	other
+changes	chord	none
 chap	chapter	other
 chap	cheap	other
 chap	chop	other
@@ -393,6 +404,7 @@ cheer	chair	other
 cheque	chequy	other
 chicken	chick	other
 child	childe	other
+children	childer	other
 chilly	chili	other
 china	China root	other
 choice	axiom of choice	other
@@ -403,6 +415,7 @@ circle	words	none
 circuit	circuit court	other
 clamoring	clamouring	regional
 class	classtime	none
+classes	classis	other
 classical	classical chess	other
 classical	classical music	other
 classy	khalasi	other
@@ -473,17 +486,20 @@ core	cor	other
 core	core memory	other
 corn	corncob	other
 corps	corpse	other
+corpses	corps	other
 cory	corey	other
 cos	'cause	other
 cos	because	other
 cos	co's	other
 cos	coss	other
 cos	coz	other
+cosmos	cosmo	other
 couch	couch grass	other
 council	church council	other
 country	country music	other
 coup	coop	other
 course	of course	other
+courses	cours	other
 courtesy	curtsey	other
 cowboy	cowboy pool	other
 crab	carabiner	other
@@ -499,6 +515,7 @@ crawl	kraal	other
 creator	content creator	other
 crew	crow	other
 crew	cry	other
+crosses	crosse	other
 crossing	pedestrian crossing	other
 crow	cro	other
 crowd	crwth	other
@@ -511,6 +528,7 @@ cuckoo	coo-coo	other
 cuckoo	ku ku jiao	other
 cult	kvlt	other
 culture	archaeological culture	other
+cunning	cun	other
 curb	curb stomp	other
 curb	kerb	regional
 curious	bi-curious	other
@@ -570,6 +588,8 @@ dev	development	other
 dev	device	other
 devil	devil seam	other
 dewey	dewy	other
+did	de	other
+did	doe	other
 die	dye	other
 digital	digital watch	other
 ding	bing	other
@@ -591,6 +611,7 @@ dock	scene-dock	other
 dodge	dad	other
 doe	do	other
 doe	though	other
+doing	doe	other
 doll	dal	other
 dolly	dolly shop	other
 don	don't	other
@@ -624,6 +645,7 @@ drug	drugstore	other
 drunken	drink	other
 duck	architectural duck	other
 dug	dog	other
+during	dure	other
 dutch	Dutch	other
 dying	dye	other
 e	E	other
@@ -641,7 +663,9 @@ eight	eighth	other
 eight	eyot	other
 eight	ight	other
 el	ell	other
+elder	eld	other
 elder	helder	other
+eldest	eld	other
 elementary	elementary school	other
 elf	Christmas elf	other
 em	'em	other
@@ -662,6 +686,7 @@ es	ess	other
 es	is	other
 estate	estate car	other
 ethel	athel	other
+evening	evene	other
 everyday	every day	other
 everything	everything bagel	other
 ew	yew	other
@@ -669,6 +694,7 @@ ex	exhibition	other
 exam	examination	other
 exchange	exchange contracts	other
 exchange	exchange of contracts	other
+exit	exeunt	other
 extend	extent	other
 extension	extension cord	other
 extension	file extension	other
@@ -698,6 +724,7 @@ feedback	feed back	other
 feel	feal	other
 feel	feels	other
 feel	fele	other
+feet	fut	other
 fell	fele	other
 fella	fellow	other
 fellow	fella	other
@@ -741,6 +768,7 @@ fork	fuck	other
 formal	formal hall	other
 formula	infant formula	other
 forward	foreword	other
+fought	fink	other
 founded	find	other
 four	fure	other
 franco	Franco	other
@@ -791,7 +819,9 @@ general	general anesthesia	other
 general	general anesthetic	other
 general	general election	other
 general	general insurance	other
+generals	general election	none
 get	git	other
+gets	get up off	none
 getting	get up off	none
 ghost	ghost pepper	other
 ghost	ghostwriter	other
@@ -827,6 +857,8 @@ granny	granny knot	other
 gray	gray out	other
 great	set store by	none
 greater	greatly	other
+greatest	greatly	none
+greed	gree	other
 greek	Greek	other
 green	green room	other
 grey	gray	regional
@@ -853,6 +885,7 @@ ha	a	other
 ha-ha	ha ha	other
 ha-ha	haha	other
 hack	heck	other
+had	got	other
 had	hade	other
 had	hode	other
 hah	ha	other
@@ -874,6 +907,7 @@ haven	have	other
 hay	haye	other
 hay	he	other
 hay	hey	other
+hayes	haye	other
 he	himself	none
 head	headline	other
 heads	headphones	other
@@ -904,6 +938,7 @@ himself	herself	other
 himself	itself	other
 his	he	inflection
 his	hes	other
+his	hi	other
 his	it	other
 hit	it	other
 hitch	hitchhike	other
@@ -960,6 +995,7 @@ innit	isn't it	other
 instrument	flight instrument	other
 intended	for all intents and purposes	none
 intense	for all intents and purposes	none
+is	i	other
 is	i's	other
 is	us	other
 island	kitchen island	other
@@ -979,6 +1015,7 @@ jazz	jizz	other
 jean	jeans	other
 jeep	jeepney	other
 jelly	jelly coconut	other
+jenkins	jenkin	other
 jerk	soda jerk	other
 jerry	Jerry	other
 jess	jet	other
@@ -993,6 +1030,7 @@ joe	jo	other
 joey	joey word	other
 joint	join	other
 jolly	jolly boat	other
+jones	jone	other
 jump	jump cut	other
 jump	jump-start	other
 jumper	smokejumper	other
@@ -1036,11 +1074,13 @@ la	lane	other
 lack	lakh	other
 ladies	ladies'	other
 lady	Lady	other
+laid	lie	other
 lame	lames	other
 lamp	limp	other
 lap	laparoscopic	other
 lap	laparoscopy	other
 lap	laparotomy	other
+lars	lar	other
 late	lait	other
 law	la	other
 law	lave	other
@@ -1053,6 +1093,7 @@ league	rugby league	other
 lean	lain	other
 lease	leese	other
 leather	fruit leather	other
+lede	leed	other
 lee	lew	other
 lee	li	other
 leg	foreleg	other
@@ -1063,6 +1104,7 @@ lesbian	Lesbian	other
 less	let's	other
 letter	litter	other
 letter	varsity letter	other
+lewis	lew	other
 li	B-flat	other
 liberal	liberalminded	none
 licence	license	regional
@@ -1100,8 +1142,10 @@ loop	loup	other
 loose	lose	other
 loot	lieutenant	other
 lose	loos	other
+loses	los	other
 losing	lozenge	other
 loss	lost	other
+losses	losse	other
 lotus	lotus position	other
 love	Love	other
 love	lofe	other
@@ -1110,9 +1154,12 @@ lover	louver	other
 loving	fucking	other
 low	laugh	other
 lower	lour	other
+ls	letterspacing	none
 lu	loo	other
 lump	limp	other
 lure	lur	other
+lydia	lydion	other
+lying	lye	other
 m	M	other
 m	make	other
 m	masculine	other
@@ -1255,6 +1302,7 @@ mon	come on	other
 monument	Monument	other
 more	mores	other
 morning	good morning	other
+morning	morne	other
 most	almost	other
 mother	moth-er	other
 motive	motif	other
@@ -1277,6 +1325,8 @@ n	neuter	other
 n	north	other
 n	noun	other
 nails	hard as nails	other
+naked	nake	other
+nam	nim	other
 name	nyem	other
 nan	naan	other
 nan	nana	other
@@ -1338,6 +1388,7 @@ on	set store by	none
 once	ounce	other
 one	!	other
 ones	one's	other
+ongoing	ongo	other
 onion	Onion	other
 onion	flaming onion	other
 onto	on to	other
@@ -1358,6 +1409,7 @@ ouch	ouche	other
 our	we	inflection
 ours	we	inflection
 ourselves	we	inflection
+outstanding	outstand	other
 outta	out of	other
 over	over the left shoulder	other
 overtime	over time	other
@@ -1421,6 +1473,7 @@ peg	clothes peg	other
 pen	pan	other
 pen	vapor pen	other
 pencil	power of the pencil	other
+pending	pend	other
 penguin	pinguin	other
 pet	petition	other
 phantom	phantom power	other
@@ -1432,6 +1485,7 @@ pickup	pickup truck	other
 pie	pi	other
 pie	pye-dog	other
 piece	peece	other
+pies	pi	other
 pig	pigg	other
 pike	turnpike	other
 pin	peen	other
@@ -1460,6 +1514,7 @@ pole	pole position	other
 pole	poll	other
 police	policy	other
 police	polity	other
+politics	politic	other
 polo	Polo	other
 pony	Sony pony	other
 pony	pone	other
@@ -1501,6 +1556,7 @@ profit	profit à prendre	other
 programme	program	regional
 prop	propellant	other
 prop	proposition player	other
+propaganda	propagandum	other
 prophecy	prophesy	other
 proposition	preposition	other
 prove	proof	other
@@ -1555,6 +1611,7 @@ rap	rope	other
 rapid	rapid chess	other
 rare	rear	other
 rat	muskrat	other
+rather	rathe	other
 rattle	rottol	other
 rattling	ratline	other
 raven	ravin	other
@@ -1574,6 +1631,7 @@ recorder	record	other
 recover	re-cover	other
 red	redd	other
 red	rede	other
+reed	ree	other
 reed	reed instrument	other
 reg	registration number	other
 reg	regular	other
@@ -1642,6 +1700,7 @@ s	second	other
 s	strange quark	other
 sack	sac	other
 sack	sag	other
+sacred	sacre	other
 sad	saad	other
 saint	Saint	other
 sake	saké	other
@@ -1682,7 +1741,9 @@ seen	sin	other
 seize	seise	other
 selection	natural selection	other
 send	scend	other
+senses	sens	other
 sent	scent	other
+series	serie	other
 session	jam session	other
 set	sett	other
 setup	set up	other
@@ -1706,6 +1767,7 @@ ship	relationship	other
 shit	shite	other
 shock	shuck	other
 shoo	she	other
+shore	shear	other
 shore	sure	other
 short	sell short	other
 short	short bond paper	other
@@ -1720,9 +1782,11 @@ sick	sic	other
 sigh	sie	other
 sin	sinh	other
 sincerely	yours sincerely	other
+singing	singe	other
 sink	cinque	other
 sip	seep	other
 sir	sie	other
+sis	si	other
 sit	babysit	other
 sit	situation	other
 size	chili size	other
@@ -1731,9 +1795,11 @@ skate	ice skate	other
 skate	roller skate	other
 skate	skite	other
 skeleton	skeleton in the closet	other
+skies	ski	other
 skin	drumskin	other
 skin	skin up	other
 skin	skinhead	other
+skint	skin	other
 skip	skipper	other
 skipper	skip	other
 skull	school	other
@@ -1772,6 +1838,7 @@ solar	solar power	other
 solitary	solitaire	other
 solitary	solitary confinement	other
 soo	sow	other
+sought	seech	other
 soul	sowl	other
 soup	sup	other
 soviet	Soviet	other
@@ -1779,6 +1846,7 @@ spaghetti	spaghetti code	other
 spaghetti	spaghetti western	other
 speak	speaker point	other
 spear	speer	other
+species	specie	other
 spell	spale	other
 spice	spouse	other
 spider	spyder	other
@@ -1878,6 +1946,7 @@ support	support position	other
 swat	swot	other
 sweep	sweeps	other
 swine	sow	other
+swinging	swinge	other
 swinging	swingeing	other
 t	T	other
 t	time	other
@@ -1901,7 +1970,9 @@ tape	red tape	other
 task	taisch	other
 taste	tasty	other
 tattoo	tat	other
+taxes	taxis	other
 te	B-flat	other
+teaches	teache	other
 team	teem	other
 tears	in tears	other
 tech	technical foul	other
@@ -1920,6 +1991,7 @@ test	Test	other
 test	testosterone	other
 text	text message	other
 thank	thanks	other
+thanksgiving	thanksgive	other
 thats	that's	other
 the	thee	other
 the	they	other
@@ -1929,6 +2001,7 @@ thee	thou	inflection
 their	there	other
 their	they	inflection
 theirs	they	inflection
+them	it	other
 them	they	inflection
 themselves	herself	other
 themselves	him/herself	other
@@ -1943,6 +2016,7 @@ they	it	other
 they	s/he	other
 they	she/he	other
 thick	thilk	other
+thieves	thieve	other
 thing	ting	other
 think	thought	other
 third	third gear	other
@@ -1963,6 +2037,7 @@ til	till	other
 time	classtime	none
 tire	tyre	regional
 tired	tyred	other
+tis	ti	other
 tits	the tits	other
 to	too	other
 toll	tell	other
@@ -1970,6 +2045,8 @@ toll	tole	other
 tom	tom-tom	other
 tong	tongue	other
 tongue	tung	other
+toni	tonus	other
+took	tek	other
 top	topswarm	other
 torch	blowtorch	other
 torch	electric torch	other
@@ -1997,6 +2074,7 @@ treasury	treasury department	other
 tree	TREE	other
 tree	three	other
 tribute	cum tribute	other
+tries	trie	other
 triple	triple combination engine	other
 trunk	swimming trunks	other
 tube	speaking tube	other
@@ -2011,9 +2089,13 @@ u	you	other
 uh	a	other
 uh-uh	huh-uh	other
 uh-uh	unh-uh	other
+unarmed	unarm	other
 underground	undergrind	other
 undo	undue	other
+unemployed	unemploy	other
 unit	international unit	other
+unknown	unknow	other
+us	u	other
 us	we	inflection
 v	V	other
 v	venturi	other
@@ -2033,6 +2115,7 @@ variety	algebraic variety	other
 vault	walt	other
 ve	we	other
 vent	ventilation	other
+venus	venu	other
 verse	worse	other
 vice	vice squad	other
 vice	vise	other
@@ -2056,6 +2139,7 @@ warner	warrener	other
 warrant	warrant officer	other
 waste	waist	other
 wave	waive	other
+we	ah	other
 wear	weir	other
 wee	we	other
 wee	whee	other
@@ -2080,6 +2164,7 @@ whom	who	inflection
 whose	who	inflection
 whose	who's	other
 why	wye	other
+wicked	wick	other
 wide	exomewide	none
 wig	wigg	other
 wild	weald	other
@@ -2089,16 +2174,19 @@ wind	wind power	other
 wisdom	wisdom tooth	other
 wit	with	other
 with	withe	other
+wives	wive	other
 wo	waw	other
 wo	woe	other
 wo	woo	other
 wo	wough	other
+wolves	wolve	other
 won	wone	other
 woo	whoo	other
 woo	woo woo	other
 wood	wode	other
 woody	woodie	other
 word	worth	other
+wore	ware	other
 would	I would	other
 wow	woo	other
 wrap	rap	other
@@ -2137,6 +2225,8 @@ yeah	ya	other
 yeah	year	other
 year	hear	other
 year	here	other
+yelled	yel	other
+yelling	yel	other
 yo	YO	other
 yo	yarnover	other
 yo	yoleven	other

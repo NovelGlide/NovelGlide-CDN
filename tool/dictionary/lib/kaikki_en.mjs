@@ -215,16 +215,23 @@ export const createEnglishCollector = (reviewedLinks = new Map()) => {
         words.set(parsed.headword, word);
     };
 
+    const pickKind = (form, lemma, links) => pickLinkKind(form, lemma, links.map((link) => link.kind), reviewedLinks);
+
+    // Whether a form has something to show without its `other` links: senses of
+    // its own (give), or a word it inflects or respells (grew → grow).
+    const hasOwnContent = (form, linksByLemma) => words.has(form)
+        || [...linksByLemma].some(([lemma, links]) => words.has(lemma)
+            && [LINK_KINDS.inflection, LINK_KINDS.regional].includes(pickKind(form, lemma, links)));
+
     // The rows of one form and lemma: one, or for an `other` link one for each
-    // thing Wiktionary says of it. A word with no senses of its own has nothing
-    // else to show, so what it points at is read as the word itself (labor →
-    // labour).
-    const toFormRows = (form, lemma, links) => {
-        const kind = pickLinkKind(form, lemma, links.map((link) => link.kind), reviewedLinks);
+    // thing Wiktionary says of it. A form with nothing else to show is read as
+    // the word its `other` link points at (labor → labour).
+    const toFormRows = (form, lemma, links, keepsOther) => {
+        const kind = pickKind(form, lemma, links);
         if (kind === NOT_A_LINK) {
             return [];
         }
-        if (kind !== LINK_KINDS.other || !words.has(form)) {
+        if (kind !== LINK_KINDS.other || !keepsOther) {
             return [{ form, lemma, kind: kind === LINK_KINDS.other ? LINK_KINDS.regional : kind, pos: '', note: '' }];
         }
         const noted = links.filter((link) => !link.isListed && link.note !== '');
@@ -243,9 +250,10 @@ export const createEnglishCollector = (reviewedLinks = new Map()) => {
         const formRows = [];
         let formsWithoutLemma = 0;
         for (const [form, linksByLemma] of forms) {
+            const keepsOther = hasOwnContent(form, linksByLemma);
             for (const [lemma, links] of linksByLemma) {
                 if (words.has(lemma)) {
-                    formRows.push(...toFormRows(form, lemma, links));
+                    formRows.push(...toFormRows(form, lemma, links, keepsOther));
                 } else {
                     formsWithoutLemma += 1;
                 }
