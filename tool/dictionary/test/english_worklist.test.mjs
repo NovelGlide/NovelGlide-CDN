@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { buildReverseHints, buildWorklist, pickHeadwords, SENSES_PER_WORD, toGlossKey } from '../lib/english_worklist.mjs';
+import { buildReverseHints, buildWorklist, keepPresentDaySenses, pickHeadwords, SENSES_PER_WORD, toGlossKey } from '../lib/english_worklist.mjs';
 
 const word = (headword, senses) => [headword, { headword, senses }];
 const sense = (key, extra = {}) => ({ key, pos: 'verb', definition: `Sense ${key}.`, examples: [], ...extra });
@@ -49,4 +49,12 @@ test('worklist: the first senses of each headword with no equivalent yet, with h
     assert.deepEqual(rows[0].wiktionary, ['諦める']);
     assert.deepEqual(rows[0].reverse, ['断念する']);
     assert.deepEqual(rows[1].wiktionary, []);
+});
+
+test('archaic senses are left out, and a word that has no others', () => {
+    const words = keepPresentDaySenses([
+        { headword: 'made', senses: [{ key: 'grub', isArchaic: true }] },
+        { headword: 'make', senses: [{ key: 'verse', isArchaic: true }, { key: 'build', isArchaic: false }] },
+    ]);
+    assert.deepEqual(words, [{ headword: 'make', senses: [{ key: 'build', isArchaic: false }] }]);
 });

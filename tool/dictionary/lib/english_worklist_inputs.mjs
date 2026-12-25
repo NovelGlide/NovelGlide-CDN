@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 
 import { fetchEnglishDump, readDumpAsync } from './english_wiktionary.mjs';
+import { keepPresentDaySenses } from './english_worklist.mjs';
 
 const FREQUENCY_COMMIT = '525f9b560de45753a5ea01069454e72e9aa541c6';
 const FREQUENCY_URL = `https://raw.githubusercontent.com/hermitdave/FrequencyWords/${FREQUENCY_COMMIT}/content/2018/en/en_50k.txt`;
@@ -32,11 +33,11 @@ export const readFrequency = (workDir) => {
     return readFileSync(path, 'utf8').split('\n').map((line) => line.split(' ')[0]).filter((w) => w !== '');
 };
 
-// The English words of the dump, by headword, and each inflected form's
+// The English words of the dump with a present-day sense, by headword, and each inflected form's
 // headwords (went → [go]).
 export const loadEnglishWordsAsync = async (workDir) => {
     const parsed = await readDumpAsync(fetchEnglishDump(workDir).path);
-    const wordsByHeadword = new Map(parsed.words.map((w) => [w.headword, w]));
+    const wordsByHeadword = new Map(keepPresentDaySenses(parsed.words).map((w) => [w.headword, w]));
     const lemmaOf = new Map();
     for (const { form, lemma } of parsed.forms) {
         // A form can have several rows for one lemma.
