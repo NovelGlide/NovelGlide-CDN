@@ -136560,3 +136560,2390 @@ under the table	prep_phrase	43b4b6dd17b3	私下、暗中	model:claude-opus-5-6	d
 under the table	prep_phrase	6582e0ad45f8	昏昏沉沉、無聊到發呆	model:claude-opus-5-6	draft
 under the table	prep_phrase	5927dd03227f	醉倒、爛醉如泥	model:claude-opus-5-6	draft
 under the table	prep_phrase	95e68a5f2cc9	在桌子底下	model:claude-opus-5-6	draft
+all over again	adv	7d790345a4be	從頭再來一次、重新	model:claude-opus-5-6	draft
+over again	adv	d2eee3535cd1	重新、再一次	model:claude-opus-5-6	draft
+good try	intj	64fc6d995b0b	不錯的嘗試、可惜了	model:claude-opus-5-6	draft
+will call	noun	d497607502ab	預購票取票處	model:claude-opus-5-6	draft
+will call	noun	a879d5e97856	到店自取、自取	model:claude-opus-5-6	draft
+call for	verb	47cc9d7eca5f	呼喚、喊人過來	model:claude-opus-5-6	draft
+call for	verb	2655994a8d57	大聲要、叫人拿來	model:claude-opus-5-6	draft
+call for	verb	1effd727395e	要求、呼籲	model:claude-opus-5-6	draft
+call for	verb	b3a0830e0dc3	需要、須要	model:claude-opus-5-6	draft
+call for	verb	028938e150bc	去接、來接	model:claude-opus-5-6	draft
+call for	verb	6644a6802efe	預測、預報	model:claude-opus-5-6	draft
+decide on	verb	3fb26882cab3	決定、選定	model:claude-opus-5-6	draft
+walk down	verb	7c5e7cc1da0e	步步進逼、壓著打	model:claude-opus-5-6	draft
+walk down	verb	ec77eca80160	慘敗、被打得落花流水	model:claude-opus-5-6	draft
+other half	noun	ea7b06bd16b3	另一半、伴侶	model:claude-opus-5-6	draft
+other half	noun	6a9cb4e2304a	有錢人、富人階層	model:claude-opus-5-6	draft
+other half	noun	468a135788e5	另外一半、另一半	model:claude-opus-5-6	draft
+send back	verb	5a246b4590cf	送回、退回、寄回	model:claude-opus-5-6	draft
+send back	verb	ea56af7a167f	使回想起、把人帶回	model:claude-opus-5-6	draft
+over with	adj	bf5b96ff79a9	結束、了結	model:claude-opus-5-6	draft
+by dint of	prep	65d9b90003eb	憑藉、靠著	model:claude-opus-5-6	draft
+by dint of	prep	be7bce9392e0	由於、因為	model:claude-opus-5-6	draft
+crowd in	verb	3c2ebe18f39f	擠進、塞進	model:claude-opus-5-6	draft
+crowd in	verb	b14c346340f5	圍攏過來、蜂擁而上	model:claude-opus-5-6	draft
+crowd in	verb	964e625b34ec	帶動民間投資、擠入民間投資	model:claude-opus-5-6	draft
+walk off	verb	3340b6beb483	走一走緩解、散步消食	model:claude-opus-5-6	draft
+walk off	verb	edf7ac6238ce	步測、用腳步丈量	model:claude-opus-5-6	draft
+walk off	verb	53d0da11a696	一走了之、離去	model:claude-opus-5-6	draft
+much obliged	adj	a00fcc3fbb47	感激、感謝	model:claude-opus-5-6	draft
+much obliged	intj	99aedf0bcf51	多謝、感激不盡	model:claude-opus-5-6	draft
+get you	phrase	3a21e49cb76b	瞧你多厲害、真有你的	model:claude-opus-5-6	draft
+in the air	prep_phrase	6ee0ee55bfc6	瀰漫在空氣中、瀰漫四周	model:claude-opus-5-6	draft
+in the air	prep_phrase	61d5512c9bc9	洋溢著某種氣氛、瀰漫	model:claude-opus-5-6	draft
+in the air	prep_phrase	f2543a56e96b	流傳著、四處流傳	model:claude-opus-5-6	draft
+in the air	prep_phrase	8aa098027d46	懸而未決、尚未確定	model:claude-opus-5-6	draft
+in the air	prep_phrase	5d6eed9ced39	側翼無掩護、孤立無援	model:claude-opus-5-6	draft
+all the way	adv	6a2b74ab6974	完全、一直到底、自始至終	model:claude-opus-5-6	draft
+all the way	adv	deece124d00c	配料全加、所有配料都放	model:claude-opus-5-6	draft
+not wise	adj	e4315088a8c5	精神失常、發瘋	model:claude-opus-5-6	draft
+in all likelihood	prep_phrase	ac2ef6468bab	十之八九、極有可能	model:claude-opus-5-6	draft
+time to time	adv	296e90400793	不時、偶爾	model:claude-opus-5-6	draft
+pass over	verb	88c27dd0857e	遞過來、遞過去	model:claude-opus-5-6	draft
+pass over	verb	c2f45e9bbf95	跳過不選、未予考慮	model:claude-opus-5-6	draft
+pass over	verb	8fcbdb6530b1	略過、跳過	model:claude-opus-5-6	draft
+pass over	verb	562496ab6b72	越過、穿越	model:claude-opus-5-6	draft
+pass over	verb	5d198f83164c	不計較、放過	model:claude-opus-5-6	draft
+pass over	verb	ae2756592678	過世、去世	model:claude-opus-5-6	draft
+have a few	verb	4680c17628c0	喝了幾杯、有點醉	model:claude-opus-5-6	draft
+to the power of	prep	62b92f0bee37	…的…次方、次方	model:claude-opus-5-6	draft
+be it so	phrase	6b855c07436a	那就這樣吧、就這樣吧	model:claude-opus-5-6	draft
+should hope	verb	115685d0dcab	本該如此、當然應該	model:claude-opus-5-6	draft
+eyes on the ground	noun	b530ee944004	當地耳目、現場觀察員	model:claude-opus-5-6	draft
+eyes on the ground	noun	76c93469e822	看著地面的目光、低垂的目光	model:claude-opus-5-6	draft
+on the ground	prep_phrase	35022696c083	在現場、在當地	model:claude-opus-5-6	draft
+on the ground	prep_phrase	4cd145071fe2	在民間、在現實生活中	model:claude-opus-5-6	draft
+on the ground	prep_phrase	7f28cdf04b25	在地上、在地面上	model:claude-opus-5-6	draft
+no less	adv	5e78b218a50a	而且、竟然還	model:claude-opus-5-6	draft
+no less	adv	e53843e6e6db	同樣、不遜於	model:claude-opus-5-6	draft
+walk through	verb	b98be212ad6f	逐步講解、一步步說明	model:claude-opus-5-6	draft
+walk through	verb	1db3624bf19b	走位排練、粗略排演	model:claude-opus-5-6	draft
+walk through	verb	a22629572a3a	輕鬆完成、敷衍了事	model:claude-opus-5-6	draft
+walk through	verb	964a90accbb3	走過、步行穿過	model:claude-opus-5-6	draft
+at peace	prep_phrase	199dc3c7d890	內心平靜、心安	model:claude-opus-5-6	draft
+at peace	prep_phrase	ba78fbbacd5f	安息、長眠	model:claude-opus-5-6	draft
+for a time	adv	7d54b9b500aa	一時、有一陣子	model:claude-opus-5-6	draft
+stepping back	noun	6a61f59b49f5	司機員輪替折返	model:claude-opus-5-6	draft
+step back	verb	a3c7c9f1b358	後退、退後一步	model:claude-opus-5-6	draft
+step back	verb	bd7d12fa4816	退一步思考、停下來想想	model:claude-opus-5-6	draft
+step back	verb	a95aac5ac2a2	保持距離、抽離	model:claude-opus-5-6	draft
+step back	verb	a35e4ce64e3c	接開下一班列車	model:claude-opus-5-6	draft
+step back	verb	1d861eaf9a88	退居二線、逐步卸任	model:claude-opus-5-6	draft
+step back	verb	2f8ea434b27b	悄悄放棄、收回	model:claude-opus-5-6	draft
+step back	noun	a05e82813cff	退步、倒退	model:claude-opus-5-6	draft
+step back	noun	e8173ccdbda9	倒退、走回頭路	model:claude-opus-5-6	draft
+in need	prep_phrase	27afbf907059	貧困、窮困	model:claude-opus-5-6	draft
+in need	prep_phrase	13bcd2e7baa9	有難、陷入困境	model:claude-opus-5-6	draft
+in need	prep_phrase	8841e02a6b41	需要	model:claude-opus-5-6	draft
+think nothing of	verb	5061d7f73600	不當一回事、覺得沒什麼	model:claude-opus-5-6	draft
+I see you	phrase	bc2192bd7db4	我看見你	model:claude-opus-5-6	draft
+I see you	phrase	4470954503ec	我懂你、你的努力我看到了	model:claude-opus-5-6	draft
+at sight	prep_phrase	79bef26a7e42	一見就、見票即付	model:claude-opus-5-6	draft
+for the world	prep_phrase	5d4f3dac4a1a	無論如何、說什麼也	model:claude-opus-5-6	draft
+how so	phrase	85e1861420bd	怎麼說、怎麼講	model:claude-opus-5-6	draft
+how so	phrase	3ac86046b891	為什麼、怎麼會	model:claude-opus-5-6	draft
+how so	adv	c70bf19a51bb	如何、怎樣	model:claude-opus-5-6	draft
+how so	adv	149f17e7aaa3	為何、為什麼	model:claude-opus-5-6	draft
+how so	adv	3f4ee885f2c2	多麼、如此	model:claude-opus-5-6	draft
+delight in	verb	eb1b2489eec8	喜愛、以…為樂	model:claude-opus-5-6	draft
+shut in	verb	719792a0b43d	關住、關在裡面	model:claude-opus-5-6	draft
+shut in	verb	1b9fd11aa7d0	圍住、環繞	model:claude-opus-5-6	draft
+shut in	verb	f86aac8c8c6a	降臨、來臨	model:claude-opus-5-6	draft
+shut in	verb	d15e0be4526c	關井停產	model:claude-opus-5-6	draft
+hoped for	adj	bfc644062b70	盼望已久、期盼	model:claude-opus-5-6	draft
+sit out	verb	ce2d5933be08	不參加、坐著不跳	model:claude-opus-5-6	draft
+sit out	verb	68f3f33b8e8b	靜候結束、坐等過去	model:claude-opus-5-6	draft
+sit out	verb	1d1f6f789e5b	暫離牌桌	model:claude-opus-5-6	draft
+sit out	verb	558c5d9ac65b	舷外壓艇、壓舷	model:claude-opus-5-6	draft
+sit out	verb	f6c0f54adbf2	坐起脫身	model:claude-opus-5-6	draft
+in peace	prep_phrase	9edc2829cf6b	安心、平安	model:claude-opus-5-6	draft
+in peace	prep_phrase	fdc031e81e61	安靜、不受打擾、平靜	model:claude-opus-5-6	draft
+in re	prep	64feb6d8ea05	關於、就…一案	model:claude-opus-5-6	draft
+in a manner	prep_phrase	20d3b59174e5	在某種意義上、可以說	model:claude-opus-5-6	draft
+in sight	prep_phrase	f28d8e14969e	看得見、在視線範圍內	model:claude-opus-5-6	draft
+in sight	prep_phrase	ee04c9f7a4ce	在望、近在眼前	model:claude-opus-5-6	draft
+far off	adv	3e6cad5a430e	遠遠、在遠處	model:claude-opus-5-6	draft
+more like	phrase	5aaa9bbfa4e3	更像	model:claude-opus-5-6	draft
+more like	phrase	08e756255e1f	應該說是、說是…還差不多	model:claude-opus-5-6	draft
+more like	phrase	8760b96b3435	根本是、該叫…才對	model:claude-opus-5-6	draft
+turn round	verb	53cf88b6cfb5	旋轉、轉動	model:claude-opus-5-6	draft
+turn round	verb	897ae8db73f0	轉過身、回過頭	model:claude-opus-5-6	draft
+turn round	verb	34e4ba6be098	翻臉、改變態度	model:claude-opus-5-6	draft
+turn round	verb	62ab1b069455	轉過來、翻轉	model:claude-opus-5-6	draft
+turn round	verb	c319f4342888	做好再次起航準備	model:claude-opus-5-6	draft
+turn round	verb	394573313342	處理完交出、趕出來	model:claude-opus-5-6	draft
+get home	verb	910f944c5b3c	到家、回到家	model:claude-opus-5-6	draft
+be quiet	intj	fcb82f60f587	安靜、別說話	model:claude-opus-5-6	draft
+ask in	verb	1f7e13884048	請進門、請進屋	model:claude-opus-5-6	draft
+ask after	verb	9964b7fb4b3f	問候、詢問近況	model:claude-opus-5-6	draft
+as you go	adv	e357514a36e7	邊做邊、隨著進展	model:claude-opus-5-6	draft
+this you	phrase	0c53325ae99f	這是你吧	model:claude-opus-5-6	draft
+about you	noun	ed83addc2627	關於你、個人簡介	model:claude-opus-5-6	draft
+somehow or other	adv	86760451f075	不知怎麼、設法	model:claude-opus-5-6	draft
+think little of	verb	e8b4aa41f4c9	看不起、輕視	model:claude-opus-5-6	draft
+think little of	verb	0726148dcc4c	不當一回事、滿不在乎	model:claude-opus-5-6	draft
+lead astray	verb	807ccf669a44	誤導、使誤信	model:claude-opus-5-6	draft
+lead astray	verb	24d3a5837cb4	引入歧途、誤導	model:claude-opus-5-6	draft
+lead astray	verb	45fd678589f5	帶壞、引入歧途	model:claude-opus-5-6	draft
+do tell	phrase	5c987bebe4d2	真的嗎、說來聽聽	model:claude-opus-5-6	draft
+your head	phrase	81220b0a0f82	你個頭	model:claude-opus-5-6	draft
+open the door	verb	2ddbca56a5bf	敞開大門、開啟方便之門	model:claude-opus-5-6	draft
+open the door	verb	82e54949dd3a	開門、打開門	model:claude-opus-5-6	draft
+by the by	prep_phrase	a3057eee23c2	順便一提、對了	model:claude-opus-5-6	draft
+by the by	adj	ce6e6be44327	附帶、偶然	model:claude-opus-5-6	draft
+have had it	verb	8987703799e6	受夠了、忍無可忍	model:claude-opus-5-6	draft
+have had it	verb	41b20d07f1e6	報銷、不能用了	model:claude-opus-5-6	draft
+have had it	verb	071382ad7e68	沒救了、死定了	model:claude-opus-5-6	draft
+have had it	verb	e21f8493c012	完蛋、失敗	model:claude-opus-5-6	draft
+any way	adv	e2185bf8150f	以任何方式	model:claude-opus-5-6	draft
+cold blood	noun	c65a6ebe5eb5	冷靜、鎮定	model:claude-opus-5-6	draft
+at heart	prep_phrase	86daa2270f5e	本質上、骨子裡	model:claude-opus-5-6	draft
+at heart	prep_phrase	2e39863527e5	放在心上、掛念	model:claude-opus-5-6	draft
+allow for	verb	96705945bb93	考慮到、把…算進去	model:claude-opus-5-6	draft
+allow for	verb	4e1049572b4a	使成為可能、允許	model:claude-opus-5-6	draft
+tell you what	phrase	261c7d806b79	這樣吧、這麼辦吧	model:claude-opus-5-6	draft
+tell you what	phrase	152c737b9a48	我跟你說、說真的	model:claude-opus-5-6	draft
+you what	intj	3951a90bbb0b	你說什麼、什麼	model:claude-opus-5-6	draft
+on point	prep_phrase	17af3a5dc4d6	超讚、完美	model:claude-opus-5-6	draft
+on point	prep_phrase	c5d425cea2bb	切題、直接相關	model:claude-opus-5-6	draft
+on point	prep_phrase	6fab38835ba0	踮起腳尖、足尖站立	model:claude-opus-5-6	draft
+on point	prep_phrase	a8c3d0597fdb	打頭陣、擔任尖兵	model:claude-opus-5-6	draft
+I do not know it	phrase	4edd66f008b4	我不知道	model:claude-opus-5-6	draft
+that was it	phrase	0ef1e818685a	就這樣結束了、到此為止	model:claude-opus-5-6	draft
+vouch for	verb	4722c76274cc	擔保、保證	model:claude-opus-5-6	draft
+by mistake	prep_phrase	2ca77de0baa6	不小心、無意間	model:claude-opus-5-6	draft
+live for	verb	5617f5897107	為…而活	model:claude-opus-5-6	draft
+live for	verb	8f3427e61b26	為…活下去	model:claude-opus-5-6	draft
+live for	verb	ab525e1d70df	一心盼著、熱切期盼	model:claude-opus-5-6	draft
+pass as	verb	510f3a721a95	冒充、被當成	model:claude-opus-5-6	draft
+throw by	verb	cf397ccdb6cb	丟棄、扔到一邊	model:claude-opus-5-6	draft
+believe me	phrase	e83bd30b4335	相信我、真的	model:claude-opus-5-6	draft
+believe me	phrase	c484ceae293b	相信我	model:claude-opus-5-6	draft
+no need	phrase	9cd120222798	不必、不用、沒必要	model:claude-opus-5-6	draft
+colour in	verb	17c5a6e1a2b2	著色、塗上顏色	model:claude-opus-5-6	draft
+color in	verb	c40e0a1101ad	著色、塗上顏色	model:claude-opus-5-6	draft
+you were saying	phrase	55a7ed41bd42	你剛才說到哪了、請繼續說	model:claude-opus-5-6	draft
+you were saying	phrase	887d4a6ef083	你剛剛說什麼來著	model:claude-opus-5-6	draft
+repeat itself	verb	49d740c529ed	重演、重複發生	model:claude-opus-5-6	draft
+prior to	prep	2ed3d74daf20	在…之前、先於	model:claude-opus-5-6	draft
+get real	intj	c39586731d0a	別作夢了、別鬧了	model:claude-opus-5-6	draft
+get real	verb	7fa415e9ff2d	面對現實、認清現實	model:claude-opus-5-6	draft
+coming on	adv	52baf01f5014	快要、將近	model:claude-opus-5-6	draft
+in every way	prep_phrase	704bcb12eec7	在各方面、完全	model:claude-opus-5-6	draft
+you tell me	intj	d28bc72af830	我哪知道、我才想問呢	model:claude-opus-5-6	draft
+by all accounts	prep_phrase	f23fa58c09af	根據所有報導、根據各方記述	model:claude-opus-5-6	draft
+by all accounts	prep_phrase	de5dfd491374	據大家所說、人人都說	model:claude-opus-5-6	draft
+do not want	phrase	a4f480e38bcc	不要、才不要	model:claude-opus-5-6	draft
+all for	prep	dc261053f1de	完全贊成、大力支持	model:claude-opus-5-6	draft
+all for	prep	5d5a408689af	只為了、不過是為了	model:claude-opus-5-6	draft
+heap on	verb	9b9c024d66f8	大量給予、一味地給	model:claude-opus-5-6	draft
+bring on	verb	67e0b4347864	引起、導致	model:claude-opus-5-6	draft
+bring on	verb	be7a4b63e34d	讓…上場、端出來	model:claude-opus-5-6	draft
+bring on	verb	40471c44dfcc	放馬過來、來啊	model:claude-opus-5-6	draft
+bring on	verb	0a2833e6d9e9	聘用、延攬	model:claude-opus-5-6	draft
+good offices	noun	c5108462b150	斡旋、調停	model:claude-opus-5-6	draft
+bleed for	verb	d10e398cc63d	為…痛心、深感同情	model:claude-opus-5-6	draft
+bleed for	verb	fb7aac38003c	為…流血、為…受苦	model:claude-opus-5-6	draft
+bleed for	verb	01e385e2c837	因…受刑、為…受罰	model:claude-opus-5-6	draft
+reflect on	verb	33000b54c93a	深思、反省	model:claude-opus-5-6	draft
+reflect on	verb	a09be28fa672	以反射取得	model:claude-opus-5-6	draft
+reflect on	verb	7d76ff14ce37	給人…的印象、反映出	model:claude-opus-5-6	draft
+marry into	verb	eca8bcf75b0f	嫁入、入贅	model:claude-opus-5-6	draft
+draw upon	verb	2b6ea18c06f3	利用、憑藉、取材自	model:claude-opus-5-6	draft
+consist of	verb	78724e0ca4a9	由…組成、由…構成	model:claude-opus-5-6	draft
+at an end	adj	9506b42cb546	結束、終了	model:claude-opus-5-6	draft
+near at hand	phrase	45f61bf740f5	就在附近、近在咫尺	model:claude-opus-5-6	draft
+near at hand	phrase	aa35812b51ba	即將到來、在即	model:claude-opus-5-6	draft
+on the strength of	prep	717e2cdebf0e	根據、憑著	model:claude-opus-5-6	draft
+A Special	noun	3b12904a33c0	A級特別警察	model:claude-opus-5-6	draft
+Too Cool	noun	ffbc36fd39eb	土味文化、土潮文化	model:claude-opus-5-6	draft
+come down with	verb	d9d73a602877	染上、罹患	model:claude-opus-5-6	draft
+come down with	verb	08f528e0f81d	付錢、掏錢	model:claude-opus-5-6	draft
+leave off	verb	0335f6d30750	省略、遺漏	model:claude-opus-5-6	draft
+leave off	verb	e5ba8415d512	停止、住手	model:claude-opus-5-6	draft
+leave off	verb	daffbd4414d4	暫停、中斷	model:claude-opus-5-6	draft
+jump about	verb	830a64ede9d2	跳來跳去、亂跳	model:claude-opus-5-6	draft
+jump about	verb	07a8904ff7be	動來動去、坐立不安	model:claude-opus-5-6	draft
+shut the door	verb	9a2e93ec9bd9	拒於門外、不予考慮	model:claude-opus-5-6	draft
+shut the door	verb	d4f50ba7856c	關門、把門關上	model:claude-opus-5-6	draft
+pass off	verb	5b8f9dee7bcb	進行、發生	model:claude-opus-5-6	draft
+pass off	verb	b0b7150bd859	傳給、轉交	model:claude-opus-5-6	draft
+pass off	verb	6deaad2462e2	漸漸消退、逐漸消失	model:claude-opus-5-6	draft
+just enough	det	fc405024293b	剛好足夠、剛剛好	model:claude-opus-5-6	draft
+short time	noun	9533755a5de8	縮短工時、減班	model:claude-opus-5-6	draft
+short time	noun	e8598b284e69	短時間性交易	model:claude-opus-5-6	draft
+short time	noun	b1f6e200094a	短時間、片刻	model:claude-opus-5-6	draft
+walk off with	verb	51bf1a59d7e6	順手牽羊、偷走	model:claude-opus-5-6	draft
+walk off with	verb	f566b25ff0bb	輕鬆贏得、輕易奪走	model:claude-opus-5-6	draft
+walk off with	verb	bc1273b682a8	搶盡風采、豔驚全場	model:claude-opus-5-6	draft
+stand under	verb	54322cc55429	承受、忍受	model:claude-opus-5-6	draft
+turn the corner	verb	0bce38fc5384	度過難關、脫離險境	model:claude-opus-5-6	draft
+turn the corner	verb	57b027623877	脫離慘敗區	model:claude-opus-5-6	draft
+good heavens	intj	1003a5dd7cff	天哪、我的天	model:claude-opus-5-6	draft
+simple as	intj	c0ea29aa57ff	像…一樣簡單	model:claude-opus-5-6	draft
+simple as	intj	7dfb6e83fa9c	就這麼簡單	model:claude-opus-5-6	draft
+be cool	intj	fede6087070f	別聲張、冷靜點	model:claude-opus-5-6	draft
+be cool	intj	a572f10eb858	別丟臉、別出糗	model:claude-opus-5-6	draft
+look you	intj	18ed814580b2	喂、你聽著	model:claude-opus-5-6	draft
+make haste	verb	58e80e73fd42	趕快、趕緊	model:claude-opus-5-6	draft
+make a face	verb	5088f91198b2	做鬼臉、扮鬼臉	model:claude-opus-5-6	draft
+good boy	noun	614986b7cf73	乖孩子、乖狗狗	model:claude-opus-5-6	draft
+good boy	noun	eeb55a9542af	乖兒子、小乖乖	model:claude-opus-5-6	draft
+good boy	intj	c27c48ad38e4	做得好、好樣的	model:claude-opus-5-6	draft
+good boy	intj	3933a82b4334	好乖、好孩子	model:claude-opus-5-6	draft
+good boy	intj	bd4318780772	真乖啊、好乖喔	model:claude-opus-5-6	draft
+say the word	verb	74b5e72728de	說一聲、發話	model:claude-opus-5-6	draft
+happen on	verb	92f7f31947df	偶然發現、碰巧找到	model:claude-opus-5-6	draft
+by the day	prep_phrase	63fefc882523	每天、一天天	model:claude-opus-5-6	draft
+walk away from	verb	87991f36dae1	離開、拋下、放棄	model:claude-opus-5-6	draft
+walk away from	verb	25a35ce9b40f	安然脫身、毫髮無傷	model:claude-opus-5-6	draft
+walk away from	verb	74d3581e9e04	輕鬆甩開、遙遙領先	model:claude-opus-5-6	draft
+and a half	phrase	4945a0869bed	…又一半、…個半	model:claude-opus-5-6	draft
+and a half	phrase	689728ca85d5	極大、不得了、超級	model:claude-opus-5-6	draft
+look it	verb	56078b34800d	看起來就是、看得出來	model:claude-opus-5-6	draft
+stop short	verb	704be97f5fc4	突然停住、戛然而止	model:claude-opus-5-6	draft
+stop short	verb	7483c7fc18b7	及時打住、不至於	model:claude-opus-5-6	draft
+stop short	verb	e6482adcc159	半途停下、未達到	model:claude-opus-5-6	draft
+lay on	verb	a95e55a9d4f2	免費招待、免費供應	model:claude-opus-5-6	draft
+lay on	verb	7f19a8f6c0fd	提供、安排	model:claude-opus-5-6	draft
+lay on	verb	795b46a79797	施加、運用	model:claude-opus-5-6	draft
+lay on	verb	3ff464278121	不停地說、一再地說	model:claude-opus-5-6	draft
+lay on	verb	254b21227b19	做得過火、誇大	model:claude-opus-5-6	draft
+lay on	verb	071ff6f77918	塗上、鋪上	model:claude-opus-5-6	draft
+lay on	verb	b0dad37daeb0	給、塞給	model:claude-opus-5-6	draft
+lay on	verb	b75dda092048	說給…聽、傳授	model:claude-opus-5-6	draft
+lay on	verb	11233034b41d	贈送、特別招待	model:claude-opus-5-6	draft
+lay on	verb	62f19b6d9bf5	駛向、抵達	model:claude-opus-5-6	draft
+lay on	verb	945eb239b7f7	奮力划槳	model:claude-opus-5-6	draft
+lay on	verb	e5b74806659a	怪罪、推給	model:claude-opus-5-6	draft
+shut it	phrase	0547fa93a097	閉嘴、住口	model:claude-opus-5-6	draft
+of its kind	phrase	cf027cb492c4	同類、這一類	model:claude-opus-5-6	draft
+in a hurry	prep_phrase	2ef584f192ea	趕時間、匆忙	model:claude-opus-5-6	draft
+in a hurry	prep_phrase	655019a3befe	匆忙、急急忙忙	model:claude-opus-5-6	draft
+deal in	verb	ea5ff17c598e	發牌讓…加入	model:claude-opus-5-6	draft
+deal in	verb	a0a09432c0e8	買賣、經營	model:claude-opus-5-6	draft
+deal in	verb	b4288a0be8e1	以…為依據	model:claude-opus-5-6	draft
+deal in	verb	e55beaac2beb	對…感興趣、關注	model:claude-opus-5-6	draft
+deal in	verb	570d1192727c	分一份、讓…加入	model:claude-opus-5-6	draft
+deal in	verb	30f0f530cb4a	放槍、放炮	model:claude-opus-5-6	draft
+deal in	verb	6dab343e3220	成為放槍牌	model:claude-opus-5-6	draft
+any longer	adv	91e686a6c6f2	再也、再	model:claude-opus-5-6	draft
+settle on	verb	835847aad422	沉到、落在	model:claude-opus-5-6	draft
+settle on	verb	ff0ecd0ec41c	選定、決定	model:claude-opus-5-6	draft
+settle on	verb	b8cc0bb2e171	授予、贈與	model:claude-opus-5-6	draft
+ill effect	noun	dc82899f5458	不良影響、壞處	model:claude-opus-5-6	draft
+in truth	prep_phrase	b1e414f172a5	說實話、事實上	model:claude-opus-5-6	draft
+move to	verb	6ea659939629	攻擊、動手打	model:claude-opus-5-6	draft
+absence of mind	noun	4cec52a63efa	心不在焉、恍神	model:claude-opus-5-6	draft
+wind up	verb	cc88f745e474	捲好、纏繞	model:claude-opus-5-6	draft
+wind up	verb	8955932b2021	上發條	model:claude-opus-5-6	draft
+wind up	verb	a083c85e78fb	繃緊、擰緊	model:claude-opus-5-6	draft
+wind up	verb	221f56b2f830	使興奮、使激動	model:claude-opus-5-6	draft
+wind up	verb	004874de365e	惹惱、激怒	model:claude-opus-5-6	draft
+wind up	verb	0891be15caf8	搖上、捲起	model:claude-opus-5-6	draft
+wind up	verb	c88d6b67aca9	最後落得、結果	model:claude-opus-5-6	draft
+wind up	verb	30d3be582458	增強、升高	model:claude-opus-5-6	draft
+wind up	verb	8b2bbffff455	結束、收尾	model:claude-opus-5-6	draft
+wind up	verb	3de558daf405	解散、清算	model:claude-opus-5-6	draft
+wind up	verb	b3cc901e8abd	捉弄、逗弄	model:claude-opus-5-6	draft
+wind up	verb	ac33779276f7	揮臂準備投球	model:claude-opus-5-6	draft
+forget you	phrase	64d2ac0e9941	去你的、滾蛋	model:claude-opus-5-6	draft
+prey upon	verb	f213700c1d11	捕食、欺壓、剝削	model:claude-opus-5-6	draft
+back into	verb	06942a256754	靠他隊輸球晉級	model:claude-opus-5-6	draft
+back into	verb	a80d9cd0149d	被迫陷入、被逼到	model:claude-opus-5-6	draft
+back into	verb	1a52a865120c	倒車進入、後退撞上	model:claude-opus-5-6	draft
+family circle	noun	355307d0a675	劇院頂層樓座	model:claude-opus-5-6	draft
+family circle	noun	53f54608a1d2	家人圈子、家庭圈	model:claude-opus-5-6	draft
+shall we say	adv	c30dc38af86d	該怎麼說呢、可以說是	model:claude-opus-5-6	draft
+shall we say	adv	099d056527f0	姑且說、大概可以說	model:claude-opus-5-6	draft
+shall we say	adv	91227c5012b6	我們要說…嗎	model:claude-opus-5-6	draft
+ride out	verb	9881126c3b96	安然度過風暴	model:claude-opus-5-6	draft
+ride out	verb	64aede6ba68b	熬過、度過難關	model:claude-opus-5-6	draft
+ride out	verb	2b7a8ffc76e4	開車出去兜風、結伴出遊	model:claude-opus-5-6	draft
+ride out	verb	f1f4ca16e9ef	騎出去、乘車外出	model:claude-opus-5-6	draft
+nothing more than	adv	82dc07e2ce3a	只不過、不過是	model:claude-opus-5-6	draft
+want for nothing	verb	bed782aed2f3	什麼都不缺、衣食無缺	model:claude-opus-5-6	draft
+for nothing	adv	9cddbecc3de7	免費、不花錢	model:claude-opus-5-6	draft
+for nothing	adv	52c2ac7a5f40	白白、徒勞	model:claude-opus-5-6	draft
+for nothing	adv	325242f5eb01	無緣無故、平白無故	model:claude-opus-5-6	draft
+as I was saying	phrase	baf401274bc5	我剛才說到、言歸正傳	model:claude-opus-5-6	draft
+book in	verb	5e6e875c100b	辦理入住、登記入住	model:claude-opus-5-6	draft
+book in	verb	ef9c7578e6ae	幫…預約	model:claude-opus-5-6	draft
+bake in	verb	000c8389e6f9	納入、使成為固有部分	model:claude-opus-5-6	draft
+if you please	phrase	6ae336fdac58	請、麻煩您	model:claude-opus-5-6	draft
+if you please	phrase	2ba06cea61cb	如果您願意	model:claude-opus-5-6	draft
+in book	prep_phrase	f82299753523	仍在譜內、按棋譜走	model:claude-opus-5-6	draft
+in so much	adv	1efe973831dd	在這麼多之中、就此程度	model:claude-opus-5-6	draft
+difference of opinion	noun	265c70341dd3	意見分歧、意見不合	model:claude-opus-5-6	draft
+as it is	adv	8c7ddf6c72e8	事實上、照目前情況	model:claude-opus-5-6	draft
+as it is	adv	a618e06e3f8c	本來就已經、原本就	model:claude-opus-5-6	draft
+as it is	adv	c6933bf56ae4	照原樣、原封不動	model:claude-opus-5-6	draft
+God knows	phrase	8d04049dd7fb	天曉得、誰知道	model:claude-opus-5-6	draft
+God knows	phrase	350dc68b5af7	老天作證、的確	model:claude-opus-5-6	draft
+all the while	adv	3c95e69e4e4c	一直、始終	model:claude-opus-5-6	draft
+the while	adv	f47f1a018e32	其間、同時	model:claude-opus-5-6	draft
+arrive at	verb	6be517d76c63	抵達、到達	model:claude-opus-5-6	draft
+arrive at	verb	1f0234b073fb	得出、達成	model:claude-opus-5-6	draft
+you all	pron	8f870711fbba	你們大家、你們所有人	model:claude-opus-5-6	draft
+you all	pron	408347fd9ce6	你、你們	model:claude-opus-5-6	draft
+God forbid	intj	b25899e4fed7	但願不會、千萬不要	model:claude-opus-5-6	draft
+hand on	verb	76fc1190aea3	移交、傳給	model:claude-opus-5-6	draft
+part company	verb	f2767042dfa3	分道揚鑣、斷絕關係	model:claude-opus-5-6	draft
+part company	verb	78ccad7d2e37	分開、各走各的	model:claude-opus-5-6	draft
+fold up	verb	adf2eb8d7464	摺疊、摺起來	model:claude-opus-5-6	draft
+fold up	verb	49c7c528cdef	屈服、放棄	model:claude-opus-5-6	draft
+fold up	verb	263a7ef2d3bc	倒閉、歇業	model:claude-opus-5-6	draft
+fold up	verb	2eb90eb6debd	收攤離開、拔營轉移	model:claude-opus-5-6	draft
+at your service	prep_phrase	8f3d47763306	幸會、請多指教	model:claude-opus-5-6	draft
+at your service	prep_phrase	65df05fb876b	為您效勞、隨時為您服務	model:claude-opus-5-6	draft
+God bless	intj	96ba06ea9512	上帝保佑、願主保佑	model:claude-opus-5-6	draft
+pass out	verb	69dc49b1a2ab	昏倒、暈過去	model:claude-opus-5-6	draft
+pass out	verb	0fead74b5636	醉倒、昏睡過去	model:claude-opus-5-6	draft
+pass out	verb	4acecba0bf8f	分發、發放	model:claude-opus-5-6	draft
+pass out	verb	75eed49e68fb	結訓、畢業	model:claude-opus-5-6	draft
+pass out	verb	991f8a983346	熟練、出師	model:claude-opus-5-6	draft
+pass out	verb	8b21dc88e7bd	大學畢業	model:claude-opus-5-6	draft
+pass out	verb	577a2e449b10	四家都不叫、流局	model:claude-opus-5-6	draft
+pass out	verb	d0328b6e8d38	走出、穿出	model:claude-opus-5-6	draft
+in silence	prep_phrase	4f1d37130f7a	默默、不出聲	model:claude-opus-5-6	draft
+lost on	adj	7b72a5889e0f	不被理解、對…不起作用	model:claude-opus-5-6	draft
+all standing	adv	71bf76312d20	驟然停住	model:claude-opus-5-6	draft
+all standing	adv	5a7e190220d0	和衣、沒脫衣服	model:claude-opus-5-6	draft
+wait around	verb	1cc701b4e5f8	乾等、苦等	model:claude-opus-5-6	draft
+take care of yourself	intj	5b4f47caebea	保重、多保重	model:claude-opus-5-6	draft
+slip down	verb	3e0934e84153	順口、容易入喉	model:claude-opus-5-6	draft
+you wish	phrase	da32cb8a3e8b	想得美、你作夢	model:claude-opus-5-6	draft
+no chance	intj	95f16837d719	門都沒有、想都別想	model:claude-opus-5-6	draft
+rein in	verb	83876589d8da	勒馬、勒住韁繩	model:claude-opus-5-6	draft
+rein in	verb	acb2b448ea46	控制、約束	model:claude-opus-5-6	draft
+at the bottom of	prep	f2c174ef31f4	幕後主使、是…的根源	model:claude-opus-5-6	draft
+and shit	phrase	2bd9d48922f4	什麼鬼的、之類的	model:claude-opus-5-6	draft
+sheet of paper	noun	0a930c0c426f	一張紙、紙張	model:claude-opus-5-6	draft
+hold it	verb	7c8f11f287fe	等一下、慢著	model:claude-opus-5-6	draft
+hold it	verb	ccc1c8c6d86b	憋住、忍住	model:claude-opus-5-6	draft
+hold it	verb	2b92a6fc8764	拿著、握住它	model:claude-opus-5-6	draft
+throw in	verb	aded089a85f0	扔進、丟進去	model:claude-opus-5-6	draft
+throw in	verb	c90a9e84e7d2	附送、免費加送	model:claude-opus-5-6	draft
+throw in	verb	7aca1e28e86f	算進去、計入	model:claude-opus-5-6	draft
+throw in	verb	bb60b2eab966	放棄、認輸	model:claude-opus-5-6	draft
+at the risk of	prep	a4f48dd7f7f6	冒著…的風險、不怕	model:claude-opus-5-6	draft
+bound to	phrase	3acf3f442fcc	必定、免不了	model:claude-opus-5-6	draft
+force of habit	noun	f81c80113a6c	習慣使然、積習	model:claude-opus-5-6	draft
+light up	verb	1ad3c252f07c	照亮	model:claude-opus-5-6	draft
+light up	verb	9cb8b123b00f	亮起、發亮	model:claude-opus-5-6	draft
+light up	verb	697ab7ca148d	容光煥發、活躍起來	model:claude-opus-5-6	draft
+light up	verb	75195a53358c	點燃、點火	model:claude-opus-5-6	draft
+light up	verb	01495071abb7	點菸	model:claude-opus-5-6	draft
+light up	verb	831bd2ec2033	幫…點菸	model:claude-opus-5-6	draft
+light up	verb	103c6da6b6cb	使開心、使雀躍	model:claude-opus-5-6	draft
+light up	verb	e3c42fc67270	使著迷、引發興趣	model:claude-opus-5-6	draft
+light up	verb	259f418aa4ba	猛烈開火、開火掃射	model:claude-opus-5-6	draft
+light up	verb	01369611b9b3	用電擊槍電擊	model:claude-opus-5-6	draft
+light up	verb	621639952d65	鳴警笛攔車	model:claude-opus-5-6	draft
+light up	verb	ae5a3927133b	放鬆、鬆開	model:claude-opus-5-6	draft
+for myself	prep_phrase	3ac01377170c	就我而言、依我看	model:claude-opus-5-6	draft
+as such	prep_phrase	7fd99105319e	以此身分、照此	model:claude-opus-5-6	draft
+as such	prep_phrase	f5f0a4a2123d	嚴格來說、真正意義上	model:claude-opus-5-6	draft
+as such	prep_phrase	660fc8c44420	本身	model:claude-opus-5-6	draft
+as such	prep_phrase	652df9b6f7bd	因此、所以	model:claude-opus-5-6	draft
+suggest itself	verb	a99966369116	浮現腦海、自然想到	model:claude-opus-5-6	draft
+good God	intj	ea5c5fd7055c	天哪、老天爺	model:claude-opus-5-6	draft
+in doubt	adj	5c9770e19dbe	不確定、未定	model:claude-opus-5-6	draft
+for a change	prep_phrase	e33810da5441	換換口味、難得一次	model:claude-opus-5-6	draft
+A game	noun	6910c278a3e8	最佳表現、最佳狀態	model:claude-opus-5-6	draft
+cut out	verb	be569cbee3d0	剪下、切下	model:claude-opus-5-6	draft
+cut out	verb	d3db8f876dca	戒掉、停止	model:claude-opus-5-6	draft
+cut out	verb	4a9e08b6e0a9	去掉、省去	model:claude-opus-5-6	draft
+cut out	verb	f6e6103a581d	排擠、取代	model:claude-opus-5-6	draft
+cut out	verb	06f920a53477	從牧群中隔開	model:claude-opus-5-6	draft
+cut out	verb	e5b71626931a	突然停止運轉、斷線	model:claude-opus-5-6	draft
+cut out	verb	e5712f263674	突然離開、溜走	model:claude-opus-5-6	draft
+cut out	verb	5bc160202b24	安排、準備	model:claude-opus-5-6	draft
+cut out	verb	e71dc9c9855b	攔截	model:claude-opus-5-6	draft
+cut out	verb	5c1190d68099	從港內奪走船隻	model:claude-opus-5-6	draft
+cut out	verb	07eff62022f9	坐牢抵罰金	model:claude-opus-5-6	draft
+cut out	verb	27e9c5c6fec7	花錢、花掉	model:claude-opus-5-6	draft
+cut out	adj	8973b01458a4	適合、是…的料	model:claude-opus-5-6	draft
+carry the day	verb	a1e313ce5647	獲勝、大獲成功	model:claude-opus-5-6	draft
+come out in	verb	f81c5688c571	身上長出、起疹子	model:claude-opus-5-6	draft
+come before	verb	6aa3a098b237	出現在…面前、覲見	model:claude-opus-5-6	draft
+come before	verb	a6366f9895b4	比…重要、優先於	model:claude-opus-5-6	draft
+come before	verb	8d872f21356e	交由…審理、提交討論	model:claude-opus-5-6	draft
+come before	verb	7565f179f107	在…之前、先於	model:claude-opus-5-6	draft
+lead up to	verb	1cf0e459e796	導致、為…鋪路	model:claude-opus-5-6	draft
+lead up to	verb	54d3f7a4572d	在…之前	model:claude-opus-5-6	draft
+lead up to	verb	f48e31314764	通往、通向	model:claude-opus-5-6	draft
+tell of	verb	9168109cbb58	講述、述說	model:claude-opus-5-6	draft
+live together	verb	9ef4092c81a9	住在一起、一起生活	model:claude-opus-5-6	draft
+live together	verb	b0722e4cd483	同居	model:claude-opus-5-6	draft
+moved in	adj	026040ad3dc3	安頓好、搬進去	model:claude-opus-5-6	draft
+break off	verb	bc07ce480ff4	折斷、掰下	model:claude-opus-5-6	draft
+break off	verb	54fc18429f5c	斷落、脫落	model:claude-opus-5-6	draft
+break off	verb	9c214a92d16a	突然中斷、斷絕	model:claude-opus-5-6	draft
+break off	verb	f01629578b81	突然結束、中止	model:claude-opus-5-6	draft
+break off	verb	ef2af8870d1b	開球	model:claude-opus-5-6	draft
+break off	verb	22d15bbdc920	分給、給一份	model:claude-opus-5-6	draft
+mutual consent	noun	5a087ed0a42d	合意終止契約、合意離職	model:claude-opus-5-6	draft
+mutual consent	noun	bca7858ac4ab	雙方同意、彼此同意	model:claude-opus-5-6	draft
+in evidence	prep_phrase	3bd2bd9a7afb	顯而易見、明顯可見	model:claude-opus-5-6	draft
+in evidence	prep_phrase	617603fba5d7	獲採納為證據	model:claude-opus-5-6	draft
+front room	noun	0462e23fe136	前廳、臨街房間	model:claude-opus-5-6	draft
+front room	noun	a2aebaab2357	玄關、接待室	model:claude-opus-5-6	draft
+front room	noun	d2de6cd793eb	客廳、會客室	model:claude-opus-5-6	draft
+sitting room	noun	3e576ddeffb9	客廳、起居室	model:claude-opus-5-6	draft
+lock on	verb	a48466b87c77	鎖定目標、鎖定	model:claude-opus-5-6	draft
+lock on	verb	398a501f2b6e	使鎖定目標	model:claude-opus-5-6	draft
+lock on	verb	2845cd9c0242	鎖住自己抗議	model:claude-opus-5-6	draft
+on the inside	prep_phrase	10725241aada	在裡面、內心	model:claude-opus-5-6	draft
+full bloom	adj	ada1d4fcdbb3	盛開、怒放	model:claude-opus-5-6	draft
+full bloom	adj	e1c5d39a6c24	大放異彩、全盛	model:claude-opus-5-6	draft
+come by	verb	530f12eedb20	得到、弄到手	model:claude-opus-5-6	draft
+come by	verb	a82a3bb446b1	順道來訪、過來	model:claude-opus-5-6	draft
+come by	intj	7d116257a2c7	順時針繞	model:claude-opus-5-6	draft
+climb up	verb	8e04aa51d801	逐漸上升、攀升	model:claude-opus-5-6	draft
+climb up	verb	e7cdff4c8754	爬上、攀登	model:claude-opus-5-6	draft
+dead man	noun	573b163466cd	警醒裝置、死人開關	model:claude-opus-5-6	draft
+dead man	noun	942a99be31fc	空酒瓶	model:claude-opus-5-6	draft
+hit upon	verb	45519ed9abd0	談到、提及	model:claude-opus-5-6	draft
+hit upon	verb	d92f1768d25e	想到、想出	model:claude-opus-5-6	draft
+line of least resistance	noun	1439a69e45e6	阻力最小的路、最省事的辦法	model:claude-opus-5-6	draft
+six o'clock	noun	d11a045b155d	早上六點、清晨六點	model:claude-opus-5-6	draft
+six o'clock	noun	4ff6bcb62afb	下午六點、傍晚六點	model:claude-opus-5-6	draft
+six o'clock	noun	1b6e2d73c3e3	六點鐘方向、正後方、正下方	model:claude-opus-5-6	draft
+six o'clock	noun	a7c75b2c5621	六點鐘舞姿、垂直抬腿	model:claude-opus-5-6	draft
+six o'clock	adj	c95d596d5462	身材平板、沒曲線	model:claude-opus-5-6	draft
+to the house	adv	bf115746a57b	回家、往家裡	model:claude-opus-5-6	draft
+plain clothes	noun	18a9787fa6e2	便服、便衣	model:claude-opus-5-6	draft
+pick it up	verb	74cee8947b1b	加快腳步、加快速度	model:claude-opus-5-6	draft
+side whiskers	noun	5034fe2fd6a9	鬢角、鬢鬚	model:claude-opus-5-6	draft
+if it isn't	phrase	a91a2ed9d8a8	這不是…嗎、瞧瞧是誰	model:claude-opus-5-6	draft
+at the corner	prep_phrase	a6633a678b05	在附近、在轉角	model:claude-opus-5-6	draft
+my foot	intj	f561de2f3ed9	才怪、胡說八道	model:claude-opus-5-6	draft
+my foot	intj	5e060da71eb6	我的腳	model:claude-opus-5-6	draft
+come alive	verb	bd927e8adee4	活躍起來、活起來	model:claude-opus-5-6	draft
+lay in	verb	f796fe5c700b	儲備、囤積	model:claude-opus-5-6	draft
+lay in	verb	6937c7c5d4dc	鋪底色、打底	model:claude-opus-5-6	draft
+lay in	verb	c390ec4a5cb9	准予留在牢房免工	model:claude-opus-5-6	draft
+lie in	verb	438629b4402b	睡懶覺、賴床	model:claude-opus-5-6	draft
+no joke	phrase	9082439de3cb	不是開玩笑、說真的	model:claude-opus-5-6	draft
+no joke	noun	fe38a43551ac	不是鬧著玩的事、正經事	model:claude-opus-5-6	draft
+no joke	noun	9a5ea32d9474	苦差事、不輕鬆的事	model:claude-opus-5-6	draft
+tall man	noun	0260c3b72c3a	中指	model:claude-opus-5-6	draft
+on end	prep_phrase	257d45808e30	連續、接連不斷	model:claude-opus-5-6	draft
+on end	prep_phrase	f4c3741efe2b	直立、豎著	model:claude-opus-5-6	draft
+my dear fellow	noun	fd1c74690706	老兄、我親愛的朋友	model:claude-opus-5-6	draft
+my dear fellow	noun	0c471260eff3	可憐的朋友、可憐的傢伙	model:claude-opus-5-6	draft
+ask for	verb	6d9aaed6cf9d	請求、要求、點	model:claude-opus-5-6	draft
+ask for	verb	cdf71a011815	自找、自討苦吃	model:claude-opus-5-6	draft
+work in	verb	5d62e7ec4eff	擠出時間安排、騰出位置	model:claude-opus-5-6	draft
+work in	verb	82f31579c7b1	輪流使用器材	model:claude-opus-5-6	draft
+work in	verb	c96220e2f745	拌入、揉進	model:claude-opus-5-6	draft
+old days	noun	47e964cc5fa4	從前、昔日	model:claude-opus-5-6	draft
+at bay	prep_phrase	c5d479900dd0	不讓接近、擋在外面	model:claude-opus-5-6	draft
+at bay	prep_phrase	6a0430d44920	走投無路、被逼入絕境	model:claude-opus-5-6	draft
+at bay	prep_phrase	24de1734d0e7	四足站立側身	model:claude-opus-5-6	draft
+long arms	noun	87b3c5f198c7	手腳不乾淨的人、三隻手	model:claude-opus-5-6	draft
+long arm	noun	a46e88ad1d82	長柄夾、取物夾	model:claude-opus-5-6	draft
+long arm	noun	181e02cfd7f1	深遠影響力、勢力	model:claude-opus-5-6	draft
+long arm	noun	faacf7ab9a49	長槍	model:claude-opus-5-6	draft
+long arm	noun	9196d6916364	長臂拼布縫紉機	model:claude-opus-5-6	draft
+slip through	verb	023e2a2d2dfe	蒙混過關、溜過去	model:claude-opus-5-6	draft
+slip through	verb	3e5cf38528f9	勉強過關、低空飛過	model:claude-opus-5-6	draft
+come about	verb	7a3eb1a26e8a	發生、產生	model:claude-opus-5-6	draft
+come about	verb	a85119c18c9f	迎風轉向、頂風轉向	model:claude-opus-5-6	draft
+come about	verb	4b225e34e602	改變、轉變	model:claude-opus-5-6	draft
+take liberties	verb	c796948c4e68	擅自行事、自作主張	model:claude-opus-5-6	draft
+take liberties	verb	7b1c2e3e7735	放肆、毛手毛腳	model:claude-opus-5-6	draft
+all out	adj	5700da5c26a5	全賣完、缺貨	model:claude-opus-5-6	draft
+all out	adj	e96e933528c0	全隊出局	model:claude-opus-5-6	draft
+all out	adv	ef6461dca13e	全力以赴、竭盡全力	model:claude-opus-5-6	draft
+all out	adv	a325fb9d1aa2	不顧一切、奮不顧身	model:claude-opus-5-6	draft
+all out	adv	7e1a5f0c92af	完全、遠遠	model:claude-opus-5-6	draft
+in store	prep_phrase	a720a463f512	即將來臨、等待著	model:claude-opus-5-6	draft
+in store	prep_phrase	1ebab83e22c6	在店內、在門市	model:claude-opus-5-6	draft
+take long	verb	db76d7f22b16	花很久、費時	model:claude-opus-5-6	draft
+I don't think	intj	278824aec881	才怪、才不是呢	model:claude-opus-5-6	draft
+look in	verb	9bc291fef65d	順道看看、順路拜訪	model:claude-opus-5-6	draft
+look in	noun	97d52d881c1e	參與機會、沾邊的機會	model:claude-opus-5-6	draft
+coal tar	noun	e6e24ce80046	煤焦油、煤溚	model:claude-opus-5-6	draft
+come over	verb	bca9625a9d7e	突然籠罩、支配	model:claude-opus-5-6	draft
+come over	verb	8002e56a4082	顯得、忽然覺得	model:claude-opus-5-6	draft
+come over	verb	e7ec8e29c4d1	過來、來訪、投靠	model:claude-opus-5-6	draft
+come over	verb	00dfdc1c0c7d	欺騙、占上風	model:claude-opus-5-6	draft
+two o'clock	noun	9f623b0bbd92	凌晨兩點、半夜兩點	model:claude-opus-5-6	draft
+two o'clock	noun	732063063422	下午兩點	model:claude-opus-5-6	draft
+two o'clock	noun	d22b9014038b	兩點鐘方向、右前方	model:claude-opus-5-6	draft
+show in	verb	0604d5d99979	領進來、帶進去	model:claude-opus-5-6	draft
+piece of work	noun	ded412c4f819	作品、製品	model:claude-opus-5-6	draft
+piece of work	noun	0585dab34e23	難纏的人、怪咖	model:claude-opus-5-6	draft
+street lamp	noun	7ecc473f891a	路燈、街燈	model:claude-opus-5-6	draft
+hunt down	verb	961dfe7e154a	追捕、獵殺	model:claude-opus-5-6	draft
+hunt down	verb	8aa8e45d0d6a	迫害殲滅、趕盡殺絕	model:claude-opus-5-6	draft
+hunt down	verb	ccdec4c203af	費力找到、四處搜尋出	model:claude-opus-5-6	draft
+in the dark	prep_phrase	15aeaf6d0c1f	蒙在鼓裡、毫不知情	model:claude-opus-5-6	draft
+in the dark	prep_phrase	e12779408161	不看底牌、盲打	model:claude-opus-5-6	draft
+in the dark	prep_phrase	4baa871326ea	在黑暗中、摸黑	model:claude-opus-5-6	draft
+break through	verb	4ed25ae92d4d	走紅、嶄露頭角	model:claude-opus-5-6	draft
+break through	verb	1d9f725d926d	突破防線	model:claude-opus-5-6	draft
+break through	verb	fe77bd258ca7	突破、衝破	model:claude-opus-5-6	draft
+break through	verb	07bd1beeac33	進入深度幻覺	model:claude-opus-5-6	draft
+break through	verb	b16e276fb66d	穿破、破…而出	model:claude-opus-5-6	draft
+bound for	adv	a0e72e12f264	開往、前往	model:claude-opus-5-6	draft
+step out	verb	5f62cc1bf61b	走出、暫時離開	model:claude-opus-5-6	draft
+step out	verb	2dd345efcf1b	交往、約會	model:claude-opus-5-6	draft
+step out	verb	a11243a38b94	加大步伐、邁大步	model:claude-opus-5-6	draft
+step out	verb	897ad85f7e80	快點、趕快	model:claude-opus-5-6	draft
+hang in	verb	191a76bdc14d	堅持下去、撐住	model:claude-opus-5-6	draft
+close round	verb	433a40a9b5bb	圍住、圍成一圈	model:claude-opus-5-6	draft
+only just	adv	39ccaf210986	剛剛、才剛	model:claude-opus-5-6	draft
+only just	adv	a36ef66edbc4	勉強、差點就不行	model:claude-opus-5-6	draft
+take away	verb	64ab367de519	拿走、收走	model:claude-opus-5-6	draft
+take away	verb	2f0d2571215f	沒收、奪走	model:claude-opus-5-6	draft
+take away	verb	83cf690f7219	帶走、奪走性命	model:claude-opus-5-6	draft
+take away	verb	d5921e202c46	減去、扣除	model:claude-opus-5-6	draft
+take away	verb	9e2a223cf4c8	留下印象、有所體會	model:claude-opus-5-6	draft
+take away	verb	740a082b10e6	帶走、押走	model:claude-opus-5-6	draft
+take away	verb	3c7abd1cead6	使離開、使無法參與	model:claude-opus-5-6	draft
+take away	prep	a0ea2240216e	減、減掉	model:claude-opus-5-6	draft
+fall upon	verb	ada85f8cfd49	遭遇、陷入	model:claude-opus-5-6	draft
+fall upon	verb	262493c89fce	適逢、落在	model:claude-opus-5-6	draft
+fall upon	verb	631167b311b0	襲擊、撲向	model:claude-opus-5-6	draft
+fall upon	verb	5f81853bdd82	偶然發現、碰上	model:claude-opus-5-6	draft
+burn in	verb	4f47df75b502	燒進、燒蝕	model:claude-opus-5-6	draft
+burn in	verb	0841a73fb1ee	燒製固著、窯燒定色	model:claude-opus-5-6	draft
+burn in	verb	39e12ea840ad	烙印在心、銘刻	model:claude-opus-5-6	draft
+burn in	verb	516d0851e556	預燒、老化測試	model:claude-opus-5-6	draft
+make sure	verb	ab68ec54d1f4	確保、務必	model:claude-opus-5-6	draft
+make sure	verb	5801a7665b79	確認、弄清楚	model:claude-opus-5-6	draft
+bust in	verb	a936fd24382e	闖入、硬闖	model:claude-opus-5-6	draft
+certain person	noun	f9f673d067a0	特定身分者、受限制者	model:claude-opus-5-6	draft
+certain person	noun	524a242bc7a7	某人、某個人	model:claude-opus-5-6	draft
+by trade	prep_phrase	08e9b4c32d25	以…為業、本行是	model:claude-opus-5-6	draft
+Jew's harp	noun	aa8ca1f8012a	口簧琴	model:claude-opus-5-6	draft
+stand together	verb	3186644c9276	團結一致、並肩作戰	model:claude-opus-5-6	draft
+up and down	adv	47e54ab838dc	上上下下、忽上忽下	model:claude-opus-5-6	draft
+up and down	adv	955c2c28fec7	來來回回、走來走去	model:claude-opus-5-6	draft
+up and down	adv	a1d5cccaf555	斬釘截鐵、一口咬定	model:claude-opus-5-6	draft
+up and down	adv	efd6764a52be	到處、各地	model:claude-opus-5-6	draft
+up and down	adj	6e7edb93a7c9	垂直	model:claude-opus-5-6	draft
+up and down	adj	33691fd43caf	直率、徹頭徹尾	model:claude-opus-5-6	draft
+up and down	adj	702edebfd2e7	兩層樓	model:claude-opus-5-6	draft
+screen in	verb	2dffcf74e87e	裝上紗窗、用紗網圍起	model:claude-opus-5-6	draft
+black figure	noun	9755f9a58c88	黑繪、黑彩人像	model:claude-opus-5-6	draft
+the finger	noun	bc94e9290d61	比中指、中指手勢	model:claude-opus-5-6	draft
+the fingers	noun	ff4d8e1d8350	反向V字手勢	model:claude-opus-5-6	draft
+back against the wall	noun	c5d12e4844e0	走投無路、背水一戰	model:claude-opus-5-6	draft
+open door	noun	c314dbb371dd	自由進出、大門敞開	model:claude-opus-5-6	draft
+open door	noun	35b64f428571	門戶開放政策、門戶開放	model:claude-opus-5-6	draft
+open door	adj	4ef5c6a1ceb6	門戶開放、開放式	model:claude-opus-5-6	draft
+stand for	verb	f49ec3f4e100	代表、是…的縮寫	model:claude-opus-5-6	draft
+stand for	verb	dc55c23adc14	主張、支持	model:claude-opus-5-6	draft
+stand for	verb	958a43dcf6c7	容忍、忍受	model:claude-opus-5-6	draft
+evening dress	noun	84f4277231d4	晚禮服、晚宴服	model:claude-opus-5-6	draft
+evening dress	noun	bc37930e06ee	晚宴正裝、晚禮服	model:claude-opus-5-6	draft
+floor it	verb	f61fd57c9403	油門踩到底	model:claude-opus-5-6	draft
+floor it	verb	0cc9a145f9a1	全速前進、狂奔	model:claude-opus-5-6	draft
+black man	noun	8751d80b5a70	黑人男子、黑人男性	model:claude-opus-5-6	draft
+black man	noun	57f04dadbf13	黑人、黑人群體	model:claude-opus-5-6	draft
+black man	noun	70101065a444	黑色的人	model:claude-opus-5-6	draft
+man on	intj	e4736be278e1	後面有人、注意身後	model:claude-opus-5-6	draft
+step up	verb	82fa73a425fa	加強、提高	model:claude-opus-5-6	draft
+step up	verb	4e648f984ccd	挺身而出、承擔責任	model:claude-opus-5-6	draft
+fix upon	verb	e7dfb07104d0	選定、確定	model:claude-opus-5-6	draft
+keep on	verb	ec70e58acc12	繼續、持續	model:claude-opus-5-6	draft
+keep on	verb	9b143b304be6	嘮叨個不停、說個沒完	model:claude-opus-5-6	draft
+keep on	verb	bef6ae68c203	留任、繼續聘用	model:claude-opus-5-6	draft
+keep on	verb	8cdcb3fd672b	讓…開著	model:claude-opus-5-6	draft
+lie above	verb	f255fe571d42	位於…之上	model:claude-opus-5-6	draft
+in reserve	prep_phrase	0f5638338a00	備用、預留	model:claude-opus-5-6	draft
+merry men	noun	e1de9fa3511c	手下、嘍囉、跟班	model:claude-opus-5-6	draft
+just because	adv	7a1bce749050	就因為…並不表示	model:claude-opus-5-6	draft
+just because	adv	1d7fe319acd1	只因為、就憑	model:claude-opus-5-6	draft
+just because	adv	6c498dd1186f	沒為什麼、就是想	model:claude-opus-5-6	draft
+just cause	noun	ee071cd78428	正當理由、正當解僱事由	model:claude-opus-5-6	draft
+broken window	noun	06fb95a7cea1	破窗、失序徵兆	model:claude-opus-5-6	draft
+book of reference	noun	9a338db529a1	參考書、工具書	model:claude-opus-5-6	draft
+fellow citizen	noun	d272a47a18e6	同胞、同城市民	model:claude-opus-5-6	draft
+to burn	adj	4d5050f42a75	多得用不完、綽綽有餘	model:claude-opus-5-6	draft
+pipe rack	noun	8399c3ee1ebd	管架	model:claude-opus-5-6	draft
+dressing gown	noun	bb4b50d0fe9c	晨袍、睡袍	model:claude-opus-5-6	draft
+I'm afraid	phrase	ae05a3218796	我害怕、我怕	model:claude-opus-5-6	draft
+I'm afraid	phrase	0dcecec70759	恐怕、很遺憾	model:claude-opus-5-6	draft
+up from	prep	d9b0815583f4	高於、從…上升	model:claude-opus-5-6	draft
+hand back	verb	6bf1997ce637	歸還、放回	model:claude-opus-5-6	draft
+hand back	verb	fa49f537257a	交還、還給	model:claude-opus-5-6	draft
+go wrong	verb	94fe7fc7fe3f	出錯、出問題	model:claude-opus-5-6	draft
+go wrong	verb	3cfd62205695	故障、失靈	model:claude-opus-5-6	draft
+go wrong	verb	9d8d44ea5318	變壞、誤入歧途	model:claude-opus-5-6	draft
+too hot to hold	adj	667a28085b99	風聲太緊	model:claude-opus-5-6	draft
+seek out	verb	bfa5d157d7a1	尋找、尋求	model:claude-opus-5-6	draft
+put up the shutters	verb	f02afc1cd254	死守求和	model:claude-opus-5-6	draft
+put up the shutters	verb	ee7f0f51c4c1	打烊、歇業	model:claude-opus-5-6	draft
+for fear of	prep	dab356c9fc36	生怕、以免	model:claude-opus-5-6	draft
+in the dock	prep_phrase	d0d5ccba410d	受到指責、遭受質疑	model:claude-opus-5-6	draft
+bring round	verb	82d74dac855d	帶來、帶過來	model:claude-opus-5-6	draft
+bring round	verb	cae155c67f45	使甦醒、救醒	model:claude-opus-5-6	draft
+bring round	verb	72c11015e90d	說服、使改變看法	model:claude-opus-5-6	draft
+at fault	prep_phrase	87a976f838d7	有過錯、有責任	model:claude-opus-5-6	draft
+at fault	prep_phrase	338f2b4931f6	失去嗅跡、嗅不到氣味	model:claude-opus-5-6	draft
+foul play	noun	8ee548605fd4	不法行為、惡劣勾當	model:claude-opus-5-6	draft
+foul play	noun	ef38befb3def	犯規、違規	model:claude-opus-5-6	draft
+push back	verb	0d8806effd5a	反駁、反擊	model:claude-opus-5-6	draft
+push back	verb	9de80d155dac	延後、延期	model:claude-opus-5-6	draft
+push back	verb	4241890f2399	強制遣返、驅回	model:claude-opus-5-6	draft
+push back	verb	0c326b03f822	推回去、向後推	model:claude-opus-5-6	draft
+out of work	prep_phrase	cc2e0555a386	失業、沒工作	model:claude-opus-5-6	draft
+out of work	prep_phrase	160ae8c87d87	故障、壞掉	model:claude-opus-5-6	draft
+in the field	prep_phrase	22bbb5bbfebd	在戰場上、作戰中	model:claude-opus-5-6	draft
+in the field	prep_phrase	67bb3796f1c7	在野外、在現場	model:claude-opus-5-6	draft
+in the field	prep_phrase	9bd072843db0	實地、在實際環境中	model:claude-opus-5-6	draft
+in the field	prep_phrase	9021fdaca78b	在田野裡、在田裡	model:claude-opus-5-6	draft
+beat on	verb	d95f5a09a1b5	喋喋不休、說個沒完	model:claude-opus-5-6	draft
+beat on	verb	1e62bdb7b778	抨擊、攻擊	model:claude-opus-5-6	draft
+burst into	verb	c4b2c7137f96	突然…起來、爆出	model:claude-opus-5-6	draft
+me time	noun	5ba4a9ad065c	自我時光、獨處時間	model:claude-opus-5-6	draft
+lie upon	verb	9687ffffc875	躺在…上	model:claude-opus-5-6	draft
+at a glance	prep_phrase	78431dde83a4	一目了然、乍看之下	model:claude-opus-5-6	draft
+hand in	verb	6d6a0ee2b7b6	繳交、交出	model:claude-opus-5-6	draft
+wash out	verb	33c248964efa	沖洗內部、洗淨	model:claude-opus-5-6	draft
+wash out	verb	19503b67b395	洗掉、洗去	model:claude-opus-5-6	draft
+wash out	verb	1df05e9c619b	洗得掉、被洗掉	model:claude-opus-5-6	draft
+wash out	verb	c9ce00719840	沖毀、沖蝕	model:claude-opus-5-6	draft
+wash out	verb	15e68adfa02c	因雨取消、因天候取消	model:claude-opus-5-6	draft
+wash out	verb	ed5229385a1b	淹沒、使看不清	model:claude-opus-5-6	draft
+wash out	verb	a8ef5f196935	過彎打滑、轉彎滑倒	model:claude-opus-5-6	draft
+wash out	verb	79072967c58b	徹底失敗、被淘汰	model:claude-opus-5-6	draft
+carry on	verb	47f039ed10a1	繼續下去、照常進行	model:claude-opus-5-6	draft
+carry on	verb	d2904a2e95d3	持續進行、經營	model:claude-opus-5-6	draft
+carry on	verb	d916c23b817f	堅持下去、撐下去	model:claude-opus-5-6	draft
+carry on	verb	399837e42fe0	喋喋不休、滔滔不絕	model:claude-opus-5-6	draft
+carry on	verb	6721f1c387ee	胡鬧、吵鬧	model:claude-opus-5-6	draft
+carry on	verb	79a1ea901b11	偷情、搞外遇	model:claude-opus-5-6	draft
+carry on	verb	b4f6ae7a248a	隨身帶上飛機、手提登機	model:claude-opus-5-6	draft
+end of the road	noun	779edd971858	盡頭、終點、末路	model:claude-opus-5-6	draft
+timber yard	noun	cd04ef0cdbf0	木材場、貯木場	model:claude-opus-5-6	draft
+twelve o'clock	noun	b90bd0dfa244	正午、中午十二點	model:claude-opus-5-6	draft
+twelve o'clock	noun	b3528be848b6	午夜十二點、半夜十二點	model:claude-opus-5-6	draft
+twelve o'clock	noun	4c5ce6da01ba	十二點鐘方向、正前方、正上方	model:claude-opus-5-6	draft
+go to press	verb	23e4e71dfc7f	付印、送印	model:claude-opus-5-6	draft
+mark as	verb	6f9bad4fa207	顯示是、使人看出是	model:claude-opus-5-6	draft
+so as to	conj	bba4f7fcb7fa	以便、為了	model:claude-opus-5-6	draft
+so as	phrase	cb4f06a85a92	以…的方式	model:claude-opus-5-6	draft
+so as	phrase	1afd335880cc	為了、以便	model:claude-opus-5-6	draft
+so as	phrase	3612430bbcdb	只要、條件是	model:claude-opus-5-6	draft
+put the case	verb	c8949cfcd04d	假設、舉例來說	model:claude-opus-5-6	draft
+none the less	adv	80acc6448857	絲毫不減、一點也不少	model:claude-opus-5-6	draft
+three o'clock	noun	8c4a96b48483	凌晨三點、半夜三點	model:claude-opus-5-6	draft
+three o'clock	noun	fa1e121cdb02	下午三點	model:claude-opus-5-6	draft
+three o'clock	noun	ade918f53b9f	三點鐘方向、正右方	model:claude-opus-5-6	draft
+lay it on	verb	228bfc5f3dde	一再暗示、反覆明示暗示	model:claude-opus-5-6	draft
+lay it on	verb	af6eb8e164fc	擊掌打招呼	model:claude-opus-5-6	draft
+lay it on	verb	ce417b2cdc8b	說給…聽、傳授	model:claude-opus-5-6	draft
+this is it	phrase	1c472be6bc58	就是現在、關鍵時刻到了	model:claude-opus-5-6	draft
+this is it	phrase	e1e4a0dfb089	就這樣了、只能到這裡	model:claude-opus-5-6	draft
+my boy	noun	52f35eed56ad	老弟、小子	model:claude-opus-5-6	draft
+stand to	verb	7b8bfd3e26e8	經得起、受得了	model:claude-opus-5-6	draft
+stand to	verb	323bbd5d5317	很可能、有望	model:claude-opus-5-6	draft
+cut through	verb	2c40fe5e79de	抄近路穿過	model:claude-opus-5-6	draft
+cut through	verb	dd892e2238a9	擺脫、快刀斬亂麻	model:claude-opus-5-6	draft
+cut through	verb	f5593893206a	傳達到、觸及	model:claude-opus-5-6	draft
+cut through	verb	f31ea2de3433	切開、切穿	model:claude-opus-5-6	draft
+in between	adv	188d216efe7f	在中間、在兩者之間	model:claude-opus-5-6	draft
+in between	prep	ad4ca8eefc15	介於、在…之間	model:claude-opus-5-6	draft
+in between	prep	f0513ed42c55	在…中間、在…之間	model:claude-opus-5-6	draft
+up on	adj	9010ad7a3283	熟悉、熟知	model:claude-opus-5-6	draft
+in drawing	prep_phrase	ec002e36ed00	畫得準確、合乎畫法	model:claude-opus-5-6	draft
+bear on	verb	ac722216e556	影響、對…有影響	model:claude-opus-5-6	draft
+bear on	verb	f9fa6e53be50	與…有關、關係到	model:claude-opus-5-6	draft
+bear on	verb	cc6464d67af4	壓迫、拖累	model:claude-opus-5-6	draft
+death warrant	noun	8ef3535fa023	死刑執行令	model:claude-opus-5-6	draft
+death warrant	noun	cb89e9f01078	催命符、致命一擊	model:claude-opus-5-6	draft
+if that	phrase	e2b3e32c283a	頂多、可能還不到	model:claude-opus-5-6	draft
+for some reason	adv	a6e1a55ea73b	不知為何、不知怎麼	model:claude-opus-5-6	draft
+half a dozen	num	274dad558246	半打、六個	model:claude-opus-5-6	draft
+half a dozen	num	7f8951572a6c	六	model:claude-opus-5-6	draft
+drop in	verb	8dd0e5ccde86	丟進去、掉進去	model:claude-opus-5-6	draft
+drop in	verb	6d3c28950640	順道拜訪、不請自來	model:claude-opus-5-6	draft
+drop in	verb	166b43abd1d1	搶浪	model:claude-opus-5-6	draft
+drop in	verb	85ce0e5bd833	塌陷、陷落	model:claude-opus-5-6	draft
+drop in	verb	2abd506d937a	裝入、換裝	model:claude-opus-5-6	draft
+light upon	verb	d59fd1361dbd	偶然發現、無意中想到	model:claude-opus-5-6	draft
+high hopes	noun	17a3d10c3dc0	厚望、滿懷希望	model:claude-opus-5-6	draft
+plunge into	verb	855afbfc86a1	跳進、投入、一頭栽進	model:claude-opus-5-6	draft
+upon my soul	phrase	a8d6db62565c	我的天哪、我發誓	model:claude-opus-5-6	draft
+on the right track	prep_phrase	8bd3f2e041fb	方向正確、走對路	model:claude-opus-5-6	draft
+my son	noun	e1ca27f96d76	小老弟、孩子	model:claude-opus-5-6	draft
+to God	prep_phrase	d6f87d25ab68	由衷、實在	model:claude-opus-5-6	draft
+God in heaven	intj	e759b75088a2	老天爺啊、我的天哪	model:claude-opus-5-6	draft
+get at	verb	29b97d587803	拿到、取得	model:claude-opus-5-6	draft
+get at	verb	0ab2ccaff9e1	查明、弄清楚	model:claude-opus-5-6	draft
+get at	verb	ff9cf8ecdf55	意思是、暗示	model:claude-opus-5-6	draft
+get at	verb	169619044d0c	數落、攻擊、找碴	model:claude-opus-5-6	draft
+get at	verb	67a43df472bd	收買、威脅利誘	model:claude-opus-5-6	draft
+get at	verb	451aad655cb8	著手、開始處理	model:claude-opus-5-6	draft
+get at	verb	ea051f37e678	聯絡、聯繫	model:claude-opus-5-6	draft
+get at	verb	ec7d3e75af76	取笑、逗弄	model:claude-opus-5-6	draft
+here's to	phrase	fa1c9684f394	敬、為…乾杯	model:claude-opus-5-6	draft
+leave be	verb	ad7dd38dabf6	別打擾、不去管	model:claude-opus-5-6	draft
+look into	verb	5154eb51f9e9	調查、研究、了解	model:claude-opus-5-6	draft
+look into	verb	9dbd1a8ac7c4	往裡看、凝視	model:claude-opus-5-6	draft
+hard as iron	adj	c006e32c8f5b	堅硬如鐵、硬邦邦	model:claude-opus-5-6	draft
+some body	pron	531279bd4757	某個身體、某具屍體	model:claude-opus-5-6	draft
+fit in	verb	15c38df61ac7	放得下、裝得進	model:claude-opus-5-6	draft
+fit in	verb	03a41420c7e6	安排職務、分派工作	model:claude-opus-5-6	draft
+fit in	verb	a173de254782	排進時間、抽空安排	model:claude-opus-5-6	draft
+fit in	verb	d90b6405938f	融入、合得來	model:claude-opus-5-6	draft
+fit in	verb	f3bf7aa45859	符合、適合	model:claude-opus-5-6	draft
+fit in	verb	51df77b2c138	相符、吻合	model:claude-opus-5-6	draft
+on the carpet	prep_phrase	78fd2cf4644a	在考慮中、討論中	model:claude-opus-5-6	draft
+on the carpet	prep_phrase	d728e65dacfb	挨罵、受訓斥	model:claude-opus-5-6	draft
+pile up	verb	9e1a0535b968	堆起、疊起	model:claude-opus-5-6	draft
+pile up	verb	4da01f5f05cc	累積、堆積如山	model:claude-opus-5-6	draft
+pile up	verb	3fb8a78d7a59	撞車、追撞	model:claude-opus-5-6	draft
+leave on	verb	621035bf2c0d	讓…開著	model:claude-opus-5-6	draft
+leave on the table	verb	eba0a5701e46	放棄不要、擱著不接受	model:claude-opus-5-6	draft
+leave on the table	verb	fae422060e0a	錯失、白白放過	model:claude-opus-5-6	draft
+go far	verb	f1c489f1677f	有出息、大有前途	model:claude-opus-5-6	draft
+go far	verb	7d8d2c4e5a13	夠用、經用	model:claude-opus-5-6	draft
+have a hand in	verb	e97a3227bb69	參與、插手	model:claude-opus-5-6	draft
+at the bank	prep_phrase	db545e61fb66	在銀行	model:claude-opus-5-6	draft
+for Scotland	prep_phrase	95a32bfca747	超會、沒完沒了	model:claude-opus-5-6	draft
+for Scotland	prep_phrase	790b53be1df9	為了蘇格蘭、代表蘇格蘭	model:claude-opus-5-6	draft
+as follows	adv	572ba7cf5eca	如下、如下所述	model:claude-opus-5-6	draft
+moral support	noun	c4ba53ce0471	精神支持、精神支援	model:claude-opus-5-6	draft
+who would have thought it	phrase	be7cc16a1d09	誰想得到、真沒想到	model:claude-opus-5-6	draft
+wall in	verb	c3e204cccffd	用牆圍起、圍起來	model:claude-opus-5-6	draft
+on guard	adj	ccb8d58d2978	預備姿勢、實戰姿勢	model:claude-opus-5-6	draft
+on guard	adj	eafc5a551d9f	警戒、提防	model:claude-opus-5-6	draft
+on guard	adj	6518c1c1ab57	在緊急頻率上發話	model:claude-opus-5-6	draft
+in the bedroom	prep_phrase	03408c2ff899	在床上、在房事方面	model:claude-opus-5-6	draft
+I don't know	intj	68b4d8b356c9	我不知道、不曉得	model:claude-opus-5-6	draft
+I don't know	intj	9a69675b3fbd	我也不曉得啦、比方說	model:claude-opus-5-6	draft
+I don't know	intj	cc48da183ae6	真是的、真受不了	model:claude-opus-5-6	draft
+I don't know	intj	4a2acd0c0ce0	我不知道	model:claude-opus-5-6	draft
+that's enough	intj	a88d04db8c90	夠了、別鬧了	model:claude-opus-5-6	draft
+that's enough	intj	baa6dd7d717a	這樣就夠了、夠了	model:claude-opus-5-6	draft
+all up with	prep	003cbb8facd7	…完蛋了、…沒指望了	model:claude-opus-5-6	draft
+fact is	adv	899d102a1685	其實、事實上	model:claude-opus-5-6	draft
+what is it	intj	3133e0b97c2d	什麼事、怎麼了	model:claude-opus-5-6	draft
+what is it	intj	a9af3fb15fa1	你怎麼了、怎麼回事	model:claude-opus-5-6	draft
+round in	verb	e7e85fcda26f	收緊繩索、拉緊	model:claude-opus-5-6	draft
+round in	verb	9beb9734ad9b	騎馬趕攏	model:claude-opus-5-6	draft
+in a walk	adv	f3f5ebc9968c	輕鬆、輕而易舉	model:claude-opus-5-6	draft
+walk around	verb	3da681c3db06	四處走走、閒逛	model:claude-opus-5-6	draft
+I can't	intj	fc08f1b29196	我不行了、我受不了了	model:claude-opus-5-6	draft
+I can't	intj	b355041ffb4e	我不能、我不會	model:claude-opus-5-6	draft
+within call	prep_phrase	7afc76ab4afd	在聽得見呼喊之處	model:claude-opus-5-6	draft
+body man	noun	351fddfc274f	貼身助理、隨身男助理	model:claude-opus-5-6	draft
+body man	noun	971c0ea85d95	鈑金師傅、鈑金工	model:claude-opus-5-6	draft
+your man	pron	5b2ede71c071	你的男人、你的手下	model:claude-opus-5-6	draft
+your man	pron	ee3dcd82b6b4	那個男的、那傢伙	model:claude-opus-5-6	draft
+your man	noun	7c8d8fa95441	最佳人選、找…就對了	model:claude-opus-5-6	draft
+you man	pron	263e6b33104a	你們	model:claude-opus-5-6	draft
+I ask you	phrase	91a19d032a48	你說說看、像話嗎	model:claude-opus-5-6	draft
+I ask you	phrase	45994b7d2ab6	我問你	model:claude-opus-5-6	draft
+join in	verb	18cf013121de	參加、加入	model:claude-opus-5-6	draft
+now then	intj	02a355901305	好了、那麼	model:claude-opus-5-6	draft
+now then	intj	274623bfd265	好了好了、喂喂	model:claude-opus-5-6	draft
+now then	intj	ba4c6c94c435	嘿、你好啊	model:claude-opus-5-6	draft
+die away	verb	be828ecf6b0f	慢慢死去、逐漸死亡	model:claude-opus-5-6	draft
+die away	verb	287166094e78	漸漸消失、減弱	model:claude-opus-5-6	draft
+open out	verb	9d6a1755b2ef	展開、攤開、變寬	model:claude-opus-5-6	draft
+open out	verb	774dc7e5fc64	開放、拓展	model:claude-opus-5-6	draft
+open out	verb	8ea29bf76b04	加大油門、催油門	model:claude-opus-5-6	draft
+that will do	phrase	98bcac67760d	這樣就行了、夠用了	model:claude-opus-5-6	draft
+that will do	phrase	1c763f9ad39f	行了、夠了	model:claude-opus-5-6	draft
+shrink back	verb	9b882b3a6f08	退縮、畏縮	model:claude-opus-5-6	draft
+do no harm	verb	28d3d56840d2	不造成傷害、不傷害	model:claude-opus-5-6	draft
+I don't mind	phrase	a2d2d579fce8	我都可以、我無所謂	model:claude-opus-5-6	draft
+let us see	phrase	325e7ac588a7	讓我們看看、給我們看看	model:claude-opus-5-6	draft
+run across	verb	f81e2428b3a9	跑過、跑步穿越	model:claude-opus-5-6	draft
+run across	verb	75a283a382f2	偶然發現、偶然遇見	model:claude-opus-5-6	draft
+together with	prep	d0498706d347	連同、和…一起	model:claude-opus-5-6	draft
+fix up	verb	c332ce1d73ec	提供、為…張羅	model:claude-opus-5-6	draft
+fix up	verb	7fb567a4af62	介紹對象、撮合	model:claude-opus-5-6	draft
+fix up	verb	f002fc1ae4ac	修理、整修	model:claude-opus-5-6	draft
+fix up	verb	dc88076d8ace	準備、張羅	model:claude-opus-5-6	draft
+fix up	verb	2925a1758dfa	振作起來、好好收斂	model:claude-opus-5-6	draft
+fix up	verb	282b54419ccc	結清、償還	model:claude-opus-5-6	draft
+fix up	verb	1366bd5eacf1	墮胎、安排墮胎	model:claude-opus-5-6	draft
+fix up	verb	27e5a8c6cbd4	吸毒、打毒品、提供毒品	model:claude-opus-5-6	draft
+you said it	phrase	8e96f30ecb6f	你說得沒錯、說得對極了	model:claude-opus-5-6	draft
+you said it	phrase	49b84117c213	這可是你說的	model:claude-opus-5-6	draft
+seal up	verb	c3c4658c3329	密封、封住	model:claude-opus-5-6	draft
+just so	adv	063da3f86f40	就照這樣、正是如此	model:claude-opus-5-6	draft
+just so	adv	5526fa08febc	整整齊齊、井然有序	model:claude-opus-5-6	draft
+just so	adv	79b66b7cfeb3	同樣程度、一樣	model:claude-opus-5-6	draft
+just so	adv	4e916d47b081	真是太、實在非常	model:claude-opus-5-6	draft
+put it to	verb	db460235b9d5	向…說明、對…說	model:claude-opus-5-6	draft
+put it to	verb	a9677b303b68	提交…考慮、交付	model:claude-opus-5-6	draft
+put it to	verb	f16427aed3d0	讓…負擔過重、把…累壞	model:claude-opus-5-6	draft
+put it to	verb	033d4c0c58e4	歸咎於、怪罪	model:claude-opus-5-6	draft
+put it to	verb	476691c1cc9b	占…便宜、詐騙	model:claude-opus-5-6	draft
+take with	verb	cf00b427ee37	與…一起拿、配…服用	model:claude-opus-5-6	draft
+take with	verb	e14c8b2524d0	帶上、隨身帶著	model:claude-opus-5-6	draft
+in a bad way	prep_phrase	cc03ccb25635	狀況很糟、情況不妙	model:claude-opus-5-6	draft
+if not for	phrase	875ec22d9363	要不是、若非	model:claude-opus-5-6	draft
+if ever	adv	67187144537d	即使有過、就算有	model:claude-opus-5-6	draft
+black top	noun	43f36eea1481	中階小報、中間市場小報	model:claude-opus-5-6	draft
+black top	noun	240892c9b533	黑色頂部、黑色上衣	model:claude-opus-5-6	draft
+South African	noun	c0db34548a7c	南非人	model:claude-opus-5-6	draft
+South African	adj	8f2a80424673	南非、南非人	model:claude-opus-5-6	draft
+wheel around	verb	5967f2bf8bf0	推著到處走	model:claude-opus-5-6	draft
+wheel around	verb	1caa2db0ce3f	急轉、猛然轉身	model:claude-opus-5-6	draft
+wheel around	verb	46356216d664	使急轉、使掉頭	model:claude-opus-5-6	draft
+wheel around	verb	15c2bb925227	牽手轉半圈	model:claude-opus-5-6	draft
+round upon	verb	01eaa0beeb93	轉身攻擊、反撲	model:claude-opus-5-6	draft
+taken aback	adj	93d7dfdf0999	吃驚、震驚	model:claude-opus-5-6	draft
+taken aback	adj	b0c5f9c0520a	船帆逆風、帆被吹貼桅杆	model:claude-opus-5-6	draft
+take aback	verb	b6ea808c0f2d	使吃驚、使錯愕	model:claude-opus-5-6	draft
+take aback	verb	5ecbe8bf3106	使船帆突然逆風	model:claude-opus-5-6	draft
+gold field	noun	23e5df4a1f57	金礦區、採金地	model:claude-opus-5-6	draft
+A ring	noun	1ac2e24a5373	核爆最內圈、全毀區	model:claude-opus-5-6	draft
+East Coast	adj	b66cbcdbfd37	美國東岸、東岸	model:claude-opus-5-6	draft
+East Coast	adj	d160f5386878	加拿大東岸、加拿大大西洋地區	model:claude-opus-5-6	draft
+at first sight	prep_phrase	e47b68cdadf2	乍看之下、乍看	model:claude-opus-5-6	draft
+that's why	adv	4369ad45d38a	這就是為什麼、所以才會這樣	model:claude-opus-5-6	draft
+hold up	verb	3c4deb362a6d	等一下、稍等	model:claude-opus-5-6	draft
+hold up	verb	e4c163ac24fb	耽擱、阻礙、拖住	model:claude-opus-5-6	draft
+hold up	verb	1c94c8c641bc	持械搶劫、搶劫	model:claude-opus-5-6	draft
+hold up	verb	d2186598afb2	支撐、舉起	model:claude-opus-5-6	draft
+hold up	verb	0b841b91f2ee	舉出、奉為典範	model:claude-opus-5-6	draft
+hold up	verb	fd2abc2b4276	履行、信守	model:claude-opus-5-6	draft
+hold up	verb	382c17735e18	經得起、撐住	model:claude-opus-5-6	draft
+hold up	verb	0b803b467902	跟上、不落後	model:claude-opus-5-6	draft
+hold up	verb	eef4b82c13de	撐住、保持堅強	model:claude-opus-5-6	draft
+hold up	verb	bf9d2ebe497e	歷久彌新、經得起時間考驗	model:claude-opus-5-6	draft
+ask me anything	noun	e7972f2a7339	問我任何事、有問必答	model:claude-opus-5-6	draft
+A board	noun	479680294dc0	三明治人廣告板、A字板	model:claude-opus-5-6	draft
+registry office	noun	4c85dfa070ff	戶政事務所、戶籍登記處	model:claude-opus-5-6	draft
+good old	adj	f910849b1ec5	可靠、一如既往	model:claude-opus-5-6	draft
+pass up	verb	74c16fcd7ef1	拒絕、放棄	model:claude-opus-5-6	draft
+pass up	verb	352f87801b1b	繳交、交上去	model:claude-opus-5-6	draft
+pass up	verb	7b06462d3c58	往上遞、遞上去	model:claude-opus-5-6	draft
+stable boy	noun	42632d9bbc10	馬僮、小馬夫	model:claude-opus-5-6	draft
+sit for	verb	294644f47661	幫…帶小孩、當保母	model:claude-opus-5-6	draft
+sit for	verb	01b53a4ab547	為…當模特兒、讓…畫像	model:claude-opus-5-6	draft
+sit for	verb	6828e83647bd	代表…擔任議員	model:claude-opus-5-6	draft
+watering place	noun	5f0be841deb0	取水處、飲水處	model:claude-opus-5-6	draft
+watering place	noun	8243a9e4d7d7	溫泉勝地、海濱度假地	model:claude-opus-5-6	draft
+watering place	noun	6503d736dc5a	酒吧、酒館	model:claude-opus-5-6	draft
+far away	adv	36b029e0ef46	在遠方、遙遠	model:claude-opus-5-6	draft
+some kind of	det	c01ed786a70f	勉強算是、算不上什麼	model:claude-opus-5-6	draft
+some kind of	det	2c2122f885ff	了不起、非凡	model:claude-opus-5-6	draft
+some kind of	det	e26564f1c2f9	某種、某一類	model:claude-opus-5-6	draft
+some kind of	adv	9eb9bf624d9c	相當、真是	model:claude-opus-5-6	draft
+by inches	prep_phrase	07d14f4b6ba0	一點一點、慢慢	model:claude-opus-5-6	draft
+to the point	prep_phrase	b7ed011f50b6	切中要點、簡明扼要	model:claude-opus-5-6	draft
+to the point	prep_phrase	843fdcf4e022	到…的地步、到…的程度	model:claude-opus-5-6	draft
+turn off	verb	180fc8dd3c70	轉開、轉過去	model:claude-opus-5-6	draft
+turn off	verb	5fbcee92f0b3	關掉、關閉	model:claude-opus-5-6	draft
+turn off	verb	ecdfbd325d0b	關火、熄火	model:claude-opus-5-6	draft
+turn off	verb	12c94a2227ab	關機、停止運轉	model:claude-opus-5-6	draft
+turn off	verb	aec0cff61e72	關上、關緊	model:claude-opus-5-6	draft
+turn off	verb	3743982dae41	使倒胃口、使反感	model:claude-opus-5-6	draft
+turn off	verb	15321cdda0d1	轉入岔路、下交流道	model:claude-opus-5-6	draft
+turn off	verb	bbf073357b38	避開、阻止	model:claude-opus-5-6	draft
+turn off	verb	7ff1a572c0f2	升起號誌臂放行	model:claude-opus-5-6	draft
+get there	verb	0c7d51725547	到達、抵達	model:claude-opus-5-6	draft
+get there	verb	50f41aac14cf	達成目標、終於成功	model:claude-opus-5-6	draft
+first thing	adv	8e4ebac4b877	一大早、一早	model:claude-opus-5-6	draft
+first thing	adv	c19a25381e70	馬上、第一時間	model:claude-opus-5-6	draft
+first thing	noun	03a840f15211	基本常識、皮毛	model:claude-opus-5-6	draft
+first thing	noun	e537ba626b2a	第一件事、第一樣東西	model:claude-opus-5-6	draft
+in full view	prep_phrase	d2ac10e2e46c	一覽無遺、在眾目睽睽下	model:claude-opus-5-6	draft
+save for	prep	34f50db23669	除了、除…之外	model:claude-opus-5-6	draft
+come to bed	verb	aeb9a96a058e	上床睡覺、來睡覺	model:claude-opus-5-6	draft
+in the shadow of	prep	1a1494e4e74a	緊鄰、在…近旁	model:claude-opus-5-6	draft
+in the shadow of	prep	09bbad4ebffc	在…的陰影下、相形失色	model:claude-opus-5-6	draft
+around the corner	adj	a73fd82c6566	即將來臨、近在眼前	model:claude-opus-5-6	draft
+around the corner	adj	17578fdb703d	在附近、近在咫尺	model:claude-opus-5-6	draft
+rush out	verb	57bfa340caed	趕著推出、倉促上市	model:claude-opus-5-6	draft
+rush out	verb	7019706d6ddc	衝出去、湧出	model:claude-opus-5-6	draft
+on the door	prep_phrase	d1f5772b3064	在門上	model:claude-opus-5-6	draft
+on the door	prep_phrase	0ca50a887604	在門口把關、守門	model:claude-opus-5-6	draft
+some more	noun	4a2e2e5daadf	烤棉花糖巧克力夾心餅	model:claude-opus-5-6	draft
+tone in	verb	1212ac2fa9ad	協調、相配	model:claude-opus-5-6	draft
+prick up	verb	f809b9d03d65	豎起、豎起來	model:claude-opus-5-6	draft
+prick up	verb	325938d23532	豎起耳朵	model:claude-opus-5-6	draft
+prick up	verb	eaa57dc0ce88	打底、抹底層灰泥	model:claude-opus-5-6	draft
+turn up	verb	e60ba0a51705	出現、突然出現	model:claude-opus-5-6	draft
+turn up	verb	f2fdbacacb9e	找到、發現	model:claude-opus-5-6	draft
+turn up	verb	ef52afce9e00	調大、開大	model:claude-opus-5-6	draft
+turn up	verb	ba259b461c97	翻起、豎起	model:claude-opus-5-6	draft
+turn up	verb	d2496b7fbbf4	繫牢纜繩、繫緊	model:claude-opus-5-6	draft
+turn up	verb	0957f655f55c	狂歡、嗨翻	model:claude-opus-5-6	draft
+turn up	verb	ed3e773af59c	使作嘔、使反胃	model:claude-opus-5-6	draft
+chain of events	noun	70d5d95a66df	一連串事件、連鎖事件	model:claude-opus-5-6	draft
+household word	noun	fb4a254a0e02	家喻戶曉的名字	model:claude-opus-5-6	draft
+length and breadth	noun	c21de039669c	各個角落、全境	model:claude-opus-5-6	draft
+makes you think	phrase	01a2cd8e03b9	發人深省、讓人深思	model:claude-opus-5-6	draft
+bristle up	verb	3ba7885e2da0	豎起、直豎	model:claude-opus-5-6	draft
+bristle up	verb	e353904398a0	發怒、動怒	model:claude-opus-5-6	draft
+drive up	verb	45355ddafc96	推高、抬高	model:claude-opus-5-6	draft
+drive up	verb	1d75addc34c0	開車北上	model:claude-opus-5-6	draft
+dog cart	noun	bb50f5b54ce4	狗拉車	model:claude-opus-5-6	draft
+dog cart	noun	94744998c907	雙輪馬車	model:claude-opus-5-6	draft
+in the hope of	prep	57d3e5beeb5d	希望、期望	model:claude-opus-5-6	draft
+not necessarily	phrase	6b87d4fa8ac4	不一定、未必	model:claude-opus-5-6	draft
+close quarter	noun	ea7bf8472efe	甲板防禦木障	model:claude-opus-5-6	draft
+close quarters	noun	28bdc133a335	近距離、狹窄空間	model:claude-opus-5-6	draft
+shoot through	verb	31fcfb9b248c	溜走、離開	model:claude-opus-5-6	draft
+shoot through	verb	8c6874812294	死掉、翹辮子	model:claude-opus-5-6	draft
+shoot through	verb	69d87683ddc3	射穿、貫穿	model:claude-opus-5-6	draft
+four o'clock	noun	0209b4b82cbe	凌晨四點、清晨四點	model:claude-opus-5-6	draft
+four o'clock	noun	f6053b4ba69b	下午四點	model:claude-opus-5-6	draft
+four o'clock	noun	5388b8c5aacd	四點鐘方向	model:claude-opus-5-6	draft
+four o'clock	noun	39379a6456df	紫茉莉、煮飯花	model:claude-opus-5-6	draft
+four o'clock	noun	bc7eecdf715a	吮蜜鳥	model:claude-opus-5-6	draft
+read in	verb	de3955009d8c	讀入、讀取	model:claude-opus-5-6	draft
+read in	verb	caa0a3dfcc69	告知機密、讓…知悉機密	model:claude-opus-5-6	draft
+read in	verb	7932faddc643	納入法條解釋	model:claude-opus-5-6	draft
+rush in	verb	50192a6d0476	衝進去、湧入	model:claude-opus-5-6	draft
+rush in	verb	35736a8121c5	貿然行事、草率行動	model:claude-opus-5-6	draft
+run out	verb	6f15e31884a4	用完、耗盡	model:claude-opus-5-6	draft
+run out	verb	f5bbdb3ec185	到期、期滿	model:claude-opus-5-6	draft
+run out	verb	e4c602784399	用完、耗盡	model:claude-opus-5-6	draft
+run out	verb	a04fc67ed50c	延續連勝、保持連續紀錄	model:claude-opus-5-6	draft
+run out	verb	d968cead2b95	使跑動出局	model:claude-opus-5-6	draft
+run out	verb	558c2aa3cbc2	放長、加長	model:claude-opus-5-6	draft
+run out	verb	659827af53f5	最終成為、以…告終	model:claude-opus-5-6	draft
+run out	verb	1a3f019c924d	趕走、驅逐	model:claude-opus-5-6	draft
+run out	verb	5c5c4b4ba1e1	跑出去	model:claude-opus-5-6	draft
+side with	verb	666d4b900c3b	支持、站在…一邊	model:claude-opus-5-6	draft
+by George	adv	034a2dc32569	天哪、我的天	model:claude-opus-5-6	draft
+know about	verb	9043e9944cdd	知道、了解	model:claude-opus-5-6	draft
+know about	verb	90ab7365e965	看好、對…放心	model:claude-opus-5-6	draft
+draft in	verb	abab3afb9049	選秀選入、選秀網羅	model:claude-opus-5-6	draft
+little hand	noun	7eb5d95ad579	短針、時針	model:claude-opus-5-6	draft
+little hand	noun	d501116ba3cc	小手	model:claude-opus-5-6	draft
+hold together	verb	8b7b9081121d	使團結、維繫	model:claude-opus-5-6	draft
+hold together	verb	0087a985cdba	撐住、保持鎮定	model:claude-opus-5-6	draft
+hold together	verb	3b321a18b95a	團結一致、不散開	model:claude-opus-5-6	draft
+india rubber	noun	164e51e0d700	橡膠乳汁、天然乳膠	model:claude-opus-5-6	draft
+india rubber	noun	443f1960a4e8	天然橡膠	model:claude-opus-5-6	draft
+india rubber	noun	41fe1aaad953	橡皮擦	model:claude-opus-5-6	draft
+rubber band	noun	405d959f7089	橡皮筋	model:claude-opus-5-6	draft
+two shot	noun	61183003b24e	雙人鏡頭	model:claude-opus-5-6	draft
+all over with	adj	33af98c8bf4c	完全結束、結束	model:claude-opus-5-6	draft
+foot it	verb	1b4c3ecd767a	步行、走路	model:claude-opus-5-6	draft
+foot it	verb	d620b8965f41	跳舞	model:claude-opus-5-6	draft
+foot it	verb	440e78fee687	猛踩油門、飆車	model:claude-opus-5-6	draft
+without question	prep_phrase	2381ed33472e	毫無異議、二話不說	model:claude-opus-5-6	draft
+without question	prep_phrase	c3afea5fede2	毫無疑問、無可否認	model:claude-opus-5-6	draft
+no question	phrase	bcb3a8f102cd	毫無疑問、一定	model:claude-opus-5-6	draft
+outside of	prep	605c7a29584e	在…外面、在…之外	model:claude-opus-5-6	draft
+outside of	prep	1d90cabe4836	除了、除…以外	model:claude-opus-5-6	draft
+county jail	noun	8257b19aa6e9	郡立監獄、郡看守所	model:claude-opus-5-6	draft
+chair up	verb	2c971bc216cf	主持、擔任主席	model:claude-opus-5-6	draft
+spread out	verb	1849e6ffbcb4	散開、分散	model:claude-opus-5-6	draft
+spread out	verb	69189864d689	攤開、鋪開	model:claude-opus-5-6	draft
+spread out	adj	7eeeed8048c6	分散、零散	model:claude-opus-5-6	draft
+spread out	adj	13feb73a01d2	廣闊、綿延	model:claude-opus-5-6	draft
+have here	adj	a9537b2483fc	內用	model:claude-opus-5-6	draft
+not proved	adj	fbbddaf160e7	罪證不足、未經證實	model:claude-opus-5-6	draft
+one hundred	num	6e3d836b7d8a	一百	model:claude-opus-5-6	draft
+true that	intj	3185f42c7084	沒錯、的確	model:claude-opus-5-6	draft
+mean well	verb	2b43740ff23f	出於好意、立意良善	model:claude-opus-5-6	draft
+order in	verb	d8a1e4d17ad0	叫外送、訂外送	model:claude-opus-5-6	draft
+to the full	prep_phrase	78b0af218116	完全、充分	model:claude-opus-5-6	draft
+to the full	prep_phrase	2ff3979d5339	盡情、充分	model:claude-opus-5-6	draft
+what do you do	phrase	3806d643e4e7	你從事什麼工作、你做哪一行	model:claude-opus-5-6	draft
+let us go	phrase	67571588d4c3	我們走吧、走吧	model:claude-opus-5-6	draft
+Panama hat	noun	5d765f7327fa	巴拿馬帽	model:claude-opus-5-6	draft
+for a minute	prep_phrase	dfb9978061a5	一會兒、片刻	model:claude-opus-5-6	draft
+for a minute	prep_phrase	3cbafb745ab5	好一陣子、好久	model:claude-opus-5-6	draft
+knocked up	adj	7e9d1b03f6c9	懷孕、肚子被搞大	model:claude-opus-5-6	draft
+knock up	verb	a659cc49de8a	趕製、拼湊	model:claude-opus-5-6	draft
+knock up	verb	a0cb468195f1	敲門叫醒、挨戶催票	model:claude-opus-5-6	draft
+knock up	verb	6e1b15b4a460	使筋疲力盡、累垮	model:claude-opus-5-6	draft
+knock up	verb	f59efda01020	筋疲力盡、累垮	model:claude-opus-5-6	draft
+knock up	verb	7702e604c689	使懷孕、搞大…的肚子	model:claude-opus-5-6	draft
+knock up	verb	1314ec7c5fd7	賽前熱身對打	model:claude-opus-5-6	draft
+knock up	verb	b4926748d565	把書頁對齊、整成書冊	model:claude-opus-5-6	draft
+knock up	verb	8f6b1f56bcda	理齊紙張、齊紙	model:claude-opus-5-6	draft
+up against	prep	d219344b0bf0	面臨、面對	model:claude-opus-5-6	draft
+up against	prep	e362dc5ef97c	緊靠、緊貼	model:claude-opus-5-6	draft
+don't tell me	phrase	be5113e19137	別告訴我、不要跟我說	model:claude-opus-5-6	draft
+don't tell me	phrase	af94a5f7fa14	該不會是、難不成	model:claude-opus-5-6	draft
+at death's door	prep_phrase	8768c4f2beaf	奄奄一息、瀕臨死亡	model:claude-opus-5-6	draft
+ring through	verb	e3bb396a9eaf	打電話、打內線電話	model:claude-opus-5-6	draft
+come between	verb	2c2d781e7e44	離間、破壞…的感情	model:claude-opus-5-6	draft
+bring about	verb	bb75c4e47ecf	引起、導致	model:claude-opus-5-6	draft
+bring about	verb	27a92d40dbc3	達成、實現	model:claude-opus-5-6	draft
+crumple up	verb	432e0dda370f	變皺、皺成一團	model:claude-opus-5-6	draft
+crumple up	verb	987c26dc4693	揉成一團、弄皺	model:claude-opus-5-6	draft
+crumple up	verb	46aa4a6d9be9	崩潰、垮掉	model:claude-opus-5-6	draft
+see here	intj	ff318db0e7f2	聽著、喂	model:claude-opus-5-6	draft
+write itself	verb	e862d00b5d8f	信手拈來、下筆如流	model:claude-opus-5-6	draft
+the whole world	pron	5c44c51ec753	全世界、所有人	model:claude-opus-5-6	draft
+in no way	prep_phrase	dc005ae68fdb	絕不、一點也不	model:claude-opus-5-6	draft
+in no way	prep_phrase	8cc5f4746e7e	絕對不、無論如何都不	model:claude-opus-5-6	draft
+have a bite	verb	753dbcdd5309	吃點東西、隨便吃一點	model:claude-opus-5-6	draft
+down below	noun	8fd6f1a44f8c	下面、底下	model:claude-opus-5-6	draft
+down below	noun	c724a058bb0a	地獄、陰間	model:claude-opus-5-6	draft
+get in	verb	9685aeab15dc	進入、拿進來	model:claude-opus-5-6	draft
+get in	verb	d1813a9c94a1	進入、上車	model:claude-opus-5-6	draft
+get in	verb	edbabb102a4a	進去、入內	model:claude-opus-5-6	draft
+get in	verb	dc7727d83121	錄取、考上	model:claude-opus-5-6	draft
+get in	verb	02c50975fe14	當選、選上	model:claude-opus-5-6	draft
+get in	verb	bddedc3b3745	插話、插嘴	model:claude-opus-5-6	draft
+get in	verb	5e691e651427	天黑得早、白天變短	model:claude-opus-5-6	draft
+get in	verb	588b19567b01	抵達、到達	model:claude-opus-5-6	draft
+get in	verb	eab48299ea0d	緊排、壓縮字距	model:claude-opus-5-6	draft
+get in	intj	3eb7ed04c608	太好了、讚啦	model:claude-opus-5-6	draft
+get the better of	verb	16aef9e18f38	戰勝、壓倒	model:claude-opus-5-6	draft
+get the better of	verb	f8cb91f03a1a	欺騙、哄騙	model:claude-opus-5-6	draft
+get the better of	verb	2a80cb490391	占上風、勝過	model:claude-opus-5-6	draft
+pull off	verb	c70b123e52dd	扯下、拔掉	model:claude-opus-5-6	draft
+pull off	verb	800135d028b2	辦成、成功做到	model:claude-opus-5-6	draft
+pull off	verb	622359b1726b	駛離、轉入	model:claude-opus-5-6	draft
+pull off	verb	78cf4445a7a5	開動、駛離	model:claude-opus-5-6	draft
+pull off	verb	dd9bb7279457	打手槍、手淫	model:claude-opus-5-6	draft
+God's truth	noun	c44d11442437	千真萬確的事、絕對真話	model:claude-opus-5-6	draft
+God's truth	intj	2fa606e0cd11	天哪、我的天	model:claude-opus-5-6	draft
+ride up	verb	3b528fa7bc26	騎近、騎到跟前	model:claude-opus-5-6	draft
+ride up	verb	bc4c48773509	往上縮、往上跑	model:claude-opus-5-6	draft
+ride up	noun	4f4c5fb62461	上縮、往上滑	model:claude-opus-5-6	draft
+condemn to	verb	dd6bcdae10bb	使陷入、使淪於	model:claude-opus-5-6	draft
+lay before	verb	ca4799fa107a	提交、呈交	model:claude-opus-5-6	draft
+lie before	verb	fe3dbf151dbf	拜倒於、俯伏於	model:claude-opus-5-6	draft
+lie before	verb	8cee61bfde18	位於…之前、置於…前	model:claude-opus-5-6	draft
+round of 16	noun	349bb413a984	十六強賽、十六強	model:claude-opus-5-6	draft
+round of 32	noun	70b3ce287a97	三十二強賽、三十二強	model:claude-opus-5-6	draft
+round of 64	noun	d518e950c2c1	六十四強賽、六十四強	model:claude-opus-5-6	draft
+all things	phrase	c158d2c07bb1	與…有關的一切	model:claude-opus-5-6	draft
+nothing short of	phrase	6e87479026e8	簡直是、堪稱	model:claude-opus-5-6	draft
+take a seat	verb	88a9739ff87f	坐下、就座	model:claude-opus-5-6	draft
+take a seat	verb	50ff7b7c3bbe	坐冷板凳、下場	model:claude-opus-5-6	draft
+go at	verb	52d1c3e451a2	以…行進、在…時去	model:claude-opus-5-6	draft
+go at	verb	a0ce464f330f	著手處理、努力做	model:claude-opus-5-6	draft
+go at	verb	4e9e6fa4ac45	攻擊、與…爭吵	model:claude-opus-5-6	draft
+of theirs	prep_phrase	a19797bafa78	他們的、她們的	model:claude-opus-5-6	draft
+hunt up	verb	cab481752445	尋找、搜尋	model:claude-opus-5-6	draft
+take no notice of	verb	e51ed2542185	不理會、忽視	model:claude-opus-5-6	draft
+cut it	verb	acce7ffa1cde	夠好、管用	model:claude-opus-5-6	draft
+ride on	verb	fab04d4f3993	駕車槍擊、飛車槍擊	model:claude-opus-5-6	draft
+lie around	verb	7ec2207c07b7	無所事事、閒躺著	model:claude-opus-5-6	draft
+lie around	verb	5a2fccbd9301	不知放在哪裡、隨處放著	model:claude-opus-5-6	draft
+back over	verb	ede36484b149	倒車輾過	model:claude-opus-5-6	draft
+see a man	verb	c815eebc846a	去方便一下、離開辦點事	model:claude-opus-5-6	draft
+cloth cap	noun	3f837ba0aedf	鴨舌帽、粗呢帽	model:claude-opus-5-6	draft
+lay to	verb	ac0040925ca6	迎風停船、頂風停航	model:claude-opus-5-6	draft
+lay to	verb	709e13dfad4a	努力做、賣力做	model:claude-opus-5-6	draft
+lie to	verb	8b3e562bf778	調帆停船、頂風漂泊	model:claude-opus-5-6	draft
+shoot around	verb	6cb24b276a02	避開缺席演員先拍	model:claude-opus-5-6	draft
+at this point	prep_phrase	b53b16a50435	此時、目前	model:claude-opus-5-6	draft
+down the road	prep_phrase	8f462b1c886f	日後、將來	model:claude-opus-5-6	draft
+down the road	prep_phrase	c158cf12d1c2	被解僱、被炒魷魚	model:claude-opus-5-6	draft
+down the road	prep_phrase	1a79eef0722d	沿路過去、在這條路前面	model:claude-opus-5-6	draft
+the fact that	phrase	b8bbe324da75	…這一點、…這個事實	model:claude-opus-5-6	draft
+the fact that	phrase	5c248ced46f0	…這個事實、…這件事	model:claude-opus-5-6	draft
+find time	verb	275c9695c5bc	抽空、撥出時間	model:claude-opus-5-6	draft
+in the meantime	prep_phrase	ded3533a5509	在此期間、與此同時	model:claude-opus-5-6	draft
+for choice	adj	789777794e68	稍占優勢、略優	model:claude-opus-5-6	draft
+country road	noun	d8fa4b000b4c	鄉間小路、鄉村道路	model:claude-opus-5-6	draft
+how about	adv	f0283c010457	…怎麼樣、…如何	model:claude-opus-5-6	draft
+come it	verb	4a2aad1445e4	假裝、裝模作樣	model:claude-opus-5-6	draft
+come it	verb	e7fadcd6cdb1	誇大、吹噓	model:claude-opus-5-6	draft
+come it	verb	39f38265745b	放肆、耍無禮	model:claude-opus-5-6	draft
+get across	verb	8addaee63853	越過、穿過	model:claude-opus-5-6	draft
+get across	verb	779ff60b8751	講清楚、使人理解	model:claude-opus-5-6	draft
+get across	verb	096397d12f0a	成功、出人頭地	model:claude-opus-5-6	draft
+get across	verb	5167058d1e59	惹惱、得罪	model:claude-opus-5-6	draft
+lead through	verb	dd24c7dd9f26	輪流先鋒攀登	model:claude-opus-5-6	draft
+in the light of	prep	3d4295187940	在…的光線下、在…照耀下	model:claude-opus-5-6	draft
+in the light of	prep	13c91433f69f	鑑於、根據	model:claude-opus-5-6	draft
+ride down	verb	6e0d90208b8f	騎馬使馬跌倒	model:claude-opus-5-6	draft
+ride down	verb	4b1386ddedb7	騎馬追上、驅車追上	model:claude-opus-5-6	draft
+ride down	verb	dc87b577c51c	全身下壓拉索	model:claude-opus-5-6	draft
+ride down	verb	92195d51f164	苛待、嚴厲對待	model:claude-opus-5-6	draft
+ride down	verb	c415b07326c3	承受衝擊力	model:claude-opus-5-6	draft
+only move	noun	0dac737a2991	唯一著法、唯一正著	model:claude-opus-5-6	draft
+only move	noun	edb99ebd1536	唯一一步、唯一的舉動	model:claude-opus-5-6	draft
+back up	verb	460b474a3217	後退、倒車	model:claude-opus-5-6	draft
+back up	verb	d789bb830ee4	倒車、使倒退	model:claude-opus-5-6	draft
+back up	verb	9459e2d51352	退回重來、復原	model:claude-opus-5-6	draft
+back up	verb	67e3399c6cb5	重新思考、重新考慮	model:claude-opus-5-6	draft
+back up	verb	9f7378ef6c1c	備份	model:claude-opus-5-6	draft
+back up	verb	e82d9ac9a320	支持、撐腰	model:claude-opus-5-6	draft
+back up	verb	acfb33b212fd	提前離位準備跑動	model:claude-opus-5-6	draft
+back up	verb	527e6ba4b542	在後方補位接球	model:claude-opus-5-6	draft
+back up	verb	1f4a665b20e5	堵塞、倒灌	model:claude-opus-5-6	draft
+back up	verb	3f232f4a4a12	積壓、堆積	model:claude-opus-5-6	draft
+back up	verb	025b770ffbd7	毗鄰、背靠	model:claude-opus-5-6	draft
+run through	verb	8ce314f410a0	反覆練習、重複排練	model:claude-opus-5-6	draft
+run through	verb	3e9d6689b3ff	概述、簡要說明	model:claude-opus-5-6	draft
+run through	verb	ea54949717f6	匆匆瀏覽、草草過一遍	model:claude-opus-5-6	draft
+run through	verb	29821872feb2	快速講解、簡單指導	model:claude-opus-5-6	draft
+run through	verb	7418375a1cf5	使迅速通過、趕著通過	model:claude-opus-5-6	draft
+run through	verb	c0f9229dcf4a	揮霍、很快花光	model:claude-opus-5-6	draft
+run through	verb	02e9dc55f245	瀰漫、貫穿	model:claude-opus-5-6	draft
+run through	verb	b6c617dbf740	味道濃郁、滲透	model:claude-opus-5-6	draft
+run through	verb	9d1d7915cf3f	刺穿、一劍刺穿	model:claude-opus-5-6	draft
+run through	verb	340021ab830c	上床、搞上	model:claude-opus-5-6	draft
+run through	verb	e4a71d6a9f9a	闖越、闖過	model:claude-opus-5-6	draft
+run through	verb	92dd0a9058f3	流經、流過	model:claude-opus-5-6	draft
+run through	verb	3aab6432c345	行經、穿越	model:claude-opus-5-6	draft
+run through	verb	211906e3a14d	直通運轉、跨公司直通	model:claude-opus-5-6	draft
+run through	verb	a61c12793868	持續澆注鐵水	model:claude-opus-5-6	draft
+run through	verb	d21d5fa1df66	跑過、跑著穿越	model:claude-opus-5-6	draft
+my man	noun	2d416750f9f9	老兄、兄弟	model:claude-opus-5-6	draft
+my man	noun	79d2e2c78bd1	好兄弟、好哥兒們	model:claude-opus-5-6	draft
+my man	intj	fa89878de0d8	老兄真行、好樣的	model:claude-opus-5-6	draft
+house agent	noun	4d96b8c2509b	房屋仲介、房仲	model:claude-opus-5-6	draft
+Pall Mall	noun	191c35646c05	寶馬香菸	model:claude-opus-5-6	draft
+pall mall	noun	de5227e0c57c	鐵圈球	model:claude-opus-5-6	draft
+public house	noun	492499abbd0e	酒館、小酒館	model:claude-opus-5-6	draft
+dear Sir	phrase	7634bbd6f05e	敬啟者	model:claude-opus-5-6	draft
+none the worse	phrase	4073457f63ec	絲毫無損、安然無恙	model:claude-opus-5-6	draft
+have an accident	verb	34484327515b	尿褲子、大小便失禁	model:claude-opus-5-6	draft
+have an accident	verb	03a4a9a1dfac	出車禍、發生意外	model:claude-opus-5-6	draft
+spare time	noun	fc4c00521ff0	空閒時間、閒暇	model:claude-opus-5-6	draft
+not up	adj	b5fc81839954	球落地兩次、兩跳	model:claude-opus-5-6	draft
+up to now	adv	4d8f644fc50b	到目前為止、至今	model:claude-opus-5-6	draft
+black dot	noun	fd8643fad473	馬鈴薯黑點病	model:claude-opus-5-6	draft
+in train	prep_phrase	b971ea6fc7dc	進行中、籌備中	model:claude-opus-5-6	draft
+throw up	verb	6352bacf8064	向上拋、拋起	model:claude-opus-5-6	draft
+throw up	verb	3d4aeba37556	嘔吐、吐	model:claude-opus-5-6	draft
+throw up	verb	91decc280e8e	產生、暴露出	model:claude-opus-5-6	draft
+throw up	verb	6b733f85cffc	揚起、濺起	model:claude-opus-5-6	draft
+throw up	verb	d079697da120	匆匆搭建、趕建	model:claude-opus-5-6	draft
+throw up	verb	ad8d242aa4f0	放棄、辭去	model:claude-opus-5-6	draft
+throw up	verb	8df382610a52	比出幫派手勢	model:claude-opus-5-6	draft
+throw up	verb	5aa59651a5d3	放大	model:claude-opus-5-6	draft
+throw up	intj	54e10cd07e32	算了、去你的	model:claude-opus-5-6	draft
+jump in	verb	2396b6bad40b	跳上、趕緊上車	model:claude-opus-5-6	draft
+jump in	verb	ffd9f037e7c0	立刻加入、馬上參與	model:claude-opus-5-6	draft
+jump in	verb	cec81f3045e2	插嘴、打斷	model:claude-opus-5-6	draft
+jump in	verb	55abbf3e583d	圍毆新人入幫、暴力入幫	model:claude-opus-5-6	draft
+jump in	verb	bc2372ff1816	搶出、插隊出牌	model:claude-opus-5-6	draft
+jump in	verb	e07adff6be9f	跳進去、跳入	model:claude-opus-5-6	draft
+jump in	verb	29a190929d63	伏擊、偷襲	model:claude-opus-5-6	draft
+open up	verb	333ab34d14f6	打開、開放	model:claude-opus-5-6	draft
+open up	verb	9987f4a88552	變寬、拓寬	model:claude-opus-5-6	draft
+open up	verb	7f5e7f96705a	提起、提出	model:claude-opus-5-6	draft
+open up	verb	9fb558cce10f	敞開心扉、吐露心聲	model:claude-opus-5-6	draft
+open up	verb	4cc272be5ac9	開火、開槍	model:claude-opus-5-6	draft
+open up	verb	fe4c4aa01040	下起大雨、大雨傾盆	model:claude-opus-5-6	draft
+open up	verb	dcf957aebb5f	破口大罵、痛罵	model:claude-opus-5-6	draft
+open up	verb	5c300d9b5396	全速前進、加速	model:claude-opus-5-6	draft
+open up	verb	00489884dfe0	側身面向觀眾、打開身體	model:claude-opus-5-6	draft
+open up	verb	284b3cf09a21	醒開、香氣綻放	model:claude-opus-5-6	draft
+coal black	adj	8fc75e542f1a	烏黑、漆黑	model:claude-opus-5-6	draft
+coal black	noun	6087ededdfd4	炭黑色、煤黑色	model:claude-opus-5-6	draft
+you get that	phrase	a1683ea54357	常有的事、難免的	model:claude-opus-5-6	draft
+on the road	prep_phrase	b6f03c1a4503	在外奔波、旅途中	model:claude-opus-5-6	draft
+on the road	prep_phrase	61dfeea0aa3f	在客場、客場作戰	model:claude-opus-5-6	draft
+on the road	prep_phrase	d345b934635b	含領牌稅費、含辦到好	model:claude-opus-5-6	draft
+on the road	prep_phrase	90d220f1308d	在獄外、在外頭	model:claude-opus-5-6	draft
+on the road	prep_phrase	674dd8b189bc	在路上、在道路上	model:claude-opus-5-6	draft
+high note	noun	36ec05b48609	最高音、高潮高音	model:claude-opus-5-6	draft
+high note	noun	53235432ad49	高潮、巔峰	model:claude-opus-5-6	draft
+high note	noun	cf6cacdfa4ce	高音	model:claude-opus-5-6	draft
+by the living jingo	intj	f1404299f535	我發誓、天哪	model:claude-opus-5-6	draft
+his heels	noun	b9e9f5c7d778	翻出的傑克	model:claude-opus-5-6	draft
+right enough	adv	d6c2cc7b258b	確實、的確	model:claude-opus-5-6	draft
+swing for	verb	861035846d3c	受重罰、吃不了兜著走	model:claude-opus-5-6	draft
+swing for	verb	2c230c05d26e	被處絞刑、上絞刑臺	model:claude-opus-5-6	draft
+swing for	verb	78d7c44cce14	因殺…而被絞死	model:claude-opus-5-6	draft
+I'll be	intj	fcb030e591c9	真想不到、哎呀	model:claude-opus-5-6	draft
+spin round	verb	c918235ab9df	旋轉、轉動	model:claude-opus-5-6	draft
+face turn	noun	44c8811454be	轉為正派、反派變正派	model:claude-opus-5-6	draft
+pull out	verb	bb883c2ee071	拔出、拉出	model:claude-opus-5-6	draft
+pull out	verb	7ebd4e3dcbf8	撤退、撤出	model:claude-opus-5-6	draft
+pull out	verb	733473e5f312	拉起、改出俯衝	model:claude-opus-5-6	draft
+pull out	verb	634b3ade2c38	體外射精、抽出	model:claude-opus-5-6	draft
+pull out	verb	4b6c6149fd1a	掏出、拿出	model:claude-opus-5-6	draft
+pull out	verb	49e8e28a7722	駛入車道、開出	model:claude-opus-5-6	draft
+pull out	verb	423e36f442fd	拉長、延長	model:claude-opus-5-6	draft
+pull out	verb	eb4aa9eb369c	拖出、拽出	model:claude-opus-5-6	draft
+pull out	verb	33c3491ec54b	逆轉獲勝、險中求勝	model:claude-opus-5-6	draft
+spring out	verb	f502428b2886	逃脫、逃出	model:claude-opus-5-6	draft
+spring out	verb	566d519d01a5	冒出、湧現	model:claude-opus-5-6	draft
+spring out	verb	1b3e21729446	到戶外過春天	model:claude-opus-5-6	draft
+spring out	verb	4939be67c6dd	跳出、彈出	model:claude-opus-5-6	draft
+go upstairs	verb	c726e59153f4	上樓	model:claude-opus-5-6	draft
+go upstairs	verb	75c7e5e69fc3	請第三裁判裁決	model:claude-opus-5-6	draft
+tie to	verb	ca1e1583b708	與…聯繫起來、證明與…有關	model:claude-opus-5-6	draft
+for life	prep_phrase	eab9040f741a	終身、一輩子	model:claude-opus-5-6	draft
+for life	prep_phrase	0cca35570b2d	拚命、死命	model:claude-opus-5-6	draft
+you got it	phrase	7b682f708172	沒問題、好的	model:claude-opus-5-6	draft
+you got it	phrase	1a430fee1e53	沒錯、說對了	model:claude-opus-5-6	draft
+holy terror	noun	8e8407b8a453	小魔頭、可怕的人	model:claude-opus-5-6	draft
+that girl	noun	4c92bcf064e0	自律女孩、理想女孩	model:claude-opus-5-6	draft
+make a move	verb	22475be38c92	採取行動、行動	model:claude-opus-5-6	draft
+make a move	verb	ae9d8d2d0a15	動身、離開	model:claude-opus-5-6	draft
+make a move	verb	5dd0b5993daa	搭訕、示好、追求	model:claude-opus-5-6	draft
+make a move	verb	7a5a7006bc7a	移動、走一步棋	model:claude-opus-5-6	draft
+that's it	phrase	da59843b8024	就這樣、沒別的了	model:claude-opus-5-6	draft
+that's it	phrase	f84710b6c3f9	夠了、受夠了	model:claude-opus-5-6	draft
+that's it	phrase	e20df40bcded	沒錯、正是如此	model:claude-opus-5-6	draft
+that's it	phrase	3ddad2562ebb	有了、我知道了	model:claude-opus-5-6	draft
+short and	noun	6dd2f37d5cc9	和號、&符號	model:claude-opus-5-6	draft
+bad language	noun	8a5d24f21edb	髒話、粗話	model:claude-opus-5-6	draft
+round on	verb	4b18b5486554	轉身攻擊、突然斥責	model:claude-opus-5-6	draft
+do the talking	verb	4792d049e7be	說明一切、傳達訊息	model:claude-opus-5-6	draft
+do the talking	verb	d1ae7be81631	負責說話、發言	model:claude-opus-5-6	draft
+hold back	verb	466bb9da4bfe	保留、手下留情	model:claude-opus-5-6	draft
+hold back	verb	508891c6a217	擋住、抑制	model:claude-opus-5-6	draft
+hold back	verb	1b2b0810e23d	耽誤、使留級	model:claude-opus-5-6	draft
+how's that	phrase	799f502e27b3	你說什麼、請再說一遍	model:claude-opus-5-6	draft
+how's that	phrase	638172c733df	這球出局嗎	model:claude-opus-5-6	draft
+how's that	phrase	62e3e9b6a3e7	那怎麼樣、那是怎麼回事	model:claude-opus-5-6	draft
+level with	verb	728b1494a909	對…坦白、跟…說實話	model:claude-opus-5-6	draft
+on the line	prep_phrase	04c1592c955e	與視線齊高	model:claude-opus-5-6	draft
+on the line	prep_phrase	e959c839444e	岌岌可危、面臨風險	model:claude-opus-5-6	draft
+on the line	prep_phrase	17f6a732b3ed	在電話線上、正在通話	model:claude-opus-5-6	draft
+on the line	prep_phrase	77ccc676fe4d	壓線、在線上	model:claude-opus-5-6	draft
+in the wind	prep_phrase	68b9680595c1	即將發生、醞釀中	model:claude-opus-5-6	draft
+in the wind	prep_phrase	7195a0d7a438	下落不明、行蹤不明	model:claude-opus-5-6	draft
+wait upon	verb	429e20ecd154	侍候、服侍	model:claude-opus-5-6	draft
+far out	adj	c6e03576a5e3	前衛、標新立異	model:claude-opus-5-6	draft
+far out	adj	1949064e2c55	遙遠、遠在外面	model:claude-opus-5-6	draft
+far out	intj	d831390b2ad3	太棒了、酷	model:claude-opus-5-6	draft
+far out	intj	20ba24fdcb6f	哇、天哪	model:claude-opus-5-6	draft
+far out	intj	c9365ade76ae	真是的、真糟糕	model:claude-opus-5-6	draft
+in color	prep_phrase	528da5fb810d	彩色	model:claude-opus-5-6	draft
+in color	prep_phrase	62ed571ee0dc	在顏色上、顏色為	model:claude-opus-5-6	draft
+in colour	prep_phrase	e7b3a4f71f51	彩色	model:claude-opus-5-6	draft
+cabinet minister	noun	0e8a386c1c0c	內閣部長、閣員	model:claude-opus-5-6	draft
+shoot out	verb	51b224897f29	射壞、打掉	model:claude-opus-5-6	draft
+shoot out	verb	52becc97582b	獵殺殆盡、獵光	model:claude-opus-5-6	draft
+shoot out	verb	37203c10e159	衝出、竄出	model:claude-opus-5-6	draft
+shoot out	verb	099b0bb67e9a	發射、射出	model:claude-opus-5-6	draft
+pick out	verb	908f7c6899eb	挑出、剔除	model:claude-opus-5-6	draft
+pick out	verb	61ffa36966a2	挑選、選出	model:claude-opus-5-6	draft
+pick out	verb	abfba8c5e247	分辨出、認出	model:claude-opus-5-6	draft
+pick out	verb	f92a7f9bb909	以異色線條襯托、勾勒	model:claude-opus-5-6	draft
+pick out	verb	ce9d28e60408	察覺、辨別出	model:claude-opus-5-6	draft
+pick out	verb	56484ce51937	長傳給、傳中給	model:claude-opus-5-6	draft
+pick out	verb	3b7ee266fbee	慢慢彈奏、摸索著彈	model:claude-opus-5-6	draft
+line in	verb	64a2de01fa37	描線定稿、描黑	model:claude-opus-5-6	draft
+A check	noun	71bf35df91a0	A級檢查、A級維修	model:claude-opus-5-6	draft
+by hand	prep_phrase	48c2895284f7	用手、手工、人工	model:claude-opus-5-6	draft
+by hand	prep_phrase	a6272a6338ea	人工餵養、非母乳餵養	model:claude-opus-5-6	draft
+without exception	prep_phrase	08579ddfe949	無一例外、毫無例外	model:claude-opus-5-6	draft
+open secret	noun	66d10b6e83b7	公開的祕密	model:claude-opus-5-6	draft
+open secret	noun	066b4af9f5dd	鮮為人知的事、內行人才知道的事	model:claude-opus-5-6	draft
+May 7th	noun	ae119f008c10	五七	model:claude-opus-5-6	draft
+that way	adj	800174837f27	同性戀、有那種傾向	model:claude-opus-5-6	draft
+that way	adj	be6fd315a659	困難、難搞	model:claude-opus-5-6	draft
+that way	adv	20c4c7dc887d	這樣、那樣一來	model:claude-opus-5-6	draft
+old boy	noun	1a40dbaded4d	校友、男校友	model:claude-opus-5-6	draft
+old boy	noun	75d0e7c3fed4	老成員、前成員	model:claude-opus-5-6	draft
+old boy	noun	1b4f07b71e96	校友圈的人、關係圈中的男人	model:claude-opus-5-6	draft
+old boy	noun	6472e818bdeb	老先生、老頭	model:claude-opus-5-6	draft
+old boy	noun	9655a1471051	老兄、老弟	model:claude-opus-5-6	draft
+Very light	noun	87c8a72037b6	維利信號彈、信號彈	model:claude-opus-5-6	draft
+very light	noun	34f915ce84bb	超輕型飛機、微型輕航機	model:claude-opus-5-6	draft
+very light	noun	3ec81f2c1e96	極輕型航空器	model:claude-opus-5-6	draft
+very light	adj	abda4817a64c	極輕型	model:claude-opus-5-6	draft
+A roll	noun	9d88e0091500	A-roll、主要畫面	model:claude-opus-5-6	draft
+land on	verb	4e381eb01ccb	降落在、落在	model:claude-opus-5-6	draft
+land on	verb	bac653b4a16f	最後決定、達成共識	model:claude-opus-5-6	draft
+miles away	adj	438b49892950	心不在焉、神遊	model:claude-opus-5-6	draft
+miles away	adj	dffd38014cfe	數英里外、遠在他方	model:claude-opus-5-6	draft
+jot down	verb	fb485c147b3d	匆匆記下、記下來	model:claude-opus-5-6	draft
+ride off	verb	15551f7da1fa	騎馬擠開對手	model:claude-opus-5-6	draft
+ride off	verb	ae9e06132ada	趕走、驅逐	model:claude-opus-5-6	draft
+ride off	verb	52b228a60eb5	離去、一去不返	model:claude-opus-5-6	draft
+ride off	verb	639c3cdcca21	騎馬離去、騎走	model:claude-opus-5-6	draft
+ride off	verb	90738946129c	認定沒救、一筆勾銷	model:claude-opus-5-6	draft
+the boys	noun	195891d0e88b	兄弟們、哥兒們	model:claude-opus-5-6	draft
+see the point	verb	8eb009fc11a6	明白論點、懂意思	model:claude-opus-5-6	draft
+see the point	verb	eaace27749b9	明白用意、看出意義	model:claude-opus-5-6	draft
+carry off	verb	f7660e1a45a4	運走、搬走	model:claude-opus-5-6	draft
+carry off	verb	2c8ee266f943	搶走、擄走	model:claude-opus-5-6	draft
+carry off	verb	2c7916198775	演得逼真、應付自如	model:claude-opus-5-6	draft
+carry off	verb	2b2fe213cafc	成功做到、辦成	model:claude-opus-5-6	draft
+carry off	verb	26d3a8a3f34e	奪去…的性命、使喪命	model:claude-opus-5-6	draft
+carry off	verb	029fb543048a	贏得、奪得	model:claude-opus-5-6	draft
+boy's room	noun	46e4e235f271	男廁、男生廁所	model:claude-opus-5-6	draft
+red herring	noun	13763e242fa1	燻鯡魚、紅鯡魚	model:claude-opus-5-6	draft
+red herring	noun	2284db47b4b0	初步公開說明書	model:claude-opus-5-6	draft
+work at	verb	98717f8cf077	致力於、努力做	model:claude-opus-5-6	draft
+Your Grace	pron	15da874d323f	閣下、大人	model:claude-opus-5-6	draft
+your Grace	pron	d0739ba70a41	總主教閣下、大主教閣下	model:claude-opus-5-6	draft
+your Grace	pron	c1b761050681	主教閣下	model:claude-opus-5-6	draft
+your Grace	pron	ad323db9ad1a	公爵閣下、閣下	model:claude-opus-5-6	draft
+break in	verb	a3cc2bef2339	闖入、破門而入	model:claude-opus-5-6	draft
+break in	verb	89f20d1ba5d9	撞破、砸開	model:claude-opus-5-6	draft
+break in	verb	d1e2ed9d9844	磨合、使合用	model:claude-opus-5-6	draft
+break in	verb	f16994c1801c	初出茅廬、出道	model:claude-opus-5-6	draft
+break in	verb	6467cd9645db	馴服、調教	model:claude-opus-5-6	draft
+break in	verb	02ac27794cd9	破處、奪走貞操	model:claude-opus-5-6	draft
+break in	verb	28fd7d971766	插嘴、打斷談話	model:claude-opus-5-6	draft
+break in	verb	caf2711e6fe4	拉人下海、逼人初次賣淫	model:claude-opus-5-6	draft
+lie with	verb	291ba39352ce	由…負責、是…的責任	model:claude-opus-5-6	draft
+in the post	prep_phrase	4d42c1b791e5	即將到來、快來了	model:claude-opus-5-6	draft
+aid and abet	verb	931c91d469e9	協助犯罪、幫助教唆	model:claude-opus-5-6	draft
+aid and abet	verb	7d9bd949a5a9	協助犯下、幫助教唆	model:claude-opus-5-6	draft
+aid and abet	verb	091962b42315	當從犯、當幫凶	model:claude-opus-5-6	draft
+light into	verb	4d68436e1124	猛烈攻擊、痛罵	model:claude-opus-5-6	draft
+march on	verb	4fb89410b1f7	繼續前進、持續進行	model:claude-opus-5-6	draft
+march on	verb	0d12bd0019db	遊行抗議、向…示威	model:claude-opus-5-6	draft
+march on	verb	48e28e9fcd87	進軍、進攻	model:claude-opus-5-6	draft
+limp in	verb	7c6ddb47581c	平跟入池、跛入	model:claude-opus-5-6	draft
+to some extent	prep_phrase	801f17ba26fe	在某種程度上、多少	model:claude-opus-5-6	draft
+on duty	prep_phrase	0cbe85991657	值班、執勤	model:claude-opus-5-6	draft
+have a clue	verb	c51c4aef93c8	了解、懂行	model:claude-opus-5-6	draft
+under lock and key	prep_phrase	14755a7877b7	被關押、身陷囹圄	model:claude-opus-5-6	draft
+under lock and key	prep_phrase	9d27e6a1fed5	妥善鎖好、嚴加保管	model:claude-opus-5-6	draft
+right on	adj	5400cdfa7aaf	完全正確、說得對	model:claude-opus-5-6	draft
+right on	intj	d68beaa8707a	太好了、好樣的	model:claude-opus-5-6	draft
+cunning man	noun	ec438a21639d	巫師、術士	model:claude-opus-5-6	draft
+hark back	verb	7b6c24761508	折返尋找嗅跡	model:claude-opus-5-6	draft
+hark back	verb	a05db2c251df	折返、原路返回	model:claude-opus-5-6	draft
+hark back	verb	64a1e4fe0b44	重提、追憶	model:claude-opus-5-6	draft
+hark back	verb	f19ae069a82c	喚回獵犬	model:claude-opus-5-6	draft
+hark back	noun	60aa7abc695d	折返尋跡	model:claude-opus-5-6	draft
+hark back	noun	4e30aa857df8	重提、懷舊	model:claude-opus-5-6	draft
+telegraph wire	noun	c0fff56291b9	電報線、電線	model:claude-opus-5-6	draft
+by Jove	intj	2753c014af25	老天、我的天	model:claude-opus-5-6	draft
+have a fall	verb	b230f5943ec2	跌倒、摔跤	model:claude-opus-5-6	draft
+hold up to	verb	654cc8f96d3b	把…抱到、舉到	model:claude-opus-5-6	draft
+hold up to	verb	3e3ddb9a2b1b	經得起、禁得住	model:claude-opus-5-6	draft
+push on	verb	7be1d0648eb6	堅持下去、勇往直前	model:claude-opus-5-6	draft
+push on	verb	0da6ed084ffb	推、按	model:claude-opus-5-6	draft
+look ahead	verb	b3295351816f	展望未來、往前看	model:claude-opus-5-6	draft
+look ahead	verb	f49e643b2a6f	看前方、向前看	model:claude-opus-5-6	draft
+on the other side of	prep	4959019388b9	在…之後、…過後	model:claude-opus-5-6	draft
+on the other side of	prep	39f1ecb70e76	超過…歲、年過	model:claude-opus-5-6	draft
+on the other side of	prep	4c0ed380f1ae	在…另一邊、在…對面	model:claude-opus-5-6	draft
+blow upon	verb	021da177c286	詆毀、敗壞名聲	model:claude-opus-5-6	draft
+blow upon	verb	cb4f5d95da01	告發、告密	model:claude-opus-5-6	draft
+blow upon	verb	8f6392b13f62	使失去新鮮感、使失色	model:claude-opus-5-6	draft
+go without	verb	0e68e313c4ec	將就著不用、放棄	model:claude-opus-5-6	draft
+go without	verb	4af3d1b03e55	缺少、沒有	model:claude-opus-5-6	draft
+take five	verb	3d5a83d7f763	休息五分鐘、休息一下	model:claude-opus-5-6	draft
+see the last of	verb	79ab779014c5	最後一次見到、擺脫	model:claude-opus-5-6	draft
+you're on	phrase	4de65a8b723f	一言為定、奉陪	model:claude-opus-5-6	draft
+lost in thought	adj	bb68b87331f0	陷入沉思、出神	model:claude-opus-5-6	draft
+walk over	verb	edf87ef7f206	走過、走過去	model:claude-opus-5-6	draft
+walk over	verb	323edbb078d0	輕鬆獲勝、輕取	model:claude-opus-5-6	draft
+walk over	verb	9b1e8ab36a40	欺壓、騎在…頭上	model:claude-opus-5-6	draft
+think out	verb	3beecb858bf6	想出、仔細思考	model:claude-opus-5-6	draft
+slip out	verb	4b449e55bdf1	溜出去、悄悄離開	model:claude-opus-5-6	draft
+slip out	verb	3d83df22d5cb	出去一下、暫時離開	model:claude-opus-5-6	draft
+slip out	verb	7b42fe790aa4	不小心說出口、說溜嘴	model:claude-opus-5-6	draft
+slip out	verb	3fa02eaa87ea	滑出、鬆脫	model:claude-opus-5-6	draft
+hind leg	noun	fb57ca3bc3b4	後腿	model:claude-opus-5-6	draft
+old shoe	noun	3d1eb30dedde	熟悉自在的人事物	model:claude-opus-5-6	draft
+what are you doing	phrase	22e28776d9bc	你在做什麼、你在幹嘛	model:claude-opus-5-6	draft
+what are you doing	phrase	ec44bf5c0ffd	你在搞什麼、你幹什麼	model:claude-opus-5-6	draft
+I don't care	phrase	de86760e2b54	我不在乎、我不管	model:claude-opus-5-6	draft
+I don't care	phrase	cce9119b45e0	我沒意見、好啊	model:claude-opus-5-6	draft
+poke about	verb	13be1c41e1da	翻找、東翻西找	model:claude-opus-5-6	draft
+have a look	verb	a83cf4e20e41	看一看、看看	model:claude-opus-5-6	draft
+have a look	verb	1218a7ebe682	找一找、找找看	model:claude-opus-5-6	draft
+look at you	intj	941fa18ce9e1	瞧瞧你、看看你這副模樣	model:claude-opus-5-6	draft
+to the left	prep_phrase	c1fe6f793119	類似但不同、有點不一樣	model:claude-opus-5-6	draft
+to the left	prep_phrase	d55a79f3a5de	在左邊、向左	model:claude-opus-5-6	draft
+grow cold	verb	3cb991b50a92	變冷淡、失去熱情	model:claude-opus-5-6	draft
+take away from	verb	52636b50f7f6	減損、使失色	model:claude-opus-5-6	draft
+fighting cock	noun	85506892834c	鬥雞	model:claude-opus-5-6	draft
+fighting cock	noun	6d32b21278f2	好鬥的男人	model:claude-opus-5-6	draft
+heavy hand	noun	47a6104d9b5f	高壓手段、鐵腕	model:claude-opus-5-6	draft
+heavy hand	noun	e87d125d3899	手法粗重、下手太重	model:claude-opus-5-6	draft
+roll cloud	noun	2714a532f9bb	滾軸雲、捲軸雲	model:claude-opus-5-6	draft
+wheel out	verb	86f6745eba98	搬出、老調重彈	model:claude-opus-5-6	draft
+wheel out	verb	44eecea208fd	推出來、推出去	model:claude-opus-5-6	draft
+tear off	verb	2546c7d391f8	撕下、扯掉	model:claude-opus-5-6	draft
+tear off	verb	08e26e9fd299	脫落、撕裂脫開	model:claude-opus-5-6	draft
+tear off	verb	d3945292ba1b	飛奔而去、疾馳而去	model:claude-opus-5-6	draft
+tear off	verb	49ea5c9a7944	拆除整片舊屋頂	model:claude-opus-5-6	draft
+in the road	prep_phrase	d312cc99c768	擋路、礙事	model:claude-opus-5-6	draft
+first floor	noun	54b2d6214d57	一樓	model:claude-opus-5-6	draft
+first floor	noun	a8eca90b6b46	二樓	model:claude-opus-5-6	draft
+do by	verb	df7205f6df7c	對待	model:claude-opus-5-6	draft
+what in the world	intj	fa6eb92a694a	這到底是怎麼回事、天哪	model:claude-opus-5-6	draft
+take a risk	verb	7308c7bd192b	冒險、承擔風險	model:claude-opus-5-6	draft
+up above	noun	52524369adef	上面、上方	model:claude-opus-5-6	draft
+up above	noun	8e92edb4e10b	天上、天堂	model:claude-opus-5-6	draft
+get started	verb	36909ed27ac8	開始、著手	model:claude-opus-5-6	draft
+get started	verb	1580a1f9d815	開始、啟動	model:claude-opus-5-6	draft
+get started	verb	e8e48807fab9	使打開話匣子、讓…講個沒完	model:claude-opus-5-6	draft
+night eye	noun	fc3da1a544a8	附蟬、夜眼	model:claude-opus-5-6	draft
+eleven o'clock	noun	a85d4df3a8ba	上午十一點	model:claude-opus-5-6	draft
+eleven o'clock	noun	42270e863a2e	晚上十一點	model:claude-opus-5-6	draft
+eleven o'clock	noun	6d508cde6d94	十一點鐘方向	model:claude-opus-5-6	draft
+eleven o'clock	noun	16b6f3abd153	松葉牡丹、大花馬齒莧	model:claude-opus-5-6	draft
+you do you	intj	d3c52ecd0b40	做你自己就好、隨你高興	model:claude-opus-5-6	draft
+fall back	verb	dbef69700e2f	向後倒下、往後跌	model:claude-opus-5-6	draft
+fall back	verb	51eaa8513589	撤退、後退	model:claude-opus-5-6	draft
+fall back	verb	6ba14ed872ae	食言、未能履行	model:claude-opus-5-6	draft
+fall back	verb	590f4370e3b5	把時鐘撥慢、調回標準時間	model:claude-opus-5-6	draft
+spring up	verb	c3296a683362	突然出現、驟起	model:claude-opus-5-6	draft
+spring up	verb	171421737798	湧現、迅速興起	model:claude-opus-5-6	draft
+pen in	verb	f4640bf65cb5	關進圍欄、圈養	model:claude-opus-5-6	draft
+pen in	verb	e207fa02c7cd	困住、使受困	model:claude-opus-5-6	draft
+pen in	verb	d085edcf0241	排定日期、排進行程	model:claude-opus-5-6	draft
+as you do	phrase	f588b1be0947	很正常嘛、大家都這樣嘛	model:claude-opus-5-6	draft
+may well	verb	21c44d289b7f	很可能、大有可能	model:claude-opus-5-6	draft
+bring back	verb	5591e6444ebf	帶回來、拿回來	model:claude-opus-5-6	draft
+bring back	verb	679d64d4ff36	使回想起、勾起	model:claude-opus-5-6	draft
+bring back	verb	a4b38b48e979	恢復、重新實施	model:claude-opus-5-6	draft
+bring back	verb	5a4476928f17	使復活、使起死回生	model:claude-opus-5-6	draft
+at midnight	adv	004b4d7517d0	在半夜、在子夜	model:claude-opus-5-6	draft
+at midnight	adv	87a837027a2a	在午夜十二點	model:claude-opus-5-6	draft
+in deference to	prep	25b8d4d1e4fa	出於對…的尊重、顧及	model:claude-opus-5-6	draft
+glass case	noun	d7d294021b41	玻璃櫃、玻璃展示櫃	model:claude-opus-5-6	draft
+glass case	noun	45f8a27b0e33	望遠鏡盒、望遠鏡套	model:claude-opus-5-6	draft
+in a corner	prep_phrase	48e39f517c95	陷入困境、走投無路	model:claude-opus-5-6	draft
+in a corner	prep_phrase	184ca4324922	暗中、偷偷	model:claude-opus-5-6	draft
+dig up	verb	81b4ed5b7a08	挖出、挖掘	model:claude-opus-5-6	draft
+dig up	verb	0b8e23f27a4a	挖掘出、發掘	model:claude-opus-5-6	draft
+dig up	verb	6a360136f9ac	籌出、湊出	model:claude-opus-5-6	draft
+thin film	noun	8f7505246677	薄膜	model:claude-opus-5-6	draft
+folded up	adj	f997153b39c6	摺疊起來、摺好	model:claude-opus-5-6	draft
+good form	noun	1e79ef1b172c	禮貌得體、合乎禮儀	model:claude-opus-5-6	draft
+good form	noun	dffca883c1cc	良好狀態、出色表現	model:claude-opus-5-6	draft
+His Holiness	pron	8bbdaffe0745	聖座、法王	model:claude-opus-5-6	draft
+close on the heels of	adj	678eeebee9b0	緊跟在後、緊接著	model:claude-opus-5-6	draft
+on the heels of	prep	f2d39431adc9	緊追在…後、緊跟著	model:claude-opus-5-6	draft
+on the heels of	prep	2f9a60427a0e	緊接在…之後、緊接著	model:claude-opus-5-6	draft
+good gracious	intj	d2ee106c8077	天哪、我的天	model:claude-opus-5-6	draft
+hook in	verb	7ffcbdbea5f1	誘騙、引誘上鉤	model:claude-opus-5-6	draft
+hook in	verb	f99a25036ca6	結識、加入、搭上	model:claude-opus-5-6	draft
+hook in	verb	88192db449c8	鉤住、鉤上	model:claude-opus-5-6	draft
+shirt sleeve	noun	a3ec9ae2fc5f	襯衫袖子	model:claude-opus-5-6	draft
+shirt sleeves	noun	b74893af30d2	只穿襯衫、沒穿外套	model:claude-opus-5-6	draft
+shirt sleeves	noun	7dea2ae5d9ec	勞工階級、藍領階層	model:claude-opus-5-6	draft
+for worlds	prep_phrase	e8fcace9f01c	無論如何、說什麼也	model:claude-opus-5-6	draft
+bear upon	verb	78596ae12a0c	影響、對…起作用	model:claude-opus-5-6	draft
+bear upon	verb	6160ea5cbe13	與…有關、關係到	model:claude-opus-5-6	draft
+on the scene	prep_phrase	00eb25321e20	登場、嶄露頭角	model:claude-opus-5-6	draft
+no clue	intj	30f2392efc14	不知道、毫無頭緒	model:claude-opus-5-6	draft
+bear in	verb	eafd4660381d	向內側偏跑、內閃	model:claude-opus-5-6	draft
+sea unicorn	noun	4d37ef766e81	獨角鯨、一角鯨	model:claude-opus-5-6	draft
+in succession	prep_phrase	b6b6475fb87b	接連、依次	model:claude-opus-5-6	draft
+in ordinary	prep_phrase	cc29ed5f2117	常任、常駐	model:claude-opus-5-6	draft
+in ordinary	prep_phrase	9e7d2f89f1f9	退役封存、停航封存	model:claude-opus-5-6	draft
+daughter out	verb	7934df46cf8a	因無男嗣而斷絕	model:claude-opus-5-6	draft
+all around	adj	6911bcf7a067	全面、全方位	model:claude-opus-5-6	draft
+all around	adv	d562a540dbf9	四周、到處	model:claude-opus-5-6	draft
+all around	adv	7e87ff8c0397	在各方面、全方面	model:claude-opus-5-6	draft
+all around	adv	efc506f9c687	人人有份、給每個人	model:claude-opus-5-6	draft
+key in	verb	fdf8774ac3dd	鍵入、輸入	model:claude-opus-5-6	draft
+key in	verb	59f2aa2de97e	告知內情、讓…知情	model:claude-opus-5-6	draft
+run for it	verb	9cb8246e49de	快逃、逃跑	model:claude-opus-5-6	draft
+in drink	prep_phrase	b424e0b92388	喝醉、酒醉	model:claude-opus-5-6	draft
+little house	noun	cc782846f3b6	小房子、小屋	model:claude-opus-5-6	draft
+sea chest	noun	b1e3264634a7	水手箱、船員用儲物箱	model:claude-opus-5-6	draft
+sea chest	noun	1a79d6bfd141	海底門、通海箱	model:claude-opus-5-6	draft
+lost soul	noun	a4bcfd119c8a	沉淪的靈魂、墮地獄的靈魂	model:claude-opus-5-6	draft
+lost soul	noun	5d98a1399050	迷失的人、失意的人	model:claude-opus-5-6	draft
+no place	noun	6f6fe357cd42	出版地不詳	model:claude-opus-5-6	draft
+no place	noun	06de9cc8c755	沒有立足之地、不容存在	model:claude-opus-5-6	draft
+South American	adj	d116a76b8ba3	南美洲、南美	model:claude-opus-5-6	draft
+South American	noun	99b8b89b40e7	南美洲人、南美人	model:claude-opus-5-6	draft
+book off	verb	390e2683fba0	請假、打電話請假	model:claude-opus-5-6	draft
+bake off	verb	0cb072047bd7	烤、烤好	model:claude-opus-5-6	draft
+bake off	verb	9bedfd9df8e9	烤好、烤熟	model:claude-opus-5-6	draft
+bake off	verb	333b1782bf7a	烤乾水分、烤至縮減	model:claude-opus-5-6	draft
+bake off	verb	8ff4e8f8627f	悠閒打混、廝混	model:claude-opus-5-6	draft
+bake off	verb	4e079abfe47d	製作快克古柯鹼	model:claude-opus-5-6	draft
+sheath knife	noun	2eb1041880c7	帶鞘刀、鞘刀	model:claude-opus-5-6	draft
+at the feet of	prep	81557402fc80	拜在…門下、師從	model:claude-opus-5-6	draft
+at the feet of	prep	9c92132941c6	歸咎於、由…負責	model:claude-opus-5-6	draft
+at the feet of	prep	86bf50e074c9	在…腳邊、在…腳下	model:claude-opus-5-6	draft
+for someone	prep_phrase	11117125ee75	硬是給人、害某人	model:claude-opus-5-6	draft
+for someone	prep_phrase	b4d756ac4f16	替某人、幫某人	model:claude-opus-5-6	draft
+set foot	verb	f148024cacfe	踏入、涉足	model:claude-opus-5-6	draft
+set foot	verb	f2eeb5a32c64	踏上	model:claude-opus-5-6	draft
+in the ground	prep_phrase	65a0e2ad9b0f	入土、已下葬	model:claude-opus-5-6	draft
+get in with	verb	53a7f93c412f	與…混熟、打入圈子	model:claude-opus-5-6	draft
+inside of	prep	17346e285159	在…裡面、在…之內	model:claude-opus-5-6	draft
+strike a light	verb	29a40f3e814c	點火、打火	model:claude-opus-5-6	draft
+strike a light	intj	11f38c5a5a4f	天哪、哎呀	model:claude-opus-5-6	draft
+lean on	verb	9632b0cd6c30	靠在、倚著	model:claude-opus-5-6	draft
+lean on	verb	61d406ad69fd	依靠、仰賴	model:claude-opus-5-6	draft
+lean on	verb	247fd0c5afb8	向…施壓、逼迫	model:claude-opus-5-6	draft
+lean on	verb	f910be75423a	訓斥、告誡	model:claude-opus-5-6	draft
+one of us	phrase	bf5bea17312c	自己人、我們的一員	model:claude-opus-5-6	draft
+see about	verb	0b106ccb04eb	處理、安排	model:claude-opus-5-6	draft
+see about	verb	e28d75605bf2	查明、打聽	model:claude-opus-5-6	draft
+see about	verb	36e0b4f7d1af	找…談、向…洽詢	model:claude-opus-5-6	draft
+county family	noun	da08671996c2	郡中世家、鄉紳世家	model:claude-opus-5-6	draft
+given time	prep_phrase	340d4ce2191b	假以時日、久而久之	model:claude-opus-5-6	draft
+bottom of the sea	noun	6b49c846a7f1	海底	model:claude-opus-5-6	draft
+in command	prep_phrase	8247df72ad94	指揮、掌管	model:claude-opus-5-6	draft
+in court	prep_phrase	027b1be661b0	在法庭上、出庭	model:claude-opus-5-6	draft
+burst out	verb	5ec5fa8bdcc8	衝出、迸出	model:claude-opus-5-6	draft
+burst out	verb	073734d552f5	突然爆發、情緒爆發	model:claude-opus-5-6	draft
+burst out	verb	622be0bf776a	突然喊道、脫口而出	model:claude-opus-5-6	draft
+shipping agent	noun	7f0af9c228c5	船務代理、船務代理商	model:claude-opus-5-6	draft
+that's my	phrase	5b317bb2ab7f	真不愧是我的	model:claude-opus-5-6	draft
+do the right thing	verb	33ac3a13d9a4	做正確的事、做該做的事	model:claude-opus-5-6	draft
+dried up	adj	5de64dbed389	乾涸、枯竭	model:claude-opus-5-6	draft
+dried up	adj	cd3a97a171c5	乾癟、滿臉皺紋	model:claude-opus-5-6	draft
+dry up	verb	7448b2402e3b	變乾、乾涸	model:claude-opus-5-6	draft
+dry up	verb	a01ecd96dd20	使乾涸、弄乾	model:claude-opus-5-6	draft
+dry up	verb	1d040a8fafbe	擦乾碗盤	model:claude-opus-5-6	draft
+dry up	verb	10939f98bf2b	切斷、使枯竭	model:claude-opus-5-6	draft
+dry up	verb	81688366a811	枯竭、逐漸耗盡	model:claude-opus-5-6	draft
+dry up	verb	e4217caa9d3c	突然忘詞、一時語塞	model:claude-opus-5-6	draft
+dry up	verb	c983eaefe1a3	忘詞、忘記臺詞	model:claude-opus-5-6	draft
+dry up	verb	eb7a8c2841f7	住口、閉嘴	model:claude-opus-5-6	draft
+half sovereign	noun	3fbd9e5cfc79	半鎊金幣	model:claude-opus-5-6	draft
+frame in	verb	1feddb6b3a51	框住、鑲框	model:claude-opus-5-6	draft
+to start with	adv	153deb284a75	首先、起初	model:claude-opus-5-6	draft
+glance over	verb	e447cfcf39bb	瀏覽、粗略看過	model:claude-opus-5-6	draft
+glance over	verb	13e0c5c6015d	瞥一眼、朝…看一眼	model:claude-opus-5-6	draft
+roll on	verb	82c245d0ae9e	流逝、逝去	model:claude-opus-5-6	draft
+roll on	verb	605c0fe018cd	繼續前進、不斷向前	model:claude-opus-5-6	draft
+roll on	verb	62ca253f6244	滾塗、滾上	model:claude-opus-5-6	draft
+roll on	verb	0bf3894d2ccb	告密、出賣	model:claude-opus-5-6	draft
+roll on	intj	367b1f0512ac	快點來吧、真期待	model:claude-opus-5-6	draft
+scrambled egg	noun	34080e3cec62	炒蛋、美式炒蛋	model:claude-opus-5-6	draft
+scrambled egg	noun	9b5bd1b35483	軍官帽上的金飾帶	model:claude-opus-5-6	draft
+blurt out	verb	42b5404b0061	脫口而出、衝口說出	model:claude-opus-5-6	draft
+as with	prep	7f6640540260	和…一樣、如同	model:claude-opus-5-6	draft
+pack on	verb	28ec8c96c04f	增加、長	model:claude-opus-5-6	draft
+give out	verb	ae6cb63dc353	宣布、公布	model:claude-opus-5-6	draft
+give out	verb	d31f48b61f79	宣布唱詩、宣讀詩歌歌詞	model:claude-opus-5-6	draft
+give out	verb	dedfa09f4cb8	發出、散發	model:claude-opus-5-6	draft
+give out	verb	164698665a79	誦念、念出	model:claude-opus-5-6	draft
+give out	verb	8fcd60359dd2	分發、發放	model:claude-opus-5-6	draft
+give out	verb	fc38286d1807	停止、罷手	model:claude-opus-5-6	draft
+give out	verb	fb0c17a34147	力竭放棄、撐不下去	model:claude-opus-5-6	draft
+give out	verb	83627db82914	故障、失靈	model:claude-opus-5-6	draft
+give out	verb	183921abfc5b	用盡、耗盡	model:claude-opus-5-6	draft
+give out	verb	1d03b283b032	抱怨、責罵	model:claude-opus-5-6	draft
+give out	verb	9296a9f782e3	假裝、佯稱	model:claude-opus-5-6	draft
+give out	verb	6a886c44667c	盡情宣洩、激情演出	model:claude-opus-5-6	draft
+give out	verb	b3d2fe35365d	判…出局	model:claude-opus-5-6	draft
+middle watch	noun	41175c78b4ef	午夜班、零點到四點的值更	model:claude-opus-5-6	draft
+dark night	noun	f837e2ef75c6	黑夜、暗夜	model:claude-opus-5-6	draft
+hush up	verb	bff3c1f10d3b	安靜下來、住嘴	model:claude-opus-5-6	draft
+hush up	verb	6957afa25b88	使住口、封口	model:claude-opus-5-6	draft
+hush up	verb	1ea7a19e2d86	掩蓋、隱瞞	model:claude-opus-5-6	draft
+by accident	adv	44bcc4460718	不小心、無意中	model:claude-opus-5-6	draft
+by accident	adv	3b6aed9dc7c2	意外、偶然	model:claude-opus-5-6	draft
+by accident	adv	4e5aac976e19	偶然、碰巧	model:claude-opus-5-6	draft
+by accident	adj	b715f4cf8954	意外、偶發	model:claude-opus-5-6	draft
+first night	noun	963a8c7a20f0	首演、首演之夜	model:claude-opus-5-6	draft
+first night	noun	b326dcdc0a78	新婚之夜、洞房花燭夜	model:claude-opus-5-6	draft
+first night	noun	b67d35a5f7f8	第一晚、頭一夜	model:claude-opus-5-6	draft
+me three	adv	efc2846d4f7e	我也一樣、我也是	model:claude-opus-5-6	draft
+me three	noun	823dc30154e8	跟著附和、再次附議	model:claude-opus-5-6	draft
+get between	verb	f4b7fcda74e6	使失和、介入…之間	model:claude-opus-5-6	draft
+splash around	verb	79ad1cd886cc	揮金如土、大肆花錢	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	d322efb42317	擱置一旁、束之高閣	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	c77c5a297be9	閒置不用、被棄置	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	5a174d5e0c97	擱置、暫緩	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	7ef9f3f76554	嫁不出去、乏人問津	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	53c7c4078463	因傷缺陣、養傷	model:claude-opus-5-6	draft
+I'll tell you	phrase	ddf32ccc68c8	我跟你說、說真的	model:claude-opus-5-6	draft
+get outside	verb	e103ea0e2ceb	吃掉、喝下	model:claude-opus-5-6	draft
+get outside	verb	de59b5e23527	到外面去、出門	model:claude-opus-5-6	draft
+leg it	verb	49597a49a169	逃跑、溜之大吉	model:claude-opus-5-6	draft
+leg it	verb	a4990218893e	趕緊跑、趕路	model:claude-opus-5-6	draft
+get this	phrase	49cbfcfe6785	你聽聽這個、聽好了	model:claude-opus-5-6	draft
+put forth	verb	ee270277eb64	付出、使出	model:claude-opus-5-6	draft
+put forth	verb	87e3414b1b93	伸出	model:claude-opus-5-6	draft
+put forth	verb	ef6a391598b7	提出、提議	model:claude-opus-5-6	draft
+put forth	verb	0c133b4e72b7	發出、散發	model:claude-opus-5-6	draft
+put forth	verb	ad611e509bf9	長出、發芽	model:claude-opus-5-6	draft
+put forth	verb	b0074531f61a	出港、啟航	model:claude-opus-5-6	draft
+be out for	verb	51316538bc80	一心追求、力圖得到	model:claude-opus-5-6	draft
+on the back of	prep	15dffb7b0579	由於、緊接在…之後	model:claude-opus-5-6	draft
+on the back of	prep	0e53390839cb	靠壓榨、踩著…往上爬	model:claude-opus-5-6	draft
+in length	prep_phrase	131d51b672dd	詳盡、長篇大論	model:claude-opus-5-6	draft
+weigh anchor	verb	f10af176a04d	起錨、拔錨	model:claude-opus-5-6	draft
+olive tree	noun	7b1236cfcb94	橄欖樹	model:claude-opus-5-6	draft
+base on	verb	b2b70ba1df45	以…為根據、把…建立在	model:claude-opus-5-6	draft
+base on	verb	bb18765ea099	根據…改編、取材自	model:claude-opus-5-6	draft
+strip off	verb	4cc44d930516	剝掉、脫掉、除去	model:claude-opus-5-6	draft
+strip off	verb	5e4fc28b925c	脫光衣服、脫衣服	model:claude-opus-5-6	draft
+strip off	verb	14e00e05cd91	剝落、脫落	model:claude-opus-5-6	draft
+in the hole	prep_phrase	a41978490b78	負債、虧損	model:claude-opus-5-6	draft
+in the hole	prep_phrase	4a53ae0a46a8	作為底牌、留作後手	model:claude-opus-5-6	draft
+lean towards	verb	d4f35e0da499	向…傾斜、朝…傾身	model:claude-opus-5-6	draft
+lean towards	verb	ae3c3e14a3d4	傾向於、偏向	model:claude-opus-5-6	draft
+strain every nerve	verb	7b056d6dd063	竭盡全力、使出渾身解數	model:claude-opus-5-6	draft
+roll over	verb	f3c4236b6e31	翻滾、翻身	model:claude-opus-5-6	draft
+roll over	verb	7ca510248f6b	使翻滾、翻轉、弄翻	model:claude-opus-5-6	draft
+roll over	verb	aa66bf960861	屈服、乖乖聽話	model:claude-opus-5-6	draft
+roll over	verb	15dd9f94b28c	輾壓、輕鬆擊敗	model:claude-opus-5-6	draft
+roll over	verb	9369d58a0ea5	轉存、再投資、展期	model:claude-opus-5-6	draft
+roll over	verb	c6b74bb85e54	累積至下期	model:claude-opus-5-6	draft
+roll over	verb	a31e6ec03c7c	滑鼠移到上方、游標滑過	model:claude-opus-5-6	draft
+roll over	verb	1a8d0e2d3d29	歸零、進位	model:claude-opus-5-6	draft
+iron ring	noun	90ffa891ddeb	加拿大工程師鐵戒	model:claude-opus-5-6	draft
+iron ring	noun	d46cc5b4c29c	鐵環、鐵圈	model:claude-opus-5-6	draft
+let into	verb	11be99e8dabf	嵌入、鑲入	model:claude-opus-5-6	draft
+let into	verb	37eb91efcfc8	攻擊、痛打	model:claude-opus-5-6	draft
+link in	verb	5db6107e138b	連結、使相互配合	model:claude-opus-5-6	draft
+call to mind	verb	96dfc3481447	回想、想起	model:claude-opus-5-6	draft
+call to mind	verb	bc13c5d8c961	使人想起、喚起	model:claude-opus-5-6	draft
+give forth	verb	e8501fcdd812	發出、放出	model:claude-opus-5-6	draft
+give forth	verb	0e46c47f0a7e	散發	model:claude-opus-5-6	draft
+give forth	verb	a2e6db5a3806	說出、發表	model:claude-opus-5-6	draft
+sharp end	noun	fa6fe50ec60c	船頭、船首	model:claude-opus-5-6	draft
+sharp end	noun	3b49c7d14d89	最棘手的部分、風口浪尖	model:claude-opus-5-6	draft
+sharp end	noun	2eaf3e535011	尖端、尖頭	model:claude-opus-5-6	draft
+alarm bell	noun	704c4f824e2d	警訊、警鐘	model:claude-opus-5-6	draft
+alarm bell	noun	8e67750620b9	警鈴、警鐘	model:claude-opus-5-6	draft
+silver plate	noun	614da9e19ea5	鍍銀層、鍍銀	model:claude-opus-5-6	draft
+lie over	verb	f0ee4a6076cc	延後、延期	model:claude-opus-5-6	draft
+lie over	verb	995f34c00a92	位於其上	model:claude-opus-5-6	draft
+first light	noun	a290ebd69902	黎明、破曉、天剛亮	model:claude-opus-5-6	draft
+first light	noun	81535a5af82b	開光、初光	model:claude-opus-5-6	draft
+landing place	noun	ce7726ed2c67	碼頭、登岸處	model:claude-opus-5-6	draft
+sailing vessel	noun	5c3fa3d471c2	帆船	model:claude-opus-5-6	draft
+sailing vessel	noun	1bdcd5f51ee3	冰上帆船、冰帆	model:claude-opus-5-6	draft
+sailing vessel	noun	9fa5bf2cf134	陸上風帆車、風帆車	model:claude-opus-5-6	draft
+count out	verb	f8c26bfbebec	排除、不把…算在內	model:claude-opus-5-6	draft
+count out	verb	ad40bc88948e	數出、點數	model:claude-opus-5-6	draft
+count out	verb	71f7100cefb5	判…數秒落敗、讀秒判負	model:claude-opus-5-6	draft
+count out	verb	7e3000468627	因人數不足宣布休會	model:claude-opus-5-6	draft
+count out	verb	75550f3fe706	計票舞弊使落選	model:claude-opus-5-6	draft
+human intelligence	noun	c6bf82124f08	人員情報、人力情報	model:claude-opus-5-6	draft
+drop anchor	verb	5fe8e7fc0877	下錨、拋錨	model:claude-opus-5-6	draft
+drop anchor	verb	1fe044c630fd	安頓下來、落腳	model:claude-opus-5-6	draft
+drop anchor	verb	406a38d7cc6c	上大號、解便	model:claude-opus-5-6	draft
+full sail	adv	76983fec6b75	滿帆、張滿帆	model:claude-opus-5-6	draft
+full sail	adv	45b95ce222a3	全速、一帆風順	model:claude-opus-5-6	draft
+full sail	noun	e2578a2d2299	滿帆	model:claude-opus-5-6	draft
+there exist	verb	827dbba9cfbc	有、存在	model:claude-opus-5-6	draft
+upper storey	noun	c5738aae4c38	腦袋、頭腦	model:claude-opus-5-6	draft
+upper storey	noun	b03364dd24c1	樓上、上面樓層	model:claude-opus-5-6	draft
+upper storey	noun	c6939b734f10	上面樓層、樓上	model:claude-opus-5-6	draft
+on horseback	prep_phrase	0abfca681f72	騎著馬、在馬背上	model:claude-opus-5-6	draft
+fig tree	noun	032db3b935f5	無花果樹、榕屬樹木	model:claude-opus-5-6	draft
+north and south	noun	78e7380bf9cb	嘴巴	model:claude-opus-5-6	draft
+black dog	noun	52802476239a	憂鬱、憂鬱症	model:claude-opus-5-6	draft
+black dog	noun	9245481cb693	黑狗	model:claude-opus-5-6	draft
+thousand pardons	intj	50d6faf17816	萬分抱歉、請多包涵	model:claude-opus-5-6	draft
+dumb show	noun	8faf8e0bd38c	默劇、啞劇	model:claude-opus-5-6	draft
+dumb show	noun	3fbbb34e16df	比手畫腳、打手勢	model:claude-opus-5-6	draft
+creep up	verb	d02d72e9cdae	悄悄靠近、逐漸上升	model:claude-opus-5-6	draft
+worse and worse	phrase	148c6fbdae22	越來越糟、每況愈下	model:claude-opus-5-6	draft
+send down	verb	dd9315fc478b	送下去、使下降	model:claude-opus-5-6	draft
+send down	verb	04fd5aa4fc9a	投球	model:claude-opus-5-6	draft
+send down	verb	d95a722ede99	送進監獄、判刑入獄	model:claude-opus-5-6	draft
+send down	verb	d77d06b25c8a	下放小聯盟	model:claude-opus-5-6	draft
+send down	verb	84eecdcdab0d	勒令停學、開除學籍	model:claude-opus-5-6	draft
+send down	verb	0e84d19d1ae3	下放	model:claude-opus-5-6	draft
+hold dear	verb	d920502878db	珍視、珍惜	model:claude-opus-5-6	draft
+tell you the truth	phrase	c0b6ea166e98	說實話、老實說	model:claude-opus-5-6	draft
+native language	noun	0ad51a0361ce	母語	model:claude-opus-5-6	draft
+native language	noun	0e58f61af32f	原住民語言	model:claude-opus-5-6	draft
+chime in	verb	36b3b75a663d	插話、加入談話	model:claude-opus-5-6	draft
+chime in	verb	c2bd4ed19b72	一致、協調	model:claude-opus-5-6	draft
+through the floor	prep_phrase	3f1efd293459	跌到谷底、暴跌	model:claude-opus-5-6	draft
+half full	adj	642c6dec6fa0	半滿	model:claude-opus-5-6	draft
+Red Eye	noun	65a040789e28	紅眼調酒	model:claude-opus-5-6	draft
+prey on	verb	375e50e55bed	捕食、獵食	model:claude-opus-5-6	draft
+prey on	verb	dd8d512377d0	剝削、欺負	model:claude-opus-5-6	draft
+prey on	verb	303cff054bb8	折磨、使苦惱	model:claude-opus-5-6	draft
+roll in wealth	verb	101ae3848c01	非常有錢、家財萬貫	model:claude-opus-5-6	draft
+roll in	verb	6fbbd7028289	大搖大擺地來到、晃進來	model:claude-opus-5-6	draft
+roll in	verb	09275981ec4e	滾滾而來、大量湧入	model:claude-opus-5-6	draft
+roll in	verb	d992ed314df0	輕推入袋	model:claude-opus-5-6	draft
+roll in	verb	498e1e07459b	進站、駛入	model:claude-opus-5-6	draft
+make a fortune	verb	75002b08fa36	發財、賺大錢	model:claude-opus-5-6	draft
+Mont Blanc	noun	6e73e58b78cf	蒙布朗	model:claude-opus-5-6	draft
+win over	verb	d4a94ab33279	說服、爭取支持、拉攏	model:claude-opus-5-6	draft
+long hour	noun	aca4ec22a149	深夜、夜深時分	model:claude-opus-5-6	draft
+long hours	noun	4f890552e2c9	長工時、長時間工作	model:claude-opus-5-6	draft
+in full force	prep_phrase	237b6b9d0f7f	全面、完全	model:claude-opus-5-6	draft
+long purse	noun	fd884ec33560	財富、雄厚財力	model:claude-opus-5-6	draft
+recording angel	noun	99c69c4c856d	記錄天使	model:claude-opus-5-6	draft
+to tell you the truth	phrase	ae52f57ca0b0	老實說、說實話	model:claude-opus-5-6	draft
+ready to hand	adj	f4c00da8c058	在手邊、隨手可用	model:claude-opus-5-6	draft
+whatever you say	intj	049e958bbcfb	隨便你、你說了算	model:claude-opus-5-6	draft
+so they say	phrase	b49be4bb0eed	據說、聽說是這樣	model:claude-opus-5-6	draft
+burial ground	noun	869c031cc73e	墓地、墳場	model:claude-opus-5-6	draft
+and no mistake	phrase	3106cca779a6	毫無疑問、千真萬確	model:claude-opus-5-6	draft
+excuse you	phrase	37357b33c160	你真沒禮貌	model:claude-opus-5-6	draft
+solitary confinement	noun	df94d04cfc76	單獨監禁、單獨囚禁	model:claude-opus-5-6	draft
+without ceremony	adv	5b6931cce7cd	毫不客氣、草率	model:claude-opus-5-6	draft
+stand firm	verb	2e1dbb8dc1fd	堅定不移、堅守立場	model:claude-opus-5-6	draft
+against the world	prep_phrase	a414633be730	對抗全世界	model:claude-opus-5-6	draft
+deathly pale	adj	33e6ea16c275	慘白、面如死灰	model:claude-opus-5-6	draft
+man of honor	noun	21aefd8fbcce	男伴娘、新娘的男儐相	model:claude-opus-5-6	draft
+man of honor	noun	880316116204	黑手黨成員	model:claude-opus-5-6	draft
+man of honor	noun	049110db33b5	黑道分子、幫派分子	model:claude-opus-5-6	draft
+man of honor	noun	05e98b93e87f	紳士、貴族	model:claude-opus-5-6	draft
+man of honor	noun	6f99d24388cf	正人君子、重信譽的人	model:claude-opus-5-6	draft
+poor man's	adj	3d3c0100708c	平價版、次級版	model:claude-opus-5-6	draft
+in business	adj	5df6c57ebf11	經商、營業中	model:claude-opus-5-6	draft
+in business	adj	01ad54133bf4	準備就緒、可以開始	model:claude-opus-5-6	draft
+please God	intj	d303ee316bc7	若上帝允許、但願如此	model:claude-opus-5-6	draft
+flying jib	noun	5b6a711788ea	船首三角帆	model:claude-opus-5-6	draft
+to heel	prep_phrase	4049b6b00771	就範、順從	model:claude-opus-5-6	draft
+to heel	intj	468f88936d1e	跟好、跟上	model:claude-opus-5-6	draft
+what's what	noun	908ada02b984	真相、實際情況	model:claude-opus-5-6	draft
+haul out	verb	96143c182cb1	上岸休息	model:claude-opus-5-6	draft
+haul out	verb	4f3b164bb46e	拉索張帆、拉索縮帆	model:claude-opus-5-6	draft
+haul out	verb	69684927950c	急轉航向	model:claude-opus-5-6	draft
+haul out	verb	8c5b68d755f3	把船拖上岸、上架	model:claude-opus-5-6	draft
+haul out	verb	aa2d2cff1dd5	拖出、拉出	model:claude-opus-5-6	draft
+git along	intj	6ea8dfcb4c15	快走、往前走	model:claude-opus-5-6	draft
+git along	intj	e5e40bc7015d	走開、滾開	model:claude-opus-5-6	draft
+draw lots	verb	4ab5ec3ef283	抽籤	model:claude-opus-5-6	draft
+quite the contrary	adv	dbffed775960	恰恰相反、正好相反	model:claude-opus-5-6	draft
+bring up the rear	verb	eaf16bf76fae	殿後、走在最後	model:claude-opus-5-6	draft
+fall due	verb	0440c0bdc386	到期	model:claude-opus-5-6	draft
+fall due	verb	68318cf7a099	到期、期滿	model:claude-opus-5-6	draft
+bill up	verb	87b53b4d641f	捲大麻菸	model:claude-opus-5-6	draft
+weigh down	verb	e2eeefa50e60	壓住、壓穩	model:claude-opus-5-6	draft
+weigh down	verb	8ca6b88bc282	壓垮、使不堪負荷	model:claude-opus-5-6	draft
+make good	verb	649171291afe	成功、出人頭地	model:claude-opus-5-6	draft
+make good	verb	1b6076c47bc1	履行、實現	model:claude-opus-5-6	draft
+make good	verb	2eab510cd6b5	跟注	model:claude-opus-5-6	draft
+make good	verb	a7aa8c92d28d	賠償、彌補	model:claude-opus-5-6	draft
+make good	verb	3a506eb361d0	弄平、整平	model:claude-opus-5-6	draft
+from first to last	prep_phrase	d96765776b6e	從頭到尾、自始至終	model:claude-opus-5-6	draft
+woe to	phrase	c1ef5ebf69f8	…要倒大楣、…有禍了	model:claude-opus-5-6	draft
+supreme moment	noun	33ab145b5439	關鍵時刻、最重要的時刻	model:claude-opus-5-6	draft
+strange to say	adv	0248c6796c52	說也奇怪、奇怪的是	model:claude-opus-5-6	draft
+sleep on	verb	ed515c7de9c0	隔天再決定、考慮一晚	model:claude-opus-5-6	draft
+sleep on	verb	9e03b1dd617b	小看、忽視	model:claude-opus-5-6	draft
+sleep on	verb	afee6645e564	睡在…上	model:claude-opus-5-6	draft
+cast off	verb	dd35521005a2	拋棄、擺脫	model:claude-opus-5-6	draft
+cast off	verb	5f2386b442fd	解纜	model:claude-opus-5-6	draft
+cast off	verb	671be6d82634	收針	model:claude-opus-5-6	draft
+cast off	verb	d1129402c2fa	估算排版篇幅	model:claude-opus-5-6	draft
+eighth man	noun	a0a77819b884	第八個人、第八名男子	model:claude-opus-5-6	draft
+dark and stormy	noun	38797c434ea2	黑色風暴調酒	model:claude-opus-5-6	draft
+go under	verb	8ac17bb8e0c5	沉沒、沉下去	model:claude-opus-5-6	draft
+go under	verb	7911398ec0ee	破產、倒閉	model:claude-opus-5-6	draft
+go under	verb	2c928faefc82	死亡、喪命	model:claude-opus-5-6	draft
+go under	verb	1067bee426d7	名叫、自稱	model:claude-opus-5-6	draft
+go under	verb	ca6d75dea6bf	進入催眠狀態、失去意識	model:claude-opus-5-6	draft
+go under	verb	15372ee01534	坐牢、入獄	model:claude-opus-5-6	draft
+blowing up	noun	e158d9c0278c	爆炸	model:claude-opus-5-6	draft
+scupper hole	noun	88fcbf595c11	甲板排水孔	model:claude-opus-5-6	draft
+if at all	adv	5907cdf028dc	要說的話、反倒	model:claude-opus-5-6	draft
+little by little	adv	1b93e8841ebe	一點一點、逐漸	model:claude-opus-5-6	draft
+go for nothing	verb	52754455f9af	毫無價值、白費	model:claude-opus-5-6	draft
+come to rest	verb	4d4e6a2fa28b	停下來、停住	model:claude-opus-5-6	draft
+in check	prep_phrase	08681a1f7760	受控制、受約束	model:claude-opus-5-6	draft
+both barrels	noun	291e38c8a56c	最猛烈的攻擊、全部火力	model:claude-opus-5-6	draft
+I like that	phrase	b16d3cf758c5	豈有此理、真好意思	model:claude-opus-5-6	draft
+swing over	verb	7ae10a5a41b8	順道拜訪、過去坐坐	model:claude-opus-5-6	draft
+have nothing to lose	verb	226fce709edf	沒什麼好損失	model:claude-opus-5-6	draft
+around the world	prep_phrase	b094172ae210	環遊世界、繞地球一圈	model:claude-opus-5-6	draft
+around the world	prep_phrase	61bf68be455b	世界各地、全世界	model:claude-opus-5-6	draft
+around the world	noun	93e6e07cd693	環繞世界	model:claude-opus-5-6	draft
+around the world	noun	27b3002dfbd4	一種重量訓練動作	model:claude-opus-5-6	draft
+on about	prep	0fffe1d573b2	在說、談論	model:claude-opus-5-6	draft
+small hand	noun	9d211f655375	日常書寫體	model:claude-opus-5-6	draft
+Venetian glass	noun	58634c8c82f9	威尼斯玻璃	model:claude-opus-5-6	draft
+foot rest	noun	c198c8324f1a	椅子踏腳桿	model:claude-opus-5-6	draft
+foot rest	noun	c17a5a1bad6c	腳凳、腳踏	model:claude-opus-5-6	draft
+four corners	noun	81c12edfb556	文件字面內容、文件本身	model:claude-opus-5-6	draft
+four corners	noun	44e4fbfd4e86	主要路口、市中心	model:claude-opus-5-6	draft
+in the bargain	prep_phrase	1fd22307cd2d	此外、而且	model:claude-opus-5-6	draft
+nothing less than	adv	fe636bb52a23	完全是、不折不扣	model:claude-opus-5-6	draft
+do not disturb	phrase	12aec83f46a9	請勿打擾	model:claude-opus-5-6	draft
+Marco Polo	noun	79a24bbe5f5b	馬可波羅、大旅行家	model:claude-opus-5-6	draft
+Marco Polo	noun	cb8690e71371	馬可波羅遊戲、水中捉迷藏	model:claude-opus-5-6	draft
+strike down	verb	0a5456a3cf8e	擊殺、使暴斃	model:claude-opus-5-6	draft
+strike down	verb	586cb33441c3	打倒、擊倒	model:claude-opus-5-6	draft
+strike down	verb	c73b202dd97e	使病倒	model:claude-opus-5-6	draft
+strike down	verb	87bcea6927b6	宣告無效、推翻	model:claude-opus-5-6	draft
+without a murmur	prep_phrase	e07282907fb1	毫無怨言、一聲不吭	model:claude-opus-5-6	draft
+reign supreme	verb	9a64fdb75abe	稱霸、獨占鰲頭	model:claude-opus-5-6	draft
+in quantity	prep_phrase	ff70f5a2ce35	大量、大批	model:claude-opus-5-6	draft
+magic lantern	noun	3c2bb353a8e7	幻燈機、魔術幻燈	model:claude-opus-5-6	draft
+magic lantern	noun	8b4212b45de4	幻燈機	model:claude-opus-5-6	draft
+in form	prep_phrase	25685d587dc6	形式上	model:claude-opus-5-6	draft
+in form	prep_phrase	2a343b54ac6b	狀態良好、狀態絕佳	model:claude-opus-5-6	draft
+make sail	verb	63d179b7ed58	加帆、張帆	model:claude-opus-5-6	draft
+make sail	verb	59b0f74718c1	啟航、出航	model:claude-opus-5-6	draft
+pocket handkerchief	noun	aef5719ececf	手帕	model:claude-opus-5-6	draft
+on the horizon	prep_phrase	370bf8f2d3ac	即將來臨、近在眼前	model:claude-opus-5-6	draft
+under way	prep_phrase	94c20945a678	進行中	model:claude-opus-5-6	draft
+under way	prep_phrase	3746f978fe4b	航行中	model:claude-opus-5-6	draft
+under way	prep_phrase	2af389871da9	開始進行、啟動	model:claude-opus-5-6	draft
+resting place	noun	1f5b293f8439	長眠之地、安息地	model:claude-opus-5-6	draft
+resting place	noun	2aa8f06cfaa5	休息處	model:claude-opus-5-6	draft
+to say the least	adv	41724c6ae6d5	至少可以這麼說、說得客氣一點	model:claude-opus-5-6	draft
+hunting knife	noun	1da2269a5ace	獵刀	model:claude-opus-5-6	draft
+to excess	adv	357e13afba67	過度、過量	model:claude-opus-5-6	draft
+leisure time	noun	e25b315e37ad	閒暇時間、空閒時間	model:claude-opus-5-6	draft
+A band	noun	18d42500b2b5	A帶、暗帶	model:claude-opus-5-6	draft
+first cause	noun	506b615c8d19	第一因	model:claude-opus-5-6	draft
+make an exception	verb	5c5dc201f916	破例、通融	model:claude-opus-5-6	draft
+hang back	verb	a121eeabb6ac	退縮、猶豫不前	model:claude-opus-5-6	draft
+to the hilt	prep_phrase	55d67abb6203	徹底、完全	model:claude-opus-5-6	draft
+give the word	verb	5c60155b3b78	下令、發出指示	model:claude-opus-5-6	draft
+know full well	verb	04b6bbbee325	十分清楚、心知肚明	model:claude-opus-5-6	draft
+full well	adv	efd5a63423bf	十分清楚、完全	model:claude-opus-5-6	draft
+holiday time	noun	c29c4f2e738b	休假、年假	model:claude-opus-5-6	draft
+holiday time	noun	6da6053c9bd6	年末假期、佳節期間	model:claude-opus-5-6	draft
+freeze to	verb	41b89bc4f3ca	凍黏在、凍結在	model:claude-opus-5-6	draft
+freeze to	verb	50731671a3e2	迷上、喜歡上	model:claude-opus-5-6	draft
+call for help	noun	ed0f643de817	求救、呼救	model:claude-opus-5-6	draft
+draw away	verb	bf1782169226	離開、遠離	model:claude-opus-5-6	draft
+draw away	verb	355fba3e0b4b	引開、誘離	model:claude-opus-5-6	draft
+pearl necklace	noun	78431e39ee57	珍珠項鍊	model:claude-opus-5-6	draft
+pearl necklace	noun	718246e94cdd	胸射	model:claude-opus-5-6	draft
+keep up with	verb	2e82a94e854b	跟上、趕上	model:claude-opus-5-6	draft
+keep up with	verb	c52c218e4e44	跟上、與時俱進	model:claude-opus-5-6	draft
+keep up with	verb	a9306a6c30ac	跟上、聽懂	model:claude-opus-5-6	draft
+cry for help	noun	692b7842078a	呼救聲、求救聲	model:claude-opus-5-6	draft
+cry for help	noun	6ed9418a3c3f	求救訊號	model:claude-opus-5-6	draft
+rooted to the ground	adj	66c496f0bbcc	呆立原地、動彈不得	model:claude-opus-5-6	draft
+by the moment	prep_phrase	33877eb0b9cf	一刻比一刻、轉眼間	model:claude-opus-5-6	draft
+by the moment	prep_phrase	abeefdf89612	專注當下、活在當下	model:claude-opus-5-6	draft
+Sky Blue	noun	779d43967c68	科芬特里隊成員、科芬特里隊球迷	model:claude-opus-5-6	draft
+Sky Blue	noun	ef81090a1309	雪梨FC成員、雪梨FC球迷	model:claude-opus-5-6	draft
+beaten track	noun	9ce0a623befe	熱門路線、人來人往之處	model:claude-opus-5-6	draft
+all ages	adj	5f2ea714815a	不限年齡、適合各年齡層	model:claude-opus-5-6	draft
+vestal virgin	noun	60b308496c6f	維斯塔貞女	model:claude-opus-5-6	draft
+vestal virgin	noun	714a860b8b41	貞潔女子、貞女	model:claude-opus-5-6	draft
+full tide	noun	85bcc2d1a1d9	滿潮、高潮	model:claude-opus-5-6	draft
+full tide	adv	5cc4d4721032	全力、強力	model:claude-opus-5-6	draft
+like so	adv	040bbe44874d	像這樣、這樣	model:claude-opus-5-6	draft
+to all intents and purposes	prep_phrase	9c5a2c9d45f7	實際上、幾乎等於	model:claude-opus-5-6	draft
+have a care	verb	eb4472e9b21b	當心、小心	model:claude-opus-5-6	draft
+such or such	det	fba114ed1222	某某、這樣那樣	model:claude-opus-5-6	draft
+letter of introduction	noun	880f42d23ba0	介紹信、引薦信	model:claude-opus-5-6	draft
+good work	noun	c356b790c257	善行、善功	model:claude-opus-5-6	draft
+good work	intj	9631a76f1094	做得好、幹得好	model:claude-opus-5-6	draft
+opera glass	noun	9317e6eca5b4	觀劇望遠鏡	model:claude-opus-5-6	draft
+good graces	noun	6c4cc9945656	好感、歡心	model:claude-opus-5-6	draft
+the curtain falls	phrase	4516797ddb88	落幕、劃下句點	model:claude-opus-5-6	draft
+circle in	noun	30e3cd282b9d	圈入	model:claude-opus-5-6	draft
+circle in	verb	468409e74827	圈入	model:claude-opus-5-6	draft
+circle in	verb	25bdc5eda186	逐漸逼近、包圍	model:claude-opus-5-6	draft
+second act	noun	2ccdd1d2408d	人生下半場、第二人生	model:claude-opus-5-6	draft
+give vent to	verb	9f11b5a899ba	發出	model:claude-opus-5-6	draft
+give vent to	verb	c8eba43111a4	發洩、抒發	model:claude-opus-5-6	draft
+chase after	verb	4cde65096313	追趕、追逐	model:claude-opus-5-6	draft
+chase after	verb	7250c280b182	追求	model:claude-opus-5-6	draft
+muffle up	verb	3f5b0fe05bc9	裹住、穿得很暖和	model:claude-opus-5-6	draft
+offer up	verb	594e2d42bc97	獻上感謝、獻上讚美	model:claude-opus-5-6	draft
+offer up	verb	91ebd4af1a9b	獻祭、犧牲	model:claude-opus-5-6	draft
+offer up	verb	d3646db10501	提出、獻上	model:claude-opus-5-6	draft
+first name	noun	06b436359079	全名的第一部分	model:claude-opus-5-6	draft
+first name	noun	fc6ffcaff40b	名字	model:claude-opus-5-6	draft
+early riser	noun	660a2c79d1db	早起的人	model:claude-opus-5-6	draft
+easy chair	noun	a0efeb5daf47	安樂椅、休閒椅	model:claude-opus-5-6	draft
+in the person of	prep	d21048d1b97f	以某人為代表、體現於某人	model:claude-opus-5-6	draft
+seize the opportunity	verb	f6d0565cd2d8	抓住機會、把握機會	model:claude-opus-5-6	draft
+tone with	verb	0b3f513723dd	與…相配、協調	model:claude-opus-5-6	draft
+take pleasure	verb	8476a779d369	以…為樂、享受	model:claude-opus-5-6	draft
+fall under	verb	daad0efcfb6e	歸入、屬於	model:claude-opus-5-6	draft
+run the risk	verb	74820881bd71	冒風險、冒險	model:claude-opus-5-6	draft
+tear to pieces	verb	c73fcc2a0d52	撕碎、扯爛	model:claude-opus-5-6	draft
+anywhere else	adv	eda7bf9055f5	其他任何地方、別處	model:claude-opus-5-6	draft
+smoke up	verb	81b9e0b946b6	使充滿煙霧	model:claude-opus-5-6	draft
+smoke up	verb	5ff997bedab8	充滿煙霧、煙霧瀰漫	model:claude-opus-5-6	draft
+smoke up	verb	68db2bd00136	吸大麻、抽大麻	model:claude-opus-5-6	draft
+smoke up	verb	510c42418670	請人抽大麻	model:claude-opus-5-6	draft
+smoke up	verb	390796e16db1	抽光、吸完	model:claude-opus-5-6	draft
+smoke up	verb	b2f5b187460b	煙燻、燻製	model:claude-opus-5-6	draft
+drive down	verb	9a04bc264615	壓低、使下降	model:claude-opus-5-6	draft
+drive down	verb	3db2ca59238f	開車南下	model:claude-opus-5-6	draft
+with one voice	prep_phrase	0eacbac9c828	齊聲、異口同聲	model:claude-opus-5-6	draft
+with one voice	prep_phrase	e8178f37381e	一致、異口同聲	model:claude-opus-5-6	draft
+break from	verb	90def12bfc4b	衝出、竄出	model:claude-opus-5-6	draft
+break from	verb	17c3f66003a6	與…決裂、斷絕關係	model:claude-opus-5-6	draft
+break from	verb	d70551a0405c	從…脫離、從…斷開	model:claude-opus-5-6	draft
+tooth and nail	adv	d58b00f0a0ee	拚命、竭盡全力	model:claude-opus-5-6	draft
+at all times	adv	adb31933a8c8	隨時、總是	model:claude-opus-5-6	draft
+go to the scaffold	verb	35232400a041	被處死、上絞刑臺	model:claude-opus-5-6	draft
+fellow man	noun	8e8340f33716	同胞、世人	model:claude-opus-5-6	draft
+bee bite	noun	276a035ee7c9	蜜蜂螫傷	model:claude-opus-5-6	draft
+wear through	verb	197163ed6a8b	磨破、穿破	model:claude-opus-5-6	draft
+take offense	verb	44f991c763ff	生氣、見怪	model:claude-opus-5-6	draft
+shower down	verb	54f737a283aa	傾瀉而下、紛紛落下	model:claude-opus-5-6	draft
+seat of honor	noun	bf27bfc6520f	貴賓席、上座	model:claude-opus-5-6	draft
+long story	phrase	254b366540da	說來話長	model:claude-opus-5-6	draft
+long story	phrase	4b3dace784b2	一言難盡、不好意思說	model:claude-opus-5-6	draft
+family name	noun	87f944491a6b	姓氏、姓	model:claude-opus-5-6	draft
+family name	noun	41754fd48aef	家族名聲、門風	model:claude-opus-5-6	draft
+family name	noun	363d8d034e37	家族沿用的名字	model:claude-opus-5-6	draft
+lower order	noun	208143746348	後段棒次打者	model:claude-opus-5-6	draft
+be no stranger to	verb	6e66c0bb5bf8	對…不陌生、熟悉	model:claude-opus-5-6	draft
+by reason of	prep	ce23d50aa51c	由於、因為	model:claude-opus-5-6	draft
+bring away	verb	56f770f8a456	墮胎、人工流產	model:claude-opus-5-6	draft
+lower class	noun	76cb800dc2a0	下層階級、下層社會	model:claude-opus-5-6	draft
+upper lip	noun	09c9b4424ded	上唇、上嘴唇	model:claude-opus-5-6	draft
+upper lip	noun	5e6a056d9c74	對口交者的戲謔回應	model:claude-opus-5-6	draft
+let off	verb	f4a2fc3832a8	引爆、施放、釋放	model:claude-opus-5-6	draft
+let off	verb	1abedb689078	放過、饒恕	model:claude-opus-5-6	draft
+let off	verb	46b02bdd727d	停止、中斷	model:claude-opus-5-6	draft
+let off	verb	7aa248113bf0	放鬆、減輕	model:claude-opus-5-6	draft
+like lightning	prep_phrase	d758d7c1510d	像閃電般、飛快	model:claude-opus-5-6	draft
+number three	noun	6744c5901cf8	第三棒打者	model:claude-opus-5-6	draft
+number three	noun	287910ea2210	尿布爆便	model:claude-opus-5-6	draft
+number three	noun	7c4b1e2c411a	左後衛	model:claude-opus-5-6	draft
+number three	noun	d0391dc30e46	第三門將	model:claude-opus-5-6	draft
+number three	noun	030e52741390	票房不佳的小鎮	model:claude-opus-5-6	draft
+number three	noun	2b2e2459036a	自慰、手淫	model:claude-opus-5-6	draft
+pen up	verb	f6d37f052c8d	把…關進圍欄	model:claude-opus-5-6	draft
+pen up	verb	ddd3f0b2ac79	關起來、囚禁	model:claude-opus-5-6	draft
+grapple with	verb	8f56292e5b90	處理、努力應付	model:claude-opus-5-6	draft
+on the wane	adj	0085d7e6e5e7	衰退中、逐漸減弱	model:claude-opus-5-6	draft
+plunge in	verb	9622d90b6d60	全心投入、一頭栽進	model:claude-opus-5-6	draft
+falling in love	noun	08abf88487ac	墜入愛河、陷入愛情	model:claude-opus-5-6	draft
+in pursuit	prep_phrase	aa2ab56ce03a	追趕、追逐	model:claude-opus-5-6	draft
+don't you know	phrase	e19373eb15ef	你知道吧、對吧	model:claude-opus-5-6	draft
+price in	verb	920b1c33142c	計入價格、反映在價格中	model:claude-opus-5-6	draft
+be on one	verb	0df19bf7466c	發瘋、抓狂	model:claude-opus-5-6	draft
+man in the middle	noun	e12cb4812695	中間人	model:claude-opus-5-6	draft
+have over	verb	ef077378a7d8	請到家裡作客	model:claude-opus-5-6	draft
+count in	verb	36aac20b7bf6	把…算進去、算…一份	model:claude-opus-5-6	draft
+count in	verb	dfecfec41518	數拍子帶入、倒數開場	model:claude-opus-5-6	draft
+in plenty	prep_phrase	27e0b293a8e8	大量、充足	model:claude-opus-5-6	draft
+order out	verb	b7fee0ca61ae	叫外送、叫外賣	model:claude-opus-5-6	draft
+close at hand	phrase	f2eb0cd85f18	就在手邊、近在眼前	model:claude-opus-5-6	draft
+open space	noun	ced9097e4108	開放空間、綠地	model:claude-opus-5-6	draft
+on the book	prep_phrase	0e0d6c791e7e	擔任提詞	model:claude-opus-5-6	draft
+my apologies	intj	764bc63dfc6c	抱歉、對不起	model:claude-opus-5-6	draft
+my apologies	intj	d9fd1d25549f	抱歉、更正一下	model:claude-opus-5-6	draft
+all over the world	phrase	8a01d23436ba	全世界、世界各地	model:claude-opus-5-6	draft
+in the face of	prep	ed7cab84eb88	面對、面臨	model:claude-opus-5-6	draft
+in the face of	prep	77366d383513	不顧、儘管	model:claude-opus-5-6	draft
+out of hand	adv	47f967074a84	不假思索、立刻	model:claude-opus-5-6	draft
+out of hand	adj	6a0b6086fdd1	失控、無法收拾	model:claude-opus-5-6	draft
+broken in	adj	9ef17a2e95f8	磨合過、磨合完成	model:claude-opus-5-6	draft
+see the world	verb	7c373f117ece	見世面、遊歷世界	model:claude-opus-5-6	draft
+another story	noun	36807aeddb20	另一種說法	model:claude-opus-5-6	draft
+another story	noun	01bcfad9c0f4	另一回事	model:claude-opus-5-6	draft
+bass viol	noun	50246932f170	低音古提琴	model:claude-opus-5-6	draft
+throw down	verb	9d999ac43d17	丟下、扔下	model:claude-opus-5-6	draft
+throw down	verb	18f549a32d83	拆毀、推倒	model:claude-opus-5-6	draft
+throw down	verb	6b0cfca3c4af	大顯身手、精彩演出	model:claude-opus-5-6	draft
+throw down	verb	cc569f185f68	做得漂亮、大放異彩	model:claude-opus-5-6	draft
+throw down	verb	33f35e5ad7a6	猛灌、狂飲	model:claude-opus-5-6	draft
+throw down	verb	bd13dd05364b	開打、幹架	model:claude-opus-5-6	draft
+throw down	verb	b4e74b9affc8	出一份、出一份力	model:claude-opus-5-6	draft
+Prince of Wales	noun	1f361a6ec218	威爾斯親王	model:claude-opus-5-6	draft
+ride for	verb	2c0a199adfc7	力挺、全力支持	model:claude-opus-5-6	draft
+year of grace	noun	9ae75afdcc54	西元、主後	model:claude-opus-5-6	draft
+A road	noun	2a3b62bcf353	A級公路、主要幹道	model:claude-opus-5-6	draft
+stave in	verb	27733204e444	砸破、打凹	model:claude-opus-5-6	draft
+from hunger	prep_phrase	088457353b69	差勁、糟透	model:claude-opus-5-6	draft
+from hunger	prep_phrase	3e2d02f2a8b8	因飢餓、出於飢餓	model:claude-opus-5-6	draft
+knitting needle	noun	ad589700c388	棒針、毛線針	model:claude-opus-5-6	draft
+lord and master	noun	b675fc420554	當家的、大男人主義的丈夫	model:claude-opus-5-6	draft
+lord and master	noun	496559c26d97	主宰、主人	model:claude-opus-5-6	draft
+lord and master	noun	00ce229061c7	領主、主人	model:claude-opus-5-6	draft
+go in with	verb	d8ad11da717f	與…合夥、與…合作	model:claude-opus-5-6	draft
+take up with	verb	f2c039d7ab3a	與…交往、與…親近	model:claude-opus-5-6	draft
+take up with	verb	ce64c42a9739	對…產生興趣、開始從事	model:claude-opus-5-6	draft
+take up with	verb	3504a42345d6	與…同居、寄住	model:claude-opus-5-6	draft
+take up with	verb	5608813b42f1	一起帶上去	model:claude-opus-5-6	draft
+facial angle	noun	782623baafea	顏面角	model:claude-opus-5-6	draft
+in contrast	prep_phrase	e8f506982a74	相較之下、相反	model:claude-opus-5-6	draft
+in contrast to	prep	e6d9a60f9d44	與…相反、不同於	model:claude-opus-5-6	draft
+eat in	verb	1c7cf72bdf6a	在家吃飯	model:claude-opus-5-6	draft
+eat in	verb	2ba7c58839ac	內用、在店內用餐	model:claude-opus-5-6	draft
+eat in	verb	1a69a13185ce	腐蝕、侵蝕	model:claude-opus-5-6	draft
+make no secret of	verb	1a54603268cb	毫不隱瞞、不諱言	model:claude-opus-5-6	draft
+from hand to hand	adv	fc1f981e2088	從一人傳到另一人、轉手	model:claude-opus-5-6	draft
+family jewels	noun	12b80320ed02	命根子、蛋蛋	model:claude-opus-5-6	draft
+family jewels	noun	fa3daa7ec425	傳家珠寶、家傳首飾	model:claude-opus-5-6	draft
+artesian well	noun	3430c63b0ade	自流含水層、自流井	model:claude-opus-5-6	draft
+artesian well	noun	c465a4a0a75e	自流井	model:claude-opus-5-6	draft
+put up to	verb	fc77f9236f14	慫恿、唆使	model:claude-opus-5-6	draft
+par excellence	adv	058f18b64733	憑其卓越、因其出眾	model:claude-opus-5-6	draft
+par excellence	adv	99578bcfbeac	尤其、特別	model:claude-opus-5-6	draft
+par excellence	adv	758b44738919	卓越、最具代表性	model:claude-opus-5-6	draft
+par excellence	adj	91b0b84a01a8	名副其實、真正	model:claude-opus-5-6	draft
+par excellence	adj	8246a94eae33	典型、最具代表性	model:claude-opus-5-6	draft
+last name	noun	c3fdc1d1ad2e	姓、姓氏	model:claude-opus-5-6	draft
+last name	noun	4aac31119001	全名的最後部分	model:claude-opus-5-6	draft
+send on	verb	5d666ca7e8ab	換上場、派上場	model:claude-opus-5-6	draft
+modern art	noun	3bff32719e92	現代藝術	model:claude-opus-5-6	draft
+on the panel	prep_phrase	e625fcfef162	請病假領津貼	model:claude-opus-5-6	draft
+on the wing	prep_phrase	9d0118c766cb	飛行中	model:claude-opus-5-6	draft
+on the wing	prep_phrase	b783faff3658	運作中	model:claude-opus-5-6	draft
+on the wing	prep_phrase	00a64388381d	移動中、活動中	model:claude-opus-5-6	draft
+on the wing	prep_phrase	75117915d4ef	即將離去、動身	model:claude-opus-5-6	draft
+take by surprise	verb	d8018e4ad06c	使措手不及、使吃驚	model:claude-opus-5-6	draft
+smelling bottle	noun	f0492f4b9bfd	嗅鹽瓶	model:claude-opus-5-6	draft
+turn to account	verb	e9044e26d169	善加利用、利用	model:claude-opus-5-6	draft
+everywhere else	adv	d9f785c42780	其他各地、別的地方都	model:claude-opus-5-6	draft
+strike off	verb	8292105c3e4a	除名、刪去	model:claude-opus-5-6	draft
+strike off	verb	d5f8b644a3d8	撤銷執業資格	model:claude-opus-5-6	draft
+strike off	verb	cae13716224b	勾銷、扣除	model:claude-opus-5-6	draft
+strike off	verb	6b0e63c540fc	趕印、匆匆印出	model:claude-opus-5-6	draft
+strike off	verb	52d8be8712d5	砍下、砍斷	model:claude-opus-5-6	draft
+strike off	verb	328bfb561020	另闢蹊徑、轉往新方向	model:claude-opus-5-6	draft
+bow down	verb	e4631ed120ba	鞠躬、俯首行禮	model:claude-opus-5-6	draft
+bow down	verb	f9e6673324b8	屈服、甘拜下風	model:claude-opus-5-6	draft
+Old Master	noun	c9c0b3ecd49e	古典繪畫大師	model:claude-opus-5-6	draft
+Old Master	noun	41b8dc12793e	古典大師名畫	model:claude-opus-5-6	draft
+lunatic asylum	noun	719f38150224	瘋人院	model:claude-opus-5-6	draft
+lunatic asylum	noun	9f826b58e122	瘋人院、精神病院	model:claude-opus-5-6	draft
+light show	noun	d5d7cc3480b2	燈光秀	model:claude-opus-5-6	draft
+bad sign	noun	60ef24e77be7	壞兆頭、不好的跡象	model:claude-opus-5-6	draft
+bad sign	noun	0dbcdf709c48	不吉的星座、凶星	model:claude-opus-5-6	draft
+plane tree	noun	87fa153a7c4a	懸鈴木、法國梧桐	model:claude-opus-5-6	draft
+plane tree	noun	1a253f41c354	有序樹、平面樹	model:claude-opus-5-6	draft
+on the bench	prep_phrase	9cf2dbd7acee	在長椅上、在長凳上	model:claude-opus-5-6	draft
+on the bench	prep_phrase	4ee42ab7668b	擔任法官、開庭審理	model:claude-opus-5-6	draft
+on the bench	prep_phrase	8b5b6ca5f283	坐冷板凳、在板凳席待命	model:claude-opus-5-6	draft
+on the bench	prep_phrase	8efe5efba31e	等候派任艦長	model:claude-opus-5-6	draft
+work up to	verb	f8c5cde64e28	逐步達到、慢慢進展到	model:claude-opus-5-6	draft
+wade in	verb	2dd1c8d1064d	貿然介入、強行插手	model:claude-opus-5-6	draft
+old soldier	noun	03198ec9b371	老兵	model:claude-opus-5-6	draft
+old soldier	noun	791c911bfa11	老手、老將	model:claude-opus-5-6	draft
+old soldier	noun	5cd2f7fca578	雪茄菸蒂、空酒瓶	model:claude-opus-5-6	draft
+old soldier	noun	355febac6f1b	一次喝光的一瓶酒	model:claude-opus-5-6	draft
+nothing to it	phrase	3b845b4ad161	很簡單、小事一樁	model:claude-opus-5-6	draft
+high and low	adv	4dc130fa66b0	到處、四處	model:claude-opus-5-6	draft
+dark cloud	noun	ea9caf57f68c	陰霾、烏雲	model:claude-opus-5-6	draft
+shine through	verb	d45973c4f2f2	流露、顯現	model:claude-opus-5-6	draft
+shine through	verb	123b6fe58250	透出光、照透	model:claude-opus-5-6	draft
+run at	verb	63825d7c779c	衝向、撲向	model:claude-opus-5-6	draft
+wrap around	verb	20eba0015dac	自動換行	model:claude-opus-5-6	draft
+wrap around	verb	61d1a14eece7	纏繞、裹住	model:claude-opus-5-6	draft
+cabin boy	noun	c78b74596c77	船上小服務生、船艙侍者	model:claude-opus-5-6	draft
+cabin boy	noun	6025ea38e26c	男空服員	model:claude-opus-5-6	draft
+fall sick	verb	9fc25e944ea0	生病、病倒	model:claude-opus-5-6	draft
+go back on	verb	f5813ef505a3	背叛、出賣	model:claude-opus-5-6	draft
+go back on	verb	f8a769bd1997	食言、違背、反悔	model:claude-opus-5-6	draft
+go back on	verb	6c2b27cda5d6	沿…返回、走回	model:claude-opus-5-6	draft
+gold chain	noun	ad6e9bdfb03f	金鏈花	model:claude-opus-5-6	draft
+gold chain	noun	63e7820a9244	金鍊子、金項鍊	model:claude-opus-5-6	draft
+burn coal	verb	de7d70a4ddb2	與黑人發生性關係	model:claude-opus-5-6	draft
+burn coal	verb	0392f85bb76b	燒煤、燒煤炭	model:claude-opus-5-6	draft
+alongside of	prep	1eddf1783888	在…旁邊、與…並排	model:claude-opus-5-6	draft
+roll away	verb	fba82b68bd74	滾落、飛散	model:claude-opus-5-6	draft
+deep sleep	noun	420c5715bbdd	熟睡、沉睡	model:claude-opus-5-6	draft
+deep sleep	noun	7db33fe3b77c	深層睡眠、深睡期	model:claude-opus-5-6	draft
+throw up to	verb	f03eec38ca9d	翻舊帳、當面數落	model:claude-opus-5-6	draft
+flash over	verb	0f758a584355	閃燃	model:claude-opus-5-6	draft
+flash over	verb	0babda608d18	閃絡	model:claude-opus-5-6	draft
+roll around	verb	44557bae2482	打滾、滾來滾去	model:claude-opus-5-6	draft
+roll around	verb	bd5c86d0ef2a	在腦中打轉	model:claude-opus-5-6	draft
+roll around	verb	dbafb8b9cc35	上床、滾床單	model:claude-opus-5-6	draft
+roll around	verb	ff21bcc75406	笑得東倒西歪、捧腹大笑	model:claude-opus-5-6	draft
+roll around	verb	d904045623b8	到來、來臨	model:claude-opus-5-6	draft
+stone dead	adj	81b1d1e02d58	死透、斷氣	model:claude-opus-5-6	draft
+knock over	verb	82e3c8366a74	打翻、撞倒	model:claude-opus-5-6	draft
+knock over	verb	866465793468	痛毆、做掉	model:claude-opus-5-6	draft
+knock over	verb	b0fa7ead1e89	吃光、喝光	model:claude-opus-5-6	draft
+knock over	verb	bb32f9151ca5	逮捕、抓走	model:claude-opus-5-6	draft
+knock over	verb	1b22b3c98854	搶劫、洗劫	model:claude-opus-5-6	draft
+past redemption	adj	d70654fd8810	無可救藥、無法挽回	model:claude-opus-5-6	draft
+follow that	intj	4c9c645c961a	太厲害了、真沒想到	model:claude-opus-5-6	draft
+in the interim	prep_phrase	593b0ac24483	在此期間、暫時	model:claude-opus-5-6	draft
+eleventh hour	noun	904d7a58f47c	最後一刻、最後關頭	model:claude-opus-5-6	draft
+muster up	verb	10e25dd6e81e	鼓起、振作	model:claude-opus-5-6	draft
+trace out	verb	c1b298ca721d	描出、描摹	model:claude-opus-5-6	draft
+conjure up	verb	413a01eb8c62	像變魔術般變出	model:claude-opus-5-6	draft
+conjure up	verb	9aa4e46e9ec9	召喚、用咒語召來	model:claude-opus-5-6	draft
+conjure up	verb	59485a391f33	使浮現腦海、想像出	model:claude-opus-5-6	draft
+sign in	verb	5c58be56c970	簽到、簽名登記	model:claude-opus-5-6	draft
+sign in	verb	fab5bbfc4747	登入	model:claude-opus-5-6	draft
+porter's lodge	noun	b8c44699efeb	門房、警衛室	model:claude-opus-5-6	draft
+porter's lodge	noun	c1ebf58a09c2	收發室、門房	model:claude-opus-5-6	draft
+red ribbon	noun	ea51e684ae06	巴斯勳章紅綬帶	model:claude-opus-5-6	draft
+red ribbon	noun	77c47b357df1	紅絲帶	model:claude-opus-5-6	draft
+red ribbon	noun	9da40919addc	第二名紅緞帶	model:claude-opus-5-6	draft
+in voice	prep_phrase	e2f90e3d0331	嗓子狀態良好	model:claude-opus-5-6	draft
+pay the price	verb	4ded8e9fa226	付出代價、自食惡果	model:claude-opus-5-6	draft
+put to sea	verb	a0d24053db6d	出海、出港	model:claude-opus-5-6	draft
+would you believe it	phrase	bc4e23e2259f	你敢相信嗎、真不敢相信	model:claude-opus-5-6	draft
+be no match for	verb	b3dc65b01b25	不是…的對手、比不上	model:claude-opus-5-6	draft
+letter of advice	noun	d692dc6c16ae	通知函、通知書	model:claude-opus-5-6	draft
+letter of advice	noun	981898509d17	出貨通知、交易通知函	model:claude-opus-5-6	draft
+upper hand	noun	a7b27a04b1d6	優勢、上風	model:claude-opus-5-6	draft
+dressing case	noun	3d4e386d655c	盥洗包、化妝箱	model:claude-opus-5-6	draft
+visiting card	noun	0c76739c62c3	名片、名帖	model:claude-opus-5-6	draft
+on the verge of	prep	cbb22234f094	瀕臨、即將	model:claude-opus-5-6	draft
+on the verge	phrase	a1c8e321c3cb	在邊緣、岌岌可危	model:claude-opus-5-6	draft
+friend of ours	noun	60683b350c02	外地黑手黨同夥	model:claude-opus-5-6	draft
+First Husband	noun	4714ba8b23d2	第一先生	model:claude-opus-5-6	draft
+free and easy	adj	1d813f09f00b	隨興、輕鬆自在	model:claude-opus-5-6	draft
+free and easy	adj	a34ccc3a48cb	自由行、自助旅行	model:claude-opus-5-6	draft
+free and easy	noun	9f90f03ab1e8	有表演的小酒館	model:claude-opus-5-6	draft
+without end	prep_phrase	1312714709cd	無止境、沒完沒了	model:claude-opus-5-6	draft
+at any cost	adv	3fa3d624a90a	不惜任何代價、無論如何	model:claude-opus-5-6	draft
+by and by	adv	1daa03af3673	不久、很快	model:claude-opus-5-6	draft
+by and by	adv	a74aba073ac4	總有一天、過些時候	model:claude-opus-5-6	draft
+by and by	noun	fb5cc8875b6b	天國、來世	model:claude-opus-5-6	draft
+middle of the road	adj	bb90aaa63af8	中庸、中間路線	model:claude-opus-5-6	draft
+middle of the road	adj	2fc5585999be	大眾化、通俗抒情	model:claude-opus-5-6	draft
+middle of the road	noun	509f905238b5	中等、平均水準	model:claude-opus-5-6	draft
+drag on	verb	eb45b083ee44	拖得太久、沒完沒了	model:claude-opus-5-6	draft
+think too much	verb	fc51eac4f00b	想太多、想得太複雜	model:claude-opus-5-6	draft
+think too much	verb	77a63c76b134	想歪	model:claude-opus-5-6	draft
+Bohemian glass	noun	efef43f07770	波希米亞玻璃	model:claude-opus-5-6	draft
+name for	verb	01687876a6b8	以…命名	model:claude-opus-5-6	draft
+cork out	verb	9935f58db658	睡著、入睡	model:claude-opus-5-6	draft
+cork out	verb	9a5ea27c0b7c	轟出、猛擊	model:claude-opus-5-6	draft
+little friend	noun	c2eaed39aa4b	五的補數	model:claude-opus-5-6	draft
+little friend	noun	01f3cc3e29f0	小朋友、小小的朋友	model:claude-opus-5-6	draft
+have a pair	verb	74de4ed536f0	有種、有膽量	model:claude-opus-5-6	draft
+take the reins	verb	bbdece852840	掌權、接掌大局	model:claude-opus-5-6	draft
+whip in	verb	83c0f02ab97a	揮鞭趕回獵犬	model:claude-opus-5-6	draft
+whip in	verb	17e380e06c5c	使黨員遵守黨紀、整頓黨員	model:claude-opus-5-6	draft
+whip in	verb	30f182147eb1	快速傳中、傳中	model:claude-opus-5-6	draft
+at any risk	adv	eb55e45aba31	無論如何、不惜一切代價	model:claude-opus-5-6	draft
+dress suit	noun	81d346be16f4	男士禮服、燕尾服	model:claude-opus-5-6	draft
+dress suit	noun	8ce3c0c63db9	女士禮服套裝	model:claude-opus-5-6	draft
+white tie	noun	ed7e0c0f2bee	白領結大禮服、燕尾服	model:claude-opus-5-6	draft
+white tie	noun	16fbda7f4fa7	白領結服裝規定、最正式禮服	model:claude-opus-5-6	draft
+dispense with	verb	0de8dfc9f7f5	省去、免除	model:claude-opus-5-6	draft
+dispense with	verb	c1f3ce67be7b	不用、沒有…也行	model:claude-opus-5-6	draft
+human race	noun	47c76ac5de3f	人類	model:claude-opus-5-6	draft
+human race	noun	a6a762566586	人種	model:claude-opus-5-6	draft
+fall back into	verb	08659ae4c754	故態復萌、重新陷入	model:claude-opus-5-6	draft
+in reference to	prep	aae7ebff237f	關於、有關	model:claude-opus-5-6	draft
+it is said	phrase	47a86f2ec808	據說、有人說	model:claude-opus-5-6	draft
+second sight	noun	83e533eedfbd	超感應力、預知能力、千里眼	model:claude-opus-5-6	draft
+second sight	noun	99cbcc45c1d0	老年性近視	model:claude-opus-5-6	draft
+Ordinary level	noun	dc951f420a68	普通程度考試、O級考試	model:claude-opus-5-6	draft
+lightning strike	noun	1483571761e6	雷擊、落雷	model:claude-opus-5-6	draft
+lightning strike	noun	602c78cc3835	無預警罷工、閃電罷工	model:claude-opus-5-6	draft
+verge on	verb	4d3101bcb105	近乎、瀕臨	model:claude-opus-5-6	draft
+of a blood	prep_phrase	cfb2ac013222	同一類、如出一轍	model:claude-opus-5-6	draft
+set apart	verb	1f243a5533c4	挑選出、留作專用	model:claude-opus-5-6	draft
+set apart	verb	e2b70cda08b3	使與眾不同、區分	model:claude-opus-5-6	draft
+set apart	verb	f9643da2da8c	分開、隔開	model:claude-opus-5-6	draft
+set apart	verb	b73ea34eeb69	按手選派	model:claude-opus-5-6	draft
+address me 🐘	phrase	4fe7a2d2ed48	別裝沒看到、別視而不見	model:claude-opus-5-6	draft
+address me	phrase	b9613304fb38	別裝沒看到、別視而不見	model:claude-opus-5-6	draft
+morning gown	noun	f119cb837eef	晨袍、晨衣	model:claude-opus-5-6	draft
+stick it	intj	97037dae9087	去你的、滾一邊去	model:claude-opus-5-6	draft
+stick it	verb	72c425bf2819	堅持到底、撐下去	model:claude-opus-5-6	draft
+cap in hand	adv	e45ca4bdd940	低聲下氣、畢恭畢敬	model:claude-opus-5-6	draft
+small fortune	noun	dc2bb92380e0	一大筆錢、大把鈔票	model:claude-opus-5-6	draft
+hard by	adv	dbe8682c45d8	在附近、近旁	model:claude-opus-5-6	draft
+hard by	prep	bc598d3cd3fe	緊鄰、在…附近	model:claude-opus-5-6	draft
+angel eye	noun	d412928d710d	天使眼、光圈頭燈	model:claude-opus-5-6	draft
+invisible hand	noun	f04dbcd35386	看不見的手	model:claude-opus-5-6	draft
+start into	verb	36f62dd7d1da	開始吃、開動	model:claude-opus-5-6	draft
+start into	verb	a34cb91fcd45	開始數落、嘮叨起來	model:claude-opus-5-6	draft
+not for the world	intj	f03a9243e700	絕不、門都沒有	model:claude-opus-5-6	draft
+chestnut tree	noun	cebceca585d8	栗子樹、栗樹	model:claude-opus-5-6	draft
+draw a line	verb	27ecb4e8e9e3	劃清界線、劃定界限	model:claude-opus-5-6	draft
+post up	verb	fd5bc47c31d6	張貼、貼出	model:claude-opus-5-6	draft
+post up	verb	47e73c2916ed	登錄、登記、過帳	model:claude-opus-5-6	draft
+post up	verb	86099ecebff9	低位卡位、背框要位	model:claude-opus-5-6	draft
+post up	verb	d486e575f565	駐守、占好位置	model:claude-opus-5-6	draft
+before long	prep_phrase	3d875b976c6f	不久、很快	model:claude-opus-5-6	draft
+pace off	verb	0c5a04df6249	步測、數步子	model:claude-opus-5-6	draft
+bind up	verb	2dee0c779ef5	包紮	model:claude-opus-5-6	draft
+bind up	verb	d6d3b0c7b4a1	捆綁、綁在一起	model:claude-opus-5-6	draft
+bind up	verb	9f1f7f13c030	束胸	model:claude-opus-5-6	draft
+in right of	prep	686cda003f3a	憑…的權利、基於…身分	model:claude-opus-5-6	draft
+in right of	prep	4f4b5c2d34df	以…君主身分	model:claude-opus-5-6	draft
+strictly speaking	adv	d950f32fd7ba	嚴格來說	model:claude-opus-5-6	draft
+ill feeling	noun	b8259cf509a6	反感、嫌隙、敵意	model:claude-opus-5-6	draft
+leap at	verb	576eb4bfec41	欣然接受、搶著把握	model:claude-opus-5-6	draft
+waiting maid	noun	0fe05254a843	侍女、女僕	model:claude-opus-5-6	draft
+by turns	prep_phrase	7111541da813	輪流、交替	model:claude-opus-5-6	draft
+imprint on	verb	f9524956c6b2	對…產生銘印	model:claude-opus-5-6	draft
+burning hot	adj	49474daefea5	滾燙、酷熱	model:claude-opus-5-6	draft
+aqua Tofana	noun	295937f53214	托法娜仙液	model:claude-opus-5-6	draft
+tear out	verb	12c828a379b9	撕下、扯掉	model:claude-opus-5-6	draft
+real one	noun	146818155268	真品、真貨	model:claude-opus-5-6	draft
+real one	noun	9f0e1e3e5169	真朋友、好兄弟	model:claude-opus-5-6	draft
+leaps and bounds	noun	22f390cf61e9	突飛猛進、大幅進步	model:claude-opus-5-6	draft
+serve up	verb	32abb8757136	端上、供應	model:claude-opus-5-6	draft
+serve up	verb	8df0cf6d29fa	提供、給予	model:claude-opus-5-6	draft
+serve up	verb	0291ed7bcb15	送出好打的球、餵球	model:claude-opus-5-6	draft
+nervous system	noun	68dbf66b6b82	神經系統	model:claude-opus-5-6	draft
+question of time	noun	d56402f74708	時間問題、遲早的事	model:claude-opus-5-6	draft
+breathe freely	verb	a5ce30ab241b	鬆一口氣、放心	model:claude-opus-5-6	draft
+not in the slightest	adv	0864ba4907b9	一點也不、絲毫不	model:claude-opus-5-6	draft
+grand opera	noun	d70a71fe03ac	大歌劇	model:claude-opus-5-6	draft
+pick a quarrel	verb	820e227d94ab	找碴、挑釁	model:claude-opus-5-6	draft
+at the races	adj	7aab8a5ede44	表現出色、狀態良好	model:claude-opus-5-6	draft
+gold cup	noun	76a689de3a52	金盃大賽	model:claude-opus-5-6	draft
+gold cup	noun	743893a89b0b	金盃	model:claude-opus-5-6	draft
+at the last moment	prep_phrase	01c4cf23882b	最後一刻、臨到最後	model:claude-opus-5-6	draft
+Large Black	noun	3210d511cc6c	大黑豬	model:claude-opus-5-6	draft
+in the nick	prep_phrase	41cfd9a65da8	一絲不掛、光著身子	model:claude-opus-5-6	draft
+wear on	verb	1aeff4403dcf	使厭煩、惹惱	model:claude-opus-5-6	draft
+wear on	verb	4a2b6582034d	慢慢流逝、漫長拖延	model:claude-opus-5-6	draft
+ride by	verb	286703c7c1d7	開車掃射、飛車槍擊	model:claude-opus-5-6	draft
+ride by	verb	a36e702371a5	開車掃射、對…飛車槍擊	model:claude-opus-5-6	draft
+in play	prep_phrase	1126cd6002ab	開玩笑、鬧著玩	model:claude-opus-5-6	draft
+in play	prep_phrase	cf7de40332f6	起作用、運作中	model:claude-opus-5-6	draft
+in play	prep_phrase	cc5476acd4ce	比賽進行中、球在界內	model:claude-opus-5-6	draft
+in play	prep_phrase	a83d59e01ac3	勝負未定、選情拉鋸	model:claude-opus-5-6	draft
+in play	prep_phrase	8ef7eba1bd25	可能被收購、成為併購目標	model:claude-opus-5-6	draft
+native land	noun	0b40fbd425bf	祖國、故土	model:claude-opus-5-6	draft
+in the business of	prep	f13407323018	從事…行業	model:claude-opus-5-6	draft
+in the business of	prep	9e400e8453d5	專門做、熱衷於	model:claude-opus-5-6	draft
+domestic economy	noun	ddc7e35fb628	家政、家政學	model:claude-opus-5-6	draft
+good name	noun	fb8fa32f4504	名聲、好名聲、名譽	model:claude-opus-5-6	draft
+good name	noun	6e3ba99ec1b4	名聲、好名聲	model:claude-opus-5-6	draft
+good name	noun	d925246958b6	名聲、好名聲	model:claude-opus-5-6	draft
+good name	noun	cca32e30f104	大名、尊姓大名	model:claude-opus-5-6	draft
+pencil in	verb	fecee6014174	用鉛筆填寫	model:claude-opus-5-6	draft
+pencil in	verb	275b36ce8b1b	暫定、暫時排定	model:claude-opus-5-6	draft
+in control	prep_phrase	55eb14d99449	掌控、控制住	model:claude-opus-5-6	draft
+ill at ease	adj	b591aa18033e	不安、侷促	model:claude-opus-5-6	draft
+ill at ease	adj	0e00fc456146	不自在、不舒服	model:claude-opus-5-6	draft
+on reflection	prep_phrase	210025bbb7df	仔細想想、經過考慮	model:claude-opus-5-6	draft
+years young	noun	db360652760a	年輕的…歲	model:claude-opus-5-6	draft
+prevail upon	verb	bd37dafb3f50	說服、勸服	model:claude-opus-5-6	draft
+in so many words	prep_phrase	af30495a3f24	一字不差、原話	model:claude-opus-5-6	draft
+steal away	verb	11cee39bc5e4	偷偷溜走、悄悄離開	model:claude-opus-5-6	draft
+eyes down	intj	1d61795d999e	看好賓果卡、開始了	model:claude-opus-5-6	draft
+in vogue	adj	5985d5ad78ca	流行、時髦	model:claude-opus-5-6	draft
+what can I say	phrase	cde6b832bae9	我能說什麼呢、沒辦法	model:claude-opus-5-6	draft
+there you are	phrase	07226356b050	給你、拿去吧	model:claude-opus-5-6	draft
+there you are	phrase	6a17d580e790	就是這樣、你看吧	model:claude-opus-5-6	draft
+there you are	phrase	6570f55ee253	事情就是這樣、沒辦法	model:claude-opus-5-6	draft
+to the quick	prep_phrase	f7ac9bfe0537	深及嫩肉、深及皮肉	model:claude-opus-5-6	draft
+to the quick	prep_phrase	7607e5cebf47	深深刺痛、痛徹心扉	model:claude-opus-5-6	draft
+change of air	noun	154e5912b4ed	換個環境、易地療養	model:claude-opus-5-6	draft
+read for	verb	0d413a0bd3e7	攻讀、修讀	model:claude-opus-5-6	draft
+read for	verb	2c9c0de109a4	查閱、為找資訊而閱讀	model:claude-opus-5-6	draft
+read for	verb	ae67ea477bc6	試鏡、試讀角色	model:claude-opus-5-6	draft
+post chaise	noun	67635fba8f6c	驛遞馬車、郵遞馬車	model:claude-opus-5-6	draft
+patent leather	noun	4015fcd30c13	漆皮	model:claude-opus-5-6	draft
+some people	intj	fd4b1789740e	有些人真是的	model:claude-opus-5-6	draft
+lose time	verb	bff0a57aa87e	走慢、慢了	model:claude-opus-5-6	draft
+lose time	verb	f5aa75c81c64	進度落後、延誤	model:claude-opus-5-6	draft
+lose time	verb	e93915112265	浪費時間	model:claude-opus-5-6	draft
+take into consideration	verb	f2449c5e207b	考慮到、納入考量	model:claude-opus-5-6	draft
+take the veil	verb	b26c148a5460	當修女、出家當修女	model:claude-opus-5-6	draft
+say what you will	phrase	bff590227abc	不管你怎麼說、隨你怎麼說	model:claude-opus-5-6	draft
+make down	verb	2d377ffdb75a	下雨、下雪	model:claude-opus-5-6	draft
+make down	verb	f905de6f5c3b	鋪床	model:claude-opus-5-6	draft
+heavy heart	noun	356341eab7fc	沉重的心情、悲痛	model:claude-opus-5-6	draft
+behind the curtain	prep_phrase	a4ecba2efc00	幕後、私底下	model:claude-opus-5-6	draft
+behind the curtain	prep_phrase	26e4d3f7a44e	在簾子後面、在布幕後	model:claude-opus-5-6	draft
+to the exclusion of	prep	ec72a401bef0	忽略、將…排除在外	model:claude-opus-5-6	draft
+thanks be	phrase	b364c7e877d6	謝天謝地、感謝老天	model:claude-opus-5-6	draft
+live one	noun	41852cead93a	冤大頭、肥羊	model:claude-opus-5-6	draft
+live one	noun	6f63bb8af4ab	怪人、怪咖	model:claude-opus-5-6	draft
+live one	noun	ee9b29f7e8b4	值得注意的人物、要緊的事	model:claude-opus-5-6	draft
+with a will	prep_phrase	b0b639ccefdb	賣力、全心全意	model:claude-opus-5-6	draft
+peace offering	noun	0c01059b5666	平安祭、和解祭	model:claude-opus-5-6	draft
+peace offering	noun	0e107e92f81c	求和的禮物、橄欖枝	model:claude-opus-5-6	draft
+put to the test	verb	477819193210	考驗、檢驗	model:claude-opus-5-6	draft
+do want	verb	8918dc34f94a	確實想要、真的想要	model:claude-opus-5-6	draft
+do want	phrase	e847c1036ff4	好想要、想要	model:claude-opus-5-6	draft
+residuary legatee	noun	8523268808b4	剩餘遺產受遺贈人	model:claude-opus-5-6	draft
+strike dumb	verb	036334caa502	使目瞪口呆、使啞口無言	model:claude-opus-5-6	draft
+seal in	verb	9c00b2287107	封住、關在裡面	model:claude-opus-5-6	draft
+capital crime	noun	1d4057c493da	死罪	model:claude-opus-5-6	draft
+renounce the world	verb	39e50dfbcad8	遁世、看破紅塵、出家	model:claude-opus-5-6	draft
+gain ground	verb	033ceaf8b6aa	取得進展、逐漸占上風	model:claude-opus-5-6	draft
+end of the line	noun	1ad659d3af6a	終點站、終點	model:claude-opus-5-6	draft
+end of the line	noun	4312c7d53873	盡頭、末路、死亡	model:claude-opus-5-6	draft
+long black	noun	8d5439e8704e	長黑咖啡	model:claude-opus-5-6	draft
+sink in	verb	ef9dcafe6562	完全領會、充分意識到	model:claude-opus-5-6	draft
+steal in	verb	e823fee8382d	偷偷溜進、偷偷帶進	model:claude-opus-5-6	draft
+sweet pea	noun	3c323a8ebaa5	香豌豆、麝香豌豆	model:claude-opus-5-6	draft
+sweet pea	noun	516a4312ccee	小寶貝、親愛的	model:claude-opus-5-6	draft
+make the difference	verb	e09a2691e7fa	起決定作用、成為關鍵	model:claude-opus-5-6	draft
+paving stone	noun	f07953dc7cc1	鋪路石、石板	model:claude-opus-5-6	draft
+coach house	noun	5570805c0e16	車庫公寓	model:claude-opus-5-6	draft
+billiard table	noun	426c9da888ed	撞球桌、撞球檯	model:claude-opus-5-6	draft
+in the space of	prep	256c20bb34b0	在…之內、短短…內	model:claude-opus-5-6	draft
+pass unnoticed	verb	66cd8eaec16a	沒被注意到、被忽略	model:claude-opus-5-6	draft
+last eight	noun	b790e5db5ade	八強、八強賽	model:claude-opus-5-6	draft
+take to wife	verb	2e2044067697	娶…為妻	model:claude-opus-5-6	draft
+in reach	prep_phrase	f6c65279f96a	伸手可及、在可及範圍內	model:claude-opus-5-6	draft
+rare bird	noun	32ada45d93c6	奇人、稀有的人物、罕見事物	model:claude-opus-5-6	draft
+rare bird	noun	56ecaf4bab89	稀有鳥類、珍禽	model:claude-opus-5-6	draft
+bring over	verb	24c6fd76653e	帶過來、拿來	model:claude-opus-5-6	draft
+bring over	verb	8858601b3626	說服、爭取過來	model:claude-opus-5-6	draft
+eighteen hundred	noun	2d7a5d6b7c46	十八點、下午六點	model:claude-opus-5-6	draft
+black in	verb	3cfea0cf99e3	恢復意識、甦醒	model:claude-opus-5-6	draft
+iron gray	noun	571d1c45561c	鐵灰色	model:claude-opus-5-6	draft
+iron gray	adj	8d1ef61acf63	鐵灰色	model:claude-opus-5-6	draft
+stiff neck	noun	44a7687d125b	脖子僵硬、落枕	model:claude-opus-5-6	draft
+time past	prep_phrase	e052994a85fa	長久以來、許久	model:claude-opus-5-6	draft
+time past	prep_phrase	9d7b81d72da6	很久以前、往昔	model:claude-opus-5-6	draft
+earn a living	verb	3abeb084abd4	謀生、維持生計	model:claude-opus-5-6	draft
+slippery as an eel	adj	68c75ea21b86	滑溜難抓、滑不溜丟	model:claude-opus-5-6	draft
+slippery as an eel	adj	20e22bb27f3b	老奸巨猾、狡猾	model:claude-opus-5-6	draft
+frown on	verb	04e5f1d9f2bd	不贊成、不以為然	model:claude-opus-5-6	draft
+rag on	verb	a83058ec0e8d	嘲笑、取笑	model:claude-opus-5-6	draft
+carry up	verb	94bec899ace9	往上延伸、往上砌	model:claude-opus-5-6	draft
+carry up	verb	7de5a9fb4000	追溯	model:claude-opus-5-6	draft
+what are you waiting for	phrase	0db68385ce9b	你還在等什麼	model:claude-opus-5-6	draft
+ill humor	noun	0cfbdbff2671	壞脾氣、心情惡劣	model:claude-opus-5-6	draft
+ill humour	noun	f4f462da434a	壞脾氣、心情惡劣	model:claude-opus-5-6	draft
+bad humour	noun	fcfd9b325d5b	壞脾氣、暴躁	model:claude-opus-5-6	draft
+bad humour	noun	20457ece725e	心情不好、惡劣情緒	model:claude-opus-5-6	draft
+what next	phrase	b048130246ff	真想不到、還會有什麼怪事	model:claude-opus-5-6	draft
+pin money	noun	2b537a44d57c	給妻子的零用錢	model:claude-opus-5-6	draft
+pin money	noun	2353ad40d11e	零用錢、小錢	model:claude-opus-5-6	draft
+rooted to the spot	adj	6770ab76f793	呆立原地、嚇得不能動彈	model:claude-opus-5-6	draft
+hundred million	num	8a3979bb9352	一億、億	model:claude-opus-5-6	draft
+stock company	noun	63554379f03d	股份公司、股份有限公司	model:claude-opus-5-6	draft
+stock company	noun	fdf4ac4c0e0c	固定劇團、駐院劇團	model:claude-opus-5-6	draft
+confound it	intj	9b2abc769fc9	該死、可惡	model:claude-opus-5-6	draft
+back five	noun	6403def73e0c	後衛五人	model:claude-opus-5-6	draft
+in conjunction with	prep	30e5e2b3ee08	與…一起、連同	model:claude-opus-5-6	draft
+leave home	verb	f90e9761f5d3	離家獨立、搬出去住	model:claude-opus-5-6	draft
+call a cab	verb	da260668e860	舉起一臂保持平衡	model:claude-opus-5-6	draft
+call a cab	verb	171390495733	叫計程車	model:claude-opus-5-6	draft
+Red Room	noun	2284c3a92449	暗網紅房間	model:claude-opus-5-6	draft
+red room	noun	ea4a4ff56be5	紅色房間	model:claude-opus-5-6	draft
+red room	noun	3a0eb1a322eb	刑求室、酷刑室	model:claude-opus-5-6	draft
+red room	noun	03b9043b4523	暗網虐殺直播	model:claude-opus-5-6	draft
+red room	noun	5954a04b4f90	情趣房、性愛房間	model:claude-opus-5-6	draft
+red room	noun	ed89f2db92b4	貴賓室、包廂	model:claude-opus-5-6	draft
+red room	noun	c69d2791627c	上議院議事廳	model:claude-opus-5-6	draft
+decide upon	verb	caf75cf5126e	決定、選定	model:claude-opus-5-6	draft
+make a hole	verb	71467997bcba	打洞、挖洞	model:claude-opus-5-6	draft
+make a hole	verb	28ace116a8c6	讓路、讓開	model:claude-opus-5-6	draft
+throw aside	verb	a70a814f855a	丟棄、拋開	model:claude-opus-5-6	draft
+with open arms	prep_phrase	c67c256a59ec	張開雙臂、熱烈	model:claude-opus-5-6	draft
+beat to	verb	1ef432642dea	搶先、先一步	model:claude-opus-5-6	draft
+you can talk	intj	211aaaba4cb3	你還好意思說、你自己還不是	model:claude-opus-5-6	draft
+at the latest	prep_phrase	ddc65784b5b6	最遲、最晚	model:claude-opus-5-6	draft
+rap at	verb	2f782405e405	跟…聊、和…談心	model:claude-opus-5-6	draft
+olive green	noun	34aaffef8321	橄欖綠	model:claude-opus-5-6	draft
+olive green	adj	bb1022b6d622	橄欖綠	model:claude-opus-5-6	draft
+slip up	verb	753fe4cb6208	出錯、失誤	model:claude-opus-5-6	draft
+slip up	verb	bd2760522a3d	滑倒、失足	model:claude-opus-5-6	draft
+to perfection	prep_phrase	5c738e396244	完美、盡善盡美	model:claude-opus-5-6	draft
+shirt collar	noun	935e2109cc38	襯衫領子	model:claude-opus-5-6	draft
+due course	noun	1ff7e37cd7c2	正常程序、應有的過程	model:claude-opus-5-6	draft
+close together	adj	9b1ee492e304	靠得很近、相近	model:claude-opus-5-6	draft
+in fashion	adj	eabc0f3aec2b	流行、時髦	model:claude-opus-5-6	draft
+habit of thought	noun	ee109c6b86d5	思考習慣、思維模式	model:claude-opus-5-6	draft
+Academy of Sciences	noun	55f46444ff8c	國家科學院、科學院	model:claude-opus-5-6	draft
+Academy of Sciences	noun	b0597d9bed38	科學院、科學學會	model:claude-opus-5-6	draft
+with young	prep_phrase	41d089d761c1	懷胎、懷有幼崽	model:claude-opus-5-6	draft
+with both hands	prep_phrase	bd604e6d7f53	欣然、樂意	model:claude-opus-5-6	draft
+with both hands	prep_phrase	ad32445041e9	毫不猶豫、欣然	model:claude-opus-5-6	draft
+with both hands	prep_phrase	8c4c8b30dcd5	用雙手	model:claude-opus-5-6	draft
+smelling salt	noun	a0dd8b08e402	嗅鹽	model:claude-opus-5-6	draft
+smelling salt	noun	e8640126116d	嗅鹽、提神嗅劑	model:claude-opus-5-6	draft
+old people	noun	58177937daeb	原住民先人、原住民耆老	model:claude-opus-5-6	draft
+bright spot	noun	c476fee71c55	亮點、可喜之處	model:claude-opus-5-6	draft
+bright spot	noun	8de25cc3a306	亮點、光點	model:claude-opus-5-6	draft
+time watch	verb	e0ae0d5e73fb	頻頻看時間、一直看錶	model:claude-opus-5-6	draft
+out of sorts	adj	b61a0cfcb5c2	身體不適、心情不佳	model:claude-opus-5-6	draft
+out of sorts	adj	87ef9bd7573a	缺鉛字、活字短缺	model:claude-opus-5-6	draft
+of sorts	prep_phrase	e563e6170000	某種、算是	model:claude-opus-5-6	draft
+set an example	verb	68cb1ce29323	以身作則、樹立榜樣	model:claude-opus-5-6	draft
+heaven forbid	intj	125fbe171e67	但願不會、老天保佑別發生	model:claude-opus-5-6	draft
+one love	intj	70f541a95b25	同心同愛、愛與團結	model:claude-opus-5-6	draft
+for pity's sake	intj	ebb9201bdfab	拜託、看在老天的分上	model:claude-opus-5-6	draft
+put to death	verb	3a9294a8285c	處死、處決	model:claude-opus-5-6	draft
+getting any	verb	663bdfd4e2b5	有性生活、有得做	model:claude-opus-5-6	draft
+beating heart	noun	073565c12252	核心、命脈	model:claude-opus-5-6	draft
+beating heart	noun	4052e5aa86b0	跳動的心臟	model:claude-opus-5-6	draft
+sycamore tree	noun	15e627d55a0d	懸鈴木、法國梧桐	model:claude-opus-5-6	draft
+have a fit	verb	a6a9974b6753	癲癇發作	model:claude-opus-5-6	draft
+have a fit	verb	b5092652227f	大發雷霆、勃然大怒	model:claude-opus-5-6	draft
+kneel before	verb	6b8ac4b03743	跪在…面前、向…下跪	model:claude-opus-5-6	draft
+man talk	noun	05062cae9d86	男人間的話題	model:claude-opus-5-6	draft
+take a chair	verb	80840ff70528	坐下、就座	model:claude-opus-5-6	draft
+assembly room	noun	2c2d727fdefb	禮堂、集會廳	model:claude-opus-5-6	draft
+cold drop	noun	91a5a2cf15d1	西班牙秋季暴雨、冷渦暴雨	model:claude-opus-5-6	draft
+something awful	adv	7ea36ce798af	極其、非常	model:claude-opus-5-6	draft
+proper name	noun	426dd8c741a9	專有名詞、專名	model:claude-opus-5-6	draft
+A negative	adj	9c4144783bbb	A型陰性、A型Rh陰性	model:claude-opus-5-6	draft
+gaming table	noun	766879d32c36	賭桌、賭檯	model:claude-opus-5-6	draft
+praise be	intj	aa4bda3d7743	謝天謝地、讚美主	model:claude-opus-5-6	draft
+law of nature	noun	4d560196b2cc	自然法則、自然定律	model:claude-opus-5-6	draft
+law of nature	noun	83716fb93a9e	自然法	model:claude-opus-5-6	draft

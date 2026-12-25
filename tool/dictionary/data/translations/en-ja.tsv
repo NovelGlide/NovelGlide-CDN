@@ -126647,3 +126647,2362 @@ under the table	prep_phrase	43b4b6dd17b3	こっそり、内密に	model:claude-o
 under the table	prep_phrase	6582e0ad45f8	ぼうっとして、ぼんやりして	model:claude-opus-5-6	draft
 under the table	prep_phrase	5927dd03227f	酔いつぶれて	model:claude-opus-5-6	draft
 under the table	prep_phrase	95e68a5f2cc9	テーブルの下に	model:claude-opus-5-6	draft
+all over again	adv	7d790345a4be	もう一度最初から、改めて	model:claude-opus-5-6	draft
+over again	adv	d2eee3535cd1	もう一度、改めて	model:claude-opus-5-6	draft
+good try	intj	64fc6d995b0b	惜しい、残念でした	model:claude-opus-5-6	draft
+will call	noun	d497607502ab	前売り券受取窓口	model:claude-opus-5-6	draft
+will call	noun	a879d5e97856	店頭受け取り	model:claude-opus-5-6	draft
+call for	verb	47cc9d7eca5f	大声で呼ぶ、呼び寄せる	model:claude-opus-5-6	draft
+call for	verb	2655994a8d57	大声で求める、持ってこさせる	model:claude-opus-5-6	draft
+call for	verb	1effd727395e	求める、要求する、呼びかける	model:claude-opus-5-6	draft
+call for	verb	b3a0830e0dc3	必要とする、要する	model:claude-opus-5-6	draft
+call for	verb	028938e150bc	迎えに行く、誘いに寄る	model:claude-opus-5-6	draft
+call for	verb	6644a6802efe	予想する、予報する	model:claude-opus-5-6	draft
+decide on	verb	3fb26882cab3	決める、選ぶ	model:claude-opus-5-6	draft
+walk down	verb	7c5e7cc1da0e	前進して圧倒する、圧力をかけ続ける	model:claude-opus-5-6	draft
+walk down	verb	ec77eca80160	惨敗する、完敗する	model:claude-opus-5-6	draft
+other half	noun	ea7b06bd16b3	伴侶、連れ合い	model:claude-opus-5-6	draft
+other half	noun	6a9cb4e2304a	富裕層、金持ち連中	model:claude-opus-5-6	draft
+other half	noun	468a135788e5	残りの半分、もう半分	model:claude-opus-5-6	draft
+send back	verb	5a246b4590cf	送り返す、返送する、戻す	model:claude-opus-5-6	draft
+send back	verb	ea56af7a167f	昔に引き戻す、思い出させる	model:claude-opus-5-6	draft
+over with	adj	bf5b96ff79a9	終わった、済んだ	model:claude-opus-5-6	draft
+by dint of	prep	be7bce9392e0	〜のために、〜のせいで	model:claude-opus-5-6	draft
+crowd in	verb	3c2ebe18f39f	詰め込む、押し込む	model:claude-opus-5-6	draft
+crowd in	verb	b14c346340f5	押し寄せる、取り囲む	model:claude-opus-5-6	draft
+crowd in	verb	964e625b34ec	民間投資を呼び込む	model:claude-opus-5-6	draft
+walk off	verb	3340b6beb483	歩いて治す、歩いて腹ごなしをする	model:claude-opus-5-6	draft
+walk off	verb	edf7ac6238ce	歩測する、歩いて測る	model:claude-opus-5-6	draft
+walk off	verb	53d0da11a696	立ち去る、逃げ出す	model:claude-opus-5-6	draft
+much obliged	adj	a00fcc3fbb47	感謝している、恩に着る	model:claude-opus-5-6	draft
+much obliged	intj	99aedf0bcf51	ありがとう、恐れ入ります	model:claude-opus-5-6	draft
+get you	phrase	3a21e49cb76b	やるじゃないか、大したもんだね	model:claude-opus-5-6	draft
+in the air	prep_phrase	6ee0ee55bfc6	漂って、立ち込めて	model:claude-opus-5-6	draft
+in the air	prep_phrase	61d5512c9bc9	雰囲気として漂って、気運があって	model:claude-opus-5-6	draft
+in the air	prep_phrase	f2543a56e96b	噂が流れて、広まって	model:claude-opus-5-6	draft
+in the air	prep_phrase	8aa098027d46	未定で、宙に浮いて	model:claude-opus-5-6	draft
+in the air	prep_phrase	5d6eed9ced39	側面が無防備で、援護がなく	model:claude-opus-5-6	draft
+no comparison	intj	9e1604acdef3	比べものにならない	model:claude-opus-5-6	draft
+all the way	adv	6a2b74ab6974	完全に、最後まで、とことん	model:claude-opus-5-6	draft
+all the way	adv	deece124d00c	トッピング全部のせで	model:claude-opus-5-6	draft
+not wise	adj	e4315088a8c5	頭がおかしい、正気でない	model:claude-opus-5-6	draft
+in all likelihood	prep_phrase	ac2ef6468bab	十中八九、まず間違いなく	model:claude-opus-5-6	draft
+time to time	adv	296e90400793	時々、時折	model:claude-opus-5-6	draft
+pass over	verb	88c27dd0857e	手渡す、こちらに渡す	model:claude-opus-5-6	draft
+pass over	verb	c2f45e9bbf95	昇進から外す、候補から外す	model:claude-opus-5-6	draft
+pass over	verb	8fcbdb6530b1	飛ばす、省く	model:claude-opus-5-6	draft
+pass over	verb	562496ab6b72	横切る、通り過ぎる、渡る	model:claude-opus-5-6	draft
+pass over	verb	5d198f83164c	見逃す、大目に見る	model:claude-opus-5-6	draft
+pass over	verb	ae2756592678	あの世へ行く、逝く	model:claude-opus-5-6	draft
+have a few	verb	4680c17628c0	少し酔う、何杯か飲む	model:claude-opus-5-6	draft
+to the power of	prep	62b92f0bee37	〜乗	model:claude-opus-5-6	draft
+be it so	phrase	6b855c07436a	それならそれでよい、そうあれかし	model:claude-opus-5-6	draft
+should hope	verb	115685d0dcab	〜して当然だと思う、そうでなくては困る	model:claude-opus-5-6	draft
+eyes on the ground	noun	b530ee944004	現地の監視員、現地の目	model:claude-opus-5-6	draft
+eyes on the ground	noun	76c93469e822	地面に落とした視線、伏し目	model:claude-opus-5-6	draft
+on the ground	prep_phrase	35022696c083	現場で、現地で	model:claude-opus-5-6	draft
+on the ground	prep_phrase	4cd145071fe2	庶民の間で、実社会で	model:claude-opus-5-6	draft
+on the ground	prep_phrase	7f28cdf04b25	地面に、地面の上に	model:claude-opus-5-6	draft
+no less	adv	5e78b218a50a	しかも、それも	model:claude-opus-5-6	draft
+no less	adv	e53843e6e6db	同じくらい、劣らず	model:claude-opus-5-6	draft
+walk through	verb	b98be212ad6f	順を追って説明する、手順を教える	model:claude-opus-5-6	draft
+walk through	verb	1db3624bf19b	立ち稽古をする、軽く通し稽古をする	model:claude-opus-5-6	draft
+walk through	verb	a22629572a3a	楽々とこなす、おざなりにこなす	model:claude-opus-5-6	draft
+walk through	verb	964a90accbb3	歩いて通り抜ける、歩いて通る	model:claude-opus-5-6	draft
+at peace	prep_phrase	199dc3c7d890	心穏やかで、安らかに	model:claude-opus-5-6	draft
+at peace	prep_phrase	ba78fbbacd5f	安らかに眠って、永眠して	model:claude-opus-5-6	draft
+for a time	adv	7d54b9b500aa	しばらくの間、一時	model:claude-opus-5-6	draft
+stepping back	noun	6a61f59b49f5	乗務員の段落とし、運転士の段落とし	model:claude-opus-5-6	draft
+step back	verb	a3c7c9f1b358	後ろに下がる、後ずさる	model:claude-opus-5-6	draft
+step back	verb	bd7d12fa4816	一歩引いて考える、立ち止まって考え直す	model:claude-opus-5-6	draft
+step back	verb	a95aac5ac2a2	距離を置く、一歩引く	model:claude-opus-5-6	draft
+step back	verb	a35e4ce64e3c	段落としで次の列車に乗務する	model:claude-opus-5-6	draft
+step back	verb	1d861eaf9a88	一線を退く、身を引く	model:claude-opus-5-6	draft
+step back	verb	2f8ea434b27b	引っ込める、撤回する	model:claude-opus-5-6	draft
+step back	noun	a05e82813cff	後退、悪化	model:claude-opus-5-6	draft
+step back	noun	e8173ccdbda9	逆戻り、後戻り	model:claude-opus-5-6	draft
+in need	prep_phrase	27afbf907059	困窮している、貧しい	model:claude-opus-5-6	draft
+in need	prep_phrase	13bcd2e7baa9	困っている、苦境にある	model:claude-opus-5-6	draft
+in need	prep_phrase	8841e02a6b41	必要として、必要な	model:claude-opus-5-6	draft
+think nothing of	verb	5061d7f73600	何とも思わない、当たり前と考える	model:claude-opus-5-6	draft
+I see you	phrase	bc2192bd7db4	あなたが見える	model:claude-opus-5-6	draft
+I see you	phrase	4470954503ec	ちゃんと見ているよ、頑張りはわかってるよ	model:claude-opus-5-6	draft
+at sight	prep_phrase	79bef26a7e42	見てすぐに、一覧で	model:claude-opus-5-6	draft
+for the world	prep_phrase	5d4f3dac4a1a	絶対に、何があっても	model:claude-opus-5-6	draft
+how so	phrase	85e1861420bd	どんなふうに、どのように	model:claude-opus-5-6	draft
+how so	phrase	3ac86046b891	どうして、なぜ	model:claude-opus-5-6	draft
+how so	adv	c70bf19a51bb	どのように、いかに	model:claude-opus-5-6	draft
+how so	adv	149f17e7aaa3	なぜ、どうして	model:claude-opus-5-6	draft
+how so	adv	3f4ee885f2c2	なんと、これほど	model:claude-opus-5-6	draft
+delight in	verb	eb1b2489eec8	楽しむ、喜ぶ、大いに好む	model:claude-opus-5-6	draft
+shut in	verb	719792a0b43d	閉じ込める	model:claude-opus-5-6	draft
+shut in	verb	1b9fd11aa7d0	取り囲む、囲い込む	model:claude-opus-5-6	draft
+shut in	verb	f86aac8c8c6a	訪れる、日が暮れる	model:claude-opus-5-6	draft
+shut in	verb	d15e0be4526c	生産を停止する、坑井を閉鎖する	model:claude-opus-5-6	draft
+hoped for	adj	bfc644062b70	待ち望んだ、念願の	model:claude-opus-5-6	draft
+sit out	verb	ce2d5933be08	参加しない、踊らずに座っている	model:claude-opus-5-6	draft
+sit out	verb	68f3f33b8e8b	終わるまでじっと待つ、やり過ごす	model:claude-opus-5-6	draft
+sit out	verb	1d1f6f789e5b	離席する、シットアウトする	model:claude-opus-5-6	draft
+sit out	verb	558c5d9ac65b	ハイクアウトする、艇外に身を乗り出す	model:claude-opus-5-6	draft
+sit out	verb	f6c0f54adbf2	シットアウトで逃れる	model:claude-opus-5-6	draft
+in peace	prep_phrase	9edc2829cf6b	心置きなく、快く送られて	model:claude-opus-5-6	draft
+in peace	prep_phrase	fdc031e81e61	邪魔されずに、静かに、平穏に	model:claude-opus-5-6	draft
+in re	prep	64feb6d8ea05	〜に関して、〜の件で	model:claude-opus-5-6	draft
+in a manner	prep_phrase	20d3b59174e5	ある意味では、いわば	model:claude-opus-5-6	draft
+in sight	prep_phrase	f28d8e14969e	見えるところに、視界に入って	model:claude-opus-5-6	draft
+in sight	prep_phrase	ee04c9f7a4ce	間近で、目前に	model:claude-opus-5-6	draft
+far off	adv	3e6cad5a430e	遠くに、はるか遠くへ	model:claude-opus-5-6	draft
+more like	phrase	5aaa9bbfa4e3	もっと似た、より近い	model:claude-opus-5-6	draft
+more like	phrase	08e756255e1f	というよりむしろ、の間違いだろう	model:claude-opus-5-6	draft
+more like	phrase	8760b96b3435	むしろ〜だろ	model:claude-opus-5-6	draft
+turn round	verb	53cf88b6cfb5	回る、回転する	model:claude-opus-5-6	draft
+turn round	verb	897ae8db73f0	振り向く、振り返る	model:claude-opus-5-6	draft
+turn round	verb	34e4ba6be098	態度を変える、手のひらを返す	model:claude-opus-5-6	draft
+turn round	verb	62ab1b069455	裏返す、向きを変える	model:claude-opus-5-6	draft
+turn round	verb	c319f4342888	折り返しの準備をする	model:claude-opus-5-6	draft
+turn round	verb	394573313342	処理して返す、仕上げる	model:claude-opus-5-6	draft
+get home	verb	910f944c5b3c	帰宅する、家に着く	model:claude-opus-5-6	draft
+be quiet	intj	fcb82f60f587	静かにしなさい、お静かに	model:claude-opus-5-6	draft
+ask in	verb	1f7e13884048	中に招き入れる、家に上げる	model:claude-opus-5-6	draft
+ask after	verb	9964b7fb4b3f	安否を尋ねる、様子を尋ねる	model:claude-opus-5-6	draft
+as you go	adv	e357514a36e7	やりながら、進めながら	model:claude-opus-5-6	draft
+this you	phrase	0c53325ae99f	これ、あなたですよね	model:claude-opus-5-6	draft
+about you	noun	ed83addc2627	自己紹介、プロフィール	model:claude-opus-5-6	draft
+somehow or other	adv	86760451f075	どうにかして、何とかして	model:claude-opus-5-6	draft
+think little of	verb	e8b4aa41f4c9	軽んじる、低く評価する	model:claude-opus-5-6	draft
+think little of	verb	0726148dcc4c	平気で〜する、何とも思わない	model:claude-opus-5-6	draft
+lead astray	verb	807ccf669a44	誤って信じ込ませる、欺く	model:claude-opus-5-6	draft
+lead astray	verb	24d3a5837cb4	道に迷わせる、間違った方向へ導く	model:claude-opus-5-6	draft
+lead astray	verb	45fd678589f5	悪の道に誘う、堕落させる	model:claude-opus-5-6	draft
+do tell	phrase	5c987bebe4d2	へえ、そうなんだ、それはそれは	model:claude-opus-5-6	draft
+your head	phrase	81220b0a0f82	とんでもない、ふざけるな	model:claude-opus-5-6	draft
+open the door	verb	2ddbca56a5bf	道を開く、門戸を開く	model:claude-opus-5-6	draft
+open the door	verb	82e54949dd3a	ドアを開ける、戸を開ける	model:claude-opus-5-6	draft
+by the by	prep_phrase	a3057eee23c2	ところで、ちなみに	model:claude-opus-5-6	draft
+by the by	adj	ce6e6be44327	付随的な、偶発的な	model:claude-opus-5-6	draft
+have had it	verb	8987703799e6	もううんざりだ、我慢の限界だ	model:claude-opus-5-6	draft
+have had it	verb	41b20d07f1e6	もう使い物にならない、寿命である	model:claude-opus-5-6	draft
+have had it	verb	071382ad7e68	もう助からない、死にかけている	model:claude-opus-5-6	draft
+have had it	verb	e21f8493c012	もうおしまいだ、失敗に終わる	model:claude-opus-5-6	draft
+any way	adv	e2185bf8150f	どのようにも、何らかの形で	model:claude-opus-5-6	draft
+cold blood	noun	c65a6ebe5eb5	冷静、平静	model:claude-opus-5-6	draft
+at heart	prep_phrase	86daa2270f5e	根は、本当は、心の底では	model:claude-opus-5-6	draft
+at heart	prep_phrase	2e39863527e5	心にかけて、大切に思って	model:claude-opus-5-6	draft
+allow for	verb	96705945bb93	考慮に入れる、見込む	model:claude-opus-5-6	draft
+allow for	verb	4e1049572b4a	可能にする、許す	model:claude-opus-5-6	draft
+tell you what	phrase	261c7d806b79	じゃあこうしよう	model:claude-opus-5-6	draft
+tell you what	phrase	152c737b9a48	本当に、言っておくけど	model:claude-opus-5-6	draft
+you what	intj	3951a90bbb0b	何だって、何	model:claude-opus-5-6	draft
+on point	prep_phrase	17af3a5dc4d6	最高の、決まっている	model:claude-opus-5-6	draft
+on point	prep_phrase	c5d425cea2bb	的を射た、直接関係する	model:claude-opus-5-6	draft
+on point	prep_phrase	6fab38835ba0	ポワントで、爪先立ちで	model:claude-opus-5-6	draft
+on point	prep_phrase	a8c3d0597fdb	先頭に立って、警戒任務に就いて	model:claude-opus-5-6	draft
+I do not know it	phrase	4edd66f008b4	存じません、わかりません	model:claude-opus-5-6	draft
+that was it	phrase	0ef1e818685a	それで終わりだった、それまでだった	model:claude-opus-5-6	draft
+vouch for	verb	4722c76274cc	保証する、請け合う	model:claude-opus-5-6	draft
+by mistake	prep_phrase	2ca77de0baa6	間違って、誤って	model:claude-opus-5-6	draft
+live for	verb	5617f5897107	〜を生きがいにする	model:claude-opus-5-6	draft
+live for	verb	8f3427e61b26	〜のために生きる、生きる支えとする	model:claude-opus-5-6	draft
+live for	verb	ab525e1d70df	心待ちにする、待ち焦がれる	model:claude-opus-5-6	draft
+pass as	verb	510f3a721a95	〜で通る、〜になりすます	model:claude-opus-5-6	draft
+throw by	verb	cf397ccdb6cb	捨てる、打ち捨てる	model:claude-opus-5-6	draft
+believe me	phrase	e83bd30b4335	本当に、間違いなく	model:claude-opus-5-6	draft
+believe me	phrase	c484ceae293b	私を信じて	model:claude-opus-5-6	draft
+no need	phrase	9cd120222798	必要はない、その必要なし	model:claude-opus-5-6	draft
+colour in	verb	17c5a6e1a2b2	色を塗る、塗り絵をする	model:claude-opus-5-6	draft
+color in	verb	c40e0a1101ad	色を塗る、塗り絵をする	model:claude-opus-5-6	draft
+you were saying	phrase	55a7ed41bd42	お話の続きをどうぞ、何の話でしたか	model:claude-opus-5-6	draft
+you were saying	phrase	887d4a6ef083	で、何だって、今何と言った	model:claude-opus-5-6	draft
+repeat itself	verb	49d740c529ed	繰り返す	model:claude-opus-5-6	draft
+prior to	prep	2ed3d74daf20	〜より前に、〜に先立って	model:claude-opus-5-6	draft
+get real	intj	c39586731d0a	いい加減にしろ、現実を見ろ	model:claude-opus-5-6	draft
+get real	verb	7fa415e9ff2d	現実を見る、目を覚ます	model:claude-opus-5-6	draft
+coming on	adv	52baf01f5014	そろそろ、かれこれ	model:claude-opus-5-6	draft
+in every way	prep_phrase	704bcb12eec7	あらゆる点で、完全に	model:claude-opus-5-6	draft
+you tell me	intj	d28bc72af830	こっちが聞きたい、知るもんか	model:claude-opus-5-6	draft
+by all accounts	prep_phrase	f23fa58c09af	あらゆる報告によれば	model:claude-opus-5-6	draft
+by all accounts	prep_phrase	de5dfd491374	誰に聞いても、皆の話では	model:claude-opus-5-6	draft
+do not want	phrase	a4f480e38bcc	要らない、勘弁して	model:claude-opus-5-6	draft
+all for	prep	dc261053f1de	〜に大賛成で	model:claude-opus-5-6	draft
+all for	prep	5d5a408689af	ただ〜のために	model:claude-opus-5-6	draft
+heap on	verb	9b9c024d66f8	浴びせる、やたらに与える	model:claude-opus-5-6	draft
+bring on	verb	67e0b4347864	引き起こす、招く	model:claude-opus-5-6	draft
+bring on	verb	be7a4b63e34d	登場させる、出す	model:claude-opus-5-6	draft
+bring on	verb	40471c44dfcc	挑みかかる、攻めかかる	model:claude-opus-5-6	draft
+bring on	verb	0a2833e6d9e9	採用する、参加させる	model:claude-opus-5-6	draft
+good offices	noun	c5108462b150	斡旋、仲介、尽力	model:claude-opus-5-6	draft
+bleed for	verb	d10e398cc63d	心を痛める、深く同情する	model:claude-opus-5-6	draft
+bleed for	verb	fb7aac38003c	〜のために血を流す	model:claude-opus-5-6	draft
+bleed for	verb	01e385e2c837	〜のために罰を受ける	model:claude-opus-5-6	draft
+reflect on	verb	33000b54c93a	熟考する、よく考える、省みる	model:claude-opus-5-6	draft
+reflect on	verb	a09be28fa672	リフレクションで参照する	model:claude-opus-5-6	draft
+reflect on	verb	7d76ff14ce37	評判に影響する、印象を与える	model:claude-opus-5-6	draft
+marry into	verb	eca8bcf75b0f	嫁ぐ、婿入りする、結婚して一員になる	model:claude-opus-5-6	draft
+draw upon	verb	2b6ea18c06f3	利用する、頼る、拠り所にする	model:claude-opus-5-6	draft
+consist of	verb	78724e0ca4a9	〜から成る、〜で構成される	model:claude-opus-5-6	draft
+at an end	adj	9506b42cb546	終わった、終了した	model:claude-opus-5-6	draft
+near at hand	phrase	45f61bf740f5	すぐ近くの、間近の	model:claude-opus-5-6	draft
+near at hand	phrase	aa35812b51ba	間近に迫った、目前の	model:claude-opus-5-6	draft
+on the strength of	prep	717e2cdebf0e	〜に基づいて、〜を根拠に	model:claude-opus-5-6	draft
+A Special	noun	3b12904a33c0	A特別警察隊員	model:claude-opus-5-6	draft
+Too Cool	noun	ffbc36fd39eb	土味文化、中国風ダサかわ文化	model:claude-opus-5-6	draft
+come down with	verb	d9d73a602877	かかる、発症する	model:claude-opus-5-6	draft
+come down with	verb	08f528e0f81d	支払う、金を出す	model:claude-opus-5-6	draft
+leave off	verb	0335f6d30750	省く、抜かす	model:claude-opus-5-6	draft
+leave off	verb	e5ba8415d512	やめる、よす	model:claude-opus-5-6	draft
+leave off	verb	daffbd4414d4	中断する、途中でやめる	model:claude-opus-5-6	draft
+jump about	verb	830a64ede9d2	跳ね回る、飛び跳ねる	model:claude-opus-5-6	draft
+jump about	verb	07a8904ff7be	そわそわ動く、もじもじする	model:claude-opus-5-6	draft
+shut the door	verb	9a2e93ec9bd9	門戸を閉ざす、拒む	model:claude-opus-5-6	draft
+shut the door	verb	d4f50ba7856c	ドアを閉める、戸を閉める	model:claude-opus-5-6	draft
+pass off	verb	5b8f9dee7bcb	行われる、進行する	model:claude-opus-5-6	draft
+pass off	verb	b0b7150bd859	手渡す、パスする	model:claude-opus-5-6	draft
+pass off	verb	6deaad2462e2	薄れる、次第に治まる	model:claude-opus-5-6	draft
+just enough	det	fc405024293b	ぎりぎり足りるだけの、最低限の	model:claude-opus-5-6	draft
+short time	noun	9533755a5de8	操業短縮、短縮労働	model:claude-opus-5-6	draft
+short time	noun	e8598b284e69	ショートの買春	model:claude-opus-5-6	draft
+short time	noun	b1f6e200094a	短時間、短い間	model:claude-opus-5-6	draft
+walk off with	verb	51bf1a59d7e6	持ち逃げする、かっぱらう	model:claude-opus-5-6	draft
+walk off with	verb	f566b25ff0bb	楽々と勝ち取る、さらう	model:claude-opus-5-6	draft
+walk off with	verb	bc1273b682a8	人気をさらう、一番の好評を得る	model:claude-opus-5-6	draft
+stand under	verb	54322cc55429	耐える、持ちこたえる	model:claude-opus-5-6	draft
+turn the corner	verb	0bce38fc5384	峠を越す、危機を脱する	model:claude-opus-5-6	draft
+turn the corner	verb	57b027623877	大差負けを免れる点に達する	model:claude-opus-5-6	draft
+simple as	intj	c0ea29aa57ff	〜と同じくらい単純な	model:claude-opus-5-6	draft
+simple as	intj	7dfb6e83fa9c	それだけのことだ、単純な話だ	model:claude-opus-5-6	draft
+be cool	intj	fede6087070f	内緒にしてくれ、落ち着いてくれ	model:claude-opus-5-6	draft
+be cool	intj	a572f10eb858	かっこ悪いことするな、みっともないぞ	model:claude-opus-5-6	draft
+look you	intj	18ed814580b2	おい君、いいかね	model:claude-opus-5-6	draft
+make a face	verb	5088f91198b2	変な顔をする、しかめ面をする	model:claude-opus-5-6	draft
+good boy	noun	614986b7cf73	いい子、お利口さん	model:claude-opus-5-6	draft
+good boy	noun	eeb55a9542af	坊や、お利口さん	model:claude-opus-5-6	draft
+good boy	intj	c27c48ad38e4	よくやった、偉いぞ	model:claude-opus-5-6	draft
+good boy	intj	3933a82b4334	よしよし、いい子だ	model:claude-opus-5-6	draft
+good boy	intj	bd4318780772	お利口さんだな	model:claude-opus-5-6	draft
+say the word	verb	74b5e72728de	合図する、ひと声かける、許可を出す	model:claude-opus-5-6	draft
+happen on	verb	92f7f31947df	偶然見つける、ふと思いつく	model:claude-opus-5-6	draft
+by the day	prep_phrase	63fefc882523	日ごとに、日々	model:claude-opus-5-6	draft
+walk away from	verb	87991f36dae1	立ち去る、手を引く、見捨てる	model:claude-opus-5-6	draft
+walk away from	verb	25a35ce9b40f	無事に切り抜ける、軽傷で済む	model:claude-opus-5-6	draft
+walk away from	verb	74d3581e9e04	楽々と引き離す、大差をつける	model:claude-opus-5-6	draft
+and a half	phrase	4945a0869bed	〜と半分、〜半	model:claude-opus-5-6	draft
+and a half	phrase	689728ca85d5	途方もない、並外れた	model:claude-opus-5-6	draft
+look it	verb	56078b34800d	そのように見える、いかにもそれらしい	model:claude-opus-5-6	draft
+stop short	verb	704be97f5fc4	急に止まる、はたと止まる	model:claude-opus-5-6	draft
+stop short	verb	7483c7fc18b7	思いとどまる、〜まではしない	model:claude-opus-5-6	draft
+stop short	verb	e6482adcc159	手前で止まる、届かない	model:claude-opus-5-6	draft
+lay on	verb	a95e55a9d4f2	振る舞う、無料で用意する	model:claude-opus-5-6	draft
+lay on	verb	7f19a8f6c0fd	提供する、用意する	model:claude-opus-5-6	draft
+lay on	verb	795b46a79797	施す、加える	model:claude-opus-5-6	draft
+lay on	verb	3ff464278121	並べ立てる、しきりに言う	model:claude-opus-5-6	draft
+lay on	verb	254b21227b19	やり過ぎる、大げさにする	model:claude-opus-5-6	draft
+lay on	verb	071ff6f77918	塗る、上塗りする	model:claude-opus-5-6	draft
+lay on	verb	b0dad37daeb0	渡す、くれてやる	model:claude-opus-5-6	draft
+lay on	verb	b75dda092048	教える、語って聞かせる	model:claude-opus-5-6	draft
+lay on	verb	11233034b41d	贈る、特別に用意する	model:claude-opus-5-6	draft
+lay on	verb	62f19b6d9bf5	〜へ針路を取る、到着する	model:claude-opus-5-6	draft
+lay on	verb	945eb239b7f7	力いっぱい漕ぐ	model:claude-opus-5-6	draft
+lay on	verb	e5b74806659a	〜のせいにする、責任を負わせる	model:claude-opus-5-6	draft
+shut it	phrase	0547fa93a097	黙る、黙れ	model:claude-opus-5-6	draft
+of its kind	phrase	cf027cb492c4	この種の、同種の	model:claude-opus-5-6	draft
+in a hurry	prep_phrase	2ef584f192ea	急いでいる、慌てている	model:claude-opus-5-6	draft
+in a hurry	prep_phrase	655019a3befe	急いで、慌てて	model:claude-opus-5-6	draft
+deal in	verb	ea5ff17c598e	札を配って参加させる	model:claude-opus-5-6	draft
+deal in	verb	a0a09432c0e8	扱う、商う	model:claude-opus-5-6	draft
+deal in	verb	b4288a0be8e1	判断材料とする、よりどころにする	model:claude-opus-5-6	draft
+deal in	verb	e55beaac2beb	関心を持つ、関わる	model:claude-opus-5-6	draft
+deal in	verb	570d1192727c	分け前を与える、仲間に入れる	model:claude-opus-5-6	draft
+deal in	verb	30f0f530cb4a	放銃する、振り込む	model:claude-opus-5-6	draft
+deal in	verb	6dab343e3220	当たり牌になる	model:claude-opus-5-6	draft
+any longer	adv	91e686a6c6f2	もはや、これ以上	model:claude-opus-5-6	draft
+settle on	verb	835847aad422	沈む、沈殿する、降りて止まる	model:claude-opus-5-6	draft
+settle on	verb	ff0ecd0ec41c	〜に決める、〜に落ち着く	model:claude-opus-5-6	draft
+settle on	verb	b8cc0bb2e171	譲渡する、授与する	model:claude-opus-5-6	draft
+ill effect	noun	dc82899f5458	悪影響、弊害	model:claude-opus-5-6	draft
+in truth	prep_phrase	b1e414f172a5	実のところ、本当は	model:claude-opus-5-6	draft
+move to	verb	6ea659939629	襲いかかる、殴る	model:claude-opus-5-6	draft
+absence of mind	noun	4cec52a63efa	放心、うわの空	model:claude-opus-5-6	draft
+wind up	verb	cc88f745e474	巻き取る、巻き上げる	model:claude-opus-5-6	draft
+wind up	verb	8955932b2021	ねじを巻く、ぜんまいを巻く	model:claude-opus-5-6	draft
+wind up	verb	a083c85e78fb	締め付ける、張り詰めさせる	model:claude-opus-5-6	draft
+wind up	verb	221f56b2f830	興奮させる、はしゃがせる	model:claude-opus-5-6	draft
+wind up	verb	004874de365e	怒らせる、いら立たせる	model:claude-opus-5-6	draft
+wind up	verb	0891be15caf8	巻き上げる、閉める	model:claude-opus-5-6	draft
+wind up	verb	c88d6b67aca9	結局〜になる、〜する羽目になる	model:claude-opus-5-6	draft
+wind up	verb	30d3be582458	高まる、増す	model:claude-opus-5-6	draft
+wind up	verb	8b2bbffff455	終える、締めくくる	model:claude-opus-5-6	draft
+wind up	verb	3de558daf405	解散する、清算する	model:claude-opus-5-6	draft
+wind up	verb	b3cc901e8abd	からかう、かつぐ	model:claude-opus-5-6	draft
+wind up	verb	ac33779276f7	ワインドアップする、振りかぶる	model:claude-opus-5-6	draft
+forget you	phrase	64d2ac0e9941	くたばれ、ふざけるな	model:claude-opus-5-6	draft
+prey upon	verb	f213700c1d11	食い物にする、餌食にする、捕食する	model:claude-opus-5-6	draft
+back into	verb	06942a256754	他力で進出する、棚ぼたで進出する	model:claude-opus-5-6	draft
+back into	verb	a80d9cd0149d	追い込まれる、やむなく〜する	model:claude-opus-5-6	draft
+back into	verb	1a52a865120c	バックで入れる、後ろ向きにぶつかる	model:claude-opus-5-6	draft
+family circle	noun	355307d0a675	天井桟敷、最上階席	model:claude-opus-5-6	draft
+family circle	noun	53f54608a1d2	身内、家族の輪	model:claude-opus-5-6	draft
+shall we say	adv	c30dc38af86d	何と言いますか、言うなれば	model:claude-opus-5-6	draft
+shall we say	adv	099d056527f0	いわば、言ってみれば	model:claude-opus-5-6	draft
+shall we say	adv	91227c5012b6	〜と言いましょうか	model:claude-opus-5-6	draft
+ride out	verb	9881126c3b96	嵐を乗り切る、荒天をしのぐ	model:claude-opus-5-6	draft
+ride out	verb	64aede6ba68b	乗り切る、切り抜ける	model:claude-opus-5-6	draft
+ride out	verb	2b7a8ffc76e4	車で繰り出す、つるんで出かける	model:claude-opus-5-6	draft
+ride out	verb	f1f4ca16e9ef	乗って出かける、乗って外へ出る	model:claude-opus-5-6	draft
+nothing more than	adv	82dc07e2ce3a	単なる、〜にすぎない	model:claude-opus-5-6	draft
+want for nothing	verb	bed782aed2f3	何不自由ない、何も不足がない	model:claude-opus-5-6	draft
+for nothing	adv	9cddbecc3de7	ただで、無料で	model:claude-opus-5-6	draft
+for nothing	adv	52c2ac7a5f40	無駄に、むなしく	model:claude-opus-5-6	draft
+for nothing	adv	325242f5eb01	理由もなく、わけもなく	model:claude-opus-5-6	draft
+as I was saying	phrase	baf401274bc5	先ほど言いかけたように、さっきの続きですが	model:claude-opus-5-6	draft
+book in	verb	5e6e875c100b	チェックインする	model:claude-opus-5-6	draft
+book in	verb	ef9c7578e6ae	予約を入れる	model:claude-opus-5-6	draft
+bake in	verb	000c8389e6f9	組み込む、織り込む	model:claude-opus-5-6	draft
+if you please	phrase	6ae336fdac58	どうぞ、恐れ入りますが	model:claude-opus-5-6	draft
+if you please	phrase	2ba06cea61cb	お望みなら、よろしければ	model:claude-opus-5-6	draft
+in book	prep_phrase	f82299753523	定跡どおりで	model:claude-opus-5-6	draft
+in so much	adv	1efe973831dd	それほど多くの中に、その範囲で	model:claude-opus-5-6	draft
+difference of opinion	noun	265c70341dd3	意見の相違、見解の相違	model:claude-opus-5-6	draft
+as it is	adv	8c7ddf6c72e8	実際のところは、現状では	model:claude-opus-5-6	draft
+as it is	adv	a618e06e3f8c	ただでさえ、そうでなくても	model:claude-opus-5-6	draft
+as it is	adv	c6933bf56ae4	そのままで、あるがままに	model:claude-opus-5-6	draft
+God knows	phrase	8d04049dd7fb	誰にもわからない、神のみぞ知る	model:claude-opus-5-6	draft
+God knows	phrase	350dc68b5af7	確かに、神かけて	model:claude-opus-5-6	draft
+all the while	adv	3c95e69e4e4c	その間ずっと、終始	model:claude-opus-5-6	draft
+the while	adv	f47f1a018e32	その間に、同時に	model:claude-opus-5-6	draft
+arrive at	verb	6be517d76c63	到着する、着く	model:claude-opus-5-6	draft
+arrive at	verb	1f0234b073fb	達する、到達する	model:claude-opus-5-6	draft
+you all	pron	8f870711fbba	皆さん、あなたたち全員	model:claude-opus-5-6	draft
+you all	pron	408347fd9ce6	あなた、あんたたち	model:claude-opus-5-6	draft
+God forbid	intj	b25899e4fed7	そんなことがあっては困るが、縁起でもないが	model:claude-opus-5-6	draft
+hand on	verb	76fc1190aea3	引き継ぐ、譲り渡す、伝える	model:claude-opus-5-6	draft
+part company	verb	f2767042dfa3	袂を分かつ、関係を絶つ	model:claude-opus-5-6	draft
+part company	verb	78ccad7d2e37	別れる、離れる	model:claude-opus-5-6	draft
+fold up	verb	adf2eb8d7464	折り畳む、畳む	model:claude-opus-5-6	draft
+fold up	verb	49c7c528cdef	屈する、音を上げる	model:claude-opus-5-6	draft
+fold up	verb	263a7ef2d3bc	店を畳む、廃業する	model:claude-opus-5-6	draft
+fold up	verb	2eb90eb6debd	引き払う、テントを畳んで移動する	model:claude-opus-5-6	draft
+at your service	prep_phrase	8f3d47763306	どうぞお見知りおきを、以後お見知りおきください	model:claude-opus-5-6	draft
+at your service	prep_phrase	65df05fb876b	ご自由にお使いください、お役に立ちます	model:claude-opus-5-6	draft
+God bless	intj	96ba06ea9512	神のご加護を、お元気で	model:claude-opus-5-6	draft
+pass out	verb	69dc49b1a2ab	気絶する、失神する	model:claude-opus-5-6	draft
+pass out	verb	0fead74b5636	酔いつぶれる、寝落ちする	model:claude-opus-5-6	draft
+pass out	verb	4acecba0bf8f	配る、配布する	model:claude-opus-5-6	draft
+pass out	verb	75eed49e68fb	訓練を終える、訓練学校を卒業する	model:claude-opus-5-6	draft
+pass out	verb	991f8a983346	熟達する、一人前になる	model:claude-opus-5-6	draft
+pass out	verb	8b21dc88e7bd	大学を卒業する	model:claude-opus-5-6	draft
+pass out	verb	577a2e449b10	全員パスで終える	model:claude-opus-5-6	draft
+pass out	verb	d0328b6e8d38	外へ出る、通り抜けて出る	model:claude-opus-5-6	draft
+in silence	prep_phrase	4f1d37130f7a	黙って、静かに	model:claude-opus-5-6	draft
+lost on	adj	7b72a5889e0f	理解されない、通じない	model:claude-opus-5-6	draft
+all standing	adv	71bf76312d20	急停止して、急に止まって	model:claude-opus-5-6	draft
+all standing	adv	5a7e190220d0	服を着たままで	model:claude-opus-5-6	draft
+wait around	verb	1cc701b4e5f8	ひたすら待つ、待ちぼうけを食う	model:claude-opus-5-6	draft
+take care of yourself	intj	5b4f47caebea	お大事に、お体に気をつけて	model:claude-opus-5-6	draft
+slip down	verb	3e0934e84153	すいすい飲める、飲みやすい	model:claude-opus-5-6	draft
+you wish	phrase	da32cb8a3e8b	夢でも見てろ、そうだといいね	model:claude-opus-5-6	draft
+no chance	intj	95f16837d719	とんでもない、絶対に無理	model:claude-opus-5-6	draft
+rein in	verb	83876589d8da	手綱を引く、手綱を締める	model:claude-opus-5-6	draft
+rein in	verb	acb2b448ea46	抑える、抑制する	model:claude-opus-5-6	draft
+at the bottom of	prep	f2c174ef31f4	〜の黒幕で、〜の根本原因で	model:claude-opus-5-6	draft
+and shit	phrase	2bd9d48922f4	とかなんとか、とかそんなの	model:claude-opus-5-6	draft
+sheet of paper	noun	0a930c0c426f	一枚の紙、用紙一枚	model:claude-opus-5-6	draft
+hold it	verb	7c8f11f287fe	待て、ちょっと待った	model:claude-opus-5-6	draft
+hold it	verb	ccc1c8c6d86b	我慢する、こらえる	model:claude-opus-5-6	draft
+hold it	verb	2b92a6fc8764	それを持つ、それを押さえる	model:claude-opus-5-6	draft
+throw in	verb	aded089a85f0	投げ入れる、投げ込む	model:claude-opus-5-6	draft
+throw in	verb	c90a9e84e7d2	おまけに付ける	model:claude-opus-5-6	draft
+throw in	verb	7aca1e28e86f	計算に入れる、含める	model:claude-opus-5-6	draft
+throw in	verb	bb60b2eab966	やめる、降参する	model:claude-opus-5-6	draft
+at the risk of	prep	a4f48dd7f7f6	〜を承知で、〜の危険を冒して	model:claude-opus-5-6	draft
+bound to	phrase	3acf3f442fcc	きっと〜する、〜するに決まっている	model:claude-opus-5-6	draft
+force of habit	noun	f81c80113a6c	習慣の力、いつもの癖	model:claude-opus-5-6	draft
+light up	verb	1ad3c252f07c	照らす、明るくする	model:claude-opus-5-6	draft
+light up	verb	9cb8b123b00f	光る、点灯する	model:claude-opus-5-6	draft
+light up	verb	697ab7ca148d	明るくなる、輝く、活気づく	model:claude-opus-5-6	draft
+light up	verb	75195a53358c	火をつける、点火する	model:claude-opus-5-6	draft
+light up	verb	01495071abb7	たばこに火をつける、一服する	model:claude-opus-5-6	draft
+light up	verb	831bd2ec2033	たばこの火をつけてやる	model:claude-opus-5-6	draft
+light up	verb	103c6da6b6cb	喜ばせる、うれしくさせる	model:claude-opus-5-6	draft
+light up	verb	e3c42fc67270	目覚めさせる、興味を持たせる	model:claude-opus-5-6	draft
+light up	verb	259f418aa4ba	一斉射撃を浴びせる、集中砲火を浴びせる	model:claude-opus-5-6	draft
+light up	verb	01369611b9b3	スタンガンで撃つ	model:claude-opus-5-6	draft
+light up	verb	621639952d65	パトカーのサイレンを鳴らす	model:claude-opus-5-6	draft
+light up	verb	ae5a3927133b	緩める、繰り出す	model:claude-opus-5-6	draft
+for myself	prep_phrase	3ac01377170c	私としては、自分としては	model:claude-opus-5-6	draft
+as such	prep_phrase	7fd99105319e	それ相応に、そのように	model:claude-opus-5-6	draft
+as such	prep_phrase	f5f0a4a2123d	厳密な意味での、いわゆる	model:claude-opus-5-6	draft
+as such	prep_phrase	660fc8c44420	それ自体、それ自体としては	model:claude-opus-5-6	draft
+as such	prep_phrase	652df9b6f7bd	従って、そういうわけで	model:claude-opus-5-6	draft
+suggest itself	verb	a99966369116	思い浮かぶ、頭に浮かぶ	model:claude-opus-5-6	draft
+good God	intj	ea5c5fd7055c	なんてことだ、何ということだ	model:claude-opus-5-6	draft
+in doubt	adj	5c9770e19dbe	不確かな、疑わしい	model:claude-opus-5-6	draft
+for a change	prep_phrase	e33810da5441	たまには、気分を変えて	model:claude-opus-5-6	draft
+A game	noun	6910c278a3e8	最高の実力、最高の調子	model:claude-opus-5-6	draft
+cut out	verb	be569cbee3d0	切り抜く、切り取る	model:claude-opus-5-6	draft
+cut out	verb	d3db8f876dca	やめる、断つ	model:claude-opus-5-6	draft
+cut out	verb	4a9e08b6e0a9	省く、取り除く	model:claude-opus-5-6	draft
+cut out	verb	f6e6103a581d	追い落とす、取って代わる	model:claude-opus-5-6	draft
+cut out	verb	06f920a53477	群れから引き離す	model:claude-opus-5-6	draft
+cut out	verb	e5b71626931a	急に止まる、途切れる	model:claude-opus-5-6	draft
+cut out	verb	e5712f263674	急に立ち去る、さっさと帰る	model:claude-opus-5-6	draft
+cut out	verb	5bc160202b24	用意する、手配する	model:claude-opus-5-6	draft
+cut out	verb	e71dc9c9855b	途中で奪う、阻止する	model:claude-opus-5-6	draft
+cut out	verb	5c1190d68099	港から船を奪い出す	model:claude-opus-5-6	draft
+cut out	verb	07eff62022f9	服役して罰金を帳消しにする	model:claude-opus-5-6	draft
+cut out	verb	27e9c5c6fec7	使う、使い果たす	model:claude-opus-5-6	draft
+cut out	adj	8973b01458a4	向いている、適した	model:claude-opus-5-6	draft
+carry the day	verb	a1e313ce5647	勝利を収める、成功を収める	model:claude-opus-5-6	draft
+come out in	verb	f81c5688c571	発疹などができる、〜が体に出る	model:claude-opus-5-6	draft
+come before	verb	6aa3a098b237	前に出る、出頭する	model:claude-opus-5-6	draft
+come before	verb	a6366f9895b4	〜より優先する、〜より大切である	model:claude-opus-5-6	draft
+come before	verb	8d872f21356e	〜に付される、審議される	model:claude-opus-5-6	draft
+come before	verb	7565f179f107	〜の前に来る、〜に先立つ	model:claude-opus-5-6	draft
+lead up to	verb	1cf0e459e796	〜を引き起こす、〜につながる	model:claude-opus-5-6	draft
+lead up to	verb	54d3f7a4572d	〜に先立つ、〜までに至る	model:claude-opus-5-6	draft
+lead up to	verb	f48e31314764	〜へ通じる、〜へ続く	model:claude-opus-5-6	draft
+tell of	verb	9168109cbb58	〜について話す、語る	model:claude-opus-5-6	draft
+live together	verb	9ef4092c81a9	一緒に住む、共に暮らす	model:claude-opus-5-6	draft
+live together	verb	b0722e4cd483	同棲する	model:claude-opus-5-6	draft
+moved in	adj	026040ad3dc3	引っ越しが済んだ、新居に落ち着いた	model:claude-opus-5-6	draft
+break off	verb	bc07ce480ff4	折り取る、もぎ取る	model:claude-opus-5-6	draft
+break off	verb	54fc18429f5c	折れて取れる、もげる	model:claude-opus-5-6	draft
+break off	verb	9c214a92d16a	急にやめる、打ち切る、絶つ	model:claude-opus-5-6	draft
+break off	verb	f01629578b81	急に終わる、中断する	model:claude-opus-5-6	draft
+break off	verb	ef2af8870d1b	ブレイクショットを打つ	model:claude-opus-5-6	draft
+break off	verb	22d15bbdc920	分けてやる、分け前をやる	model:claude-opus-5-6	draft
+mutual consent	noun	5a087ed0a42d	合意退職、合意解約	model:claude-opus-5-6	draft
+mutual consent	noun	bca7858ac4ab	相互の合意、双方の同意	model:claude-opus-5-6	draft
+in evidence	prep_phrase	3bd2bd9a7afb	はっきり見えて、目立って	model:claude-opus-5-6	draft
+in evidence	prep_phrase	617603fba5d7	証拠として採用されて	model:claude-opus-5-6	draft
+front room	noun	0462e23fe136	表の部屋、玄関寄りの部屋	model:claude-opus-5-6	draft
+front room	noun	a2aebaab2357	玄関の間、控えの間	model:claude-opus-5-6	draft
+front room	noun	d2de6cd793eb	応接間、客間	model:claude-opus-5-6	draft
+sitting room	noun	3e576ddeffb9	居間、リビングルーム	model:claude-opus-5-6	draft
+lock on	verb	a48466b87c77	ロックオンする、自動追尾する	model:claude-opus-5-6	draft
+lock on	verb	398a501f2b6e	〜にロックオンさせる	model:claude-opus-5-6	draft
+lock on	verb	2845cd9c0242	体を固定して抗議する	model:claude-opus-5-6	draft
+on the inside	prep_phrase	10725241aada	内側で、心の中で、内心	model:claude-opus-5-6	draft
+full bloom	adj	ada1d4fcdbb3	満開の、咲き誇る	model:claude-opus-5-6	draft
+full bloom	adj	e1c5d39a6c24	花開いた、絶頂の	model:claude-opus-5-6	draft
+come by	verb	530f12eedb20	手に入れる、偶然入手する	model:claude-opus-5-6	draft
+come by	verb	a82a3bb446b1	立ち寄る、通りかかる	model:claude-opus-5-6	draft
+come by	intj	7d116257a2c7	時計回りに回れ	model:claude-opus-5-6	draft
+climb up	verb	8e04aa51d801	徐々に上がる、上昇する	model:claude-opus-5-6	draft
+climb up	verb	e7cdff4c8754	登る、よじ登る	model:claude-opus-5-6	draft
+dead man	noun	573b163466cd	デッドマン装置	model:claude-opus-5-6	draft
+dead man	noun	942a99be31fc	空の酒瓶、空き瓶	model:claude-opus-5-6	draft
+hit upon	verb	45519ed9abd0	触れる、取り上げる	model:claude-opus-5-6	draft
+hit upon	verb	d92f1768d25e	思いつく、考えつく	model:claude-opus-5-6	draft
+line of least resistance	noun	1439a69e45e6	最も抵抗の少ない道、最も楽な道	model:claude-opus-5-6	draft
+six o'clock	noun	4ff6bcb62afb	午後六時、夕方六時	model:claude-opus-5-6	draft
+six o'clock	noun	1b6e2d73c3e3	六時の方向、真後ろ、真下	model:claude-opus-5-6	draft
+six o'clock	noun	a7c75b2c5621	シックス・オクロック	model:claude-opus-5-6	draft
+six o'clock	adj	c95d596d5462	寸胴の、凹凸のない体つきの	model:claude-opus-5-6	draft
+to the house	adv	bf115746a57b	家へ、うちに	model:claude-opus-5-6	draft
+plain clothes	noun	18a9787fa6e2	私服、平服	model:claude-opus-5-6	draft
+pick it up	verb	74cee8947b1b	急ぐ、ペースを上げる	model:claude-opus-5-6	draft
+side whiskers	noun	5034fe2fd6a9	もみあげ、頬ひげ	model:claude-opus-5-6	draft
+if it isn't	phrase	a91a2ed9d8a8	これはこれは、誰かと思えば	model:claude-opus-5-6	draft
+at the corner	prep_phrase	a6633a678b05	近くで、すぐそこで	model:claude-opus-5-6	draft
+my foot	intj	f561de2f3ed9	まさか、ばかばかしい	model:claude-opus-5-6	draft
+my foot	intj	5e060da71eb6	私の足	model:claude-opus-5-6	draft
+come alive	verb	bd927e8adee4	活気づく、生き生きしてくる	model:claude-opus-5-6	draft
+lay in	verb	f796fe5c700b	蓄える、買いだめする	model:claude-opus-5-6	draft
+lay in	verb	6937c7c5d4dc	下塗りする、大まかに描き込む	model:claude-opus-5-6	draft
+lay in	verb	c390ec4a5cb9	作業を免除して監房に残す	model:claude-opus-5-6	draft
+lie in	verb	438629b4402b	朝寝坊する、遅くまで寝ている	model:claude-opus-5-6	draft
+no joke	phrase	9082439de3cb	冗談抜きで、本当に	model:claude-opus-5-6	draft
+no joke	noun	fe38a43551ac	笑い事ではないこと	model:claude-opus-5-6	draft
+no joke	noun	9a5ea32d9474	容易でないこと、大変なこと	model:claude-opus-5-6	draft
+tall man	noun	0260c3b72c3a	中指、お兄さん指	model:claude-opus-5-6	draft
+on end	prep_phrase	257d45808e30	続けて、ぶっ通しで	model:claude-opus-5-6	draft
+on end	prep_phrase	f4c3741efe2b	直立して、縦に	model:claude-opus-5-6	draft
+my dear fellow	noun	fd1c74690706	ねえ君、わが友よ	model:claude-opus-5-6	draft
+my dear fellow	noun	0c471260eff3	気の毒に、かわいそうに	model:claude-opus-5-6	draft
+ask for	verb	6d9aaed6cf9d	求める、頼む、注文する	model:claude-opus-5-6	draft
+ask for	verb	cdf71a011815	自ら招く、招く	model:claude-opus-5-6	draft
+work in	verb	5d62e7ec4eff	都合をつけて入れる、割り込ませる	model:claude-opus-5-6	draft
+work in	verb	82f31579c7b1	合間に器具を使わせてもらう	model:claude-opus-5-6	draft
+work in	verb	c96220e2f745	混ぜ込む、練り込む	model:claude-opus-5-6	draft
+old days	noun	47e964cc5fa4	昔、往時	model:claude-opus-5-6	draft
+at bay	prep_phrase	c5d479900dd0	寄せつけずに、食い止めて	model:claude-opus-5-6	draft
+at bay	prep_phrase	6a0430d44920	追い詰められて、窮地に立って	model:claude-opus-5-6	draft
+at bay	prep_phrase	24de1734d0e7	四つ足で立つ横向きの	model:claude-opus-5-6	draft
+long arms	noun	87b3c5f198c7	手癖の悪い人、盗み癖のある人	model:claude-opus-5-6	draft
+long arm	noun	a46e88ad1d82	マジックハンド、リーチャー	model:claude-opus-5-6	draft
+long arm	noun	181e02cfd7f1	遠くまで及ぶ力、影響力	model:claude-opus-5-6	draft
+long arm	noun	faacf7ab9a49	長銃、小銃	model:claude-opus-5-6	draft
+long arm	noun	9196d6916364	ロングアームミシン	model:claude-opus-5-6	draft
+slip through	verb	023e2a2d2dfe	すり抜ける、くぐり抜ける	model:claude-opus-5-6	draft
+slip through	verb	3e5cf38528f9	ぎりぎり合格する、辛うじて成功する	model:claude-opus-5-6	draft
+come about	verb	7a3eb1a26e8a	起こる、生じる	model:claude-opus-5-6	draft
+come about	verb	a85119c18c9f	上手回しをする、タッキングする	model:claude-opus-5-6	draft
+come about	verb	4b225e34e602	変わる、転じる	model:claude-opus-5-6	draft
+take liberties	verb	c796948c4e68	勝手なことをする、独断で行う	model:claude-opus-5-6	draft
+take liberties	verb	7b1c2e3e7735	なれなれしくする、無礼を働く	model:claude-opus-5-6	draft
+all out	adj	5700da5c26a5	売り切れの、品切れの	model:claude-opus-5-6	draft
+all out	adj	e96e933528c0	オールアウトの、全員アウトの	model:claude-opus-5-6	draft
+all out	adv	ef6461dca13e	全力で、総力を挙げて	model:claude-opus-5-6	draft
+all out	adv	a325fb9d1aa2	がむしゃらに、危険を顧みず	model:claude-opus-5-6	draft
+all out	adv	7e1a5f0c92af	全く、断然	model:claude-opus-5-6	draft
+in store	prep_phrase	a720a463f512	待ち受けて、控えて	model:claude-opus-5-6	draft
+in store	prep_phrase	1ebab83e22c6	店内で、店舗で	model:claude-opus-5-6	draft
+take long	verb	db76d7f22b16	時間がかかる、長くかかる	model:claude-opus-5-6	draft
+I don't think	intj	278824aec881	なんてね、とんでもない	model:claude-opus-5-6	draft
+look in	verb	9bc291fef65d	ちょっと立ち寄る、顔を出す	model:claude-opus-5-6	draft
+look in	noun	97d52d881c1e	関与する機会、勝ち目	model:claude-opus-5-6	draft
+come over	verb	bca9625a9d7e	襲う、取りつく	model:claude-opus-5-6	draft
+come over	verb	8002e56a4082	〜のように見える、急に〜になる	model:claude-opus-5-6	draft
+come over	verb	e7ec8e29c4d1	やって来る、訪ねて来る、寝返る	model:claude-opus-5-6	draft
+come over	verb	00dfdc1c0c7d	だます、出し抜く	model:claude-opus-5-6	draft
+two o'clock	noun	732063063422	午後二時	model:claude-opus-5-6	draft
+two o'clock	noun	d22b9014038b	二時の方向、右斜め前方	model:claude-opus-5-6	draft
+show in	verb	0604d5d99979	案内して通す、招き入れる	model:claude-opus-5-6	draft
+piece of work	noun	ded412c4f819	作品、製作物	model:claude-opus-5-6	draft
+piece of work	noun	0585dab34e23	厄介な人、嫌なやつ	model:claude-opus-5-6	draft
+street lamp	noun	7ecc473f891a	街灯、街路灯	model:claude-opus-5-6	draft
+hunt down	verb	961dfe7e154a	追い詰めて捕らえる、狩り立てる	model:claude-opus-5-6	draft
+hunt down	verb	8aa8e45d0d6a	迫害して滅ぼす、根絶やしにする	model:claude-opus-5-6	draft
+hunt down	verb	ccdec4c203af	やっと探し出す、探し当てる	model:claude-opus-5-6	draft
+in the dark	prep_phrase	15aeaf6d0c1f	何も知らされずに	model:claude-opus-5-6	draft
+in the dark	prep_phrase	e12779408161	手札を見ずに	model:claude-opus-5-6	draft
+in the dark	prep_phrase	4baa871326ea	暗闇で、暗がりで	model:claude-opus-5-6	draft
+break through	verb	4ed25ae92d4d	人気が出る、ブレイクする	model:claude-opus-5-6	draft
+break through	verb	1d9f725d926d	守りを突破する	model:claude-opus-5-6	draft
+break through	verb	fe77bd258ca7	突破する、打ち破る	model:claude-opus-5-6	draft
+break through	verb	07bd1beeac33	幻覚状態に突入する	model:claude-opus-5-6	draft
+break through	verb	b16e276fb66d	突き破る、破って通る	model:claude-opus-5-6	draft
+bound for	adv	a0e72e12f264	〜行きの、〜へ向かって	model:claude-opus-5-6	draft
+step out	verb	5f62cc1bf61b	外へ出る、ちょっと出かける	model:claude-opus-5-6	draft
+step out	verb	2dd345efcf1b	交際する、付き合う	model:claude-opus-5-6	draft
+step out	verb	a11243a38b94	歩幅を広げる、大股で歩く	model:claude-opus-5-6	draft
+step out	verb	897ad85f7e80	急げ、さっさとしろ	model:claude-opus-5-6	draft
+hang in	verb	191a76bdc14d	頑張り通す、持ちこたえる	model:claude-opus-5-6	draft
+close round	verb	433a40a9b5bb	取り囲む、輪になって囲む	model:claude-opus-5-6	draft
+only just	adv	39ccaf210986	たった今、ついさっき	model:claude-opus-5-6	draft
+only just	adv	a36ef66edbc4	かろうじて、やっとのことで	model:claude-opus-5-6	draft
+take away	verb	64ab367de519	片付ける、持ち去る	model:claude-opus-5-6	draft
+take away	verb	2f0d2571215f	取り上げる、奪う	model:claude-opus-5-6	draft
+take away	verb	83cf690f7219	連れ去る、命を奪う	model:claude-opus-5-6	draft
+take away	verb	d5921e202c46	引く、減らす	model:claude-opus-5-6	draft
+take away	verb	9e2a223cf4c8	印象を受ける、心に留める	model:claude-opus-5-6	draft
+take away	verb	740a082b10e6	連行する、連れて行く	model:claude-opus-5-6	draft
+take away	verb	3c7abd1cead6	引き離す、遠ざける	model:claude-opus-5-6	draft
+take away	prep	a0ea2240216e	引く	model:claude-opus-5-6	draft
+fall upon	verb	ada85f8cfd49	遭う、陥る、見舞われる	model:claude-opus-5-6	draft
+fall upon	verb	262493c89fce	〜に当たる	model:claude-opus-5-6	draft
+fall upon	verb	631167b311b0	襲う、急襲する	model:claude-opus-5-6	draft
+fall upon	verb	5f81853bdd82	偶然見つける、行き当たる	model:claude-opus-5-6	draft
+burn in	verb	4f47df75b502	焼けて食い込む	model:claude-opus-5-6	draft
+burn in	verb	0841a73fb1ee	焼き付ける	model:claude-opus-5-6	draft
+burn in	verb	39e12ea840ad	焼き付ける、刻み込む	model:claude-opus-5-6	draft
+burn in	verb	516d0851e556	エージングする、バーンイン試験をする	model:claude-opus-5-6	draft
+make sure	verb	ab68ec54d1f4	必ず〜するようにする、確実にする	model:claude-opus-5-6	draft
+make sure	verb	5801a7665b79	確かめる、確認する	model:claude-opus-5-6	draft
+bust in	verb	a936fd24382e	乱入する、押し入る	model:claude-opus-5-6	draft
+certain person	noun	f9f673d067a0	特定の者、対象該当者	model:claude-opus-5-6	draft
+certain person	noun	524a242bc7a7	ある人、某氏	model:claude-opus-5-6	draft
+by trade	prep_phrase	08e9b4c32d25	本業は、職業は	model:claude-opus-5-6	draft
+stand together	verb	3186644c9276	団結する、結束する	model:claude-opus-5-6	draft
+up and down	adv	47e54ab838dc	上下に、上がったり下がったり	model:claude-opus-5-6	draft
+up and down	adv	955c2c28fec7	行ったり来たり、あちこち	model:claude-opus-5-6	draft
+up and down	adv	a1d5cccaf555	きっぱりと、断固として	model:claude-opus-5-6	draft
+up and down	adv	efd6764a52be	至る所で、あちこちで	model:claude-opus-5-6	draft
+up and down	adj	6e7edb93a7c9	垂直の、立ち錨の	model:claude-opus-5-6	draft
+up and down	adj	33691fd43caf	率直な、正真正銘の	model:claude-opus-5-6	draft
+up and down	adj	702edebfd2e7	二階建ての	model:claude-opus-5-6	draft
+screen in	verb	2dffcf74e87e	網戸で囲う、網戸を取り付ける	model:claude-opus-5-6	draft
+black figure	noun	9755f9a58c88	黒絵、黒絵式	model:claude-opus-5-6	draft
+the finger	noun	bc94e9290d61	中指を立てる仕草	model:claude-opus-5-6	draft
+the fingers	noun	ff4d8e1d8350	裏ピース、逆ピースサイン	model:claude-opus-5-6	draft
+back against the wall	noun	c5d12e4844e0	窮地、背水の陣	model:claude-opus-5-6	draft
+open door	noun	c314dbb371dd	自由な出入り、門戸開放	model:claude-opus-5-6	draft
+open door	noun	35b64f428571	門戸開放政策、門戸開放	model:claude-opus-5-6	draft
+open door	adj	4ef5c6a1ceb6	門戸開放の、誰でも入れる	model:claude-opus-5-6	draft
+stand for	verb	f49ec3f4e100	〜を表す、〜の略である	model:claude-opus-5-6	draft
+stand for	verb	dc55c23adc14	支持する、主張する	model:claude-opus-5-6	draft
+stand for	verb	958a43dcf6c7	我慢する、許す	model:claude-opus-5-6	draft
+evening dress	noun	84f4277231d4	イブニングドレス	model:claude-opus-5-6	draft
+evening dress	noun	bc37930e06ee	夜会服、夜の正装	model:claude-opus-5-6	draft
+floor it	verb	f61fd57c9403	アクセルを目一杯踏む	model:claude-opus-5-6	draft
+floor it	verb	0cc9a145f9a1	全速力で進む、突っ走る	model:claude-opus-5-6	draft
+black man	noun	8751d80b5a70	黒人男性	model:claude-opus-5-6	draft
+black man	noun	57f04dadbf13	黒人、黒人全体	model:claude-opus-5-6	draft
+black man	noun	70101065a444	黒い男	model:claude-opus-5-6	draft
+man on	intj	e4736be278e1	後ろから来てるぞ、敵が来てるぞ	model:claude-opus-5-6	draft
+step up	verb	82fa73a425fa	強化する、増やす	model:claude-opus-5-6	draft
+step up	verb	4e648f984ccd	進んで引き受ける、名乗り出る	model:claude-opus-5-6	draft
+fix upon	verb	e7dfb07104d0	〜に決める、選び定める	model:claude-opus-5-6	draft
+keep on	verb	ec70e58acc12	続ける、〜し続ける	model:claude-opus-5-6	draft
+keep on	verb	9b143b304be6	くどくど言う、しつこく話す	model:claude-opus-5-6	draft
+keep on	verb	bef6ae68c203	引き続き雇う、留任させる	model:claude-opus-5-6	draft
+keep on	verb	8cdcb3fd672b	つけたままにする	model:claude-opus-5-6	draft
+lie above	verb	f255fe571d42	〜の上にある	model:claude-opus-5-6	draft
+in reserve	prep_phrase	0f5638338a00	予備の、取っておいて	model:claude-opus-5-6	draft
+merry men	noun	e1de9fa3511c	取り巻き、手下、子分	model:claude-opus-5-6	draft
+just because	adv	7a1bce749050	〜だからといって	model:claude-opus-5-6	draft
+just because	adv	1d7fe319acd1	〜というだけで	model:claude-opus-5-6	draft
+just because	adv	6c498dd1186f	なんとなく、別に理由はない	model:claude-opus-5-6	draft
+just cause	noun	ee071cd78428	正当事由、正当な解雇理由	model:claude-opus-5-6	draft
+broken window	noun	06fb95a7cea1	割れ窓、荒廃の兆し	model:claude-opus-5-6	draft
+book of reference	noun	9a338db529a1	参考図書、参考書	model:claude-opus-5-6	draft
+fellow citizen	noun	d272a47a18e6	同じ国の市民、同胞	model:claude-opus-5-6	draft
+to burn	adj	4d5050f42a75	有り余るほどの、たっぷりの	model:claude-opus-5-6	draft
+pipe rack	noun	8399c3ee1ebd	パイプラック、配管架台	model:claude-opus-5-6	draft
+I'm afraid	phrase	ae05a3218796	怖い、恐れている	model:claude-opus-5-6	draft
+I'm afraid	phrase	0dcecec70759	残念ながら、あいにくですが	model:claude-opus-5-6	draft
+up from	prep	d9b0815583f4	〜から増えて、〜より上がって	model:claude-opus-5-6	draft
+hand back	verb	6bf1997ce637	元に戻す、返却する	model:claude-opus-5-6	draft
+hand back	verb	fa49f537257a	返す、手渡しで返す	model:claude-opus-5-6	draft
+go wrong	verb	94fe7fc7fe3f	うまくいかない、失敗する	model:claude-opus-5-6	draft
+go wrong	verb	3cfd62205695	故障する、調子が狂う	model:claude-opus-5-6	draft
+go wrong	verb	9d8d44ea5318	道を踏み外す、ぐれる	model:claude-opus-5-6	draft
+too hot to hold	adj	667a28085b99	警察の目が厳しい	model:claude-opus-5-6	draft
+seek out	verb	bfa5d157d7a1	探し求める、捜し出す	model:claude-opus-5-6	draft
+put up the shutters	verb	f02afc1cd254	引き分け狙いで守りに徹する	model:claude-opus-5-6	draft
+put up the shutters	verb	ee7f0f51c4c1	店じまいする、閉店する、廃業する	model:claude-opus-5-6	draft
+for fear of	prep	dab356c9fc36	〜を恐れて、〜しないように	model:claude-opus-5-6	draft
+in the dock	prep_phrase	d0d5ccba410d	責められて、批判にさらされて	model:claude-opus-5-6	draft
+bring round	verb	82d74dac855d	持って来る、持参する	model:claude-opus-5-6	draft
+bring round	verb	cae155c67f45	意識を回復させる、蘇生させる	model:claude-opus-5-6	draft
+bring round	verb	72c11015e90d	説得する、考えを変えさせる	model:claude-opus-5-6	draft
+at fault	prep_phrase	87a976f838d7	責任がある、落ち度がある	model:claude-opus-5-6	draft
+at fault	prep_phrase	338f2b4931f6	臭跡を失って	model:claude-opus-5-6	draft
+push back	verb	0d8806effd5a	反論する、異議を唱える	model:claude-opus-5-6	draft
+push back	verb	9de80d155dac	延期する、先送りする	model:claude-opus-5-6	draft
+push back	verb	4241890f2399	強制送還する、追い返す	model:claude-opus-5-6	draft
+push back	verb	0c326b03f822	押し戻す、押し返す	model:claude-opus-5-6	draft
+out of work	prep_phrase	cc2e0555a386	失業中の、仕事のない	model:claude-opus-5-6	draft
+out of work	prep_phrase	160ae8c87d87	故障して、調子が悪い	model:claude-opus-5-6	draft
+in the field	prep_phrase	22bbb5bbfebd	戦場で、出征中で	model:claude-opus-5-6	draft
+in the field	prep_phrase	67bb3796f1c7	現場で、野外で	model:claude-opus-5-6	draft
+in the field	prep_phrase	9bd072843db0	実地で、現場で	model:claude-opus-5-6	draft
+in the field	prep_phrase	9021fdaca78b	野原で、畑で	model:claude-opus-5-6	draft
+beat on	verb	d95f5a09a1b5	くどくど話す、長々とまくし立てる	model:claude-opus-5-6	draft
+beat on	verb	1e62bdb7b778	たたく、攻撃材料にする	model:claude-opus-5-6	draft
+burst into	verb	c4b2c7137f96	急に〜し出す、突然〜する	model:claude-opus-5-6	draft
+me time	noun	5ba4a9ad065c	自分の時間、ひとり時間	model:claude-opus-5-6	draft
+lie upon	verb	9687ffffc875	〜の上に横たわる	model:claude-opus-5-6	draft
+at a glance	prep_phrase	78431dde83a4	一目で、ざっと見て	model:claude-opus-5-6	draft
+hand in	verb	6d6a0ee2b7b6	提出する、届ける	model:claude-opus-5-6	draft
+wash out	verb	33c248964efa	中を洗う、すすぐ	model:claude-opus-5-6	draft
+wash out	verb	19503b67b395	洗い落とす	model:claude-opus-5-6	draft
+wash out	verb	1df05e9c619b	洗って落ちる	model:claude-opus-5-6	draft
+wash out	verb	c9ce00719840	押し流す、浸食する	model:claude-opus-5-6	draft
+wash out	verb	15e68adfa02c	雨天中止にする、悪天候で中止にする	model:claude-opus-5-6	draft
+wash out	verb	ed5229385a1b	かき消す、見えなくする	model:claude-opus-5-6	draft
+wash out	verb	a8ef5f196935	曲がり角でスリップする、滑って転倒する	model:claude-opus-5-6	draft
+wash out	verb	79072967c58b	大失敗する、落伍する	model:claude-opus-5-6	draft
+carry on	verb	47f039ed10a1	続ける、これまでどおりやる	model:claude-opus-5-6	draft
+carry on	verb	d2904a2e95d3	続ける、営む	model:claude-opus-5-6	draft
+carry on	verb	d916c23b817f	頑張り続ける、やり抜く	model:claude-opus-5-6	draft
+carry on	verb	399837e42fe0	しゃべりまくる、まくし立てる	model:claude-opus-5-6	draft
+carry on	verb	6721f1c387ee	騒ぎ立てる、みっともなく振る舞う	model:claude-opus-5-6	draft
+carry on	verb	79a1ea901b11	浮気する、不倫する	model:claude-opus-5-6	draft
+carry on	verb	b4f6ae7a248a	機内に持ち込む	model:claude-opus-5-6	draft
+end of the road	noun	779edd971858	終わり、行き詰まり、最期	model:claude-opus-5-6	draft
+timber yard	noun	cd04ef0cdbf0	製材所、材木置き場	model:claude-opus-5-6	draft
+twelve o'clock	noun	b90bd0dfa244	正午、昼の十二時	model:claude-opus-5-6	draft
+twelve o'clock	noun	4c5ce6da01ba	十二時の方向、真正面、真上	model:claude-opus-5-6	draft
+go to press	verb	23e4e71dfc7f	印刷に回される、印刷に入る	model:claude-opus-5-6	draft
+mark as	verb	6f9bad4fa207	〜であることを示す、〜と思わせる	model:claude-opus-5-6	draft
+so as to	conj	bba4f7fcb7fa	〜するために、〜するように	model:claude-opus-5-6	draft
+so as	phrase	cb4f06a85a92	〜のように、〜する具合に	model:claude-opus-5-6	draft
+so as	phrase	1afd335880cc	〜するために、〜する目的で	model:claude-opus-5-6	draft
+so as	phrase	3612430bbcdb	〜しさえすれば、〜という条件で	model:claude-opus-5-6	draft
+put the case	verb	c8949cfcd04d	仮に〜とする、例に取る	model:claude-opus-5-6	draft
+none the less	adv	80acc6448857	少しも減らずに	model:claude-opus-5-6	draft
+three o'clock	noun	fa1e121cdb02	午後三時	model:claude-opus-5-6	draft
+three o'clock	noun	ade918f53b9f	三時の方向、右手	model:claude-opus-5-6	draft
+lay it on	verb	228bfc5f3dde	繰り返しほのめかす	model:claude-opus-5-6	draft
+lay it on	verb	af6eb8e164fc	ハイタッチであいさつする、手を打ち合わせる	model:claude-opus-5-6	draft
+lay it on	verb	ce417b2cdc8b	教える、語って聞かせる	model:claude-opus-5-6	draft
+this is it	phrase	1c472be6bc58	いよいよだ、ついにこの時が来た	model:claude-opus-5-6	draft
+this is it	phrase	e1e4a0dfb089	これまでだ、これで精一杯だ	model:claude-opus-5-6	draft
+title deed	noun	ca91957632d4	権利証、不動産権利証書	model:claude-opus-5-6	draft
+my boy	noun	52f35eed56ad	ねえ君、なあ君	model:claude-opus-5-6	draft
+stand to	verb	7b8bfd3e26e8	耐えられる、〜した方がいい	model:claude-opus-5-6	draft
+stand to	verb	323bbd5d5317	〜することになりそうである、〜する見込みである	model:claude-opus-5-6	draft
+cut through	verb	2c40fe5e79de	通って近道をする、突っ切る	model:claude-opus-5-6	draft
+cut through	verb	dd892e2238a9	手早く片付ける、省く	model:claude-opus-5-6	draft
+cut through	verb	f5593893206a	届く、伝わる	model:claude-opus-5-6	draft
+cut through	verb	f31ea2de3433	切り裂く、切断する	model:claude-opus-5-6	draft
+in between	adv	188d216efe7f	間に、合間に	model:claude-opus-5-6	draft
+in between	prep	ad4ca8eefc15	〜の間に	model:claude-opus-5-6	draft
+in between	prep	f0513ed42c55	〜の間の場所に	model:claude-opus-5-6	draft
+up on	adj	9010ad7a3283	〜に詳しい、〜に精通した	model:claude-opus-5-6	draft
+in drawing	prep_phrase	ec002e36ed00	正しく描かれて、デッサンが正確で	model:claude-opus-5-6	draft
+bear on	verb	ac722216e556	影響する、作用する	model:claude-opus-5-6	draft
+bear on	verb	f9fa6e53be50	〜に関係する、〜に関わる	model:claude-opus-5-6	draft
+bear on	verb	cc6464d67af4	圧迫する、重くのしかかる	model:claude-opus-5-6	draft
+death warrant	noun	8ef3535fa023	死刑執行令状、死刑執行命令書	model:claude-opus-5-6	draft
+death warrant	noun	cb89e9f01078	致命傷、とどめの一撃	model:claude-opus-5-6	draft
+if that	phrase	e2b3e32c283a	せいぜい、それ以下かも	model:claude-opus-5-6	draft
+for some reason	adv	a6e1a55ea73b	どういうわけか、なぜか	model:claude-opus-5-6	draft
+half a dozen	num	274dad558246	六つ、半ダース	model:claude-opus-5-6	draft
+half a dozen	num	7f8951572a6c	六	model:claude-opus-5-6	draft
+drop in	verb	8dd0e5ccde86	落とし入れる、中に落ちる	model:claude-opus-5-6	draft
+drop in	verb	6d3c28950640	ふらりと立ち寄る、突然訪ねる	model:claude-opus-5-6	draft
+drop in	verb	166b43abd1d1	前乗りする、ドロップインする	model:claude-opus-5-6	draft
+drop in	verb	85ce0e5bd833	落ち込む、陥没する	model:claude-opus-5-6	draft
+drop in	verb	2abd506d937a	載せる、組み込む	model:claude-opus-5-6	draft
+light upon	verb	d59fd1361dbd	偶然見つける、ふと思いつく	model:claude-opus-5-6	draft
+high hopes	noun	17a3d10c3dc0	大きな期待、強い期待	model:claude-opus-5-6	draft
+plunge into	verb	855afbfc86a1	飛び込む、突っ込む、没頭する	model:claude-opus-5-6	draft
+upon my soul	phrase	a8d6db62565c	これは驚いた、誓って	model:claude-opus-5-6	draft
+on the right track	prep_phrase	8bd3f2e041fb	正しい方向に進んで	model:claude-opus-5-6	draft
+my son	noun	e1ca27f96d76	お前さん、坊主	model:claude-opus-5-6	draft
+to God	prep_phrase	d6f87d25ab68	心から、切に	model:claude-opus-5-6	draft
+God in heaven	intj	e759b75088a2	なんてことだ、ああ神様	model:claude-opus-5-6	draft
+get at	verb	29b97d587803	手に入れる、手が届く	model:claude-opus-5-6	draft
+get at	verb	0ab2ccaff9e1	突き止める、明らかにする	model:claude-opus-5-6	draft
+get at	verb	ff9cf8ecdf55	言おうとする、ほのめかす	model:claude-opus-5-6	draft
+get at	verb	169619044d0c	責め立てる、いじめる	model:claude-opus-5-6	draft
+get at	verb	67a43df472bd	買収する、脅して抱き込む	model:claude-opus-5-6	draft
+get at	verb	451aad655cb8	取りかかる、着手する	model:claude-opus-5-6	draft
+get at	verb	ea051f37e678	連絡する	model:claude-opus-5-6	draft
+get at	verb	ec7d3e75af76	からかう、冷やかす	model:claude-opus-5-6	draft
+here's to	phrase	fa1c9684f394	〜に乾杯	model:claude-opus-5-6	draft
+leave be	verb	ad7dd38dabf6	そっとしておく、放っておく	model:claude-opus-5-6	draft
+look into	verb	5154eb51f9e9	調べる、検討する	model:claude-opus-5-6	draft
+look into	verb	9dbd1a8ac7c4	のぞき込む、中を見る	model:claude-opus-5-6	draft
+hard as iron	adj	c006e32c8f5b	鉄のように硬い、非常に硬い	model:claude-opus-5-6	draft
+some body	pron	531279bd4757	ある体、何らかの体	model:claude-opus-5-6	draft
+fit in	verb	15c38df61ac7	収まる、入る	model:claude-opus-5-6	draft
+fit in	verb	03a41420c7e6	役割を割り当てる、配置する	model:claude-opus-5-6	draft
+fit in	verb	a173de254782	予定に入れる、時間を割く	model:claude-opus-5-6	draft
+fit in	verb	d90b6405938f	溶け込む、なじむ	model:claude-opus-5-6	draft
+fit in	verb	f3bf7aa45859	合う、適合する	model:claude-opus-5-6	draft
+fit in	verb	51df77b2c138	一致する、つじつまが合う	model:claude-opus-5-6	draft
+on the carpet	prep_phrase	78fd2cf4644a	検討中で、審議中で	model:claude-opus-5-6	draft
+on the carpet	prep_phrase	d728e65dacfb	叱られて、大目玉を食って	model:claude-opus-5-6	draft
+pile up	verb	9e1a0535b968	積み重ねる、積み上げる	model:claude-opus-5-6	draft
+pile up	verb	4da01f5f05cc	たまる、山積する	model:claude-opus-5-6	draft
+pile up	verb	3fb8a78d7a59	玉突き事故を起こす、衝突する	model:claude-opus-5-6	draft
+leave on	verb	621035bf2c0d	つけたままにする	model:claude-opus-5-6	draft
+leave on the table	verb	eba0a5701e46	受け入れずに残す、見送る	model:claude-opus-5-6	draft
+leave on the table	verb	fae422060e0a	逃す、生かし損ねる	model:claude-opus-5-6	draft
+go far	verb	f1c489f1677f	成功する、出世する	model:claude-opus-5-6	draft
+go far	verb	7d8d2c4e5a13	使いでがある、足しになる	model:claude-opus-5-6	draft
+have a hand in	verb	e97a3227bb69	関与する、一枚かむ	model:claude-opus-5-6	draft
+at the bank	prep_phrase	db545e61fb66	銀行で、銀行に	model:claude-opus-5-6	draft
+for Scotland	prep_phrase	95a32bfca747	思う存分、延々と	model:claude-opus-5-6	draft
+for Scotland	prep_phrase	790b53be1df9	スコットランドのために	model:claude-opus-5-6	draft
+as follows	adv	572ba7cf5eca	次のとおり、以下のように	model:claude-opus-5-6	draft
+moral support	noun	c4ba53ce0471	精神的な支え、精神的支援	model:claude-opus-5-6	draft
+who would have thought it	phrase	be7cc16a1d09	まさかそんなことが、誰が思っただろう	model:claude-opus-5-6	draft
+wall in	verb	c3e204cccffd	壁で囲う、塀で囲む	model:claude-opus-5-6	draft
+on guard	adj	ccb8d58d2978	構えの姿勢の、アンガルドの	model:claude-opus-5-6	draft
+on guard	adj	eafc5a551d9f	警戒している、用心深い	model:claude-opus-5-6	draft
+on guard	adj	6518c1c1ab57	緊急周波数で送信中の	model:claude-opus-5-6	draft
+in the bedroom	prep_phrase	03408c2ff899	夜の生活で、性生活で	model:claude-opus-5-6	draft
+I don't know	intj	68b4d8b356c9	わかりません、さあ	model:claude-opus-5-6	draft
+I don't know	intj	9a69675b3fbd	そうだなあ、何というか	model:claude-opus-5-6	draft
+I don't know	intj	cc48da183ae6	まったくもう、やれやれ	model:claude-opus-5-6	draft
+I don't know	intj	4a2acd0c0ce0	私は知らない	model:claude-opus-5-6	draft
+that's enough	intj	a88d04db8c90	もうやめなさい、いい加減にしなさい	model:claude-opus-5-6	draft
+that's enough	intj	baa6dd7d717a	それで十分です、もう結構です	model:claude-opus-5-6	draft
+all up with	prep	003cbb8facd7	〜はもうおしまいで、〜は万事休すで	model:claude-opus-5-6	draft
+fact is	adv	899d102a1685	実は、本当のところ	model:claude-opus-5-6	draft
+what is it	intj	3133e0b97c2d	何、どうしたの、何の用	model:claude-opus-5-6	draft
+what is it	intj	a9af3fb15fa1	どうしたの、何があったの	model:claude-opus-5-6	draft
+round in	verb	e7e85fcda26f	たぐり込む、引き締める	model:claude-opus-5-6	draft
+round in	verb	9beb9734ad9b	駆り集める	model:claude-opus-5-6	draft
+in a walk	adv	f3f5ebc9968c	楽々と、楽勝で	model:claude-opus-5-6	draft
+walk around	verb	3da681c3db06	歩き回る、ぶらつく	model:claude-opus-5-6	draft
+I can't	intj	fc08f1b29196	もう無理、もうだめ	model:claude-opus-5-6	draft
+I can't	intj	b355041ffb4e	できない、無理です	model:claude-opus-5-6	draft
+within call	prep_phrase	7afc76ab4afd	呼べば聞こえる所に	model:claude-opus-5-6	draft
+body man	noun	351fddfc274f	付き人、男性秘書	model:claude-opus-5-6	draft
+body man	noun	971c0ea85d95	板金工、車体修理工	model:claude-opus-5-6	draft
+your man	pron	5b2ede71c071	あなたの男、君の部下	model:claude-opus-5-6	draft
+your man	pron	ee3dcd82b6b4	あの男、例の男	model:claude-opus-5-6	draft
+your man	noun	7c8d8fa95441	うってつけの人、頼れる人	model:claude-opus-5-6	draft
+you man	pron	263e6b33104a	お前ら、君たち	model:claude-opus-5-6	draft
+I ask you	phrase	91a19d032a48	あきれたね、まったくどうなってるんだ	model:claude-opus-5-6	draft
+I ask you	phrase	45994b7d2ab6	あなたに尋ねる	model:claude-opus-5-6	draft
+join in	verb	18cf013121de	参加する、加わる	model:claude-opus-5-6	draft
+now then	intj	02a355901305	さて、ところで	model:claude-opus-5-6	draft
+now then	intj	274623bfd265	これこれ、こらこら	model:claude-opus-5-6	draft
+now then	intj	ba4c6c94c435	やあ、よう	model:claude-opus-5-6	draft
+die away	verb	be828ecf6b0f	少しずつ死んでいく、死に絶える	model:claude-opus-5-6	draft
+die away	verb	287166094e78	次第に消える、弱まる	model:claude-opus-5-6	draft
+open out	verb	9d6a1755b2ef	広げる、広がる、開く	model:claude-opus-5-6	draft
+open out	verb	774dc7e5fc64	開放する、門戸を広げる	model:claude-opus-5-6	draft
+open out	verb	8ea29bf76b04	スロットルを開ける、アクセルを踏む	model:claude-opus-5-6	draft
+that will do	phrase	98bcac67760d	それで結構、それで十分	model:claude-opus-5-6	draft
+that will do	phrase	1c763f9ad39f	そこまで、もうやめなさい	model:claude-opus-5-6	draft
+shrink back	verb	9b882b3a6f08	しりごみする、ひるむ	model:claude-opus-5-6	draft
+do no harm	verb	28d3d56840d2	害を与えない、危害を加えない	model:claude-opus-5-6	draft
+I don't mind	phrase	a2d2d579fce8	どちらでも構いません、何でもいいよ	model:claude-opus-5-6	draft
+let us see	phrase	325e7ac588a7	見てみよう、見せてください	model:claude-opus-5-6	draft
+run across	verb	f81e2428b3a9	走って渡る、駆けて横切る	model:claude-opus-5-6	draft
+run across	verb	75a283a382f2	偶然見つける、ばったり出会う	model:claude-opus-5-6	draft
+together with	prep	d0498706d347	〜と一緒に、〜とともに	model:claude-opus-5-6	draft
+fix up	verb	c332ce1d73ec	〜に用意してやる、〜に都合する	model:claude-opus-5-6	draft
+fix up	verb	7fb567a4af62	〜にデートの相手を紹介する、〜の仲を取り持つ	model:claude-opus-5-6	draft
+fix up	verb	f002fc1ae4ac	修理する、改装する	model:claude-opus-5-6	draft
+fix up	verb	dc88076d8ace	手早く用意する、こしらえる	model:claude-opus-5-6	draft
+fix up	verb	2925a1758dfa	しっかりする、立ち直る	model:claude-opus-5-6	draft
+fix up	verb	282b54419ccc	清算する、借りを返す	model:claude-opus-5-6	draft
+fix up	verb	1366bd5eacf1	中絶する、中絶させる	model:claude-opus-5-6	draft
+fix up	verb	27e5a8c6cbd4	麻薬を打つ、麻薬を与える	model:claude-opus-5-6	draft
+you said it	phrase	8e96f30ecb6f	まったくその通り、同感だ	model:claude-opus-5-6	draft
+you said it	phrase	49b84117c213	そう言ったのはあなただ	model:claude-opus-5-6	draft
+seal up	verb	c3c4658c3329	密封する、封をする	model:claude-opus-5-6	draft
+just so	adv	063da3f86f40	まさにその通りに、ちょうどそのように	model:claude-opus-5-6	draft
+just so	adv	5526fa08febc	きちんと、整然と	model:claude-opus-5-6	draft
+just so	adv	79b66b7cfeb3	同じ程度に、同じくらい	model:claude-opus-5-6	draft
+just so	adv	4e916d47b081	本当にとても、ただもう	model:claude-opus-5-6	draft
+put it to	verb	db460235b9d5	〜に伝える、〜に述べる	model:claude-opus-5-6	draft
+put it to	verb	a9677b303b68	〜に諮る、〜にかける	model:claude-opus-5-6	draft
+put it to	verb	f16427aed3d0	〜に仕事を押しつける、〜を酷使する	model:claude-opus-5-6	draft
+put it to	verb	033d4c0c58e4	〜のせいにする、〜に罪を着せる	model:claude-opus-5-6	draft
+put it to	verb	476691c1cc9b	〜につけ込む、〜をだます	model:claude-opus-5-6	draft
+take with	verb	cf00b427ee37	〜と一緒に取る、〜を添えて飲む	model:claude-opus-5-6	draft
+take with	verb	e14c8b2524d0	持っていく、携えていく	model:claude-opus-5-6	draft
+in a bad way	prep_phrase	cc03ccb25635	具合が悪い、ひどい状態で	model:claude-opus-5-6	draft
+if not for	phrase	875ec22d9363	〜がなければ、〜がなかったら	model:claude-opus-5-6	draft
+if ever	adv	67187144537d	たとえあるとしても、あったとしても	model:claude-opus-5-6	draft
+black top	noun	43f36eea1481	中級タブロイド紙	model:claude-opus-5-6	draft
+black top	noun	240892c9b533	黒い上部、黒い上着	model:claude-opus-5-6	draft
+South African	adj	8f2a80424673	南アフリカの、南アフリカ人の	model:claude-opus-5-6	draft
+wheel around	verb	5967f2bf8bf0	押して回る、車に乗せて連れ回す	model:claude-opus-5-6	draft
+wheel around	verb	1caa2db0ce3f	急に向きを変える、くるりと振り向く	model:claude-opus-5-6	draft
+wheel around	verb	46356216d664	急に方向転換させる、くるりと回す	model:claude-opus-5-6	draft
+wheel around	verb	15c2bb925227	手をつないで半回転する	model:claude-opus-5-6	draft
+round upon	verb	01eaa0beeb93	〜に向き直って襲いかかる、〜に食ってかかる	model:claude-opus-5-6	draft
+taken aback	adj	93d7dfdf0999	驚いた、面食らった	model:claude-opus-5-6	draft
+taken aback	adj	b0c5f9c0520a	裏帆を打った、逆帆になった	model:claude-opus-5-6	draft
+take aback	verb	b6ea808c0f2d	驚かせる、面食らわせる	model:claude-opus-5-6	draft
+take aback	verb	5ecbe8bf3106	裏帆を打たせる、逆帆にする	model:claude-opus-5-6	draft
+gold field	noun	23e5df4a1f57	金鉱地、採金地	model:claude-opus-5-6	draft
+A ring	noun	1ac2e24a5373	核爆発の完全破壊圏	model:claude-opus-5-6	draft
+East Coast	adj	b66cbcdbfd37	米国東海岸の、東海岸の	model:claude-opus-5-6	draft
+East Coast	adj	d160f5386878	カナダ東海岸の、大西洋カナダの	model:claude-opus-5-6	draft
+at first sight	prep_phrase	e47b68cdadf2	一見したところ、一見すると	model:claude-opus-5-6	draft
+that's why	adv	4369ad45d38a	だからだ、そういうわけだ	model:claude-opus-5-6	draft
+hold up	verb	3c4deb362a6d	待つ、ちょっと止まる	model:claude-opus-5-6	draft
+hold up	verb	e4c163ac24fb	引き止める、遅らせる	model:claude-opus-5-6	draft
+hold up	verb	1c94c8c641bc	銃などで脅して強奪する、強盗に入る	model:claude-opus-5-6	draft
+hold up	verb	d2186598afb2	支える、持ち上げる	model:claude-opus-5-6	draft
+hold up	verb	0b841b91f2ee	〜を例に挙げる、〜を手本として示す	model:claude-opus-5-6	draft
+hold up	verb	fd2abc2b4276	約束を果たす、役目を果たす	model:claude-opus-5-6	draft
+hold up	verb	382c17735e18	持ちこたえる、耐える	model:claude-opus-5-6	draft
+hold up	verb	0b803b467902	遅れずについていく、後れを取らない	model:claude-opus-5-6	draft
+hold up	verb	eef4b82c13de	気丈に振る舞う、くじけず頑張る	model:claude-opus-5-6	draft
+hold up	verb	bf9d2ebe497e	今でも通用する、色あせない	model:claude-opus-5-6	draft
+ask me anything	noun	e7972f2a7339	公開質問会、何でも質問して	model:claude-opus-5-6	draft
+A board	noun	479680294dc0	サンドイッチマンの看板、A型看板	model:claude-opus-5-6	draft
+registry office	noun	4c85dfa070ff	戸籍役場、登録事務所	model:claude-opus-5-6	draft
+good old	adj	f910849b1ec5	頼りになる、おなじみの	model:claude-opus-5-6	draft
+pass up	verb	74c16fcd7ef1	断る、見送る	model:claude-opus-5-6	draft
+pass up	verb	352f87801b1b	提出する	model:claude-opus-5-6	draft
+pass up	verb	7b06462d3c58	上へ手渡す	model:claude-opus-5-6	draft
+stable boy	noun	42632d9bbc10	馬屋番の少年、馬丁	model:claude-opus-5-6	draft
+sit for	verb	294644f47661	〜の子守をする、〜のベビーシッターをする	model:claude-opus-5-6	draft
+sit for	verb	01b53a4ab547	〜のモデルになる、〜のためにポーズをとる	model:claude-opus-5-6	draft
+sit for	verb	6828e83647bd	〜を代表して議員を務める	model:claude-opus-5-6	draft
+watering place	noun	5f0be841deb0	水飲み場、給水地	model:claude-opus-5-6	draft
+watering place	noun	8243a9e4d7d7	湯治場、海辺の保養地	model:claude-opus-5-6	draft
+watering place	noun	6503d736dc5a	酒場、飲み屋	model:claude-opus-5-6	draft
+far away	adv	36b029e0ef46	遠くに、はるか遠くへ	model:claude-opus-5-6	draft
+some kind of	det	c01ed786a70f	一応の、〜とも言えないような	model:claude-opus-5-6	draft
+some kind of	det	2c2122f885ff	なかなかの、大した	model:claude-opus-5-6	draft
+some kind of	det	e26564f1c2f9	何らかの、ある種の	model:claude-opus-5-6	draft
+some kind of	adv	9eb9bf624d9c	実に、なんとも	model:claude-opus-5-6	draft
+by inches	prep_phrase	07d14f4b6ba0	少しずつ、じわじわと	model:claude-opus-5-6	draft
+to the point	prep_phrase	b7ed011f50b6	的を射た、要を得た	model:claude-opus-5-6	draft
+to the point	prep_phrase	843fdcf4e022	〜するほどまでに、〜の点まで	model:claude-opus-5-6	draft
+turn off	verb	180fc8dd3c70	向きを変える、顔を背ける	model:claude-opus-5-6	draft
+turn off	verb	5fbcee92f0b3	消す、電源を切る	model:claude-opus-5-6	draft
+turn off	verb	ecdfbd325d0b	火を止める	model:claude-opus-5-6	draft
+turn off	verb	12c94a2227ab	電源が切れる、止まる	model:claude-opus-5-6	draft
+turn off	verb	aec0cff61e72	栓を締める、止める	model:claude-opus-5-6	draft
+turn off	verb	3743982dae41	うんざりさせる、興ざめさせる	model:claude-opus-5-6	draft
+turn off	verb	15321cdda0d1	脇道に入る、高速道路を降りる	model:claude-opus-5-6	draft
+turn off	verb	bbf073357b38	避ける、防ぐ	model:claude-opus-5-6	draft
+turn off	verb	7ff1a572c0f2	信号機を進行現示にする	model:claude-opus-5-6	draft
+get there	verb	0c7d51725547	到着する、そこに着く	model:claude-opus-5-6	draft
+get there	verb	50f41aac14cf	やり遂げる、ついに成功する	model:claude-opus-5-6	draft
+first thing	adv	8e4ebac4b877	朝一番に、朝いちで	model:claude-opus-5-6	draft
+first thing	adv	c19a25381e70	真っ先に、すぐに	model:claude-opus-5-6	draft
+first thing	noun	03a840f15211	基本、いろは	model:claude-opus-5-6	draft
+first thing	noun	e537ba626b2a	最初のもの、最初のこと	model:claude-opus-5-6	draft
+in full view	prep_phrase	d2ac10e2e46c	丸見えで、よく見える所で	model:claude-opus-5-6	draft
+save for	prep	34f50db23669	〜を除いて、〜のほかは	model:claude-opus-5-6	draft
+come to bed	verb	aeb9a96a058e	寝に来る、ベッドに入る	model:claude-opus-5-6	draft
+in the shadow of	prep	1a1494e4e74a	〜のすぐそばに、〜の麓に	model:claude-opus-5-6	draft
+in the shadow of	prep	09bbad4ebffc	〜の陰に隠れて、〜の影で	model:claude-opus-5-6	draft
+around the corner	adj	a73fd82c6566	間近に迫った、もうすぐの	model:claude-opus-5-6	draft
+around the corner	adj	17578fdb703d	すぐ近くの、目と鼻の先の	model:claude-opus-5-6	draft
+rush out	verb	57bfa340caed	急いで発売する、緊急発売する	model:claude-opus-5-6	draft
+rush out	verb	7019706d6ddc	飛び出す、勢いよく流れ出る	model:claude-opus-5-6	draft
+on the door	prep_phrase	d1f5772b3064	ドアに	model:claude-opus-5-6	draft
+on the door	prep_phrase	0ca50a887604	入口で番をして、入口で受付をして	model:claude-opus-5-6	draft
+some more	noun	4a2e2e5daadf	スモア	model:claude-opus-5-6	draft
+tone in	verb	1212ac2fa9ad	調和する、よく合う	model:claude-opus-5-6	draft
+prick up	verb	f809b9d03d65	ぴんと立つ	model:claude-opus-5-6	draft
+prick up	verb	325938d23532	耳をそばだてる、耳をぴんと立てる	model:claude-opus-5-6	draft
+prick up	verb	eaa57dc0ce88	下塗りをする	model:claude-opus-5-6	draft
+turn up	verb	e60ba0a51705	姿を現す、ひょっこり現れる	model:claude-opus-5-6	draft
+turn up	verb	f2fdbacacb9e	見つけ出す、探し当てる	model:claude-opus-5-6	draft
+turn up	verb	ef52afce9e00	大きくする、強くする	model:claude-opus-5-6	draft
+turn up	verb	ba259b461c97	立てる、上に折り返す	model:claude-opus-5-6	draft
+turn up	verb	d2496b7fbbf4	綱を巻き止める、結び留める	model:claude-opus-5-6	draft
+turn up	verb	0957f655f55c	大いに騒ぐ、パーティーで羽目を外す	model:claude-opus-5-6	draft
+turn up	verb	ed3e773af59c	むかつかせる、吐き気を催させる	model:claude-opus-5-6	draft
+chain of events	noun	70d5d95a66df	一連の出来事、出来事の連鎖	model:claude-opus-5-6	draft
+household word	noun	fb4a254a0e02	誰もが知る名前、おなじみの名	model:claude-opus-5-6	draft
+length and breadth	noun	c21de039669c	隅から隅まで、全域	model:claude-opus-5-6	draft
+makes you think	phrase	01a2cd8e03b9	考えさせられる	model:claude-opus-5-6	draft
+bristle up	verb	3ba7885e2da0	逆立つ	model:claude-opus-5-6	draft
+bristle up	verb	e353904398a0	いきり立つ、むっとする	model:claude-opus-5-6	draft
+drive up	verb	45355ddafc96	押し上げる、つり上げる	model:claude-opus-5-6	draft
+drive up	verb	1d75addc34c0	車で北へ行く、車で北上する	model:claude-opus-5-6	draft
+dog cart	noun	bb50f5b54ce4	犬車	model:claude-opus-5-6	draft
+dog cart	noun	94744998c907	ドッグカート	model:claude-opus-5-6	draft
+in the hope of	prep	57d3e5beeb5d	〜を期待して、〜を願って	model:claude-opus-5-6	draft
+not necessarily	phrase	6b87d4fa8ac4	必ずしもそうではない、そうとは限らない	model:claude-opus-5-6	draft
+close quarter	noun	ea7bf8472efe	甲板の防御柵	model:claude-opus-5-6	draft
+close quarters	noun	28bdc133a335	至近距離、狭苦しい場所	model:claude-opus-5-6	draft
+shoot through	verb	31fcfb9b248c	立ち去る、姿を消す	model:claude-opus-5-6	draft
+shoot through	verb	8c6874812294	死ぬ、くたばる	model:claude-opus-5-6	draft
+shoot through	verb	69d87683ddc3	撃ち抜く、貫く	model:claude-opus-5-6	draft
+four o'clock	noun	f6053b4ba69b	午後4時	model:claude-opus-5-6	draft
+four o'clock	noun	5388b8c5aacd	4時の方向	model:claude-opus-5-6	draft
+four o'clock	noun	39379a6456df	オシロイバナ	model:claude-opus-5-6	draft
+four o'clock	noun	bc7eecdf715a	ハゲミツスイ	model:claude-opus-5-6	draft
+read in	verb	de3955009d8c	読み込む	model:claude-opus-5-6	draft
+read in	verb	caa0a3dfcc69	機密情報を開示する、機密に触れさせる	model:claude-opus-5-6	draft
+read in	verb	7932faddc643	法文に読み込んで解釈する	model:claude-opus-5-6	draft
+rush in	verb	50192a6d0476	駆け込む、なだれ込む	model:claude-opus-5-6	draft
+rush in	verb	35736a8121c5	早まった行動をする、軽率に飛びつく	model:claude-opus-5-6	draft
+run out	verb	6f15e31884a4	使い果たす、切らす	model:claude-opus-5-6	draft
+run out	verb	f5bbdb3ec185	期限が切れる、満了する	model:claude-opus-5-6	draft
+run out	verb	e4c602784399	尽きる、なくなる	model:claude-opus-5-6	draft
+run out	verb	a04fc67ed50c	記録を伸ばし続ける、連続記録を保つ	model:claude-opus-5-6	draft
+run out	verb	d968cead2b95	ランアウトにする	model:claude-opus-5-6	draft
+run out	verb	558c2aa3cbc2	伸ばす、丈を出す	model:claude-opus-5-6	draft
+run out	verb	659827af53f5	〜の結果に終わる、結局〜になる	model:claude-opus-5-6	draft
+run out	verb	1a3f019c924d	追い出す、追放する	model:claude-opus-5-6	draft
+run out	verb	5c5c4b4ba1e1	走って出る、駆け出す	model:claude-opus-5-6	draft
+side with	verb	666d4b900c3b	〜の側につく、〜の肩を持つ	model:claude-opus-5-6	draft
+by George	adv	034a2dc32569	いやはや、本当に	model:claude-opus-5-6	draft
+know about	verb	9043e9944cdd	〜について知っている	model:claude-opus-5-6	draft
+know about	verb	90ab7365e965	〜をいいと思う、〜を信用する	model:claude-opus-5-6	draft
+draft in	verb	abab3afb9049	ドラフトで獲得する、ドラフト指名する	model:claude-opus-5-6	draft
+little hand	noun	7eb5d95ad579	短針、時計の短い針	model:claude-opus-5-6	draft
+little hand	noun	d501116ba3cc	小さな手	model:claude-opus-5-6	draft
+hold together	verb	8b7b9081121d	まとめる、つなぎとめる	model:claude-opus-5-6	draft
+hold together	verb	0087a985cdba	持ちこたえる、気をしっかり持つ	model:claude-opus-5-6	draft
+hold together	verb	3b321a18b95a	まとまっている、団結する	model:claude-opus-5-6	draft
+india rubber	noun	164e51e0d700	ラテックス、ゴムの樹液	model:claude-opus-5-6	draft
+india rubber	noun	443f1960a4e8	天然ゴム、弾性ゴム	model:claude-opus-5-6	draft
+india rubber	noun	41fe1aaad953	消しゴム	model:claude-opus-5-6	draft
+rubber band	noun	405d959f7089	輪ゴム、ゴムバンド	model:claude-opus-5-6	draft
+two shot	noun	61183003b24e	ツーショット	model:claude-opus-5-6	draft
+all over with	adj	33af98c8bf4c	すっかり終わった	model:claude-opus-5-6	draft
+foot it	verb	1b4c3ecd767a	歩く、徒歩で行く	model:claude-opus-5-6	draft
+foot it	verb	d620b8965f41	踊る	model:claude-opus-5-6	draft
+foot it	verb	440e78fee687	飛ばす、アクセルを踏み込む	model:claude-opus-5-6	draft
+without question	prep_phrase	2381ed33472e	文句を言わずに、黙って	model:claude-opus-5-6	draft
+without question	prep_phrase	c3afea5fede2	疑いなく、間違いなく	model:claude-opus-5-6	draft
+no question	phrase	bcb3a8f102cd	間違いなく、もちろん	model:claude-opus-5-6	draft
+outside of	prep	605c7a29584e	〜の外に、〜の外で	model:claude-opus-5-6	draft
+outside of	prep	1d90cabe4836	〜以外に、〜のほかに	model:claude-opus-5-6	draft
+county jail	noun	8257b19aa6e9	郡刑務所、郡拘置所	model:claude-opus-5-6	draft
+chair up	verb	2c971bc216cf	議長を務める、司会をする	model:claude-opus-5-6	draft
+spread out	verb	1849e6ffbcb4	散らばる、散開する	model:claude-opus-5-6	draft
+spread out	verb	69189864d689	広げる、間隔をあけて並べる	model:claude-opus-5-6	draft
+spread out	adj	7eeeed8048c6	散らばった、点在する	model:claude-opus-5-6	draft
+spread out	adj	13feb73a01d2	広範囲にわたる、長期にわたる	model:claude-opus-5-6	draft
+have here	adj	a9537b2483fc	店内飲食の、イートインの	model:claude-opus-5-6	draft
+not proved	adj	fbbddaf160e7	証拠不十分の	model:claude-opus-5-6	draft
+one hundred	num	6e3d836b7d8a	百、100	model:claude-opus-5-6	draft
+true that	intj	3185f42c7084	確かに、その通り	model:claude-opus-5-6	draft
+mean well	verb	2b43740ff23f	悪気はない、善意でする	model:claude-opus-5-6	draft
+order in	verb	d8a1e4d17ad0	出前を取る、デリバリーを頼む	model:claude-opus-5-6	draft
+to the full	prep_phrase	78b0af218116	十分に、完全に	model:claude-opus-5-6	draft
+to the full	prep_phrase	2ff3979d5339	思う存分、心ゆくまで	model:claude-opus-5-6	draft
+what do you do	phrase	3806d643e4e7	お仕事は何ですか	model:claude-opus-5-6	draft
+let us go	phrase	67571588d4c3	さあ行こう、行きましょう	model:claude-opus-5-6	draft
+for a minute	prep_phrase	dfb9978061a5	一瞬、ちょっとの間	model:claude-opus-5-6	draft
+for a minute	prep_phrase	3cbafb745ab5	しばらくの間、長いこと	model:claude-opus-5-6	draft
+knocked up	adj	7e9d1b03f6c9	妊娠した、はらんだ	model:claude-opus-5-6	draft
+knock up	verb	a659cc49de8a	急ごしらえする、手早く作る	model:claude-opus-5-6	draft
+knock up	verb	a0cb468195f1	ドアをたたいて起こす、戸別に投票を促す	model:claude-opus-5-6	draft
+knock up	verb	6e1b15b4a460	疲れ果てさせる、へとへとにさせる	model:claude-opus-5-6	draft
+knock up	verb	f59efda01020	疲れ果てる、へとへとになる	model:claude-opus-5-6	draft
+knock up	verb	7702e604c689	妊娠させる、はらませる	model:claude-opus-5-6	draft
+knock up	verb	1314ec7c5fd7	軽く打ち合う、試合前に練習する	model:claude-opus-5-6	draft
+knock up	verb	b4926748d565	縁をそろえる、突きそろえる	model:claude-opus-5-6	draft
+knock up	verb	8f6b1f56bcda	紙をそろえる、紙の束を突きそろえる	model:claude-opus-5-6	draft
+up against	prep	d219344b0bf0	〜に直面して、〜を相手にして	model:claude-opus-5-6	draft
+up against	prep	e362dc5ef97c	〜にぴったり接して、〜に寄りかかって	model:claude-opus-5-6	draft
+don't tell me	phrase	be5113e19137	言わないで、私に話さないで	model:claude-opus-5-6	draft
+don't tell me	phrase	af94a5f7fa14	まさか、もしかして	model:claude-opus-5-6	draft
+at death's door	prep_phrase	8768c4f2beaf	死にかけて、瀕死の状態で	model:claude-opus-5-6	draft
+ring through	verb	e3bb396a9eaf	電話をかける、内線をかける	model:claude-opus-5-6	draft
+come between	verb	2c2d781e7e44	〜の仲を裂く、〜の間に割り込む	model:claude-opus-5-6	draft
+bring about	verb	bb75c4e47ecf	引き起こす、もたらす	model:claude-opus-5-6	draft
+bring about	verb	27a92d40dbc3	成し遂げる、達成する	model:claude-opus-5-6	draft
+crumple up	verb	432e0dda370f	しわくちゃになる	model:claude-opus-5-6	draft
+crumple up	verb	987c26dc4693	くしゃくしゃに丸める、しわくちゃにする	model:claude-opus-5-6	draft
+crumple up	verb	46aa4a6d9be9	くずおれる、へこたれる	model:claude-opus-5-6	draft
+see here	intj	ff318db0e7f2	いいか、おいおい	model:claude-opus-5-6	draft
+write itself	verb	e862d00b5d8f	すらすら書ける、筆が勝手に進む	model:claude-opus-5-6	draft
+the whole world	pron	5c44c51ec753	世界中の人、みんな	model:claude-opus-5-6	draft
+in no way	prep_phrase	dc005ae68fdb	決して〜ない、少しも〜ない	model:claude-opus-5-6	draft
+in no way	prep_phrase	8cc5f4746e7e	絶対に〜ない、何があっても〜ない	model:claude-opus-5-6	draft
+have a bite	verb	753dbcdd5309	軽く食べる、軽く何かつまむ	model:claude-opus-5-6	draft
+down below	noun	8fd6f1a44f8c	下の方、下	model:claude-opus-5-6	draft
+down below	noun	c724a058bb0a	地獄	model:claude-opus-5-6	draft
+get in	verb	9685aeab15dc	中に入る、入れる	model:claude-opus-5-6	draft
+get in	verb	d1813a9c94a1	〜に乗り込む、〜の中に入る	model:claude-opus-5-6	draft
+get in	verb	edbabb102a4a	入る、入場する	model:claude-opus-5-6	draft
+get in	verb	dc7727d83121	合格する、入学を許される	model:claude-opus-5-6	draft
+get in	verb	02c50975fe14	当選する	model:claude-opus-5-6	draft
+get in	verb	bddedc3b3745	言葉を挟む、口を挟む	model:claude-opus-5-6	draft
+get in	verb	5e691e651427	日が短くなる、日暮れが早くなる	model:claude-opus-5-6	draft
+get in	verb	588b19567b01	到着する、着く	model:claude-opus-5-6	draft
+get in	verb	eab48299ea0d	字間を詰める、行を追い込む	model:claude-opus-5-6	draft
+get in	intj	3eb7ed04c608	やった、よっしゃ	model:claude-opus-5-6	draft
+get the better of	verb	16aef9e18f38	〜に打ち勝つ、〜を圧倒する	model:claude-opus-5-6	draft
+get the better of	verb	f8cb91f03a1a	だます、出し抜く	model:claude-opus-5-6	draft
+get the better of	verb	2a80cb490391	〜より優位に立つ、〜を負かす	model:claude-opus-5-6	draft
+pull off	verb	c70b123e52dd	引き抜く、もぎ取る	model:claude-opus-5-6	draft
+pull off	verb	800135d028b2	やってのける、見事に成し遂げる	model:claude-opus-5-6	draft
+pull off	verb	622359b1726b	脇道に入る、道の脇に寄せる	model:claude-opus-5-6	draft
+pull off	verb	78cf4445a7a5	発車する、走り去る	model:claude-opus-5-6	draft
+pull off	verb	dd9bb7279457	手淫する、マスをかく	model:claude-opus-5-6	draft
+God's truth	noun	c44d11442437	絶対の真実、神かけての真実	model:claude-opus-5-6	draft
+God's truth	intj	2fa606e0cd11	なんてこった、まったく	model:claude-opus-5-6	draft
+ride up	verb	3b528fa7bc26	乗り物で近づく、馬で近寄る	model:claude-opus-5-6	draft
+ride up	verb	bc4c48773509	ずり上がる、まくれ上がる	model:claude-opus-5-6	draft
+ride up	noun	4f4c5fb62461	ずり上がり、まくれ上がること	model:claude-opus-5-6	draft
+condemn to	verb	dd6bcdae10bb	〜を…に追いやる、〜を余儀なくさせる	model:claude-opus-5-6	draft
+lay before	verb	ca4799fa107a	〜に提出する、〜に上程する	model:claude-opus-5-6	draft
+lie before	verb	fe3dbf151dbf	〜の前にひれ伏す、〜に身を委ねる	model:claude-opus-5-6	draft
+lie before	verb	8cee61bfde18	〜の前にある、〜の前に付く	model:claude-opus-5-6	draft
+all things	phrase	c158d2c07bb1	〜に関するすべて、〜のことなら何でも	model:claude-opus-5-6	draft
+nothing short of	phrase	6e87479026e8	まさに〜にほかならない、〜としか言えない	model:claude-opus-5-6	draft
+take a seat	verb	88a9739ff87f	座る、着席する	model:claude-opus-5-6	draft
+take a seat	verb	50ff7b7c3bbe	ベンチに下がる、控えに回る	model:claude-opus-5-6	draft
+go at	verb	52d1c3e451a2	〜で行く、〜の時に行く	model:claude-opus-5-6	draft
+go at	verb	a0ce464f330f	〜に取り組む、〜に取りかかる	model:claude-opus-5-6	draft
+go at	verb	4e9e6fa4ac45	〜に襲いかかる、〜に食ってかかる	model:claude-opus-5-6	draft
+of theirs	prep_phrase	a19797bafa78	彼らの、彼女らの	model:claude-opus-5-6	draft
+hunt up	verb	cab481752445	捜し出す、探し求める	model:claude-opus-5-6	draft
+take no notice of	verb	e51ed2542185	〜を気に留めない、〜を無視する	model:claude-opus-5-6	draft
+cut it	verb	acce7ffa1cde	通用する、十分である	model:claude-opus-5-6	draft
+ride on	verb	fab04d4f3993	〜を車から銃撃する	model:claude-opus-5-6	draft
+lie around	verb	7ec2207c07b7	ごろごろして過ごす、のらくらする	model:claude-opus-5-6	draft
+lie around	verb	5a2fccbd9301	どこかに転がっている、その辺にある	model:claude-opus-5-6	draft
+back over	verb	ede36484b149	バックでひく、後退してひく	model:claude-opus-5-6	draft
+see a man	verb	c815eebc846a	ちょっと用を足しに行く、野暮用に立つ	model:claude-opus-5-6	draft
+cloth cap	noun	3f837ba0aedf	ハンチング帽、鳥打ち帽	model:claude-opus-5-6	draft
+lay to	verb	ac0040925ca6	船首を風上に向けて停船する、停船する	model:claude-opus-5-6	draft
+lay to	verb	709e13dfad4a	精を出す、力を尽くす	model:claude-opus-5-6	draft
+lie to	verb	8b3e562bf778	帆を調節して停船する	model:claude-opus-5-6	draft
+shoot around	verb	6cb24b276a02	俳優不在のまま撮影する	model:claude-opus-5-6	draft
+at this point	prep_phrase	b53b16a50435	現時点で、この時点で	model:claude-opus-5-6	draft
+down the road	prep_phrase	8f462b1c886f	将来、いずれ	model:claude-opus-5-6	draft
+down the road	prep_phrase	c158cf12d1c2	首になって、解雇されて	model:claude-opus-5-6	draft
+down the road	prep_phrase	1a79eef0722d	この道の先に、道を行った所に	model:claude-opus-5-6	draft
+the fact that	phrase	b8bbe324da75	〜ということは、〜という事実は	model:claude-opus-5-6	draft
+the fact that	phrase	5c248ced46f0	〜という事実、〜ということ	model:claude-opus-5-6	draft
+find time	verb	275c9695c5bc	時間を作る、時間を見つける	model:claude-opus-5-6	draft
+in the meantime	prep_phrase	ded3533a5509	その間に、そうしている間に	model:claude-opus-5-6	draft
+for choice	adj	789777794e68	やや優勢な、指しやすい	model:claude-opus-5-6	draft
+country road	noun	d8fa4b000b4c	田舎道	model:claude-opus-5-6	draft
+how about	adv	f0283c010457	〜はどうですか、〜はいかが	model:claude-opus-5-6	draft
+come it	verb	4a2aad1445e4	ふりをする、装う	model:claude-opus-5-6	draft
+come it	verb	e7fadcd6cdb1	大げさに言う、誇張する	model:claude-opus-5-6	draft
+come it	verb	39f38265745b	生意気な態度をとる、ずうずうしく振る舞う	model:claude-opus-5-6	draft
+get across	verb	8addaee63853	渡る、横断する	model:claude-opus-5-6	draft
+get across	verb	779ff60b8751	わからせる、伝える	model:claude-opus-5-6	draft
+get across	verb	096397d12f0a	成功する、うまくいく	model:claude-opus-5-6	draft
+get across	verb	5167058d1e59	怒らせる、いら立たせる	model:claude-opus-5-6	draft
+lead through	verb	dd24c7dd9f26	つるべ式で登る、交互にリードする	model:claude-opus-5-6	draft
+in the light of	prep	3d4295187940	〜の光の中で、〜に照らされて	model:claude-opus-5-6	draft
+in the light of	prep	13c91433f69f	〜に照らして、〜を踏まえて	model:claude-opus-5-6	draft
+ride down	verb	6e0d90208b8f	馬を転倒させる	model:claude-opus-5-6	draft
+ride down	verb	4b1386ddedb7	馬で追いつく、乗り物で追いつめる	model:claude-opus-5-6	draft
+ride down	verb	dc87b577c51c	体重をかけて引き下ろす	model:claude-opus-5-6	draft
+ride down	verb	92195d51f164	手荒く扱う、厳しく当たる	model:claude-opus-5-6	draft
+ride down	verb	c415b07326c3	衝撃に耐える	model:claude-opus-5-6	draft
+only move	noun	0dac737a2991	唯一の最善手、唯一手	model:claude-opus-5-6	draft
+only move	noun	edb99ebd1536	唯一の手、唯一の動き	model:claude-opus-5-6	draft
+back up	verb	460b474a3217	後退する、バックする	model:claude-opus-5-6	draft
+back up	verb	d789bb830ee4	バックさせる、後退させる	model:claude-opus-5-6	draft
+back up	verb	9459e2d51352	やり直す、元に戻す	model:claude-opus-5-6	draft
+back up	verb	67e3399c6cb5	考え直す、振り返って考える	model:claude-opus-5-6	draft
+back up	verb	9f7378ef6c1c	バックアップする、控えを取る	model:claude-opus-5-6	draft
+back up	verb	e82d9ac9a320	後援する、支える	model:claude-opus-5-6	draft
+back up	verb	acfb33b212fd	先に数歩前へ出る	model:claude-opus-5-6	draft
+back up	verb	527e6ba4b542	送球の後方でカバーに入る	model:claude-opus-5-6	draft
+back up	verb	1f4a665b20e5	詰まる、逆流する	model:claude-opus-5-6	draft
+back up	verb	3f232f4a4a12	たまる、滞る	model:claude-opus-5-6	draft
+back up	verb	025b770ffbd7	隣接する、背中合わせになる	model:claude-opus-5-6	draft
+run through	verb	8ce314f410a0	繰り返す、通しで練習する	model:claude-opus-5-6	draft
+run through	verb	3e9d6689b3ff	ざっと説明する、要約する	model:claude-opus-5-6	draft
+run through	verb	ea54949717f6	ざっと目を通す、走り読みする	model:claude-opus-5-6	draft
+run through	verb	29821872feb2	手短に教える、ざっと指導する	model:claude-opus-5-6	draft
+run through	verb	7418375a1cf5	急いで通す、早急に承認させる	model:claude-opus-5-6	draft
+run through	verb	c0f9229dcf4a	使い果たす、浪費する	model:claude-opus-5-6	draft
+run through	verb	02e9dc55f245	〜に広がっている、〜に浸透する	model:claude-opus-5-6	draft
+run through	verb	b6c617dbf740	〜によく効いている、〜に行き渡る	model:claude-opus-5-6	draft
+run through	verb	9d1d7915cf3f	刺し貫く、突き刺す	model:claude-opus-5-6	draft
+run through	verb	340021ab830c	〜とやる、〜を抱く	model:claude-opus-5-6	draft
+run through	verb	e4a71d6a9f9a	止まらずに通過する、無視して走る	model:claude-opus-5-6	draft
+run through	verb	92dd0a9058f3	〜を流れる、〜を貫流する	model:claude-opus-5-6	draft
+run through	verb	3aab6432c345	〜を走る、〜を通る	model:claude-opus-5-6	draft
+run through	verb	211906e3a14d	他社線に乗り入れる、直通運転する	model:claude-opus-5-6	draft
+run through	verb	a61c12793868	湯を流し続けて鋳込む	model:claude-opus-5-6	draft
+run through	verb	d21d5fa1df66	走り抜ける、駆け抜ける	model:claude-opus-5-6	draft
+my man	noun	2d416750f9f9	なあ兄弟、おい相棒	model:claude-opus-5-6	draft
+my man	noun	79d2e2c78bd1	いいやつ、相棒	model:claude-opus-5-6	draft
+my man	intj	fa89878de0d8	さすがだぜ、最高だぜ	model:claude-opus-5-6	draft
+house agent	noun	4d96b8c2509b	不動産屋、家屋仲介業者	model:claude-opus-5-6	draft
+Pall Mall	noun	191c35646c05	ポールモール	model:claude-opus-5-6	draft
+pall mall	noun	de5227e0c57c	ペルメル、ペルメル球戯	model:claude-opus-5-6	draft
+public house	noun	492499abbd0e	パブ、居酒屋	model:claude-opus-5-6	draft
+dear Sir	phrase	7634bbd6f05e	拝啓	model:claude-opus-5-6	draft
+none the worse	phrase	4073457f63ec	何の悪影響もない、何ともない	model:claude-opus-5-6	draft
+have an accident	verb	34484327515b	お漏らしする、粗相をする	model:claude-opus-5-6	draft
+have an accident	verb	03a4a9a1dfac	事故に遭う、事故を起こす	model:claude-opus-5-6	draft
+spare time	noun	fc4c00521ff0	余暇、暇な時間	model:claude-opus-5-6	draft
+not up	adj	b5fc81839954	ツーバウンドした	model:claude-opus-5-6	draft
+up to now	adv	4d8f644fc50b	今まで、これまで	model:claude-opus-5-6	draft
+black dot	noun	fd8643fad473	炭疽病、ジャガイモ炭疽病	model:claude-opus-5-6	draft
+in train	prep_phrase	b971ea6fc7dc	進行中で、準備中で	model:claude-opus-5-6	draft
+throw up	verb	6352bacf8064	投げ上げる、放り上げる	model:claude-opus-5-6	draft
+throw up	verb	3d4aeba37556	吐く、もどす	model:claude-opus-5-6	draft
+throw up	verb	91decc280e8e	生み出す、明らかにする	model:claude-opus-5-6	draft
+throw up	verb	6b733f85cffc	巻き上げる、跳ね上げる	model:claude-opus-5-6	draft
+throw up	verb	d079697da120	急いで建てる、急造する	model:claude-opus-5-6	draft
+throw up	verb	ad8d242aa4f0	やめる、投げ出す	model:claude-opus-5-6	draft
+throw up	verb	8df382610a52	ギャングのハンドサインを出す	model:claude-opus-5-6	draft
+throw up	verb	5aa59651a5d3	拡大する、大写しにする	model:claude-opus-5-6	draft
+throw up	intj	54e10cd07e32	もういい、うるさい	model:claude-opus-5-6	draft
+jump in	verb	2396b6bad40b	飛び乗る、急いで乗り込む	model:claude-opus-5-6	draft
+jump in	verb	ffd9f037e7c0	すぐに加わる、飛び入りする	model:claude-opus-5-6	draft
+jump in	verb	cec81f3045e2	口を挟む、話に割り込む	model:claude-opus-5-6	draft
+jump in	verb	55abbf3e583d	暴力で入会の洗礼をする	model:claude-opus-5-6	draft
+jump in	verb	bc2372ff1816	割り込んで札を出す、割り込み出しする	model:claude-opus-5-6	draft
+jump in	verb	e07adff6be9f	飛び込む	model:claude-opus-5-6	draft
+jump in	verb	29a190929d63	待ち伏せして襲う、不意打ちする	model:claude-opus-5-6	draft
+open up	verb	333ab34d14f6	開く、開ける	model:claude-opus-5-6	draft
+open up	verb	9987f4a88552	広がる、広げる	model:claude-opus-5-6	draft
+open up	verb	7f5e7f96705a	持ち出す、切り出す	model:claude-opus-5-6	draft
+open up	verb	9fb558cce10f	心を開く、打ち明ける	model:claude-opus-5-6	draft
+open up	verb	4cc272be5ac9	発砲し始める、砲火を開く	model:claude-opus-5-6	draft
+open up	verb	fe4c4aa01040	どっと降り出す、土砂降りになる	model:claude-opus-5-6	draft
+open up	verb	dcf957aebb5f	怒鳴りつける、まくしたてる	model:claude-opus-5-6	draft
+open up	verb	5c300d9b5396	全速力を出す、飛ばす	model:claude-opus-5-6	draft
+open up	verb	00489884dfe0	客席側に体を向ける、体を開く	model:claude-opus-5-6	draft
+open up	verb	284b3cf09a21	香りが開く、味が開く	model:claude-opus-5-6	draft
+coal black	noun	6087ededdfd4	漆黒、石炭のような黒	model:claude-opus-5-6	draft
+you get that	phrase	a1683ea54357	よくあることだ、そんなものだ	model:claude-opus-5-6	draft
+on the road	prep_phrase	b6f03c1a4503	旅に出て、出張中で	model:claude-opus-5-6	draft
+on the road	prep_phrase	61dfeea0aa3f	敵地で、アウェーで	model:claude-opus-5-6	draft
+on the road	prep_phrase	d345b934635b	諸費用込みで、乗り出し価格で	model:claude-opus-5-6	draft
+on the road	prep_phrase	90d220f1308d	刑務所の外で、シャバで	model:claude-opus-5-6	draft
+on the road	prep_phrase	674dd8b189bc	道路で、路上に	model:claude-opus-5-6	draft
+high note	noun	36ec05b48609	最高音、聞かせどころの高音	model:claude-opus-5-6	draft
+high note	noun	53235432ad49	絶頂、最高潮	model:claude-opus-5-6	draft
+high note	noun	cf6cacdfa4ce	高い音、高音	model:claude-opus-5-6	draft
+by the living jingo	intj	f1404299f535	誓って、まったくもう	model:claude-opus-5-6	draft
+his heels	noun	b9e9f5c7d778	スターターのジャック	model:claude-opus-5-6	draft
+right enough	adv	d6c2cc7b258b	確かに、間違いなく	model:claude-opus-5-6	draft
+swing for	verb	861035846d3c	厳罰を受ける、ひどい目に遭う	model:claude-opus-5-6	draft
+swing for	verb	2c230c05d26e	絞首刑になる、縛り首になる	model:claude-opus-5-6	draft
+swing for	verb	78d7c44cce14	〜を殺して絞首刑になる	model:claude-opus-5-6	draft
+I'll be	intj	fcb030e591c9	これは驚いた、おやまあ	model:claude-opus-5-6	draft
+spin round	verb	c918235ab9df	回転する、くるくる回る	model:claude-opus-5-6	draft
+face turn	noun	44c8811454be	ベビーターン、善玉転向	model:claude-opus-5-6	draft
+pull out	verb	bb883c2ee071	引き抜く、引っ張り出す	model:claude-opus-5-6	draft
+pull out	verb	7ebd4e3dcbf8	撤退する、手を引く	model:claude-opus-5-6	draft
+pull out	verb	733473e5f312	機首を引き起こす、急降下から引き起こす	model:claude-opus-5-6	draft
+pull out	verb	634b3ade2c38	膣外射精する、抜く	model:claude-opus-5-6	draft
+pull out	verb	4b6c6149fd1a	取り出す、引っ張り出す	model:claude-opus-5-6	draft
+pull out	verb	49e8e28a7722	車道に出る、発進する	model:claude-opus-5-6	draft
+pull out	verb	423e36f442fd	引き伸ばす、長くする	model:claude-opus-5-6	draft
+pull out	verb	eb4aa9eb369c	引きずり出す、引っ張り出す	model:claude-opus-5-6	draft
+pull out	verb	33c3491ec54b	劣勢をはねのけて勝つ、やってのける	model:claude-opus-5-6	draft
+spring out	verb	f502428b2886	脱走する、逃げ出す	model:claude-opus-5-6	draft
+spring out	verb	566d519d01a5	飛び出す、現れる	model:claude-opus-5-6	draft
+spring out	verb	1b3e21729446	春を野外で過ごす	model:claude-opus-5-6	draft
+spring out	verb	4939be67c6dd	飛び出す、跳ねて出る	model:claude-opus-5-6	draft
+go upstairs	verb	c726e59153f4	上の階へ行く、二階へ上がる	model:claude-opus-5-6	draft
+go upstairs	verb	75c7e5e69fc3	第三審判に判定を求める	model:claude-opus-5-6	draft
+tie to	verb	ca1e1583b708	〜と結びつける、〜との関連を立証する	model:claude-opus-5-6	draft
+for life	prep_phrase	eab9040f741a	終身の、一生の間	model:claude-opus-5-6	draft
+for life	prep_phrase	0cca35570b2d	命がけで、必死に	model:claude-opus-5-6	draft
+you got it	phrase	7b682f708172	了解、いいとも	model:claude-opus-5-6	draft
+you got it	phrase	1a430fee1e53	その通り、そうです	model:claude-opus-5-6	draft
+holy terror	noun	8e8407b8a453	手に負えない子、恐ろしい人	model:claude-opus-5-6	draft
+that girl	noun	4c92bcf064e0	理想の女の子、意識高い系女子	model:claude-opus-5-6	draft
+make a move	verb	22475be38c92	行動を起こす、手を打つ	model:claude-opus-5-6	draft
+make a move	verb	ae9d8d2d0a15	出発する、おいとまする	model:claude-opus-5-6	draft
+make a move	verb	5dd0b5993daa	言い寄る、アプローチする	model:claude-opus-5-6	draft
+make a move	verb	7a5a7006bc7a	動く、一手を指す	model:claude-opus-5-6	draft
+that's it	phrase	f84710b6c3f9	もうたくさんだ、もう我慢できない	model:claude-opus-5-6	draft
+that's it	phrase	3ddad2562ebb	これだ、わかった	model:claude-opus-5-6	draft
+short and	noun	6dd2f37d5cc9	アンパサンド、アンド記号	model:claude-opus-5-6	draft
+bad language	noun	8a5d24f21edb	汚い言葉、悪態	model:claude-opus-5-6	draft
+round on	verb	4b18b5486554	〜に食ってかかる、〜に襲いかかる	model:claude-opus-5-6	draft
+do the talking	verb	4792d049e7be	物を言う、雄弁に語る	model:claude-opus-5-6	draft
+do the talking	verb	d1ae7be81631	話をする、話し役を務める	model:claude-opus-5-6	draft
+hold back	verb	466bb9da4bfe	手加減する、遠慮する	model:claude-opus-5-6	draft
+hold back	verb	508891c6a217	食い止める、抑える	model:claude-opus-5-6	draft
+hold back	verb	1b2b0810e23d	遅らせる、留年させる	model:claude-opus-5-6	draft
+how's that	phrase	799f502e27b3	何ですって、もう一度言って	model:claude-opus-5-6	draft
+how's that	phrase	638172c733df	アウトですか、判定は	model:claude-opus-5-6	draft
+how's that	phrase	62e3e9b6a3e7	それはどう、それはどうして	model:claude-opus-5-6	draft
+next of kin	noun	ce37c35399d9	最近親者、近親者	model:claude-opus-5-6	draft
+next of kin	noun	3f166e280aa9	近しい人、身近な人	model:claude-opus-5-6	draft
+level with	verb	728b1494a909	〜に率直に話す、〜に正直に言う	model:claude-opus-5-6	draft
+on the line	prep_phrase	04c1592c955e	目の高さに	model:claude-opus-5-6	draft
+on the line	prep_phrase	e959c839444e	危険にさらされて、懸かって	model:claude-opus-5-6	draft
+on the line	prep_phrase	17f6a732b3ed	電話に出て、電話口に	model:claude-opus-5-6	draft
+on the line	prep_phrase	77ccc676fe4d	ライン上に	model:claude-opus-5-6	draft
+in the wind	prep_phrase	68b9680595c1	起ころうとして、差し迫って	model:claude-opus-5-6	draft
+in the wind	prep_phrase	7195a0d7a438	行方不明で、行方をくらまして	model:claude-opus-5-6	draft
+wait upon	verb	429e20ecd154	〜に仕える、〜の給仕をする	model:claude-opus-5-6	draft
+make amends	verb	f644f3d4821c	仲直りする、償いをする	model:claude-opus-5-6	draft
+far out	adj	c6e03576a5e3	突飛な、斬新な	model:claude-opus-5-6	draft
+far out	adj	1949064e2c55	遠く離れた、はるか沖の	model:claude-opus-5-6	draft
+far out	intj	d831390b2ad3	すごい、最高	model:claude-opus-5-6	draft
+far out	intj	20ba24fdcb6f	うわあ、なんてこった	model:claude-opus-5-6	draft
+far out	intj	c9365ade76ae	ひどいな、もう	model:claude-opus-5-6	draft
+in color	prep_phrase	528da5fb810d	カラーで、カラーの	model:claude-opus-5-6	draft
+in color	prep_phrase	62ed571ee0dc	色が、色では	model:claude-opus-5-6	draft
+in colour	prep_phrase	e7b3a4f71f51	カラーで、カラーの	model:claude-opus-5-6	draft
+cabinet minister	noun	0e8a386c1c0c	閣僚、大臣	model:claude-opus-5-6	draft
+shoot out	verb	51b224897f29	撃って壊す、撃ち抜く	model:claude-opus-5-6	draft
+shoot out	verb	52becc97582b	狩り尽くす	model:claude-opus-5-6	draft
+shoot out	verb	37203c10e159	飛び出す、勢いよく出る	model:claude-opus-5-6	draft
+shoot out	verb	099b0bb67e9a	発射する、撃ち出す	model:claude-opus-5-6	draft
+pick out	verb	908f7c6899eb	つまみ出す、ほじり出す	model:claude-opus-5-6	draft
+pick out	verb	61ffa36966a2	選び出す、選ぶ	model:claude-opus-5-6	draft
+pick out	verb	abfba8c5e247	見分ける、見つけ出す	model:claude-opus-5-6	draft
+pick out	verb	f92a7f9bb909	縁取って引き立てる、色を変えて際立たせる	model:claude-opus-5-6	draft
+pick out	verb	ce9d28e60408	感じ取る、聞き分ける	model:claude-opus-5-6	draft
+pick out	verb	56484ce51937	〜にロングパスを通す、〜にクロスを合わせる	model:claude-opus-5-6	draft
+pick out	verb	3b7ee266fbee	ぽつぽつと弾く、たどたどしく弾く	model:claude-opus-5-6	draft
+line in	verb	64a2de01fa37	ペン入れする、清書する	model:claude-opus-5-6	draft
+A check	noun	71bf35df91a0	A整備、Aチェック	model:claude-opus-5-6	draft
+by hand	prep_phrase	48c2895284f7	手で、手作業で	model:claude-opus-5-6	draft
+by hand	prep_phrase	a6272a6338ea	人工栄養で、母乳を使わずに	model:claude-opus-5-6	draft
+without exception	prep_phrase	08579ddfe949	例外なく、一人残らず	model:claude-opus-5-6	draft
+open secret	noun	66d10b6e83b7	公然の秘密	model:claude-opus-5-6	draft
+open secret	noun	066b4af9f5dd	知る人ぞ知る情報、あまり知られていないこと	model:claude-opus-5-6	draft
+May 7th	noun	ae119f008c10	五・七	model:claude-opus-5-6	draft
+that way	adj	800174837f27	そっちの気がある、同性愛の	model:claude-opus-5-6	draft
+that way	adj	be6fd315a659	難しい、扱いにくい	model:claude-opus-5-6	draft
+that way	adv	20c4c7dc887d	そうすれば、そのようにして	model:claude-opus-5-6	draft
+old boy	noun	1a40dbaded4d	卒業生、OB	model:claude-opus-5-6	draft
+old boy	noun	75d0e7c3fed4	元メンバー、OB	model:claude-opus-5-6	draft
+old boy	noun	1b4f07b71e96	学閥の一員、仲間内で助け合う男	model:claude-opus-5-6	draft
+old boy	noun	6472e818bdeb	老人、じいさん	model:claude-opus-5-6	draft
+old boy	noun	9655a1471051	君、おい君	model:claude-opus-5-6	draft
+Very light	noun	87c8a72037b6	ベリー信号弾、信号弾	model:claude-opus-5-6	draft
+very light	noun	34f915ce84bb	超軽量機、マイクロライト機	model:claude-opus-5-6	draft
+very light	noun	3ec81f2c1e96	超軽量級の航空機	model:claude-opus-5-6	draft
+very light	adj	abda4817a64c	超軽量級の、超軽量機の	model:claude-opus-5-6	draft
+A roll	noun	9d88e0091500	Aロール、メイン映像	model:claude-opus-5-6	draft
+land on	verb	4e381eb01ccb	〜に着陸する、〜の上に落ちる	model:claude-opus-5-6	draft
+land on	verb	bac653b4a16f	〜に落ち着く、〜で合意する	model:claude-opus-5-6	draft
+miles away	adj	438b49892950	上の空の、ぼんやりしている	model:claude-opus-5-6	draft
+miles away	adj	dffd38014cfe	何マイルも離れた、はるか遠くの	model:claude-opus-5-6	draft
+jot down	verb	fb485c147b3d	書き留める、メモする	model:claude-opus-5-6	draft
+ride off	verb	15551f7da1fa	馬を寄せて相手を押しのける	model:claude-opus-5-6	draft
+ride off	verb	ae9e06132ada	追い払う、追い出す	model:claude-opus-5-6	draft
+ride off	verb	52b228a60eb5	立ち去る、去っていく	model:claude-opus-5-6	draft
+ride off	verb	639c3cdcca21	馬で走り去る、乗って去る	model:claude-opus-5-6	draft
+ride off	verb	90738946129c	見限る、帳消しにする	model:claude-opus-5-6	draft
+the boys	noun	195891d0e88b	男友達、野郎ども	model:claude-opus-5-6	draft
+see the point	verb	8eb009fc11a6	言いたいことがわかる、趣旨を理解する	model:claude-opus-5-6	draft
+see the point	verb	eaace27749b9	意味がわかる、意義を見いだす	model:claude-opus-5-6	draft
+carry off	verb	f7660e1a45a4	運び去る、運び出す	model:claude-opus-5-6	draft
+carry off	verb	2c8ee266f943	奪い去る、さらう	model:claude-opus-5-6	draft
+carry off	verb	2c7916198775	見事にこなす、うまく演じきる	model:claude-opus-5-6	draft
+carry off	verb	2b2fe213cafc	成し遂げる、やってのける	model:claude-opus-5-6	draft
+carry off	verb	26d3a8a3f34e	〜の命を奪う	model:claude-opus-5-6	draft
+carry off	verb	029fb543048a	勝ち取る、獲得する	model:claude-opus-5-6	draft
+boy's room	noun	46e4e235f271	男子トイレ	model:claude-opus-5-6	draft
+red herring	noun	13763e242fa1	燻製ニシン	model:claude-opus-5-6	draft
+red herring	noun	4539c28bfd99	人の注意をそらすもの、偽の手がかり	model:claude-opus-5-6	draft
+red herring	noun	2284db47b4b0	仮目論見書、レッドヘリング	model:claude-opus-5-6	draft
+work at	verb	98717f8cf077	〜に取り組む、〜に励む	model:claude-opus-5-6	draft
+Your Grace	pron	15da874d323f	公爵閣下、公爵夫人	model:claude-opus-5-6	draft
+your Grace	pron	d0739ba70a41	大司教猊下、猊下	model:claude-opus-5-6	draft
+your Grace	pron	c1b761050681	主教猊下、猊下	model:claude-opus-5-6	draft
+your Grace	pron	ad323db9ad1a	公爵閣下、閣下	model:claude-opus-5-6	draft
+break in	verb	a3cc2bef2339	押し入る、侵入する	model:claude-opus-5-6	draft
+break in	verb	89f20d1ba5d9	押し破る、打ち破る	model:claude-opus-5-6	draft
+break in	verb	d1e2ed9d9844	慣らす、履き慣らす	model:claude-opus-5-6	draft
+break in	verb	f16994c1801c	デビューする、新しく始める	model:claude-opus-5-6	draft
+break in	verb	6467cd9645db	調教する、馴らす	model:claude-opus-5-6	draft
+break in	verb	02ac27794cd9	処女を奪う、水揚げする	model:claude-opus-5-6	draft
+break in	verb	28fd7d971766	口を挟む、話の腰を折る	model:claude-opus-5-6	draft
+break in	verb	caf2711e6fe4	売春の世界に引き込む	model:claude-opus-5-6	draft
+lie with	verb	291ba39352ce	〜の責任である、〜の務めである	model:claude-opus-5-6	draft
+in the post	prep_phrase	4d42c1b791e5	間もなく来る、近いうちに届く	model:claude-opus-5-6	draft
+aid and abet	verb	931c91d469e9	〜を幇助する、〜の犯行を手助けする	model:claude-opus-5-6	draft
+aid and abet	verb	7d9bd949a5a9	〜を幇助する、〜に加担する	model:claude-opus-5-6	draft
+aid and abet	verb	091962b42315	幇助する、共犯となる	model:claude-opus-5-6	draft
+light into	verb	4d68436e1124	〜に襲いかかる、〜を激しく責める	model:claude-opus-5-6	draft
+march on	verb	4fb89410b1f7	進み続ける、続いていく	model:claude-opus-5-6	draft
+march on	verb	0d12bd0019db	〜へ抗議デモをする、〜に押しかける	model:claude-opus-5-6	draft
+march on	verb	48e28e9fcd87	〜に進撃する、〜に進軍する	model:claude-opus-5-6	draft
+limp in	verb	7c6ddb47581c	リンプインする、コールで参加する	model:claude-opus-5-6	draft
+on duty	prep_phrase	0cbe85991657	勤務中で、当番で	model:claude-opus-5-6	draft
+have a clue	verb	c51c4aef93c8	わかっている、心得がある	model:claude-opus-5-6	draft
+under lock and key	prep_phrase	14755a7877b7	投獄されて、獄中で	model:claude-opus-5-6	draft
+under lock and key	prep_phrase	9d27e6a1fed5	厳重に保管されて、鍵をかけて	model:claude-opus-5-6	draft
+right on	adj	5400cdfa7aaf	まさにその通りの、的確な	model:claude-opus-5-6	draft
+right on	intj	d68beaa8707a	いいぞ、その調子	model:claude-opus-5-6	draft
+cunning man	noun	ec438a21639d	魔術師、まじない師	model:claude-opus-5-6	draft
+hark back	verb	7b6c24761508	臭跡を求めて引き返す	model:claude-opus-5-6	draft
+hark back	verb	a05db2c251df	引き返す、来た道を戻る	model:claude-opus-5-6	draft
+hark back	verb	64a1e4fe0b44	話を戻す、懐かしむ	model:claude-opus-5-6	draft
+hark back	verb	f19ae069a82c	猟犬を呼び戻す	model:claude-opus-5-6	draft
+hark back	noun	60aa7abc695d	臭跡を求めて引き返すこと	model:claude-opus-5-6	draft
+hark back	noun	4e30aa857df8	立ち戻ること、昔を懐かしむこと	model:claude-opus-5-6	draft
+telegraph wire	noun	c0fff56291b9	電信線、電線	model:claude-opus-5-6	draft
+by Jove	intj	2753c014af25	誓って、おやまあ	model:claude-opus-5-6	draft
+have a fall	verb	b230f5943ec2	転ぶ、転倒する	model:claude-opus-5-6	draft
+hold up to	verb	654cc8f96d3b	〜の高さまで抱き上げる	model:claude-opus-5-6	draft
+hold up to	verb	3e3ddb9a2b1b	〜に耐える、〜に堪える	model:claude-opus-5-6	draft
+push on	verb	7be1d0648eb6	頑張り続ける、突き進む	model:claude-opus-5-6	draft
+push on	verb	0da6ed084ffb	〜を押す	model:claude-opus-5-6	draft
+look ahead	verb	b3295351816f	先を見越す、将来を考える	model:claude-opus-5-6	draft
+look ahead	verb	f49e643b2a6f	前を見る、前方を見る	model:claude-opus-5-6	draft
+on the other side of	prep	4959019388b9	〜の後で、〜を終えたら	model:claude-opus-5-6	draft
+on the other side of	prep	39f1ecb70e76	〜歳を過ぎた、〜の坂を越えた	model:claude-opus-5-6	draft
+on the other side of	prep	4c0ed380f1ae	〜の向こう側に、〜の反対側に	model:claude-opus-5-6	draft
+blow upon	verb	021da177c286	〜の評判を落とす、〜を中傷する	model:claude-opus-5-6	draft
+blow upon	verb	cb4f5d95da01	〜を密告する、〜を告げ口する	model:claude-opus-5-6	draft
+blow upon	verb	8f6392b13f62	〜の新鮮味を失わせる	model:claude-opus-5-6	draft
+go without	verb	0e68e313c4ec	〜なしで済ませる、〜を我慢する	model:claude-opus-5-6	draft
+go without	verb	4af3d1b03e55	〜を欠く、〜なしで過ごす	model:claude-opus-5-6	draft
+take five	verb	3d5a83d7f763	少し休憩する、一息入れる	model:claude-opus-5-6	draft
+see the last of	verb	79ab779014c5	〜の見納めをする、〜と縁が切れる	model:claude-opus-5-6	draft
+you're on	phrase	4de65a8b723f	乗った、受けて立つ	model:claude-opus-5-6	draft
+lost in thought	adj	bb68b87331f0	物思いにふけった、考え込んだ	model:claude-opus-5-6	draft
+walk over	verb	edf87ef7f206	歩いて渡る、歩いていく	model:claude-opus-5-6	draft
+walk over	verb	323edbb078d0	楽勝する、圧勝する	model:claude-opus-5-6	draft
+walk over	verb	9b1e8ab36a40	〜を踏みつけにする、〜を見下す	model:claude-opus-5-6	draft
+think out	verb	3beecb858bf6	考え出す、考え抜く	model:claude-opus-5-6	draft
+slip out	verb	4b449e55bdf1	こっそり抜け出す、そっと出る	model:claude-opus-5-6	draft
+slip out	verb	3d83df22d5cb	ちょっと出かける、ちょっと席を外す	model:claude-opus-5-6	draft
+slip out	verb	7b42fe790aa4	うっかり口に出る、口が滑る	model:claude-opus-5-6	draft
+slip out	verb	3fa02eaa87ea	抜け落ちる、外れる	model:claude-opus-5-6	draft
+tumble down	verb	b8466c8e8a2e	崩れ落ちる、倒壊する	model:claude-opus-5-6	draft
+old shoe	noun	3d1eb30dedde	なじみのもの、気の置けない人	model:claude-opus-5-6	draft
+what are you doing	phrase	22e28776d9bc	何してるの、何をしているんですか	model:claude-opus-5-6	draft
+what are you doing	phrase	ec44bf5c0ffd	何をやってるんだ、何するんだ	model:claude-opus-5-6	draft
+I don't care	phrase	de86760e2b54	どうでもいい、知ったことか	model:claude-opus-5-6	draft
+I don't care	phrase	cce9119b45e0	いいですよ、構いません	model:claude-opus-5-6	draft
+poke about	verb	13be1c41e1da	あさる、引っかき回して探す	model:claude-opus-5-6	draft
+have a look	verb	a83cf4e20e41	見てみる、ちょっと見る	model:claude-opus-5-6	draft
+have a look	verb	1218a7ebe682	探す、探してみる	model:claude-opus-5-6	draft
+look at you	intj	941fa18ce9e1	あらまあその格好、何様のつもり	model:claude-opus-5-6	draft
+to the left	prep_phrase	c1fe6f793119	似て非なる、ちょっと違う	model:claude-opus-5-6	draft
+to the left	prep_phrase	d55a79f3a5de	左に、左側に	model:claude-opus-5-6	draft
+grow cold	verb	3cb991b50a92	冷める、熱が冷める	model:claude-opus-5-6	draft
+take away from	verb	52636b50f7f6	〜の価値を損なう、〜を減じる	model:claude-opus-5-6	draft
+fighting cock	noun	85506892834c	闘鶏、軍鶏	model:claude-opus-5-6	draft
+fighting cock	noun	6d32b21278f2	けんか早い男、血の気の多い男	model:claude-opus-5-6	draft
+heavy hand	noun	47a6104d9b5f	圧政、高圧的なやり方	model:claude-opus-5-6	draft
+heavy hand	noun	e87d125d3899	不器用さ、やりすぎ	model:claude-opus-5-6	draft
+roll cloud	noun	2714a532f9bb	ロール雲	model:claude-opus-5-6	draft
+wheel out	verb	86f6745eba98	持ち出す、引っ張り出す	model:claude-opus-5-6	draft
+wheel out	verb	44eecea208fd	車輪で運び出す、押して出す	model:claude-opus-5-6	draft
+tear off	verb	2546c7d391f8	引きちぎる、はぎ取る	model:claude-opus-5-6	draft
+tear off	verb	08e26e9fd299	ちぎれる、はがれる	model:claude-opus-5-6	draft
+tear off	verb	d3945292ba1b	走り去る、飛び出していく	model:claude-opus-5-6	draft
+tear off	verb	49ea5c9a7944	屋根材をすべてはがす	model:claude-opus-5-6	draft
+in the road	prep_phrase	d312cc99c768	邪魔になって、行く手をふさいで	model:claude-opus-5-6	draft
+first floor	noun	54b2d6214d57	一階	model:claude-opus-5-6	draft
+first floor	noun	a8eca90b6b46	二階	model:claude-opus-5-6	draft
+do by	verb	df7205f6df7c	〜に接する、〜を遇する	model:claude-opus-5-6	draft
+what in the world	intj	fa6eb92a694a	いったい何だ、何てこった	model:claude-opus-5-6	draft
+take a risk	verb	7308c7bd192b	危険を冒す、リスクを取る	model:claude-opus-5-6	draft
+up above	noun	52524369adef	上の方、頭上	model:claude-opus-5-6	draft
+up above	noun	8e92edb4e10b	天国、天上	model:claude-opus-5-6	draft
+get started	verb	36909ed27ac8	始める、取りかかる	model:claude-opus-5-6	draft
+get started	verb	1580a1f9d815	始める、始動させる	model:claude-opus-5-6	draft
+get started	verb	e8e48807fab9	長話を始めさせる、語り出させる	model:claude-opus-5-6	draft
+night eye	noun	fc3da1a544a8	附蝉、夜目	model:claude-opus-5-6	draft
+eleven o'clock	noun	42270e863a2e	午後11時	model:claude-opus-5-6	draft
+eleven o'clock	noun	6d508cde6d94	11時の方向	model:claude-opus-5-6	draft
+eleven o'clock	noun	16b6f3abd153	マツバボタン	model:claude-opus-5-6	draft
+you do you	intj	d3c52ecd0b40	好きにしなよ、自分らしくやりなよ	model:claude-opus-5-6	draft
+fall back	verb	dbef69700e2f	後ろに倒れる、仰向けに倒れる	model:claude-opus-5-6	draft
+fall back	verb	51eaa8513589	後退する、退却する	model:claude-opus-5-6	draft
+fall back	verb	6ba14ed872ae	約束を果たさない、期待に背く	model:claude-opus-5-6	draft
+fall back	verb	590f4370e3b5	時計を1時間戻す、冬時間に戻す	model:claude-opus-5-6	draft
+spring up	verb	c3296a683362	急に現れる、急に起こる	model:claude-opus-5-6	draft
+spring up	verb	171421737798	続々と生まれる、急に出現する	model:claude-opus-5-6	draft
+pen in	verb	f4640bf65cb5	囲いに入れる	model:claude-opus-5-6	draft
+pen in	verb	e207fa02c7cd	閉じ込める、追い込む	model:claude-opus-5-6	draft
+pen in	verb	d085edcf0241	日取りを決める、予定に入れる	model:claude-opus-5-6	draft
+as you do	phrase	f588b1be0947	ごく普通にね、よくある話だけど	model:claude-opus-5-6	draft
+may well	verb	21c44d289b7f	〜するのももっともだ、おそらく〜だろう	model:claude-opus-5-6	draft
+bring back	verb	5591e6444ebf	持ち帰る、取ってくる	model:claude-opus-5-6	draft
+bring back	verb	679d64d4ff36	思い出させる、呼び起こす	model:claude-opus-5-6	draft
+bring back	verb	a4b38b48e979	復活させる、再び導入する	model:claude-opus-5-6	draft
+bring back	verb	5a4476928f17	生き返らせる、復活させる	model:claude-opus-5-6	draft
+at midnight	adv	004b4d7517d0	真夜中に、夜半に	model:claude-opus-5-6	draft
+at midnight	adv	87a837027a2a	午前0時に、夜中の12時に	model:claude-opus-5-6	draft
+in deference to	prep	25b8d4d1e4fa	〜に敬意を表して、〜に配慮して	model:claude-opus-5-6	draft
+glass case	noun	d7d294021b41	ガラスケース、陳列ケース	model:claude-opus-5-6	draft
+glass case	noun	45f8a27b0e33	双眼鏡ケース、オペラグラスのケース	model:claude-opus-5-6	draft
+in a corner	prep_phrase	48e39f517c95	窮地に陥って、追い詰められて	model:claude-opus-5-6	draft
+in a corner	prep_phrase	184ca4324922	ひそかに、こっそり	model:claude-opus-5-6	draft
+dig up	verb	81b4ed5b7a08	掘り出す、掘り起こす	model:claude-opus-5-6	draft
+dig up	verb	0b8e23f27a4a	掘り出す、探り出す	model:claude-opus-5-6	draft
+dig up	verb	6a360136f9ac	工面する、かき集める	model:claude-opus-5-6	draft
+thin film	noun	8f7505246677	薄膜	model:claude-opus-5-6	draft
+folded up	adj	f997153b39c6	折り畳まれた、折り重なった	model:claude-opus-5-6	draft
+good form	noun	1e79ef1b172c	礼儀正しさ、作法にかなった振る舞い	model:claude-opus-5-6	draft
+good form	noun	dffca883c1cc	好調、優れた出来	model:claude-opus-5-6	draft
+His Holiness	pron	8bbdaffe0745	聖下、猊下	model:claude-opus-5-6	draft
+close on the heels of	adj	678eeebee9b0	すぐ後に続く、間近の	model:claude-opus-5-6	draft
+on the heels of	prep	f2d39431adc9	〜のすぐ後を追って	model:claude-opus-5-6	draft
+on the heels of	prep	2f9a60427a0e	〜に引き続いて、〜の直後に	model:claude-opus-5-6	draft
+good gracious	intj	d2ee106c8077	おやまあ、これは驚いた	model:claude-opus-5-6	draft
+hook in	verb	7ffcbdbea5f1	だまして誘い込む、釣る	model:claude-opus-5-6	draft
+hook in	verb	f99a25036ca6	〜と知り合う、〜に加わる	model:claude-opus-5-6	draft
+hook in	verb	88192db449c8	引っかける、かぎで留める	model:claude-opus-5-6	draft
+shirt sleeve	noun	a3ec9ae2fc5f	シャツの袖、ワイシャツの袖	model:claude-opus-5-6	draft
+shirt sleeves	noun	b74893af30d2	上着なしのシャツ姿、ワイシャツ姿	model:claude-opus-5-6	draft
+shirt sleeves	noun	7dea2ae5d9ec	労働者階級、庶民	model:claude-opus-5-6	draft
+for worlds	prep_phrase	e8fcace9f01c	どんなことがあっても、絶対に	model:claude-opus-5-6	draft
+bear upon	verb	78596ae12a0c	〜に影響を与える、〜に作用する	model:claude-opus-5-6	draft
+bear upon	verb	6160ea5cbe13	〜に関係がある、〜に関連する	model:claude-opus-5-6	draft
+on the scene	prep_phrase	00eb25321e20	登場して、表舞台に	model:claude-opus-5-6	draft
+no clue	intj	30f2392efc14	さっぱりわからない、知らない	model:claude-opus-5-6	draft
+bear in	verb	eafd4660381d	内側に斜行する、内にささる	model:claude-opus-5-6	draft
+sea unicorn	noun	4d37ef766e81	イッカク	model:claude-opus-5-6	draft
+in succession	prep_phrase	b6b6475fb87b	連続して、次々に	model:claude-opus-5-6	draft
+in ordinary	prep_phrase	cc29ed5f2117	常任の、常勤の	model:claude-opus-5-6	draft
+in ordinary	prep_phrase	9e7d2f89f1f9	予備役で、係船中で	model:claude-opus-5-6	draft
+daughter out	verb	7934df46cf8a	男系が絶える、女子のみとなって断絶する	model:claude-opus-5-6	draft
+all around	adj	6911bcf7a067	全般的な、総合的な	model:claude-opus-5-6	draft
+all around	adv	d562a540dbf9	あたり一面に、至る所に	model:claude-opus-5-6	draft
+all around	adv	7e87ff8c0397	あらゆる点で、何から何まで	model:claude-opus-5-6	draft
+all around	adv	efc506f9c687	全員に、みんなに行き渡るように	model:claude-opus-5-6	draft
+key in	verb	fdf8774ac3dd	キー入力する、打ち込む	model:claude-opus-5-6	draft
+key in	verb	59f2aa2de97e	〜に内情を知らせる、〜に教える	model:claude-opus-5-6	draft
+run for it	verb	9cb8246e49de	逃げる、走って逃げる	model:claude-opus-5-6	draft
+in drink	prep_phrase	b424e0b92388	酔って、酒に酔った	model:claude-opus-5-6	draft
+little house	noun	cc782846f3b6	小さな家	model:claude-opus-5-6	draft
+sea chest	noun	b1e3264634a7	船員用の衣類箱、シーチェスト	model:claude-opus-5-6	draft
+sea chest	noun	1a79d6bfd141	海水箱、シーチェスト	model:claude-opus-5-6	draft
+lost soul	noun	a4bcfd119c8a	地獄に落ちる魂、救われない魂	model:claude-opus-5-6	draft
+lost soul	noun	5d98a1399050	迷える人、途方に暮れた人	model:claude-opus-5-6	draft
+no place	noun	6f6fe357cd42	出版地不明、出版地不記載	model:claude-opus-5-6	draft
+no place	noun	06de9cc8c755	居場所がないこと、許される余地のないこと	model:claude-opus-5-6	draft
+South American	adj	d116a76b8ba3	南アメリカの、南米の	model:claude-opus-5-6	draft
+South American	noun	99b8b89b40e7	南アメリカ人、南米人	model:claude-opus-5-6	draft
+book off	verb	390e2683fba0	欠勤の連絡をする、休みを取る	model:claude-opus-5-6	draft
+bake off	verb	0cb072047bd7	オーブンで焼き上げる、焼く	model:claude-opus-5-6	draft
+bake off	verb	9bedfd9df8e9	焼ける、焼き上がる	model:claude-opus-5-6	draft
+bake off	verb	333b1782bf7a	焼いて水分を飛ばす、焼いて減らす	model:claude-opus-5-6	draft
+bake off	verb	8ff4e8f8627f	のんびり過ごす、だらだらする	model:claude-opus-5-6	draft
+bake off	verb	4e079abfe47d	クラックを密造する、クラックを作る	model:claude-opus-5-6	draft
+sheath knife	noun	2eb1041880c7	シースナイフ、鞘入りナイフ	model:claude-opus-5-6	draft
+at the feet of	prep	81557402fc80	〜に師事して、〜の足下で	model:claude-opus-5-6	draft
+at the feet of	prep	9c92132941c6	〜の責任で、〜のせいで	model:claude-opus-5-6	draft
+at the feet of	prep	86bf50e074c9	〜の足元に	model:claude-opus-5-6	draft
+for someone	prep_phrase	11117125ee75	〜してくれて、よくも〜してくれたな	model:claude-opus-5-6	draft
+for someone	prep_phrase	b4d756ac4f16	〜してやって、〜してくれて	model:claude-opus-5-6	draft
+set foot	verb	f148024cacfe	足を踏み入れる	model:claude-opus-5-6	draft
+set foot	verb	f2eeb5a32c64	〜に足を踏み下ろす、〜を踏む	model:claude-opus-5-6	draft
+in the ground	prep_phrase	65a0e2ad9b0f	墓の中に、死んで葬られて	model:claude-opus-5-6	draft
+get in with	verb	53a7f93c412f	〜と親しくなる、〜の仲間に入る	model:claude-opus-5-6	draft
+inside of	prep	17346e285159	〜の中に、〜以内に	model:claude-opus-5-6	draft
+strike a light	verb	29a40f3e814c	火をつける、火をおこす	model:claude-opus-5-6	draft
+strike a light	intj	11f38c5a5a4f	こりゃ驚いた、おやまあ	model:claude-opus-5-6	draft
+lean on	verb	9632b0cd6c30	〜に寄りかかる、〜にもたれる	model:claude-opus-5-6	draft
+lean on	verb	61d406ad69fd	〜に頼る、〜を当てにする	model:claude-opus-5-6	draft
+lean on	verb	247fd0c5afb8	〜に圧力をかける、〜に迫る	model:claude-opus-5-6	draft
+lean on	verb	f910be75423a	〜を叱責する、〜に注意する	model:claude-opus-5-6	draft
+one of us	phrase	bf5bea17312c	我らの仲間だ、仲間の一人	model:claude-opus-5-6	draft
+see about	verb	0b106ccb04eb	〜の手配をする、〜を何とかする	model:claude-opus-5-6	draft
+see about	verb	e28d75605bf2	〜を調べる、〜を確かめる	model:claude-opus-5-6	draft
+see about	verb	36e0b4f7d1af	〜に会って相談する、〜に話しに行く	model:claude-opus-5-6	draft
+county family	noun	da08671996c2	地方の名家、州の旧家	model:claude-opus-5-6	draft
+given time	prep_phrase	340d4ce2191b	時間がたてば、いずれ	model:claude-opus-5-6	draft
+bottom of the sea	noun	6b49c846a7f1	海底	model:claude-opus-5-6	draft
+in command	prep_phrase	8247df72ad94	指揮して、指揮をとって	model:claude-opus-5-6	draft
+in court	prep_phrase	027b1be661b0	法廷で、裁判で	model:claude-opus-5-6	draft
+burst out	verb	5ec5fa8bdcc8	飛び出す、突然現れる	model:claude-opus-5-6	draft
+burst out	verb	073734d552f5	突然〜し出す、感情を爆発させる	model:claude-opus-5-6	draft
+burst out	verb	622be0bf776a	叫び出す、出し抜けに言う	model:claude-opus-5-6	draft
+shipping agent	noun	7f0af9c228c5	船舶代理店、海運代理店	model:claude-opus-5-6	draft
+that's my	phrase	5b317bb2ab7f	さすが私の、それでこそ私の	model:claude-opus-5-6	draft
+do the right thing	verb	33ac3a13d9a4	正しいことをする、筋を通す	model:claude-opus-5-6	draft
+dried up	adj	5de64dbed389	干上がった、乾ききった	model:claude-opus-5-6	draft
+dried up	adj	cd3a97a171c5	しなびた、しわだらけの	model:claude-opus-5-6	draft
+dry up	verb	7448b2402e3b	乾く、干上がる	model:claude-opus-5-6	draft
+dry up	verb	a01ecd96dd20	乾かす、干上がらせる	model:claude-opus-5-6	draft
+dry up	verb	1d040a8fafbe	皿を拭く、食器を拭く	model:claude-opus-5-6	draft
+dry up	verb	10939f98bf2b	〜を枯渇させる、〜を断つ	model:claude-opus-5-6	draft
+dry up	verb	81688366a811	尽きる、枯渇する	model:claude-opus-5-6	draft
+dry up	verb	e4217caa9d3c	言葉に詰まる、絶句する	model:claude-opus-5-6	draft
+dry up	verb	c983eaefe1a3	せりふを忘れる、せりふに詰まる	model:claude-opus-5-6	draft
+dry up	verb	eb7a8c2841f7	黙る、話をやめる	model:claude-opus-5-6	draft
+half sovereign	noun	3fbd9e5cfc79	半ソブリン金貨	model:claude-opus-5-6	draft
+frame in	verb	1feddb6b3a51	枠にはめる、縁取る	model:claude-opus-5-6	draft
+to start with	adv	153deb284a75	まず第一に、最初は	model:claude-opus-5-6	draft
+glance over	verb	e447cfcf39bb	〜にざっと目を通す	model:claude-opus-5-6	draft
+glance over	verb	13e0c5c6015d	ちらりと見やる、〜に目をやる	model:claude-opus-5-6	draft
+roll on	verb	82c245d0ae9e	過ぎていく、流れ去る	model:claude-opus-5-6	draft
+roll on	verb	605c0fe018cd	進み続ける、転がり続ける	model:claude-opus-5-6	draft
+roll on	verb	62ca253f6244	転がして塗る、ローラーで塗る	model:claude-opus-5-6	draft
+roll on	verb	0bf3894d2ccb	〜を密告する、〜をチクる	model:claude-opus-5-6	draft
+roll on	intj	367b1f0512ac	早く来い、待ち遠しい	model:claude-opus-5-6	draft
+scrambled egg	noun	9b5bd1b35483	軍帽の金モール、将校帽の金飾り	model:claude-opus-5-6	draft
+blurt out	verb	42b5404b0061	口走る、うっかり口にする	model:claude-opus-5-6	draft
+as with	prep	7f6640540260	〜と同様に、〜の場合と同じく	model:claude-opus-5-6	draft
+pack on	verb	28ec8c96c04f	増やす、身につける	model:claude-opus-5-6	draft
+give out	verb	ae6cb63dc353	発表する、公表する	model:claude-opus-5-6	draft
+give out	verb	d31f48b61f79	会衆に賛美歌を告げる、歌詞を読み上げる	model:claude-opus-5-6	draft
+give out	verb	dedfa09f4cb8	発する、放つ	model:claude-opus-5-6	draft
+give out	verb	164698665a79	祈りの言葉を唱える	model:claude-opus-5-6	draft
+give out	verb	8fcd60359dd2	配る、配布する	model:claude-opus-5-6	draft
+give out	verb	fc38286d1807	やめる、手を引く	model:claude-opus-5-6	draft
+give out	verb	fb0c17a34147	力尽きる、我慢の限界に達する	model:claude-opus-5-6	draft
+give out	verb	83627db82914	故障する、動かなくなる	model:claude-opus-5-6	draft
+give out	verb	183921abfc5b	尽きる、底をつく	model:claude-opus-5-6	draft
+give out	verb	1d03b283b032	文句を言う、叱りつける	model:claude-opus-5-6	draft
+give out	verb	9296a9f782e3	〜のふりをする、〜と言いふらす	model:claude-opus-5-6	draft
+give out	verb	6a886c44667c	感情をぶちまける、熱唱する	model:claude-opus-5-6	draft
+give out	verb	b3d2fe35365d	アウトを宣告する	model:claude-opus-5-6	draft
+middle watch	noun	41175c78b4ef	夜半直	model:claude-opus-5-6	draft
+dark night	noun	f837e2ef75c6	暗い夜、闇夜	model:claude-opus-5-6	draft
+hush up	verb	bff3c1f10d3b	静かになる、黙る	model:claude-opus-5-6	draft
+hush up	verb	6957afa25b88	黙らせる、口を封じる	model:claude-opus-5-6	draft
+hush up	verb	1ea7a19e2d86	もみ消す、口外しない	model:claude-opus-5-6	draft
+by accident	adv	44bcc4460718	うっかり、誤って	model:claude-opus-5-6	draft
+by accident	adv	3b6aed9dc7c2	偶然に、思いがけず	model:claude-opus-5-6	draft
+by accident	adv	4e5aac976e19	偶然、たまたま	model:claude-opus-5-6	draft
+by accident	adj	b715f4cf8954	偶然の、偶発的な	model:claude-opus-5-6	draft
+first night	noun	963a8c7a20f0	初日、初演の夜	model:claude-opus-5-6	draft
+first night	noun	b326dcdc0a78	初夜、新婚初夜	model:claude-opus-5-6	draft
+first night	noun	b67d35a5f7f8	最初の夜、一日目の夜	model:claude-opus-5-6	draft
+me three	adv	efc2846d4f7e	私もまた、同じく私も	model:claude-opus-5-6	draft
+me three	noun	823dc30154e8	さらなる賛同、重ねての賛成	model:claude-opus-5-6	draft
+get between	verb	f4b7fcda74e6	〜の仲を裂く、〜の間に割って入る	model:claude-opus-5-6	draft
+splash around	verb	79ad1cd886cc	派手に金を使う、金をばらまく	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	d322efb42317	棚上げにされて、しまい込まれて	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	c77c5a297be9	使われずに、見捨てられて	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	5a174d5e0c97	保留になって、棚上げされて	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	7ef9f3f76554	婚期を逃して、売れ残って	model:claude-opus-5-6	draft
+on the shelf	prep_phrase	53c7c4078463	故障中で、負傷離脱中で	model:claude-opus-5-6	draft
+I'll tell you	phrase	ddf32ccc68c8	本当に、まったくもって	model:claude-opus-5-6	draft
+get outside	verb	e103ea0e2ceb	平らげる、飲み食いする	model:claude-opus-5-6	draft
+get outside	verb	de59b5e23527	外に出る	model:claude-opus-5-6	draft
+leg it	verb	49597a49a169	逃げる、ずらかる	model:claude-opus-5-6	draft
+leg it	verb	a4990218893e	急ぐ、走っていく	model:claude-opus-5-6	draft
+get this	phrase	49cbfcfe6785	まあ聞いてよ、聞いて驚くなよ	model:claude-opus-5-6	draft
+put forth	verb	ee270277eb64	出す、発揮する	model:claude-opus-5-6	draft
+put forth	verb	87e3414b1b93	差し出す、伸ばす	model:claude-opus-5-6	draft
+put forth	verb	ef6a391598b7	提案する、提唱する	model:claude-opus-5-6	draft
+put forth	verb	0c133b4e72b7	発する、放つ	model:claude-opus-5-6	draft
+put forth	verb	ad611e509bf9	芽を出す、生える	model:claude-opus-5-6	draft
+put forth	verb	b0074531f61a	出港する、出帆する	model:claude-opus-5-6	draft
+be out for	verb	51316538bc80	〜を手に入れようと躍起になる、〜を狙う	model:claude-opus-5-6	draft
+on the back of	prep	15dffb7b0579	〜の結果として、〜を受けて	model:claude-opus-5-6	draft
+on the back of	prep	0e53390839cb	〜を踏み台にして、〜の犠牲の上に	model:claude-opus-5-6	draft
+in length	prep_phrase	131d51b672dd	詳細に、長々と	model:claude-opus-5-6	draft
+olive tree	noun	7b1236cfcb94	オリーブの木	model:claude-opus-5-6	draft
+base on	verb	b2b70ba1df45	〜に基づかせる、〜を根拠とする	model:claude-opus-5-6	draft
+base on	verb	bb18765ea099	〜を基に作る、〜を原作とする	model:claude-opus-5-6	draft
+strip off	verb	4cc44d930516	剥ぎ取る、はがす、脱ぐ	model:claude-opus-5-6	draft
+strip off	verb	5e4fc28b925c	服を脱ぐ、裸になる	model:claude-opus-5-6	draft
+strip off	verb	14e00e05cd91	はがれる、剥がれ落ちる	model:claude-opus-5-6	draft
+in the hole	prep_phrase	a41978490b78	借金を抱えて、赤字で	model:claude-opus-5-6	draft
+in the hole	prep_phrase	4a53ae0a46a8	伏せ札の、取っておきの	model:claude-opus-5-6	draft
+lean towards	verb	d4f35e0da499	〜の方に傾く、〜の方へ身を乗り出す	model:claude-opus-5-6	draft
+lean towards	verb	ae3c3e14a3d4	〜に傾く、〜寄りである	model:claude-opus-5-6	draft
+strain every nerve	verb	7b056d6dd063	全力を尽くす、懸命に努力する	model:claude-opus-5-6	draft
+roll over	verb	f3c4236b6e31	転がる、寝返りを打つ、横転する	model:claude-opus-5-6	draft
+roll over	verb	7ca510248f6b	転がす、ひっくり返す	model:claude-opus-5-6	draft
+roll over	verb	aa66bf960861	言いなりになる、屈服する	model:claude-opus-5-6	draft
+roll over	verb	15dd9f94b28c	圧倒する、一蹴する	model:claude-opus-5-6	draft
+roll over	verb	9369d58a0ea5	乗り換える、ロールオーバーする	model:claude-opus-5-6	draft
+roll over	verb	c6b74bb85e54	繰り越す、キャリーオーバーする	model:claude-opus-5-6	draft
+roll over	verb	a31e6ec03c7c	カーソルを合わせる、マウスオーバーする	model:claude-opus-5-6	draft
+roll over	verb	1a8d0e2d3d29	一巡して初期値に戻る、桁が繰り上がる	model:claude-opus-5-6	draft
+iron ring	noun	90ffa891ddeb	アイアンリング、技術者の鉄の指輪	model:claude-opus-5-6	draft
+iron ring	noun	d46cc5b4c29c	鉄の輪、鉄環	model:claude-opus-5-6	draft
+let into	verb	11be99e8dabf	埋め込む、はめ込む	model:claude-opus-5-6	draft
+let into	verb	37eb91efcfc8	襲いかかる、攻撃する	model:claude-opus-5-6	draft
+link in	verb	5db6107e138b	結び付ける、つなげる	model:claude-opus-5-6	draft
+call to mind	verb	96dfc3481447	思い起こす、思い浮かべる	model:claude-opus-5-6	draft
+call to mind	verb	bc13c5d8c961	思い出させる、想起させる	model:claude-opus-5-6	draft
+give forth	verb	e8501fcdd812	発する、放出する	model:claude-opus-5-6	draft
+give forth	verb	0e46c47f0a7e	漂わせる、放つ	model:claude-opus-5-6	draft
+give forth	verb	a2e6db5a3806	口に出す、発表する	model:claude-opus-5-6	draft
+sharp end	noun	fa6fe50ec60c	船首、へさき	model:claude-opus-5-6	draft
+sharp end	noun	3b49c7d14d89	最も困難な部分、矢面	model:claude-opus-5-6	draft
+sharp end	noun	2eaf3e535011	とがった先、尖端	model:claude-opus-5-6	draft
+alarm bell	noun	704c4f824e2d	警鐘、危険信号	model:claude-opus-5-6	draft
+alarm bell	noun	8e67750620b9	警報ベル、警鐘	model:claude-opus-5-6	draft
+silver plate	noun	614da9e19ea5	銀めっき	model:claude-opus-5-6	draft
+lie over	verb	f0ee4a6076cc	延期になる、持ち越される	model:claude-opus-5-6	draft
+lie over	verb	995f34c00a92	上にある	model:claude-opus-5-6	draft
+first light	noun	a290ebd69902	夜明け、明け方	model:claude-opus-5-6	draft
+first light	noun	81535a5af82b	ファーストライト、初観測	model:claude-opus-5-6	draft
+landing place	noun	ce7726ed2c67	船着き場、上陸場所	model:claude-opus-5-6	draft
+sailing vessel	noun	5c3fa3d471c2	帆船	model:claude-opus-5-6	draft
+sailing vessel	noun	1bdcd5f51ee3	氷上ヨット	model:claude-opus-5-6	draft
+sailing vessel	noun	9fa5bf2cf134	ランドヨット、陸上ヨット	model:claude-opus-5-6	draft
+count out	verb	f8c26bfbebec	除外する、数に入れない	model:claude-opus-5-6	draft
+count out	verb	ad40bc88948e	数えながら出す、数え上げる	model:claude-opus-5-6	draft
+count out	verb	71f7100cefb5	カウントアウトを宣する	model:claude-opus-5-6	draft
+count out	verb	7e3000468627	定足数不足で散会を宣する	model:claude-opus-5-6	draft
+count out	verb	75550f3fe706	開票不正で落選させる	model:claude-opus-5-6	draft
+human intelligence	noun	c6bf82124f08	ヒューミント、人的情報収集	model:claude-opus-5-6	draft
+drop anchor	verb	5fe8e7fc0877	錨を下ろす、投錨する	model:claude-opus-5-6	draft
+drop anchor	verb	1fe044c630fd	腰を落ち着ける、定住する	model:claude-opus-5-6	draft
+drop anchor	verb	406a38d7cc6c	用を足す、大便をする	model:claude-opus-5-6	draft
+full sail	adv	76983fec6b75	総帆を張って、満帆で	model:claude-opus-5-6	draft
+full sail	adv	45b95ce222a3	順風満帆に、快調に	model:claude-opus-5-6	draft
+full sail	noun	e2578a2d2299	満帆、総帆	model:claude-opus-5-6	draft
+there exist	verb	827dbba9cfbc	存在する、ある	model:claude-opus-5-6	draft
+upper storey	noun	c5738aae4c38	頭、おつむ	model:claude-opus-5-6	draft
+upper storey	noun	b03364dd24c1	上階、上の階	model:claude-opus-5-6	draft
+upper storey	noun	c6939b734f10	上階、上の階	model:claude-opus-5-6	draft
+on horseback	prep_phrase	0abfca681f72	馬に乗って、馬上で	model:claude-opus-5-6	draft
+fig tree	noun	032db3b935f5	イチジクの木	model:claude-opus-5-6	draft
+north and south	noun	78e7380bf9cb	口	model:claude-opus-5-6	draft
+black dog	noun	52802476239a	憂鬱、鬱病	model:claude-opus-5-6	draft
+black dog	noun	9245481cb693	黒い犬、黒犬	model:claude-opus-5-6	draft
+thousand pardons	intj	50d6faf17816	誠に申し訳ありません、どうかお許しを	model:claude-opus-5-6	draft
+dumb show	noun	8faf8e0bd38c	無言劇、黙劇、パントマイム	model:claude-opus-5-6	draft
+dumb show	noun	3fbbb34e16df	身振り手振り、手まね	model:claude-opus-5-6	draft
+creep up	verb	d02d72e9cdae	忍び寄る、じわじわ上がる	model:claude-opus-5-6	draft
+worse and worse	phrase	148c6fbdae22	ますます悪い、悪くなる一方	model:claude-opus-5-6	draft
+send down	verb	dd9315fc478b	下ろす、下へ送る	model:claude-opus-5-6	draft
+send down	verb	04fd5aa4fc9a	投球する	model:claude-opus-5-6	draft
+send down	verb	d95a722ede99	刑務所に送る、投獄する	model:claude-opus-5-6	draft
+send down	verb	d77d06b25c8a	マイナーに降格させる	model:claude-opus-5-6	draft
+send down	verb	84eecdcdab0d	停学にする、退学させる	model:claude-opus-5-6	draft
+send down	verb	0e84d19d1ae3	下放する	model:claude-opus-5-6	draft
+hold dear	verb	d920502878db	大切にする、大事に思う	model:claude-opus-5-6	draft
+tell you the truth	phrase	c0b6ea166e98	実を言うと、正直言って	model:claude-opus-5-6	draft
+native language	noun	0ad51a0361ce	母語、母国語	model:claude-opus-5-6	draft
+native language	noun	0e58f61af32f	先住民の言語	model:claude-opus-5-6	draft
+chime in	verb	36b3b75a663d	話に加わる、口を挟む	model:claude-opus-5-6	draft
+chime in	verb	c2bd4ed19b72	調和する、一致する	model:claude-opus-5-6	draft
+through the floor	prep_phrase	3f1efd293459	どん底まで落ちて、急落して	model:claude-opus-5-6	draft
+half full	adj	642c6dec6fa0	半分入った	model:claude-opus-5-6	draft
+Red Eye	noun	65a040789e28	レッドアイ	model:claude-opus-5-6	draft
+prey on	verb	375e50e55bed	捕食する、餌食にする	model:claude-opus-5-6	draft
+prey on	verb	dd8d512377d0	食い物にする、つけ込む	model:claude-opus-5-6	draft
+prey on	verb	303cff054bb8	苦しめる、さいなむ	model:claude-opus-5-6	draft
+roll in wealth	verb	101ae3848c01	大金持ちである、金がうなるほどある	model:claude-opus-5-6	draft
+roll in	verb	6fbbd7028289	ふらりとやって来る	model:claude-opus-5-6	draft
+roll in	verb	09275981ec4e	どんどん入ってくる、押し寄せる	model:claude-opus-5-6	draft
+roll in	verb	d992ed314df0	軽く転がしてポケットに入れる	model:claude-opus-5-6	draft
+roll in	verb	498e1e07459b	入ってくる、到着する	model:claude-opus-5-6	draft
+make a fortune	verb	75002b08fa36	大金を稼ぐ、一財産を築く	model:claude-opus-5-6	draft
+win over	verb	d4a94ab33279	味方に引き入れる、説得する	model:claude-opus-5-6	draft
+long hour	noun	aca4ec22a149	深夜、夜更け	model:claude-opus-5-6	draft
+long hours	noun	4f890552e2c9	長時間労働、長時間勤務	model:claude-opus-5-6	draft
+in full force	prep_phrase	237b6b9d0f7f	全面的に、完全に	model:claude-opus-5-6	draft
+long purse	noun	fd884ec33560	富、豊富な資金	model:claude-opus-5-6	draft
+recording angel	noun	99c69c4c856d	記録天使	model:claude-opus-5-6	draft
+to tell you the truth	phrase	ae52f57ca0b0	正直に言うと、実を言うと	model:claude-opus-5-6	draft
+ready to hand	adj	f4c00da8c058	手近にある、すぐ使える	model:claude-opus-5-6	draft
+whatever you say	intj	049e958bbcfb	はいはい、どうでもいいけど	model:claude-opus-5-6	draft
+so they say	phrase	b49be4bb0eed	〜だそうだ、〜という話だ	model:claude-opus-5-6	draft
+burial ground	noun	869c031cc73e	墓地、埋葬地	model:claude-opus-5-6	draft
+and no mistake	phrase	3106cca779a6	間違いなく、確かに	model:claude-opus-5-6	draft
+excuse you	phrase	37357b33c160	失礼ね、失礼な人だな	model:claude-opus-5-6	draft
+without ceremony	adv	5b6931cce7cd	いきなり、無造作に	model:claude-opus-5-6	draft
+stand firm	verb	2e1dbb8dc1fd	踏ん張る、一歩も引かない	model:claude-opus-5-6	draft
+against the world	prep_phrase	a414633be730	世界を敵に回して	model:claude-opus-5-6	draft
+deathly pale	adj	33e6ea16c275	真っ青な、死人のように青白い	model:claude-opus-5-6	draft
+man of honor	noun	21aefd8fbcce	花嫁の付き添い役の男性	model:claude-opus-5-6	draft
+man of honor	noun	880316116204	マフィアの構成員、名誉ある男	model:claude-opus-5-6	draft
+man of honor	noun	049110db33b5	ギャングの一員、暴力団員	model:claude-opus-5-6	draft
+man of honor	noun	05e98b93e87f	紳士、貴人	model:claude-opus-5-6	draft
+man of honor	noun	6f99d24388cf	信義を重んじる人、高潔な人	model:claude-opus-5-6	draft
+poor man's	adj	3d3c0100708c	廉価版の、安物の	model:claude-opus-5-6	draft
+in business	adj	5df6c57ebf11	商売をしている、営業中の	model:claude-opus-5-6	draft
+in business	adj	01ad54133bf4	準備が整った、これでいける	model:claude-opus-5-6	draft
+please God	intj	d303ee316bc7	神の思し召しがあれば、どうか	model:claude-opus-5-6	draft
+at the helm	prep_phrase	fa689cd06a21	舵を取って、操船して	model:claude-opus-5-6	draft
+at the helm	prep_phrase	da9143165ada	指揮を執って、実権を握って	model:claude-opus-5-6	draft
+flying jib	noun	5b6a711788ea	フライングジブ	model:claude-opus-5-6	draft
+to heel	prep_phrase	4049b6b00771	服従して、言いなりに	model:claude-opus-5-6	draft
+to heel	intj	468f88936d1e	つけ、後につけ	model:claude-opus-5-6	draft
+what's what	noun	908ada02b984	事の真相、実情	model:claude-opus-5-6	draft
+haul out	verb	96143c182cb1	陸に上がる、上陸する	model:claude-opus-5-6	draft
+haul out	verb	4f3b164bb46e	帆を張り出す、縮帆索を引く	model:claude-opus-5-6	draft
+haul out	verb	69684927950c	急に針路を変える	model:claude-opus-5-6	draft
+haul out	verb	8c5b68d755f3	船を陸揚げする、上架する	model:claude-opus-5-6	draft
+haul out	verb	aa2d2cff1dd5	引っ張り出す、引きずり出す	model:claude-opus-5-6	draft
+git along	intj	6ea8dfcb4c15	進め、そら行け	model:claude-opus-5-6	draft
+git along	intj	e5e40bc7015d	あっちへ行け、うせろ	model:claude-opus-5-6	draft
+draw lots	verb	4ab5ec3ef283	くじを引く、くじで決める	model:claude-opus-5-6	draft
+quite the contrary	adv	dbffed775960	それどころか、全く逆に	model:claude-opus-5-6	draft
+bring up the rear	verb	eaf16bf76fae	しんがりを務める、最後尾を行く	model:claude-opus-5-6	draft
+fall due	verb	0440c0bdc386	支払期日が来る、満期になる	model:claude-opus-5-6	draft
+fall due	verb	68318cf7a099	更新時期が来る、満期になる	model:claude-opus-5-6	draft
+bill up	verb	87b53b4d641f	大麻を巻く	model:claude-opus-5-6	draft
+weigh down	verb	e2eeefa50e60	重しをする、重りで押さえる	model:claude-opus-5-6	draft
+weigh down	verb	8ca6b88bc282	重くのしかかる、押しつぶす	model:claude-opus-5-6	draft
+make good	verb	649171291afe	成功する、出世する	model:claude-opus-5-6	draft
+make good	verb	1b6076c47bc1	果たす、履行する、成し遂げる	model:claude-opus-5-6	draft
+make good	verb	2eab510cd6b5	コールする	model:claude-opus-5-6	draft
+make good	verb	a7aa8c92d28d	補償する、埋め合わせる	model:claude-opus-5-6	draft
+make good	verb	3a506eb361d0	平らにする、ならす	model:claude-opus-5-6	draft
+from first to last	prep_phrase	d96765776b6e	始めから終わりまで、終始	model:claude-opus-5-6	draft
+woe to	phrase	c1ef5ebf69f8	〜に災いあれ、〜はひどい目に遭うぞ	model:claude-opus-5-6	draft
+supreme moment	noun	33ab145b5439	決定的瞬間、最高の瞬間	model:claude-opus-5-6	draft
+strange to say	adv	0248c6796c52	不思議なことに、奇妙なことに	model:claude-opus-5-6	draft
+sleep on	verb	ed515c7de9c0	一晩寝て考える、一晩置く	model:claude-opus-5-6	draft
+sleep on	verb	9e03b1dd617b	見くびる、見過ごす	model:claude-opus-5-6	draft
+sleep on	verb	afee6645e564	〜の上で寝る	model:claude-opus-5-6	draft
+cast off	verb	dd35521005a2	捨てる、脱ぎ捨てる	model:claude-opus-5-6	draft
+cast off	verb	5f2386b442fd	もやいを解く、綱を解き放つ	model:claude-opus-5-6	draft
+cast off	verb	671be6d82634	編み目を止める、伏せ止めをする	model:claude-opus-5-6	draft
+cast off	verb	d1129402c2fa	組み上がりの分量を見積もる	model:claude-opus-5-6	draft
+eighth man	noun	a0a77819b884	8人目の男、8番目の人	model:claude-opus-5-6	draft
+dark and stormy	noun	38797c434ea2	ダーク・アンド・ストーミー	model:claude-opus-5-6	draft
+go under	verb	8ac17bb8e0c5	沈む、沈没する	model:claude-opus-5-6	draft
+go under	verb	7911398ec0ee	倒産する、つぶれる	model:claude-opus-5-6	draft
+go under	verb	2c928faefc82	死ぬ、命を落とす	model:claude-opus-5-6	draft
+go under	verb	1067bee426d7	〜と名乗る、〜の名で通る	model:claude-opus-5-6	draft
+go under	verb	ca6d75dea6bf	催眠状態に入る、意識を失う	model:claude-opus-5-6	draft
+go under	verb	15372ee01534	刑務所に入る、投獄される	model:claude-opus-5-6	draft
+blowing up	noun	e158d9c0278c	爆発	model:claude-opus-5-6	draft
+scupper hole	noun	88fcbf595c11	甲板排水口、排水孔	model:claude-opus-5-6	draft
+if at all	adv	5907cdf028dc	どちらかといえば、むしろ	model:claude-opus-5-6	draft
+little by little	adv	1b93e8841ebe	少しずつ、徐々に	model:claude-opus-5-6	draft
+go for nothing	verb	52754455f9af	何の価値もない、無駄になる	model:claude-opus-5-6	draft
+come to rest	verb	4d4e6a2fa28b	止まる、停止する	model:claude-opus-5-6	draft
+in check	prep_phrase	08681a1f7760	抑えられて、制御されて	model:claude-opus-5-6	draft
+both barrels	noun	291e38c8a56c	最大限の攻撃、全力攻撃	model:claude-opus-5-6	draft
+I like that	phrase	b16d3cf758c5	よく言うよ、あきれたね	model:claude-opus-5-6	draft
+swing over	verb	7ae10a5a41b8	ちょっと立ち寄る	model:claude-opus-5-6	draft
+have nothing to lose	verb	226fce709edf	失うものは何もない	model:claude-opus-5-6	draft
+around the world	prep_phrase	b094172ae210	世界一周で、地球を一周して	model:claude-opus-5-6	draft
+around the world	prep_phrase	61bf68be455b	世界中で、世界各地で	model:claude-opus-5-6	draft
+around the world	noun	93e6e07cd693	アラウンド・ザ・ワールド、世界一周	model:claude-opus-5-6	draft
+around the world	noun	27b3002dfbd4	筋力トレーニングの一種目	model:claude-opus-5-6	draft
+His Excellency	pron	529355f9d838	閣下	model:claude-opus-5-6	draft
+on about	prep	0fffe1d573b2	〜のことを話して	model:claude-opus-5-6	draft
+small hand	noun	9d211f655375	普段使いの筆記体、細字の書体	model:claude-opus-5-6	draft
+Venetian glass	noun	58634c8c82f9	ベネチアングラス、ベネチアガラス	model:claude-opus-5-6	draft
+foot rest	noun	c198c8324f1a	足掛け棒、フットレスト	model:claude-opus-5-6	draft
+foot rest	noun	c17a5a1bad6c	足置き、フットレスト	model:claude-opus-5-6	draft
+four corners	noun	81c12edfb556	文書の文面、書面の記載内容	model:claude-opus-5-6	draft
+four corners	noun	44e4fbfd4e86	中心街の交差点、町の中心	model:claude-opus-5-6	draft
+in the bargain	prep_phrase	1fd22307cd2d	おまけに、その上	model:claude-opus-5-6	draft
+nothing less than	adv	fe636bb52a23	まさに、紛れもなく	model:claude-opus-5-6	draft
+Marco Polo	noun	79a24bbe5f5b	マルコ・ポーロ、大旅行家	model:claude-opus-5-6	draft
+Marco Polo	noun	cb8690e71371	マルコポーロ、プールでの目隠し鬼	model:claude-opus-5-6	draft
+strike down	verb	0a5456a3cf8e	命を奪う、急死させる	model:claude-opus-5-6	draft
+strike down	verb	586cb33441c3	打ち倒す、殴り倒す	model:claude-opus-5-6	draft
+strike down	verb	c73b202dd97e	病に倒れさせる	model:claude-opus-5-6	draft
+strike down	verb	87bcea6927b6	無効とする、違憲とする	model:claude-opus-5-6	draft
+without a murmur	prep_phrase	e07282907fb1	文句一つ言わずに、黙って	model:claude-opus-5-6	draft
+reign supreme	verb	9a64fdb75abe	君臨する、最も優勢である	model:claude-opus-5-6	draft
+in quantity	prep_phrase	ff70f5a2ce35	大量に、たくさん	model:claude-opus-5-6	draft
+magic lantern	noun	8b4212b45de4	スライド映写機、幻灯機	model:claude-opus-5-6	draft
+in form	prep_phrase	25685d587dc6	形式上、形式的に	model:claude-opus-5-6	draft
+in form	prep_phrase	2a343b54ac6b	好調で、調子が良くて	model:claude-opus-5-6	draft
+make sail	verb	63d179b7ed58	帆を張り増す、増帆する	model:claude-opus-5-6	draft
+make sail	verb	59b0f74718c1	出帆する、船出する	model:claude-opus-5-6	draft
+pocket handkerchief	noun	aef5719ececf	ハンカチ	model:claude-opus-5-6	draft
+on the horizon	prep_phrase	370bf8f2d3ac	間近に迫って、兆しが見えて	model:claude-opus-5-6	draft
+under way	prep_phrase	94c20945a678	進行中で、始まって	model:claude-opus-5-6	draft
+under way	prep_phrase	3746f978fe4b	航行中で	model:claude-opus-5-6	draft
+under way	prep_phrase	2af389871da9	動き出して、始まって	model:claude-opus-5-6	draft
+resting place	noun	1f5b293f8439	永眠の地、墓所	model:claude-opus-5-6	draft
+resting place	noun	2aa8f06cfaa5	休憩所、休む場所	model:claude-opus-5-6	draft
+to say the least	adv	41724c6ae6d5	控えめに言っても	model:claude-opus-5-6	draft
+hunting knife	noun	1da2269a5ace	狩猟ナイフ、ハンティングナイフ	model:claude-opus-5-6	draft
+to excess	adv	357e13afba67	過度に、やりすぎなほど	model:claude-opus-5-6	draft
+leisure time	noun	e25b315e37ad	余暇、暇な時間	model:claude-opus-5-6	draft
+A band	noun	18d42500b2b5	A帯、暗帯	model:claude-opus-5-6	draft
+first cause	noun	506b615c8d19	第一原因	model:claude-opus-5-6	draft
+make an exception	verb	5c5dc201f916	例外を認める、特例を設ける	model:claude-opus-5-6	draft
+hang back	verb	a121eeabb6ac	しり込みする、ためらう	model:claude-opus-5-6	draft
+to the hilt	prep_phrase	55d67abb6203	限度いっぱいまで、徹底的に	model:claude-opus-5-6	draft
+give the word	verb	5c60155b3b78	合図する、指示を出す	model:claude-opus-5-6	draft
+know full well	verb	04b6bbbee325	十分承知している、百も承知だ	model:claude-opus-5-6	draft
+full well	adv	efd5a63423bf	十分に、よく	model:claude-opus-5-6	draft
+holiday time	noun	c29c4f2e738b	休暇、有給休暇	model:claude-opus-5-6	draft
+holiday time	noun	6da6053c9bd6	ホリデーシーズン、年末年始の時期	model:claude-opus-5-6	draft
+freeze to	verb	41b89bc4f3ca	凍り付く、凍って張り付く	model:claude-opus-5-6	draft
+freeze to	verb	50731671a3e2	〜にほれ込む、〜が大好きになる	model:claude-opus-5-6	draft
+call for help	noun	ed0f643de817	助けを求める声、救助の要請	model:claude-opus-5-6	draft
+draw away	verb	bf1782169226	離れる、遠ざかる	model:claude-opus-5-6	draft
+draw away	verb	355fba3e0b4b	おびき出す、誘い出す	model:claude-opus-5-6	draft
+pearl necklace	noun	78431e39ee57	真珠のネックレス、パールネックレス	model:claude-opus-5-6	draft
+pearl necklace	noun	718246e94cdd	胸元への射精、胸射	model:claude-opus-5-6	draft
+keep up with	verb	2e82a94e854b	〜に付いて行く、〜に遅れずに進む	model:claude-opus-5-6	draft
+keep up with	verb	c52c218e4e44	〜に遅れずについていく	model:claude-opus-5-6	draft
+keep up with	verb	a9306a6c30ac	〜についていく、〜を理解する	model:claude-opus-5-6	draft
+cry for help	noun	692b7842078a	助けを求める叫び、悲鳴	model:claude-opus-5-6	draft
+cry for help	noun	6ed9418a3c3f	助けを求めるサイン、SOS	model:claude-opus-5-6	draft
+rooted to the ground	adj	66c496f0bbcc	その場に立ちすくんだ、くぎ付けの	model:claude-opus-5-6	draft
+by the moment	prep_phrase	33877eb0b9cf	刻一刻と、刻々と	model:claude-opus-5-6	draft
+by the moment	prep_phrase	abeefdf89612	今この瞬間に、その時々で	model:claude-opus-5-6	draft
+Sky Blue	noun	779d43967c68	コヴェントリー・シティのファン、コヴェントリー・シティの選手	model:claude-opus-5-6	draft
+Sky Blue	noun	ef81090a1309	シドニーFCのファン、シドニーFCの選手	model:claude-opus-5-6	draft
+beaten track	noun	9ce0a623befe	人通りの多い場所、よく知られた道	model:claude-opus-5-6	draft
+all ages	adj	5f2ea714815a	全年齢対象の	model:claude-opus-5-6	draft
+vestal virgin	noun	60b308496c6f	ウェスタの処女、ウェスタの巫女	model:claude-opus-5-6	draft
+vestal virgin	noun	714a860b8b41	純潔な女性、貞節な女性	model:claude-opus-5-6	draft
+full tide	noun	85bcc2d1a1d9	満潮	model:claude-opus-5-6	draft
+full tide	adv	5cc4d4721032	全力で、勢いよく	model:claude-opus-5-6	draft
+like so	adv	040bbe44874d	このように、こんなふうに	model:claude-opus-5-6	draft
+to all intents and purposes	prep_phrase	9c5a2c9d45f7	事実上、実質的に	model:claude-opus-5-6	draft
+have a care	verb	eb4472e9b21b	気をつける、用心する	model:claude-opus-5-6	draft
+such or such	det	fba114ed1222	これこれの、しかじかの	model:claude-opus-5-6	draft
+letter of introduction	noun	880f42d23ba0	紹介状	model:claude-opus-5-6	draft
+good work	noun	c356b790c257	善行、慈善行為	model:claude-opus-5-6	draft
+good work	intj	9631a76f1094	よくやった、お見事	model:claude-opus-5-6	draft
+opera glass	noun	9317e6eca5b4	オペラグラス	model:claude-opus-5-6	draft
+good graces	noun	6c4cc9945656	好意、引き立て	model:claude-opus-5-6	draft
+the curtain falls	phrase	4516797ddb88	幕が下りる、終わりを迎える	model:claude-opus-5-6	draft
+circle in	noun	30e3cd282b9d	アイリスイン	model:claude-opus-5-6	draft
+circle in	verb	468409e74827	アイリスインする	model:claude-opus-5-6	draft
+circle in	verb	25bdc5eda186	包囲を狭める、じわじわ迫る	model:claude-opus-5-6	draft
+second act	noun	2ccdd1d2408d	第二の人生	model:claude-opus-5-6	draft
+give vent to	verb	9f11b5a899ba	発する、声を上げる	model:claude-opus-5-6	draft
+give vent to	verb	c8eba43111a4	ぶちまける、吐き出す	model:claude-opus-5-6	draft
+chase after	verb	4cde65096313	追いかける、後を追う	model:claude-opus-5-6	draft
+chase after	verb	7250c280b182	言い寄る、追い回す	model:claude-opus-5-6	draft
+muffle up	verb	3f5b0fe05bc9	着込む、くるむ	model:claude-opus-5-6	draft
+offer up	verb	594e2d42bc97	ささげる	model:claude-opus-5-6	draft
+offer up	verb	91ebd4af1a9b	いけにえにささげる、犠牲にする	model:claude-opus-5-6	draft
+offer up	verb	d3646db10501	差し出す、提供する	model:claude-opus-5-6	draft
+first name	noun	06b436359079	ファーストネーム、最初の名前	model:claude-opus-5-6	draft
+first name	noun	fc6ffcaff40b	名、ファーストネーム	model:claude-opus-5-6	draft
+early riser	noun	660a2c79d1db	早起きの人	model:claude-opus-5-6	draft
+in the person of	prep	d21048d1b97f	〜という人物として、〜その人が	model:claude-opus-5-6	draft
+seize the opportunity	verb	f6d0565cd2d8	機会を捉える、好機をつかむ	model:claude-opus-5-6	draft
+tone with	verb	0b3f513723dd	〜と調和する、〜に合う	model:claude-opus-5-6	draft
+take pleasure	verb	8476a779d369	楽しむ、喜びを感じる	model:claude-opus-5-6	draft
+fall under	verb	daad0efcfb6e	〜に分類される、〜に該当する	model:claude-opus-5-6	draft
+run the risk	verb	74820881bd71	危険を冒す	model:claude-opus-5-6	draft
+tear to pieces	verb	c73fcc2a0d52	ずたずたに引き裂く、びりびりに破る	model:claude-opus-5-6	draft
+anywhere else	adv	eda7bf9055f5	どこか他の場所で、他のどこでも	model:claude-opus-5-6	draft
+smoke up	verb	81b9e0b946b6	煙で満たす、煙らせる	model:claude-opus-5-6	draft
+smoke up	verb	5ff997bedab8	煙が充満する、煙る	model:claude-opus-5-6	draft
+smoke up	verb	68db2bd00136	大麻を吸う、薬物を吸う	model:claude-opus-5-6	draft
+smoke up	verb	510c42418670	大麻を吸わせてやる	model:claude-opus-5-6	draft
+smoke up	verb	390796e16db1	全部吸ってしまう、吸い尽くす	model:claude-opus-5-6	draft
+smoke up	verb	b2f5b187460b	燻製にする	model:claude-opus-5-6	draft
+drive down	verb	9a04bc264615	押し下げる、引き下げる	model:claude-opus-5-6	draft
+drive down	verb	3db2ca59238f	車で南へ行く、車で南下する	model:claude-opus-5-6	draft
+with one voice	prep_phrase	0eacbac9c828	声をそろえて、一斉に	model:claude-opus-5-6	draft
+with one voice	prep_phrase	e8178f37381e	満場一致で、異口同音に	model:claude-opus-5-6	draft
+break from	verb	90def12bfc4b	〜から飛び出す	model:claude-opus-5-6	draft
+break from	verb	17c3f66003a6	〜と決別する、〜と縁を切る	model:claude-opus-5-6	draft
+break from	verb	d70551a0405c	〜から離れる、〜から折れて取れる	model:claude-opus-5-6	draft
+tooth and nail	adv	d58b00f0a0ee	猛烈に、死に物狂いで	model:claude-opus-5-6	draft
+at all times	adv	adb31933a8c8	常に、いつも	model:claude-opus-5-6	draft
+go to the scaffold	verb	35232400a041	処刑される、死刑になる	model:claude-opus-5-6	draft
+fellow man	noun	8e8340f33716	同じ人間、同胞	model:claude-opus-5-6	draft
+bee bite	noun	276a035ee7c9	ハチ刺され	model:claude-opus-5-6	draft
+wear through	verb	197163ed6a8b	擦り切らす、穴が開くまで使う	model:claude-opus-5-6	draft
+take offense	verb	44f991c763ff	腹を立てる、気を悪くする	model:claude-opus-5-6	draft
+shower down	verb	54f737a283aa	降り注ぐ、降りかかる	model:claude-opus-5-6	draft
+seat of honor	noun	bf27bfc6520f	貴賓席、上座	model:claude-opus-5-6	draft
+long story	phrase	254b366540da	話せば長い話	model:claude-opus-5-6	draft
+long story	phrase	4b3dace784b2	話しにくい事情	model:claude-opus-5-6	draft
+family name	noun	87f944491a6b	名字、姓	model:claude-opus-5-6	draft
+family name	noun	41754fd48aef	家名、一家の名誉	model:claude-opus-5-6	draft
+family name	noun	363d8d034e37	一族に伝わる名前	model:claude-opus-5-6	draft
+lower order	noun	208143746348	下位打線	model:claude-opus-5-6	draft
+be no stranger to	verb	6e66c0bb5bf8	〜には慣れている、〜をよく知っている	model:claude-opus-5-6	draft
+by reason of	prep	ce23d50aa51c	〜の理由で、〜のために	model:claude-opus-5-6	draft
+bring away	verb	56f770f8a456	中絶する、堕胎する	model:claude-opus-5-6	draft
+upper lip	noun	5e6a056d9c74	口淫した相手への冷やかし	model:claude-opus-5-6	draft
+let off	verb	f4a2fc3832a8	打ち上げる、爆発させる、放つ	model:claude-opus-5-6	draft
+let off	verb	1abedb689078	許す、見逃す	model:claude-opus-5-6	draft
+let off	verb	46b02bdd727d	やめる、中断する	model:claude-opus-5-6	draft
+let off	verb	7aa248113bf0	緩める、弱める	model:claude-opus-5-6	draft
+like lightning	prep_phrase	d758d7c1510d	電光石火のごとく、稲妻のように	model:claude-opus-5-6	draft
+number three	noun	6744c5901cf8	3番打者	model:claude-opus-5-6	draft
+number three	noun	287910ea2210	おむつからのうんち漏れ	model:claude-opus-5-6	draft
+number three	noun	7c4b1e2c411a	左サイドバック	model:claude-opus-5-6	draft
+number three	noun	d0391dc30e46	第3ゴールキーパー	model:claude-opus-5-6	draft
+number three	noun	030e52741390	客入りの悪い田舎町	model:claude-opus-5-6	draft
+number three	noun	2b2e2459036a	自慰、オナニー	model:claude-opus-5-6	draft
+pen up	verb	f6d37f052c8d	囲いに入れる	model:claude-opus-5-6	draft
+pen up	verb	ddd3f0b2ac79	閉じ込める、監禁する	model:claude-opus-5-6	draft
+grapple with	verb	8f56292e5b90	〜に取り組む、〜に対処する	model:claude-opus-5-6	draft
+on the wane	adj	0085d7e6e5e7	衰えつつある、下り坂の、欠けつつある	model:claude-opus-5-6	draft
+plunge in	verb	9622d90b6d60	思い切って始める、飛び込む	model:claude-opus-5-6	draft
+falling in love	noun	08abf88487ac	恋に落ちること	model:claude-opus-5-6	draft
+in pursuit	prep_phrase	aa2ab56ce03a	追跡して、追いかけて	model:claude-opus-5-6	draft
+don't you know	phrase	e19373eb15ef	〜でしょう、〜だよね	model:claude-opus-5-6	draft
+price in	verb	920b1c33142c	織り込む、価格に反映させる	model:claude-opus-5-6	draft
+be on one	verb	0df19bf7466c	どうかしている、荒れている	model:claude-opus-5-6	draft
+man in the middle	noun	e12cb4812695	中間者	model:claude-opus-5-6	draft
+have over	verb	ef077378a7d8	家に招く、家に呼ぶ	model:claude-opus-5-6	draft
+count in	verb	36aac20b7bf6	仲間に入れる、数に入れる	model:claude-opus-5-6	draft
+count in	verb	dfecfec41518	カウントで合図する	model:claude-opus-5-6	draft
+in plenty	prep_phrase	27e0b293a8e8	豊富に、たくさん	model:claude-opus-5-6	draft
+order out	verb	b7fee0ca61ae	出前を取る、デリバリーを頼む	model:claude-opus-5-6	draft
+close at hand	phrase	f2eb0cd85f18	すぐ近くに、間近に	model:claude-opus-5-6	draft
+open space	noun	ced9097e4108	オープンスペース、緑地	model:claude-opus-5-6	draft
+on the book	prep_phrase	0e0d6c791e7e	プロンプターを務めて	model:claude-opus-5-6	draft
+my apologies	intj	764bc63dfc6c	申し訳ありません、すみません	model:claude-opus-5-6	draft
+my apologies	intj	d9fd1d25549f	失礼、すみません	model:claude-opus-5-6	draft
+traveling expenses	noun	2ec34879b8ee	出張費、旅費	model:claude-opus-5-6	draft
+all over the world	phrase	8a01d23436ba	世界中で、世界各地で	model:claude-opus-5-6	draft
+in the face of	prep	ed7cab84eb88	〜に直面して	model:claude-opus-5-6	draft
+in the face of	prep	77366d383513	〜にもかかわらず、〜に逆らって	model:claude-opus-5-6	draft
+out of hand	adv	47f967074a84	即座に、よく考えもせずに	model:claude-opus-5-6	draft
+out of hand	adj	6a0b6086fdd1	手に負えない、収拾がつかない	model:claude-opus-5-6	draft
+broken in	adj	9ef17a2e95f8	慣らし運転済みの	model:claude-opus-5-6	draft
+see the world	verb	7c373f117ece	世界を見て回る、見聞を広める	model:claude-opus-5-6	draft
+another story	noun	36807aeddb20	全く違う見方、別の解釈	model:claude-opus-5-6	draft
+another story	noun	01bcfad9c0f4	別の話、別問題	model:claude-opus-5-6	draft
+bass viol	noun	50246932f170	バス・ヴィオール、バス・ガンバ	model:claude-opus-5-6	draft
+throw down	verb	9d999ac43d17	投げ捨てる、投げ下ろす	model:claude-opus-5-6	draft
+throw down	verb	18f549a32d83	取り壊す、打ち倒す	model:claude-opus-5-6	draft
+throw down	verb	6b0cfca3c4af	見事にやってのける	model:claude-opus-5-6	draft
+throw down	verb	cc569f185f68	堂々とやり遂げる	model:claude-opus-5-6	draft
+throw down	verb	33f35e5ad7a6	がぶ飲みする、一気に飲む	model:claude-opus-5-6	draft
+throw down	verb	bd13dd05364b	けんかする、戦う	model:claude-opus-5-6	draft
+throw down	verb	b4e74b9affc8	金を出し合う、一役買う	model:claude-opus-5-6	draft
+ride for	verb	2c0a199adfc7	全力で支持する、味方する	model:claude-opus-5-6	draft
+year of grace	noun	9ae75afdcc54	西暦、キリスト紀元	model:claude-opus-5-6	draft
+A road	noun	2a3b62bcf353	A級道路、幹線道路	model:claude-opus-5-6	draft
+stave in	verb	27733204e444	打ち破る、突き破る	model:claude-opus-5-6	draft
+from hunger	prep_phrase	088457353b69	お粗末な、ひどい出来の	model:claude-opus-5-6	draft
+from hunger	prep_phrase	3e2d02f2a8b8	空腹から、飢えで	model:claude-opus-5-6	draft
+lord and master	noun	b675fc420554	亭主、亭主関白な夫	model:claude-opus-5-6	draft
+lord and master	noun	496559c26d97	支配者、主人	model:claude-opus-5-6	draft
+lord and master	noun	00ce229061c7	領主、支配者	model:claude-opus-5-6	draft
+go in with	verb	d8ad11da717f	〜と組む、〜と共同でやる	model:claude-opus-5-6	draft
+take up with	verb	f2c039d7ab3a	〜と親しくなる、〜と付き合いだす	model:claude-opus-5-6	draft
+take up with	verb	ce64c42a9739	〜に興味を持つ、〜を始める	model:claude-opus-5-6	draft
+take up with	verb	3504a42345d6	〜と同居を始める、〜の所に泊まる	model:claude-opus-5-6	draft
+take up with	verb	5608813b42f1	一緒に連れて上がる、持って上がる	model:claude-opus-5-6	draft
+facial angle	noun	782623baafea	顔面角	model:claude-opus-5-6	draft
+in contrast	prep_phrase	e8f506982a74	対照的に、それに対して	model:claude-opus-5-6	draft
+in contrast to	prep	e6d9a60f9d44	〜とは対照的に、〜と違って	model:claude-opus-5-6	draft
+eat in	verb	1c7cf72bdf6a	家で食事をする	model:claude-opus-5-6	draft
+eat in	verb	2ba7c58839ac	店内で食べる、イートインする	model:claude-opus-5-6	draft
+eat in	verb	1a69a13185ce	腐食する、侵食する	model:claude-opus-5-6	draft
+make no secret of	verb	1a54603268cb	〜を隠そうとしない、〜を公言する	model:claude-opus-5-6	draft
+from hand to hand	adv	fc1f981e2088	手から手へ、人から人へ	model:claude-opus-5-6	draft
+family jewels	noun	12b80320ed02	睾丸、きんたま	model:claude-opus-5-6	draft
+family jewels	noun	fa3daa7ec425	家宝の宝石	model:claude-opus-5-6	draft
+artesian well	noun	3430c63b0ade	被圧帯水層、自噴井	model:claude-opus-5-6	draft
+put up to	verb	fc77f9236f14	そそのかす、けしかける	model:claude-opus-5-6	draft
+par excellence	adv	058f18b64733	優れているがゆえに	model:claude-opus-5-6	draft
+par excellence	adv	99578bcfbeac	とりわけ、何よりもまず	model:claude-opus-5-6	draft
+par excellence	adv	758b44738919	この上なく見事に、典型的に	model:claude-opus-5-6	draft
+par excellence	adj	91b0b84a01a8	真の意味での、その名にふさわしい	model:claude-opus-5-6	draft
+par excellence	adj	8246a94eae33	典型的な、代表的な	model:claude-opus-5-6	draft
+last name	noun	c3fdc1d1ad2e	名字、姓	model:claude-opus-5-6	draft
+last name	noun	4aac31119001	姓名の最後の部分	model:claude-opus-5-6	draft
+send on	verb	5d666ca7e8ab	途中出場させる、投入する	model:claude-opus-5-6	draft
+modern art	noun	3bff32719e92	近代美術、モダンアート	model:claude-opus-5-6	draft
+on the panel	prep_phrase	e625fcfef162	病気休業給付を受けて	model:claude-opus-5-6	draft
+on the wing	prep_phrase	9d0118c766cb	飛行中に、飛びながら	model:claude-opus-5-6	draft
+on the wing	prep_phrase	b783faff3658	稼働中に	model:claude-opus-5-6	draft
+on the wing	prep_phrase	00a64388381d	動いて、移動中で	model:claude-opus-5-6	draft
+on the wing	prep_phrase	75117915d4ef	去りかけて、旅立って	model:claude-opus-5-6	draft
+take by surprise	verb	d8018e4ad06c	不意をつく、驚かせる	model:claude-opus-5-6	draft
+smelling bottle	noun	f0492f4b9bfd	気付け薬の瓶	model:claude-opus-5-6	draft
+turn to account	verb	e9044e26d169	活用する、役立てる	model:claude-opus-5-6	draft
+everywhere else	adv	d9f785c42780	他のどこでも、他のあらゆる場所で	model:claude-opus-5-6	draft
+strike off	verb	8292105c3e4a	除名する、名簿から消す	model:claude-opus-5-6	draft
+strike off	verb	d5f8b644a3d8	資格を剥奪する、免許を取り消す	model:claude-opus-5-6	draft
+strike off	verb	cae13716224b	帳消しにする、差し引く	model:claude-opus-5-6	draft
+strike off	verb	6b0e63c540fc	急いで刷る	model:claude-opus-5-6	draft
+strike off	verb	52d8be8712d5	切り落とす、打ち落とす	model:claude-opus-5-6	draft
+strike off	verb	328bfb561020	新たな道を歩み出す、向きを変える	model:claude-opus-5-6	draft
+bow down	verb	e4631ed120ba	お辞儀をする、頭を下げる、ひれ伏す	model:claude-opus-5-6	draft
+bow down	verb	f9e6673324b8	屈服する、かぶとを脱ぐ	model:claude-opus-5-6	draft
+Old Master	noun	c9c0b3ecd49e	オールド・マスター、昔の巨匠	model:claude-opus-5-6	draft
+Old Master	noun	41b8dc12793e	オールド・マスターの絵画、巨匠の名画	model:claude-opus-5-6	draft
+lunatic asylum	noun	719f38150224	癲狂院、精神病院	model:claude-opus-5-6	draft
+lunatic asylum	noun	9f826b58e122	精神病院	model:claude-opus-5-6	draft
+light show	noun	d5d7cc3480b2	ライトショー、光のショー	model:claude-opus-5-6	draft
+bad sign	noun	60ef24e77be7	悪い兆候、嫌な兆し	model:claude-opus-5-6	draft
+bad sign	noun	0dbcdf709c48	不運な星回り	model:claude-opus-5-6	draft
+plane tree	noun	87fa153a7c4a	プラタナス、スズカケノキ	model:claude-opus-5-6	draft
+plane tree	noun	1a253f41c354	順序木、平面木	model:claude-opus-5-6	draft
+on the bench	prep_phrase	9cf2dbd7acee	ベンチに座って、ベンチの上に	model:claude-opus-5-6	draft
+on the bench	prep_phrase	4ee42ab7668b	裁判官席に着いて、裁判長を務めて	model:claude-opus-5-6	draft
+on the bench	prep_phrase	8b5b6ca5f283	ベンチで控えて、ベンチ入りで	model:claude-opus-5-6	draft
+on the bench	prep_phrase	8efe5efba31e	艦長への任命を待って	model:claude-opus-5-6	draft
+work up to	verb	f8c5cde64e28	徐々に〜に至る、段階的に〜まで進む	model:claude-opus-5-6	draft
+wade in	verb	2dd1c8d1064d	強引に割り込む、首を突っ込む	model:claude-opus-5-6	draft
+old soldier	noun	03198ec9b371	老兵、古参兵	model:claude-opus-5-6	draft
+old soldier	noun	791c911bfa11	ベテラン、古強者	model:claude-opus-5-6	draft
+old soldier	noun	5cd2f7fca578	葉巻の吸い殻、酒の空き瓶	model:claude-opus-5-6	draft
+old soldier	noun	355febac6f1b	一度に飲み干す酒瓶	model:claude-opus-5-6	draft
+nothing to it	phrase	3b845b4ad161	簡単だ、朝飯前だ	model:claude-opus-5-6	draft
+high and low	adv	4dc130fa66b0	至る所を、くまなく	model:claude-opus-5-6	draft
+dark cloud	noun	ea9caf57f68c	暗雲、暗い影	model:claude-opus-5-6	draft
+shine through	verb	d45973c4f2f2	にじみ出る、はっきり表れる	model:claude-opus-5-6	draft
+shine through	verb	123b6fe58250	光が差し込む、漏れて輝く	model:claude-opus-5-6	draft
+run at	verb	63825d7c779c	〜に突進する、〜に襲いかかる	model:claude-opus-5-6	draft
+wrap around	verb	20eba0015dac	折り返す、次の行に送る	model:claude-opus-5-6	draft
+wrap around	verb	61d1a14eece7	巻き付ける、くるむ	model:claude-opus-5-6	draft
+cabin boy	noun	c78b74596c77	キャビンボーイ、船室係の少年	model:claude-opus-5-6	draft
+cabin boy	noun	6025ea38e26c	男性客室乗務員、スチュワード	model:claude-opus-5-6	draft
+fall sick	verb	9fc25e944ea0	病気になる、病に倒れる	model:claude-opus-5-6	draft
+go back on	verb	f5813ef505a3	裏切る、背く	model:claude-opus-5-6	draft
+go back on	verb	f8a769bd1997	破る、ほごにする	model:claude-opus-5-6	draft
+go back on	verb	6c2b27cda5d6	引き返す、戻る	model:claude-opus-5-6	draft
+gold chain	noun	ad6e9bdfb03f	キングサリ	model:claude-opus-5-6	draft
+gold chain	noun	63e7820a9244	金の鎖、金のチェーン	model:claude-opus-5-6	draft
+burn coal	verb	de7d70a4ddb2	黒人と性的関係を持つ	model:claude-opus-5-6	draft
+burn coal	verb	0392f85bb76b	石炭を燃やす、石炭をたく	model:claude-opus-5-6	draft
+alongside of	prep	1eddf1783888	〜と並んで、〜のそばに	model:claude-opus-5-6	draft
+roll away	verb	fba82b68bd74	崩れて飛び散る、転がり落ちる	model:claude-opus-5-6	draft
+deep sleep	noun	420c5715bbdd	深い眠り、熟睡	model:claude-opus-5-6	draft
+deep sleep	noun	7db33fe3b77c	深睡眠、徐波睡眠	model:claude-opus-5-6	draft
+throw up to	verb	f03eec38ca9d	蒸し返して責める、面と向かってなじる	model:claude-opus-5-6	draft
+flash over	verb	0f758a584355	一気に燃え広がる、全体に引火する	model:claude-opus-5-6	draft
+flash over	verb	0babda608d18	閃絡する、フラッシュオーバーする	model:claude-opus-5-6	draft
+roll around	verb	44557bae2482	転げ回る、転がり回る	model:claude-opus-5-6	draft
+roll around	verb	bd5c86d0ef2a	頭の中を巡る	model:claude-opus-5-6	draft
+roll around	verb	dbafb8b9cc35	寝る、いちゃつく	model:claude-opus-5-6	draft
+roll around	verb	ff21bcc75406	笑い転げる、腹を抱えて笑う	model:claude-opus-5-6	draft
+roll around	verb	d904045623b8	巡ってくる、やって来る	model:claude-opus-5-6	draft
+stone dead	adj	81b1d1e02d58	完全に死んだ、息絶えた	model:claude-opus-5-6	draft
+knock over	verb	82e3c8366a74	ひっくり返す、倒す	model:claude-opus-5-6	draft
+knock over	verb	866465793468	ぶちのめす、殺す	model:claude-opus-5-6	draft
+knock over	verb	b0fa7ead1e89	平らげる、飲み干す	model:claude-opus-5-6	draft
+knock over	verb	bb32f9151ca5	逮捕する、パクる	model:claude-opus-5-6	draft
+knock over	verb	1b22b3c98854	強盗に入る、襲う	model:claude-opus-5-6	draft
+past redemption	adj	d70654fd8810	救いようのない	model:claude-opus-5-6	draft
+follow that	intj	4c9c645c961a	これはすごい、驚いた	model:claude-opus-5-6	draft
+in the interim	prep_phrase	593b0ac24483	その間に、当面は	model:claude-opus-5-6	draft
+muster up	verb	10e25dd6e81e	奮い起こす、振り絞る	model:claude-opus-5-6	draft
+trace out	verb	c1b298ca721d	なぞって描く、敷き写す	model:claude-opus-5-6	draft
+conjure up	verb	413a01eb8c62	魔法のように作り出す	model:claude-opus-5-6	draft
+conjure up	verb	9aa4e46e9ec9	呪文で呼び出す、召喚する	model:claude-opus-5-6	draft
+conjure up	verb	59485a391f33	思い起こさせる、思い描く	model:claude-opus-5-6	draft
+sign in	verb	5c58be56c970	署名して入る、入館記録に記名する	model:claude-opus-5-6	draft
+sign in	verb	fab5bbfc4747	サインインする、ログインする	model:claude-opus-5-6	draft
+porter's lodge	noun	b8c44699efeb	守衛所、門番小屋	model:claude-opus-5-6	draft
+porter's lodge	noun	c1ebf58a09c2	守衛室、郵便受付室	model:claude-opus-5-6	draft
+red ribbon	noun	ea51e684ae06	バス勲章の赤い綬	model:claude-opus-5-6	draft
+red ribbon	noun	77c47b357df1	レッドリボン	model:claude-opus-5-6	draft
+red ribbon	noun	9da40919addc	2位の赤リボン	model:claude-opus-5-6	draft
+in voice	prep_phrase	e2f90e3d0331	声の調子が良くて	model:claude-opus-5-6	draft
+pay the price	verb	4ded8e9fa226	代償を払う、報いを受ける	model:claude-opus-5-6	draft
+put to sea	verb	a0d24053db6d	出港する、出航する	model:claude-opus-5-6	draft
+would you believe it	phrase	bc4e23e2259f	信じられない、まさか	model:claude-opus-5-6	draft
+be no match for	verb	b3dc65b01b25	〜にはかなわない、〜の相手にならない	model:claude-opus-5-6	draft
+letter of advice	noun	d692dc6c16ae	通知書、通知状	model:claude-opus-5-6	draft
+letter of advice	noun	981898509d17	出荷通知書、取引通知書	model:claude-opus-5-6	draft
+upper hand	noun	a7b27a04b1d6	優位、主導権	model:claude-opus-5-6	draft
+dressing case	noun	3d4e386d655c	旅行用洗面用具入れ、化粧ケース	model:claude-opus-5-6	draft
+visiting card	noun	0c76739c62c3	名刺	model:claude-opus-5-6	draft
+on the verge of	prep	cbb22234f094	〜の寸前で、今にも〜しそうで	model:claude-opus-5-6	draft
+on the verge	phrase	a1c8e321c3cb	瀬戸際で、きわどい状態で	model:claude-opus-5-6	draft
+friend of ours	noun	60683b350c02	よその組のマフィア仲間	model:claude-opus-5-6	draft
+First Husband	noun	4714ba8b23d2	ファーストハズバンド	model:claude-opus-5-6	draft
+free and easy	adj	1d813f09f00b	気楽な、くつろいだ、自由気ままな	model:claude-opus-5-6	draft
+free and easy	adj	a34ccc3a48cb	自由旅行の、個人手配の	model:claude-opus-5-6	draft
+free and easy	noun	9f90f03ab1e8	演芸酒場	model:claude-opus-5-6	draft
+without end	prep_phrase	1312714709cd	果てしなく、限りない	model:claude-opus-5-6	draft
+at any cost	adv	3fa3d624a90a	何としても、ぜひとも	model:claude-opus-5-6	draft
+by and by	adv	1daa03af3673	まもなく、やがて	model:claude-opus-5-6	draft
+by and by	adv	a74aba073ac4	いずれ、そのうちに	model:claude-opus-5-6	draft
+by and by	noun	fb5cc8875b6b	天国、あの世	model:claude-opus-5-6	draft
+middle of the road	adj	bb90aaa63af8	中道の、穏健な	model:claude-opus-5-6	draft
+middle of the road	adj	2fc5585999be	万人受けする、大衆向けの	model:claude-opus-5-6	draft
+middle of the road	noun	509f905238b5	中間、平均	model:claude-opus-5-6	draft
+drag on	verb	eb45b083ee44	だらだら長引く、延々と続く	model:claude-opus-5-6	draft
+think too much	verb	fc51eac4f00b	考えすぎる	model:claude-opus-5-6	draft
+think too much	verb	77a63c76b134	変な意味に取る、いやらしい想像をする	model:claude-opus-5-6	draft
+Bohemian glass	noun	efef43f07770	ボヘミアングラス、ボヘミアガラス	model:claude-opus-5-6	draft
+name for	verb	01687876a6b8	〜にちなんで名付ける	model:claude-opus-5-6	draft
+cork out	verb	9935f58db658	眠り込む、寝入る	model:claude-opus-5-6	draft
+cork out	verb	9a5ea27c0b7c	かっ飛ばす、強打する	model:claude-opus-5-6	draft
+little friend	noun	c2eaed39aa4b	足して5になる数、5の補数	model:claude-opus-5-6	draft
+little friend	noun	01f3cc3e29f0	小さな友達	model:claude-opus-5-6	draft
+have a pair	verb	74de4ed536f0	度胸がある、肝が据わっている	model:claude-opus-5-6	draft
+take the reins	verb	bbdece852840	主導権を握る、指揮を執る	model:claude-opus-5-6	draft
+whip in	verb	83c0f02ab97a	猟犬をむちで群れに戻す	model:claude-opus-5-6	draft
+whip in	verb	17e380e06c5c	党員を統制する、党議に従わせる	model:claude-opus-5-6	draft
+whip in	verb	30f182147eb1	鋭いクロスを入れる	model:claude-opus-5-6	draft
+at any risk	adv	eb55e45aba31	何としても、どんな危険を冒しても	model:claude-opus-5-6	draft
+dress suit	noun	81d346be16f4	燕尾服、男性用礼服	model:claude-opus-5-6	draft
+dress suit	noun	8ce3c0c63db9	女性用礼服、フォーマルスーツ	model:claude-opus-5-6	draft
+white tie	noun	ed7e0c0f2bee	ホワイトタイ、燕尾服	model:claude-opus-5-6	draft
+white tie	noun	16fbda7f4fa7	ホワイトタイの服装規定、最上級の正装	model:claude-opus-5-6	draft
+dispense with	verb	0de8dfc9f7f5	省く、なくす	model:claude-opus-5-6	draft
+dispense with	verb	c1f3ce67be7b	〜なしで済ませる	model:claude-opus-5-6	draft
+human race	noun	47c76ac5de3f	人類	model:claude-opus-5-6	draft
+human race	noun	a6a762566586	人種、人間の種族	model:claude-opus-5-6	draft
+fall back into	verb	08659ae4c754	〜に逆戻りする、元の習慣に戻る	model:claude-opus-5-6	draft
+in reference to	prep	aae7ebff237f	〜に関して、〜について	model:claude-opus-5-6	draft
+it is said	phrase	47a86f2ec808	〜と言われている、〜だそうだ	model:claude-opus-5-6	draft
+second sight	noun	83e533eedfbd	千里眼、透視力	model:claude-opus-5-6	draft
+second sight	noun	99cbcc45c1d0	老人性近視、老眼の一時的回復	model:claude-opus-5-6	draft
+Ordinary level	noun	dc951f420a68	Oレベル、普通級試験	model:claude-opus-5-6	draft
+lightning strike	noun	602c78cc3835	抜き打ちスト、電撃スト	model:claude-opus-5-6	draft
+verge on	verb	4d3101bcb105	〜に近い、〜すれすれである	model:claude-opus-5-6	draft
+of a blood	prep_phrase	cfb2ac013222	同種の、似通った	model:claude-opus-5-6	draft
+set apart	verb	1f243a5533c4	取っておく、選び出す	model:claude-opus-5-6	draft
+set apart	verb	e2b70cda08b3	際立たせる、区別する	model:claude-opus-5-6	draft
+set apart	verb	f9643da2da8c	分ける、引き離す	model:claude-opus-5-6	draft
+set apart	verb	b73ea34eeb69	按手により任命する	model:claude-opus-5-6	draft
+address me 🐘	phrase	4fe7a2d2ed48	見て見ぬふりはやめて	model:claude-opus-5-6	draft
+address me	phrase	b9613304fb38	見て見ぬふりはやめて	model:claude-opus-5-6	draft
+morning gown	noun	f119cb837eef	部屋着、化粧着	model:claude-opus-5-6	draft
+stick it	intj	97037dae9087	くそ食らえ、勝手にしろ	model:claude-opus-5-6	draft
+stick it	verb	72c425bf2819	最後まで頑張る、耐え抜く	model:claude-opus-5-6	draft
+cap in hand	adv	e45ca4bdd940	かしこまって、頭を低くして	model:claude-opus-5-6	draft
+small fortune	noun	dc2bb92380e0	大金、一財産	model:claude-opus-5-6	draft
+hard by	adv	dbe8682c45d8	すぐ近くに	model:claude-opus-5-6	draft
+hard by	prep	bc598d3cd3fe	〜のすぐそばに	model:claude-opus-5-6	draft
+angel eye	noun	d412928d710d	エンジェルアイ、イカリング	model:claude-opus-5-6	draft
+invisible hand	noun	f04dbcd35386	見えざる手、神の見えざる手	model:claude-opus-5-6	draft
+start into	verb	36f62dd7d1da	食べ始める、かぶりつく	model:claude-opus-5-6	draft
+start into	verb	a34cb91fcd45	食ってかかる、小言を言い始める	model:claude-opus-5-6	draft
+not for the world	intj	f03a9243e700	絶対に嫌だ、とんでもない	model:claude-opus-5-6	draft
+draw a line	verb	27ecb4e8e9e3	一線を画す、線引きをする	model:claude-opus-5-6	draft
+post up	verb	fd5bc47c31d6	張り出す、掲示する	model:claude-opus-5-6	draft
+post up	verb	47e73c2916ed	記入する、記帳する	model:claude-opus-5-6	draft
+post up	verb	86099ecebff9	ポストアップする	model:claude-opus-5-6	draft
+post up	verb	d486e575f565	陣取る、位置に就く	model:claude-opus-5-6	draft
+before long	prep_phrase	3d875b976c6f	まもなく、やがて	model:claude-opus-5-6	draft
+pace off	verb	0c5a04df6249	歩測する、歩数を数える	model:claude-opus-5-6	draft
+bind up	verb	2dee0c779ef5	包帯を巻く、包む	model:claude-opus-5-6	draft
+bind up	verb	d6d3b0c7b4a1	縛る、束ねる	model:claude-opus-5-6	draft
+bind up	verb	9f1f7f13c030	胸をつぶす、胸を締めつける	model:claude-opus-5-6	draft
+in right of	prep	686cda003f3a	〜の権利に基づいて、〜の資格で	model:claude-opus-5-6	draft
+in right of	prep	4f4b5c2d34df	〜の君主としての	model:claude-opus-5-6	draft
+strictly speaking	adv	d950f32fd7ba	厳密に言えば、正確に言うと	model:claude-opus-5-6	draft
+ill feeling	noun	b8259cf509a6	悪感情、反感、わだかまり	model:claude-opus-5-6	draft
+leap at	verb	576eb4bfec41	〜に飛びつく	model:claude-opus-5-6	draft
+waiting maid	noun	0fe05254a843	侍女、腰元	model:claude-opus-5-6	draft
+by turns	prep_phrase	7111541da813	代わる代わる、交互に	model:claude-opus-5-6	draft
+imprint on	verb	f9524956c6b2	刷り込みで〜を親と思い込む	model:claude-opus-5-6	draft
+burning hot	adj	49474daefea5	焼けるように熱い、猛暑の	model:claude-opus-5-6	draft
+aqua Tofana	noun	295937f53214	トファナ水	model:claude-opus-5-6	draft
+tear out	verb	12c828a379b9	引きはがす、破り取る	model:claude-opus-5-6	draft
+real one	noun	146818155268	本物	model:claude-opus-5-6	draft
+real one	noun	9f0e1e3e5169	本当の友達、信頼できるやつ	model:claude-opus-5-6	draft
+leaps and bounds	noun	22f390cf61e9	飛躍的進歩	model:claude-opus-5-6	draft
+leaps and bounds	adv	eec4d765615e	飛躍的に、大幅に	model:claude-opus-5-6	draft
+serve up	verb	32abb8757136	出す、振る舞う	model:claude-opus-5-6	draft
+serve up	verb	8df0cf6d29fa	提供する、与える	model:claude-opus-5-6	draft
+serve up	verb	0291ed7bcb15	絶好球を与える、打ちごろの球を送る	model:claude-opus-5-6	draft
+question of time	noun	d56402f74708	時間の問題	model:claude-opus-5-6	draft
+breathe freely	verb	a5ce30ab241b	ほっとする、安心する	model:claude-opus-5-6	draft
+not in the slightest	adv	0864ba4907b9	少しも、全然	model:claude-opus-5-6	draft
+grand opera	noun	d70a71fe03ac	グランドオペラ	model:claude-opus-5-6	draft
+pick a quarrel	verb	820e227d94ab	けんかを売る、言いがかりをつける	model:claude-opus-5-6	draft
+at the races	adj	7aab8a5ede44	好調な、力を発揮して	model:claude-opus-5-6	draft
+gold cup	noun	76a689de3a52	ゴールドカップ	model:claude-opus-5-6	draft
+gold cup	noun	743893a89b0b	金杯、ゴールドカップ	model:claude-opus-5-6	draft
+at the last moment	prep_phrase	01c4cf23882b	土壇場で、直前になって	model:claude-opus-5-6	draft
+Large Black	noun	3210d511cc6c	ラージブラック種	model:claude-opus-5-6	draft
+in the nick	prep_phrase	41cfd9a65da8	裸で、素っ裸で	model:claude-opus-5-6	draft
+wear on	verb	1aeff4403dcf	いらいらさせる、うんざりさせる	model:claude-opus-5-6	draft
+wear on	verb	4a2b6582034d	だらだらと過ぎる、長引く	model:claude-opus-5-6	draft
+ride by	verb	286703c7c1d7	車から銃撃する	model:claude-opus-5-6	draft
+ride by	verb	a36e702371a5	〜を車から銃撃する	model:claude-opus-5-6	draft
+in play	prep_phrase	1126cd6002ab	冗談で、ふざけて	model:claude-opus-5-6	draft
+in play	prep_phrase	cf7de40332f6	働いて、作用して	model:claude-opus-5-6	draft
+in play	prep_phrase	cc5476acd4ce	インプレーで、プレー中で	model:claude-opus-5-6	draft
+in play	prep_phrase	a83d59e01ac3	どちらが勝ってもおかしくない、激戦の	model:claude-opus-5-6	draft
+in play	prep_phrase	8ef7eba1bd25	買収の対象になって	model:claude-opus-5-6	draft
+native land	noun	0b40fbd425bf	故国、母国	model:claude-opus-5-6	draft
+in the business of	prep	f13407323018	〜の事業を営んで	model:claude-opus-5-6	draft
+in the business of	prep	9e400e8453d5	〜に専念して、〜ばかりして	model:claude-opus-5-6	draft
+domestic economy	noun	ddc7e35fb628	家政、家政学	model:claude-opus-5-6	draft
+good name	noun	fb8fa32f4504	名声、評判	model:claude-opus-5-6	draft
+good name	noun	6e3ba99ec1b4	名声、名誉	model:claude-opus-5-6	draft
+good name	noun	d925246958b6	名声、名誉	model:claude-opus-5-6	draft
+good name	noun	cca32e30f104	お名前	model:claude-opus-5-6	draft
+pencil in	verb	fecee6014174	鉛筆で書き込む	model:claude-opus-5-6	draft
+pencil in	verb	275b36ce8b1b	仮に予定に入れる	model:claude-opus-5-6	draft
+in control	prep_phrase	55eb14d99449	掌握して、制御して	model:claude-opus-5-6	draft
+ill at ease	adj	b591aa18033e	不安な、落ち着かない	model:claude-opus-5-6	draft
+ill at ease	adj	0e00fc456146	居心地の悪い、気詰まりな	model:claude-opus-5-6	draft
+on reflection	prep_phrase	210025bbb7df	よく考えてみると、熟考の末	model:claude-opus-5-6	draft
+years young	noun	db360652760a	〜歳の若さ	model:claude-opus-5-6	draft
+prevail upon	verb	bd37dafb3f50	説得する、説き伏せる	model:claude-opus-5-6	draft
+in so many words	prep_phrase	af30495a3f24	はっきりその言葉で、文字通りに	model:claude-opus-5-6	draft
+steal away	verb	11cee39bc5e4	こっそり立ち去る、抜け出す	model:claude-opus-5-6	draft
+eyes down	intj	1d61795d999e	さあ始めます、カードに注目	model:claude-opus-5-6	draft
+in vogue	adj	5985d5ad78ca	流行の、はやっている	model:claude-opus-5-6	draft
+what can I say	phrase	cde6b832bae9	何と言えばいいのか、仕方ないよ	model:claude-opus-5-6	draft
+there you are	phrase	07226356b050	はい、どうぞ	model:claude-opus-5-6	draft
+there you are	phrase	6a17d580e790	ほらね、そういうことだ	model:claude-opus-5-6	draft
+there you are	phrase	6570f55ee253	まあそういうことです、仕方がない	model:claude-opus-5-6	draft
+to the quick	prep_phrase	f7ac9bfe0537	生身の部分まで、深爪になるほど	model:claude-opus-5-6	draft
+to the quick	prep_phrase	7607e5cebf47	骨身にこたえて、心の底まで	model:claude-opus-5-6	draft
+change of air	noun	154e5912b4ed	転地、気分転換	model:claude-opus-5-6	draft
+read for	verb	0d413a0bd3e7	〜を専攻する、〜のために勉強する	model:claude-opus-5-6	draft
+read for	verb	2c9c0de109a4	〜を探して読む、拾い読みする	model:claude-opus-5-6	draft
+read for	verb	ae67ea477bc6	〜役のオーディションを受ける	model:claude-opus-5-6	draft
+post chaise	noun	67635fba8f6c	駅伝馬車、郵便馬車	model:claude-opus-5-6	draft
+patent leather	noun	4015fcd30c13	エナメル革、パテントレザー	model:claude-opus-5-6	draft
+some people	intj	fd4b1789740e	まったく、あの手の人は	model:claude-opus-5-6	draft
+lose time	verb	bff0a57aa87e	遅れる	model:claude-opus-5-6	draft
+lose time	verb	f5aa75c81c64	遅れを取る、予定より遅れる	model:claude-opus-5-6	draft
+lose time	verb	e93915112265	時間を無駄にする	model:claude-opus-5-6	draft
+take into consideration	verb	f2449c5e207b	考慮に入れる、酌量する	model:claude-opus-5-6	draft
+take the veil	verb	b26c148a5460	修道女になる、修道院に入る	model:claude-opus-5-6	draft
+say what you will	phrase	bff590227abc	何と言おうと、誰が何と言おうと	model:claude-opus-5-6	draft
+make down	verb	2d377ffdb75a	雨が降る、雪が降る	model:claude-opus-5-6	draft
+make down	verb	f905de6f5c3b	ベッドを整える、床を延べる	model:claude-opus-5-6	draft
+heavy heart	noun	356341eab7fc	重い心、悲痛な気持ち	model:claude-opus-5-6	draft
+behind the curtain	prep_phrase	a4ecba2efc00	裏で、舞台裏で	model:claude-opus-5-6	draft
+behind the curtain	prep_phrase	26e4d3f7a44e	カーテンの後ろに、幕の後ろで	model:claude-opus-5-6	draft
+to the exclusion of	prep	ec72a401bef0	〜を除外して、〜をそっちのけで	model:claude-opus-5-6	draft
+thanks be	phrase	b364c7e877d6	ありがたい、やれやれ	model:claude-opus-5-6	draft
+live one	noun	41852cead93a	カモ、だまされやすい人	model:claude-opus-5-6	draft
+live one	noun	6f63bb8af4ab	変わり者、変人	model:claude-opus-5-6	draft
+live one	noun	ee9b29f7e8b4	注目株、見逃せないもの	model:claude-opus-5-6	draft
+with a will	prep_phrase	b0b639ccefdb	本気で、熱心に	model:claude-opus-5-6	draft
+peace offering	noun	0c01059b5666	和解のいけにえ、酬恩祭	model:claude-opus-5-6	draft
+peace offering	noun	0e107e92f81c	和解の贈り物、和平の申し出	model:claude-opus-5-6	draft
+put to the test	verb	477819193210	試す、試練にかける	model:claude-opus-5-6	draft
+do want	verb	8918dc34f94a	本当に欲しい、ぜひしたい	model:claude-opus-5-6	draft
+do want	phrase	e847c1036ff4	欲しい、これ欲しい	model:claude-opus-5-6	draft
+residuary legatee	noun	8523268808b4	残余財産受遺者	model:claude-opus-5-6	draft
+strike dumb	verb	036334caa502	絶句させる、唖然とさせる	model:claude-opus-5-6	draft
+seal in	verb	9c00b2287107	封じ込める、閉じ込める	model:claude-opus-5-6	draft
+capital crime	noun	1d4057c493da	死刑に当たる罪、死罪	model:claude-opus-5-6	draft
+renounce the world	verb	39e50dfbcad8	世を捨てる、出家する	model:claude-opus-5-6	draft
+gain ground	verb	033ceaf8b6aa	前進する、優勢になる、広まる	model:claude-opus-5-6	draft
+end of the line	noun	1ad659d3af6a	終点、終着駅	model:claude-opus-5-6	draft
+end of the line	noun	4312c7d53873	終わり、最期	model:claude-opus-5-6	draft
+long black	noun	8d5439e8704e	ロングブラック	model:claude-opus-5-6	draft
+sink in	verb	ef9dcafe6562	十分に理解される、胸に染み込む	model:claude-opus-5-6	draft
+steal in	verb	e823fee8382d	忍び込む、こっそり持ち込む	model:claude-opus-5-6	draft
+sweet pea	noun	516a4312ccee	かわいい子、いとしい人	model:claude-opus-5-6	draft
+make the difference	verb	e09a2691e7fa	決め手になる、結果を左右する	model:claude-opus-5-6	draft
+paving stone	noun	f07953dc7cc1	敷石、舗石	model:claude-opus-5-6	draft
+coach house	noun	5570805c0e16	車庫上の住居、車庫付き離れ	model:claude-opus-5-6	draft
+billiard table	noun	426c9da888ed	ビリヤード台、玉突き台	model:claude-opus-5-6	draft
+in the space of	prep	256c20bb34b0	〜の間に、〜のうちに	model:claude-opus-5-6	draft
+pass unnoticed	verb	66cd8eaec16a	見過ごされる、気づかれない	model:claude-opus-5-6	draft
+last eight	noun	b790e5db5ade	ベスト8、準々決勝	model:claude-opus-5-6	draft
+take to wife	verb	2e2044067697	〜を妻に迎える、めとる	model:claude-opus-5-6	draft
+in reach	prep_phrase	f6c65279f96a	手の届く所に、手の届く範囲で	model:claude-opus-5-6	draft
+rare bird	noun	32ada45d93c6	珍しい人、まれな存在	model:claude-opus-5-6	draft
+rare bird	noun	56ecaf4bab89	珍鳥、珍しい鳥	model:claude-opus-5-6	draft
+bring over	verb	24c6fd76653e	持ってくる、連れてくる	model:claude-opus-5-6	draft
+bring over	verb	8858601b3626	味方に引き入れる、考えを変えさせる	model:claude-opus-5-6	draft
+eighteen hundred	noun	2d7a5d6b7c46	18時、午後6時	model:claude-opus-5-6	draft
+black in	verb	3cfea0cf99e3	意識を取り戻す、我に返る	model:claude-opus-5-6	draft
+iron gray	noun	571d1c45561c	鉄灰色	model:claude-opus-5-6	draft
+iron gray	adj	8d1ef61acf63	鉄灰色の	model:claude-opus-5-6	draft
+stiff neck	noun	44a7687d125b	首の凝り、寝違え	model:claude-opus-5-6	draft
+time past	prep_phrase	e052994a85fa	長い間、長らく	model:claude-opus-5-6	draft
+time past	prep_phrase	9d7b81d72da6	ずっと昔の、昔の	model:claude-opus-5-6	draft
+horse and carriage	noun	955e6865202b	軽装二人乗り馬車、馬車	model:claude-opus-5-6	draft
+earn a living	verb	3abeb084abd4	生計を立てる、生活費を稼ぐ	model:claude-opus-5-6	draft
+slippery as an eel	adj	68c75ea21b86	ぬるぬるしてつかみにくい	model:claude-opus-5-6	draft
+slippery as an eel	adj	20e22bb27f3b	ずる賢い、つかみどころのない	model:claude-opus-5-6	draft
+frown on	verb	04e5f1d9f2bd	〜に難色を示す、〜を快く思わない	model:claude-opus-5-6	draft
+rag on	verb	a83058ec0e8d	からかう、ばかにする	model:claude-opus-5-6	draft
+carry up	verb	94bec899ace9	上へ延ばす、築き上げる	model:claude-opus-5-6	draft
+carry up	verb	7de5a9fb4000	さかのぼって調べる	model:claude-opus-5-6	draft
+what are you waiting for	phrase	0db68385ce9b	何をぐずぐずしているの、早くしたら	model:claude-opus-5-6	draft
+ill humor	noun	0cfbdbff2671	不機嫌	model:claude-opus-5-6	draft
+ill humour	noun	f4f462da434a	不機嫌	model:claude-opus-5-6	draft
+bad humour	noun	fcfd9b325d5b	不機嫌、短気	model:claude-opus-5-6	draft
+bad humour	noun	20457ece725e	不機嫌	model:claude-opus-5-6	draft
+what next	phrase	b048130246ff	今度は何だ、あきれたものだ	model:claude-opus-5-6	draft
+pin money	noun	2b537a44d57c	妻の小遣い、小遣い銭	model:claude-opus-5-6	draft
+pin money	noun	2353ad40d11e	小遣い銭、わずかな金	model:claude-opus-5-6	draft
+rooted to the spot	adj	6770ab76f793	その場にくぎ付けになった、立ちすくんだ	model:claude-opus-5-6	draft
+hundred million	num	8a3979bb9352	1億	model:claude-opus-5-6	draft
+stock company	noun	63554379f03d	株式会社	model:claude-opus-5-6	draft
+stock company	noun	fdf4ac4c0e0c	専属劇団、レパートリー劇団	model:claude-opus-5-6	draft
+confound it	intj	9b2abc769fc9	畜生、いまいましい	model:claude-opus-5-6	draft
+back five	noun	6403def73e0c	バックファイブ	model:claude-opus-5-6	draft
+in conjunction with	prep	30e5e2b3ee08	〜と共に、〜と併せて	model:claude-opus-5-6	draft
+leave home	verb	f90e9761f5d3	親元を離れる、家を出る	model:claude-opus-5-6	draft
+call a cab	verb	da260668e860	片腕を上げてバランスを取る	model:claude-opus-5-6	draft
+call a cab	verb	171390495733	タクシーを呼ぶ	model:claude-opus-5-6	draft
+Red Room	noun	2284c3a92449	レッドルーム、赤い部屋	model:claude-opus-5-6	draft
+red room	noun	ea4a4ff56be5	赤い部屋	model:claude-opus-5-6	draft
+red room	noun	3a0eb1a322eb	拷問部屋	model:claude-opus-5-6	draft
+red room	noun	03b9043b4523	レッドルーム、殺人配信サイト	model:claude-opus-5-6	draft
+red room	noun	5954a04b4f90	性行為用の部屋、プレイルーム	model:claude-opus-5-6	draft
+red room	noun	ed89f2db92b4	VIPルーム、貴賓室	model:claude-opus-5-6	draft
+red room	noun	c69d2791627c	上院議場	model:claude-opus-5-6	draft
+decide upon	verb	caf75cf5126e	〜に決める、決定する	model:claude-opus-5-6	draft
+make a hole	verb	71467997bcba	穴を開ける	model:claude-opus-5-6	draft
+make a hole	verb	28ace116a8c6	道を空ける、通り道を作る	model:claude-opus-5-6	draft
+throw aside	verb	a70a814f855a	投げ捨てる、捨て去る	model:claude-opus-5-6	draft
+with open arms	prep_phrase	c67c256a59ec	両手を広げて、大歓迎で	model:claude-opus-5-6	draft
+beat to	verb	1ef432642dea	〜に先んじる、〜を出し抜く	model:claude-opus-5-6	draft
+you can talk	intj	211aaaba4cb3	お前が言うな、人のことは言えない	model:claude-opus-5-6	draft
+at the latest	prep_phrase	ddc65784b5b6	遅くとも	model:claude-opus-5-6	draft
+rap at	verb	2f782405e405	〜に話しかける、〜と語り合う	model:claude-opus-5-6	draft
+olive green	noun	34aaffef8321	黄緑色、オリーブグリーン	model:claude-opus-5-6	draft
+olive green	adj	bb1022b6d622	オリーブグリーンの、黄緑色の	model:claude-opus-5-6	draft
+slip up	verb	753fe4cb6208	しくじる、うっかり間違える	model:claude-opus-5-6	draft
+slip up	verb	bd2760522a3d	足を滑らせる、滑って転ぶ	model:claude-opus-5-6	draft
+to perfection	prep_phrase	5c738e396244	完璧に、申し分なく	model:claude-opus-5-6	draft
+shirt collar	noun	935e2109cc38	シャツの襟	model:claude-opus-5-6	draft
+due course	noun	1ff7e37cd7c2	当然の成り行き、しかるべき順序	model:claude-opus-5-6	draft
+close together	adj	9b1ee492e304	近接した、間隔の狭い	model:claude-opus-5-6	draft
+in fashion	adj	eabc0f3aec2b	流行の、はやっている	model:claude-opus-5-6	draft
+habit of thought	noun	ee109c6b86d5	考え方の癖、思考の習慣	model:claude-opus-5-6	draft
+Academy of Sciences	noun	55f46444ff8c	科学アカデミー	model:claude-opus-5-6	draft
+Academy of Sciences	noun	b0597d9bed38	科学アカデミー、学術協会	model:claude-opus-5-6	draft
+with young	prep_phrase	41d089d761c1	子をはらんで、妊娠して	model:claude-opus-5-6	draft
+with both hands	prep_phrase	bd604e6d7f53	喜んで、進んで	model:claude-opus-5-6	draft
+with both hands	prep_phrase	ad32445041e9	もろ手を挙げて、これ幸いと	model:claude-opus-5-6	draft
+with both hands	prep_phrase	8c4c8b30dcd5	両手で	model:claude-opus-5-6	draft
+smelling salt	noun	a0dd8b08e402	気付け薬、炭酸アンモニウム	model:claude-opus-5-6	draft
+smelling salt	noun	e8640126116d	気付け薬	model:claude-opus-5-6	draft
+old people	noun	58177937daeb	先住民の先人、伝統を守る先住民	model:claude-opus-5-6	draft
+bright spot	noun	c476fee71c55	明るい材料、救い	model:claude-opus-5-6	draft
+bright spot	noun	8de25cc3a306	明るい点、輝点	model:claude-opus-5-6	draft
+time watch	verb	e0ae0d5e73fb	時計ばかり気にする	model:claude-opus-5-6	draft
+out of sorts	adj	b61a0cfcb5c2	気分がすぐれない、不機嫌な	model:claude-opus-5-6	draft
+out of sorts	adj	87ef9bd7573a	活字の一部が欠けた	model:claude-opus-5-6	draft
+of sorts	prep_phrase	e563e6170000	一種の、ある種の	model:claude-opus-5-6	draft
+set an example	verb	68cb1ce29323	手本を示す、模範となる	model:claude-opus-5-6	draft
+heaven forbid	intj	125fbe171e67	そんなことがありませんように	model:claude-opus-5-6	draft
+one love	intj	70f541a95b25	ワンラブ、愛と団結を	model:claude-opus-5-6	draft
+for pity's sake	intj	ebb9201bdfab	頼むから、お願いだから	model:claude-opus-5-6	draft
+put to death	verb	3a9294a8285c	処刑する、死刑に処する	model:claude-opus-5-6	draft
+getting any	verb	663bdfd4e2b5	セックスしている、やっている	model:claude-opus-5-6	draft
+beating heart	noun	073565c12252	核心、中心部	model:claude-opus-5-6	draft
+beating heart	noun	4052e5aa86b0	鼓動する心臓、拍動する心臓	model:claude-opus-5-6	draft
+sycamore tree	noun	15e627d55a0d	スズカケノキ、プラタナス	model:claude-opus-5-6	draft
+have a fit	verb	a6a9974b6753	てんかんの発作を起こす	model:claude-opus-5-6	draft
+have a fit	verb	b5092652227f	かっとなる、激怒する	model:claude-opus-5-6	draft
+kneel before	verb	6b8ac4b03743	〜の前にひざまずく	model:claude-opus-5-6	draft
+man talk	noun	05062cae9d86	男同士の話、男だけの下ネタ話	model:claude-opus-5-6	draft
+take a chair	verb	80840ff70528	座る、席に着く	model:claude-opus-5-6	draft
+assembly room	noun	2c2d727fdefb	集会室、集会場	model:claude-opus-5-6	draft
+cold drop	noun	91a5a2cf15d1	寒冷渦による豪雨	model:claude-opus-5-6	draft
+something awful	adv	7ea36ce798af	ものすごく、ひどく	model:claude-opus-5-6	draft
+proper name	noun	426dd8c741a9	固有名詞、固有名	model:claude-opus-5-6	draft
+A negative	adj	9c4144783bbb	A型Rhマイナスの	model:claude-opus-5-6	draft
+gaming table	noun	766879d32c36	賭博台、ゲームテーブル	model:claude-opus-5-6	draft
+praise be	intj	aa4bda3d7743	ありがたや、神に感謝	model:claude-opus-5-6	draft
+law of nature	noun	4d560196b2cc	自然法則	model:claude-opus-5-6	draft
+law of nature	noun	83716fb93a9e	自然法	model:claude-opus-5-6	draft
