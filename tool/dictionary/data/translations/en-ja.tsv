@@ -152252,3 +152252,1565 @@ pshaw	verb	5dd1691dfccb	ふんと言う、ふんと鼻であしらう	model:clau
 locksmithing	noun	a7cfbed4de80	錠前技術、錠前業	model:claude-opus-5-6	draft
 Calgarian	adj	6cbdb9615c51	カルガリーの	model:claude-opus-5-6	draft
 Poisson's ratio	noun	18d77dfce7a5	ポアソン比	model:claude-opus-5-6	draft
+wampee	noun	c789c49394b8	ワンピ、黄皮	model:claude-opus-5-6	draft
+wampee	noun	5d3e88e33d25	ワンピ、黄皮	model:claude-opus-5-6	draft
+wampee	noun	e3682e244f12	ポンテデリア、ナガバミズアオイ	model:claude-opus-5-6	draft
+shinbone	noun	7bfdfbb824f4	脛節	model:claude-opus-5-6	draft
+riparian	adj	ab5a0e7c2da6	河岸の、川岸の	model:claude-opus-5-6	draft
+riparian	noun	c14b13fa9ac4	河岸所有者、河岸の土地所有者	model:claude-opus-5-6	draft
+nasal bone	noun	7a823e2b3971	鼻骨	model:claude-opus-5-6	draft
+supervolcano	noun	39775d2d936d	超巨大火山、スーパーボルケーノ	model:claude-opus-5-6	draft
+affirm	verb	0addd0c67937	断言する、主張する	model:claude-opus-5-6	draft
+affirm	verb	1be15ed3491c	肯定する、支持する	model:claude-opus-5-6	draft
+affirm	verb	7d31b564a486	確認する、追認する、原判決を維持する	model:claude-opus-5-6	draft
+affirm	verb	1f41bb1e478b	宣誓に代えて確約する	model:claude-opus-5-6	draft
+affirm	intj	50d4f618db1f	そのとおり、はい	model:claude-opus-5-6	draft
+palatine bone	noun	56e65d066250	口蓋骨	model:claude-opus-5-6	draft
+lacrimal	adj	513e839a7951	涙の、涙腺の	model:claude-opus-5-6	draft
+palatine	adj	16ee147c4a1d	王権を有する、宮中伯の	model:claude-opus-5-6	draft
+palatine	adj	b07de86d6838	宮中伯領の、王権伯の支配下にある	model:claude-opus-5-6	draft
+palatine	adj	3426a4fb44d7	宮殿の、宮廷の	model:claude-opus-5-6	draft
+palatine	adj	2dff5b213180	宮殿のような、豪華な	model:claude-opus-5-6	draft
+palatine	noun	52727de4c460	宮廷官、廷臣	model:claude-opus-5-6	draft
+palatine	noun	41f8524bc22f	宮廷近衛兵	model:claude-opus-5-6	draft
+palatine	noun	d543436fd8cb	毛皮の肩掛け、毛皮のケープ	model:claude-opus-5-6	draft
+palatine	adj	6863e1368e8c	口蓋の、口蓋骨の	model:claude-opus-5-6	draft
+proper adjective	noun	e7ef23ad5f00	固有形容詞	model:claude-opus-5-6	draft
+multivalued	adj	f668c308ca57	多価の	model:claude-opus-5-6	draft
+innominate	noun	476f936df34f	寛骨、無名骨	model:claude-opus-5-6	draft
+innominate	noun	dda38cde400b	腕頭動脈、無名動脈	model:claude-opus-5-6	draft
+innominate	noun	8022d61bcea4	腕頭静脈、無名静脈	model:claude-opus-5-6	draft
+innominate	noun	3e9b02c02bb3	無名質	model:claude-opus-5-6	draft
+arabica	noun	19f49e773186	アラビカ種、アラビカコーヒーノキ	model:claude-opus-5-6	draft
+arabica	noun	19964d1a5448	アラビカ豆	model:claude-opus-5-6	draft
+arabica	noun	f1ce2aae1db5	アラビカコーヒー	model:claude-opus-5-6	draft
+arbitrate	verb	5d82016709df	仲裁する、裁定する	model:claude-opus-5-6	draft
+arbitrate	verb	7d2c1e2832ef	仲裁に付する、仲裁に委ねる	model:claude-opus-5-6	draft
+dividend	noun	e65d7bcf5a65	見返り、成果	model:claude-opus-5-6	draft
+dividend	verb	11209d960583	配当を支払う	model:claude-opus-5-6	draft
+divisor	noun	44796729ced0	約数、因数	model:claude-opus-5-6	draft
+divisor	noun	eedaf6df0d5e	因子、約元	model:claude-opus-5-6	draft
+divisor	noun	283436ad395d	因子	model:claude-opus-5-6	draft
+divisor	noun	f29f2953edab	ヴェイユ因子	model:claude-opus-5-6	draft
+divisor	noun	e85d8ff1e1d7	カルティエ因子	model:claude-opus-5-6	draft
+shuttlecock	noun	a9d39d0963da	バドミントン	model:claude-opus-5-6	draft
+shuttlecock	verb	3f12188895be	素早く行き来する、往復する	model:claude-opus-5-6	draft
+shuttlecock	verb	a05f4450cd9e	投げ合う、やり取りする	model:claude-opus-5-6	draft
+mot juste	noun	1c120b2aeb47	ぴったりの言葉、適語	model:claude-opus-5-6	draft
+behind someone's back	prep_phrase	19be712a385b	陰で、こっそり	model:claude-opus-5-6	draft
+behind someone's back	prep_phrase	48ef60abebbe	しつこくせっついて、付きまとって	model:claude-opus-5-6	draft
+vertebral	adj	c83d661a59b8	椎骨の、脊椎の	model:claude-opus-5-6	draft
+vertebral	adj	1bcd6e56359f	椎骨からなる、椎骨のある	model:claude-opus-5-6	draft
+vertebral	adj	23e584265b98	脊椎のある、脊柱のある	model:claude-opus-5-6	draft
+vertebral	noun	b84bac464227	椎鱗	model:claude-opus-5-6	draft
+quartile	noun	3535d75a30ba	四分位数、四分位点	model:claude-opus-5-6	draft
+quartile	noun	ae088ca894e1	四分位群	model:claude-opus-5-6	draft
+quartile	verb	f07d8d8c6e40	四分位に分ける、四等分する	model:claude-opus-5-6	draft
+vibrato	adj	7b6e4d37438c	ビブラートをかけまくった、音を揺らした	model:claude-opus-5-6	draft
+fortississimo	noun	f423da38c15c	フォルティッシッシモ、フォルテフォルティッシモ	model:claude-opus-5-6	draft
+pianississimo	noun	afd1d2e71ea2	ピアニッシッシモ、ピアノピアニッシモ	model:claude-opus-5-6	draft
+martial art	noun	bc1e276a3a6c	武芸、兵法、武術	model:claude-opus-5-6	draft
+sesamoid bone	noun	399cc2357c2f	種子骨	model:claude-opus-5-6	draft
+ginkgo	noun	e64fdcc6b9df	イチョウ	model:claude-opus-5-6	draft
+metal detector	noun	3989f1b8ee13	金属探知ゲート、金属探知機	model:claude-opus-5-6	draft
+theophany	noun	a0c0eeffb948	神の顕現、テオファニー	model:claude-opus-5-6	draft
+jingoism	noun	8434208d1164	好戦的な態度、好戦的な発言	model:claude-opus-5-6	draft
+jingoism	noun	8471dcbd4424	好戦的愛国主義、ジンゴイズム	model:claude-opus-5-6	draft
+adenoidectomy	noun	d9464f4344c1	アデノイド切除術	model:claude-opus-5-6	draft
+arpeggio	verb	d5079606124b	アルペジオで弾く、分散和音で奏する	model:claude-opus-5-6	draft
+arpeggio	verb	5ec34a4ff29c	アルペジオを奏でる	model:claude-opus-5-6	draft
+arpeggio	verb	27dbe3911b4f	指を走らせる、指で次々に触れる	model:claude-opus-5-6	draft
+gingerly	adv	f93dc67689a4	恐る恐る、慎重に、そっと	model:claude-opus-5-6	draft
+gingerly	adj	c91aef436341	慎重な、用心深い	model:claude-opus-5-6	draft
+demantoid	noun	3a8431c819e7	デマントイド、翠柘榴石	model:claude-opus-5-6	draft
+grass-green	noun	aedfe53ff768	草色、グラスグリーン	model:claude-opus-5-6	draft
+grass-green	adj	4bf76c158acf	草色の、鮮やかな緑の	model:claude-opus-5-6	draft
+unobtainium	noun	a49c60980ea3	極めて入手困難な素材、超希少素材	model:claude-opus-5-6	draft
+unobtainium	noun	2b7bad0d9214	超高価な先端部品	model:claude-opus-5-6	draft
+bronchiole	noun	51baff2c191c	細気管支	model:claude-opus-5-6	draft
+atomic mass unit	noun	788fc5c784d8	原子質量単位	model:claude-opus-5-6	draft
+philogyny	noun	4bf08770d905	女性愛好、女好き	model:claude-opus-5-6	draft
+exigent	adj	698b8a341a10	緊急の、差し迫った	model:claude-opus-5-6	draft
+exigent	adj	6dc7985e0f13	要求の厳しい、骨の折れる	model:claude-opus-5-6	draft
+corium	noun	ea164fa4057f	真皮	model:claude-opus-5-6	draft
+corium	noun	ab235fcc9029	粘膜固有層	model:claude-opus-5-6	draft
+corium	noun	7ff088408379	革鎧、レザーアーマー	model:claude-opus-5-6	draft
+endothelium	noun	39102de9c298	内皮	model:claude-opus-5-6	draft
+lamasery	noun	96fbd5cf8aa0	ラマ教寺院、チベット仏教寺院	model:claude-opus-5-6	draft
+attractiveness	noun	fcca474526be	魅力、人を引きつける力	model:claude-opus-5-6	draft
+tattle	verb	69f0c94a1ee4	おしゃべりする、噂話をする	model:claude-opus-5-6	draft
+tattle	noun	ab1960ef0e53	告げ口屋、チクり屋	model:claude-opus-5-6	draft
+tattle	noun	7295a798a6fe	告げ口、チクり	model:claude-opus-5-6	draft
+tattle	noun	78509cb44cf2	無駄話、噂話	model:claude-opus-5-6	draft
+pederastic	adj	3e1ba6bbb167	少年愛の	model:claude-opus-5-6	draft
+pederastic	adj	a7cddc9bfb4e	少年愛を思わせる	model:claude-opus-5-6	draft
+shish kebab	noun	83decc671ef6	シシケバブ構造	model:claude-opus-5-6	draft
+solicit	verb	4d36908548d9	求愛する、言い寄る	model:claude-opus-5-6	draft
+solicit	verb	f2ce4f8bc5ee	そそのかす、教唆する	model:claude-opus-5-6	draft
+solicit	verb	39b930dddce1	性的に誘う、客を引く	model:claude-opus-5-6	draft
+solicit	verb	bec896212f1f	請願する、嘆願する	model:claude-opus-5-6	draft
+solicit	verb	c8f21f19e03f	弁護する、代理人を務める	model:claude-opus-5-6	draft
+rhetorical question	noun	e84ecc672af0	答えを求めない質問、反語	model:claude-opus-5-6	draft
+rhetorical question	noun	4ce7dafd46c9	修辞上の質問、修辞学の問題	model:claude-opus-5-6	draft
+clandestinely	adv	bcb2eca7f632	ひそかに、こっそり、内密に	model:claude-opus-5-6	draft
+clandestinely	adv	88872582d583	不法に、違法に	model:claude-opus-5-6	draft
+fuckable	noun	b7f3fceb3077	ヤりたくなる相手、セクシーな人	model:claude-opus-5-6	draft
+bite off more than one can chew	verb	a8068d3d45ee	手に余ることを引き受ける、無理をする	model:claude-opus-5-6	draft
+kugel	noun	26cc0bb5b227	物欲の強いユダヤ人の金持ち娘	model:claude-opus-5-6	draft
+kugel	noun	a196c476b885	クーゲル、ガラス製の吊り飾り	model:claude-opus-5-6	draft
+on one's own	prep_phrase	57df167bb664	一人で、単独で、それだけで	model:claude-opus-5-6	draft
+from the get-go	prep_phrase	2b407df80ddc	最初から、のっけから	model:claude-opus-5-6	draft
+Eurosceptic	noun	a851a6d2fdd8	欧州統合懐疑派、欧州懐疑主義者	model:claude-opus-5-6	draft
+Eurosceptic	noun	72b6dea2a74b	EU懐疑派、欧州懐疑派	model:claude-opus-5-6	draft
+Eurosceptic	adj	f531cfd9454e	欧州懐疑派の、欧州懐疑主義の	model:claude-opus-5-6	draft
+evening primrose oil	noun	b093544ee3bf	月見草油、イブニングプリムローズオイル	model:claude-opus-5-6	draft
+dyed-in-the-wool	adj	3eba5f5a531d	先染めの、原料染めの	model:claude-opus-5-6	draft
+amortize	verb	a373b950a059	死手譲渡する	model:claude-opus-5-6	draft
+amortize	verb	2bd781017fa2	分散して負担する、分割してならす	model:claude-opus-5-6	draft
+amortize	verb	64d5c78deceb	ならす、償却する	model:claude-opus-5-6	draft
+osmolarity	noun	c23a47556bd8	容量オスモル濃度、浸透圧濃度	model:claude-opus-5-6	draft
+lowdown	noun	c3d343fefbb4	卑劣漢、ろくでなし	model:claude-opus-5-6	draft
+lowdown	adj	04188ba3b1cc	卑劣な、汚い	model:claude-opus-5-6	draft
+lowdown	adj	17f60425b3e9	いかがわしい、怪しげな	model:claude-opus-5-6	draft
+lowdown	adj	01fbe5f2cf24	隠れゲイの、ゲイを隠した	model:claude-opus-5-6	draft
+lowdown	adv	c17dd1c100df	卑劣に、卑怯に	model:claude-opus-5-6	draft
+phantasmagoria	noun	7d22f5f94306	ファンタスマゴリア、幻灯ショー	model:claude-opus-5-6	draft
+gigantism	noun	5a1bbb0f17c3	巨大さ、巨大性	model:claude-opus-5-6	draft
+gigantism	noun	ca6d9c117ed6	巨人症、下垂体性巨人症	model:claude-opus-5-6	draft
+sine die	adv	26eccb954e26	無期限に	model:claude-opus-5-6	draft
+wardrobe malfunction	noun	9cc8ab264e4f	衣装のハプニング、ポロリ	model:claude-opus-5-6	draft
+recidivism	noun	1276c80ff300	常習的犯行、再犯	model:claude-opus-5-6	draft
+recidivism	noun	16b52de608b4	逆戻り、悪癖の再発	model:claude-opus-5-6	draft
+cease and desist	noun	cc2786140cbe	停止通告書、警告書	model:claude-opus-5-6	draft
+cease and desist	noun	fa033a7af9d5	停止命令、排除措置命令	model:claude-opus-5-6	draft
+nephritis	noun	78a019dd994a	腎炎	model:claude-opus-5-6	draft
+nephropathy	noun	0be6dbb78308	腎症、ネフロパシー	model:claude-opus-5-6	draft
+indecent exposure	noun	2ced52ee530e	公然わいせつ、公然わいせつ罪	model:claude-opus-5-6	draft
+urea	noun	6da624e7a3ce	尿素誘導体、置換尿素	model:claude-opus-5-6	draft
+freon	noun	083c16899c07	フロン、フレオン	model:claude-opus-5-6	draft
+freon	noun	ed6e502fedcf	フロンガス、フロン	model:claude-opus-5-6	draft
+freon	noun	47a80a48f537	フロン、クロロフルオロカーボン	model:claude-opus-5-6	draft
+feminazi	noun	c907caf5275d	フェミナチ、過激なフェミニスト	model:claude-opus-5-6	draft
+flame war	noun	685736e8130f	フレーム合戦、罵り合い	model:claude-opus-5-6	draft
+principle of relativity	noun	70b16e30690a	相対性原理	model:claude-opus-5-6	draft
+purse seine	noun	aa6d4daf37b4	巾着網	model:claude-opus-5-6	draft
+pickaxe	verb	3ef9955e4e68	つるはしで掘る	model:claude-opus-5-6	draft
+grammar school	noun	2989df4351d7	グラマースクール	model:claude-opus-5-6	draft
+omertà	noun	f7efa0bc826b	沈黙の掟	model:claude-opus-5-6	draft
+yellow bile	noun	065523e77e84	黄胆汁	model:claude-opus-5-6	draft
+black bile	noun	df1fb859fa8d	黒胆汁	model:claude-opus-5-6	draft
+divisible	adj	89da1c23f93e	分割できる、可分の	model:claude-opus-5-6	draft
+divisible	noun	ee64133b1096	分割可能なもの	model:claude-opus-5-6	draft
+paratyphoid fever	noun	145d1f9cd057	パラチフス	model:claude-opus-5-6	draft
+reflexology	noun	9b07433182f1	反射学	model:claude-opus-5-6	draft
+reflexology	noun	94d9fdc97a07	リフレクソロジー、反射療法	model:claude-opus-5-6	draft
+primary care	noun	6a837f1f355f	プライマリケア、一次医療	model:claude-opus-5-6	draft
+genetic engineering	noun	183f12d95098	遺伝子工学、遺伝子組み換え	model:claude-opus-5-6	draft
+genetic engineer	noun	b1f1e4aa9758	遺伝子工学者、遺伝子工学の専門家	model:claude-opus-5-6	draft
+genetic modification	noun	00026e6b2a28	遺伝的変化、遺伝的改変	model:claude-opus-5-6	draft
+genetic modification	noun	2cbebfe2a051	遺伝子組み換え、遺伝子改変	model:claude-opus-5-6	draft
+genetically modified	adj	47b371d32eea	遺伝子組み換えの	model:claude-opus-5-6	draft
+thicket	noun	e29185e9075e	密集、錯綜	model:claude-opus-5-6	draft
+thicket	noun	c03ddd618496	HTMLの付属ファイル群	model:claude-opus-5-6	draft
+act of parliament	noun	97f475337895	議会制定法、法律	model:claude-opus-5-6	draft
+sleeping sickness	noun	1d3c8f437784	アフリカ睡眠病、眠り病	model:claude-opus-5-6	draft
+sleeping sickness	noun	d4a60b0ec5d0	動物トリパノソーマ症、ナガナ病	model:claude-opus-5-6	draft
+sleeping sickness	noun	c6440741f4cc	東部ウマ脳炎	model:claude-opus-5-6	draft
+sleeping sickness	noun	27e9cd4af7fa	嗜眠性脳炎	model:claude-opus-5-6	draft
+frog in one's throat	noun	214082825759	声がれ、喉のいがらっぽさ	model:claude-opus-5-6	draft
+frog in one's throat	noun	4cb5673e78c4	言葉に詰まること、声が出ないこと	model:claude-opus-5-6	draft
+witch-hunt	noun	970ca4e37b05	魔女狩り	model:claude-opus-5-6	draft
+witch-hunt	noun	205a4b508d8d	魔女狩り、中傷キャンペーン	model:claude-opus-5-6	draft
+witch-hunt	verb	65c37a447435	魔女狩りをする、不当に糾弾する	model:claude-opus-5-6	draft
+pig's ear	noun	e81889056097	豚の耳、豚耳	model:claude-opus-5-6	draft
+pig's ear	noun	20bdd2f8c8db	ビール	model:claude-opus-5-6	draft
+pig's ear	noun	074ccf3b1025	コチレドン	model:claude-opus-5-6	draft
+backbite	verb	97e190ad1e9d	陰口をたたく、中傷する	model:claude-opus-5-6	draft
+backbite	verb	f03e1fc51335	陰口を言う、悪口を言う	model:claude-opus-5-6	draft
+backbite	noun	aee3e461c002	陰口を言う人	model:claude-opus-5-6	draft
+triplet	noun	10f81f4b0c92	三連符	model:claude-opus-5-6	draft
+triplet	noun	24273cf4080c	トリクォーク	model:claude-opus-5-6	draft
+triplet	noun	343a45e6cfda	三重項	model:claude-opus-5-6	draft
+triplet	noun	1b49bc528639	トリプレットオパール、三層張りオパール	model:claude-opus-5-6	draft
+triplet	noun	46d7056e563f	三つ組の一つ、三つ揃いの一つ	model:claude-opus-5-6	draft
+effrontery	noun	51c613d63e29	厚かましい行為、無礼な振る舞い	model:claude-opus-5-6	draft
+balsam	noun	08d430675759	バルサム、香油	model:claude-opus-5-6	draft
+balsam	noun	18e8910f6439	バルサムの木、バルサムの採れる植物	model:claude-opus-5-6	draft
+balsam	noun	54f3bea56216	慰め、癒やし	model:claude-opus-5-6	draft
+balsam	noun	c9c9d06c59fe	ツリフネソウ科の植物	model:claude-opus-5-6	draft
+balsam	noun	68d5989cb858	バルサムモミ	model:claude-opus-5-6	draft
+balsam	noun	9dcf2483c5de	カナダバルサム	model:claude-opus-5-6	draft
+balsam	noun	7853cae1e6eb	薬草酒、ハーブリキュール	model:claude-opus-5-6	draft
+balsam	verb	1b3d12539360	香油を塗る、バルサムを塗る	model:claude-opus-5-6	draft
+gherkin	noun	587b53ee0fb9	キュウリのピクルス、ピクルス	model:claude-opus-5-6	draft
+gherkin	noun	d2d5e97e4063	ちんこ、ちんぽ	model:claude-opus-5-6	draft
+pool noodle	noun	a3e7e0f7deb6	プールスティック、プールヌードル	model:claude-opus-5-6	draft
+calabash	noun	ebac34ff5af4	ヒョウタンノキ、フクベノキ	model:claude-opus-5-6	draft
+calabash	noun	ef07851aacca	ひょうたんの容器、瓢	model:claude-opus-5-6	draft
+calabash	noun	38d0321aeac0	ひょうたん一杯分	model:claude-opus-5-6	draft
+calabash	noun	e8d1932c001a	カラバッシュ、ひょうたんの楽器	model:claude-opus-5-6	draft
+tweeter	noun	995e60d7648e	ツイーター、高音用スピーカー	model:claude-opus-5-6	draft
+tweeter	noun	3996bf12c88c	さえずるもの、さえずる鳥	model:claude-opus-5-6	draft
+tweeter	noun	4c7675e379ff	ミニブログの投稿者、つぶやきの投稿者	model:claude-opus-5-6	draft
+Gurkha	noun	cd8340404733	グルカ人	model:claude-opus-5-6	draft
+Gurkha	noun	1398662cd4d0	グルカ兵	model:claude-opus-5-6	draft
+Gurkha	adj	a95468efe589	グルカ人の	model:claude-opus-5-6	draft
+Gurkha	adj	095d482d6a0a	グルカ兵の	model:claude-opus-5-6	draft
+autological	adj	4c16307cf971	オートロジカルな、自己記述的な	model:claude-opus-5-6	draft
+box-office bomb	noun	b40c65f01ca8	興行的失敗作、大コケ映画	model:claude-opus-5-6	draft
+savory	adj	def0879db018	うま味のある、旨みの豊かな	model:claude-opus-5-6	draft
+savory	adj	cebd10acf9dd	まっとうな、道徳的に許容できる	model:claude-opus-5-6	draft
+savory	noun	ca502c037ac8	塩味の軽食、塩味のスナック	model:claude-opus-5-6	draft
+savory	noun	5bd11bf25c51	セイボリー、セボリー	model:claude-opus-5-6	draft
+bicycle kick	noun	5c33b4e12bae	自転車こぎ運動	model:claude-opus-5-6	draft
+bicycle kick	verb	c2587c9a9de2	オーバーヘッドキックをする	model:claude-opus-5-6	draft
+man overboard	intj	b2539f8bc0dc	人が落ちたぞ	model:claude-opus-5-6	draft
+americano	noun	33c5e63ea9de	アメリカーノ	model:claude-opus-5-6	draft
+tailor's chalk	noun	c9de8d6eeafd	チャコ、裁縫用チョーク	model:claude-opus-5-6	draft
+typographical error	noun	5954d074a897	誤植、組み間違い	model:claude-opus-5-6	draft
+devil's advocate	verb	cb964b3cbf61	あえて反対意見を述べる	model:claude-opus-5-6	draft
+prosthesis	noun	ff6821867319	語頭音添加	model:claude-opus-5-6	draft
+topography	noun	83dca937b2e0	地誌	model:claude-opus-5-6	draft
+topography	noun	e51f45eaabcb	地形図、表面形状図	model:claude-opus-5-6	draft
+topography	noun	c72325d37751	地形測量	model:claude-opus-5-6	draft
+topography	noun	c20ba28a2bbe	全体像、構図	model:claude-opus-5-6	draft
+burglarproof	adj	aa0923127ddb	防犯仕様の、盗難防止の	model:claude-opus-5-6	draft
+white elephant	noun	a0f01eba3da6	無用の長物、金食い虫	model:claude-opus-5-6	draft
+white elephant	noun	e34a2cf6eef9	白い象、白象	model:claude-opus-5-6	draft
+leavening agent	noun	3abb11ee5294	膨張剤、パン種	model:claude-opus-5-6	draft
+cubane	noun	5755cb928274	キュバン	model:claude-opus-5-6	draft
+dodecahedrane	noun	d62172a7852c	ドデカヘドラン	model:claude-opus-5-6	draft
+tetrahedrane	noun	95b3077a1e24	テトラヘドラン	model:claude-opus-5-6	draft
+electrophoresis	noun	b3fdb4690ac3	電気泳動	model:claude-opus-5-6	draft
+interpunct	verb	dbcd085f177d	中黒を打つ、中黒で区切る	model:claude-opus-5-6	draft
+toe jam	noun	83ff3be31de5	足の指の間の垢	model:claude-opus-5-6	draft
+toe jam	noun	675382ba14bd	クズ野郎、カス	model:claude-opus-5-6	draft
+toe jam	noun	ddc60bffa21d	ぶつけた足の指	model:claude-opus-5-6	draft
+toe jam	noun	809c065aa0a4	トウジャム	model:claude-opus-5-6	draft
+tuple	noun	dff19fa59334	タプル	model:claude-opus-5-6	draft
+conchology	noun	3012c2bbfd0b	貝殻収集	model:claude-opus-5-6	draft
+dramaturgy	noun	48e58bd11e07	作劇術、ドラマツルギー	model:claude-opus-5-6	draft
+graphology	noun	6d5c975d1e1c	書字法、書記体系	model:claude-opus-5-6	draft
+dialectics	noun	1bad380f278d	弁証法	model:claude-opus-5-6	draft
+lapidary	noun	08e88342dc72	宝石細工師、宝石職人	model:claude-opus-5-6	draft
+lapidary	adj	8b61cb0c87cd	宝石の、宝石細工の	model:claude-opus-5-6	draft
+lapidary	adj	81c19045a4e7	石碑の、碑文彫刻の	model:claude-opus-5-6	draft
+lapidary	adj	2d3391705a8c	石に刻まれた	model:claude-opus-5-6	draft
+lapidary	adj	be51b7bfb8b8	回りくどい、細かすぎる	model:claude-opus-5-6	draft
+lapidary	adj	ac7964a153fc	碑文体の、簡潔で荘重な	model:claude-opus-5-6	draft
+lapidary	adj	a8c3e4d0841e	簡潔な、言葉少なな	model:claude-opus-5-6	draft
+rhizome	noun	72b02f88bd03	リゾーム	model:claude-opus-5-6	draft
+quantization	noun	e501ee2de6d2	量子化	model:claude-opus-5-6	draft
+quantization	noun	7007916a3ee7	量子化	model:claude-opus-5-6	draft
+undecillion	num	ae54b26124e5	百不可思議	model:claude-opus-5-6	draft
+emirate	noun	c01f65e03035	首長の地位、アミールの職	model:claude-opus-5-6	draft
+mendicant	adj	7e6bde18c074	物乞いで暮らす、施しに頼る	model:claude-opus-5-6	draft
+mendicant	adj	0fbac56c3839	物乞いの、乞食の	model:claude-opus-5-6	draft
+mendicant	adj	dfda1a69f1fb	托鉢修道会の、托鉢の	model:claude-opus-5-6	draft
+mendicant	noun	87eb02c9f52d	物乞い、乞食	model:claude-opus-5-6	draft
+mendicant	noun	14f3bd7bcc50	托鉢修道士	model:claude-opus-5-6	draft
+hadith	noun	7a4bb0fb8092	ハディース集	model:claude-opus-5-6	draft
+hijab	noun	7d1c5fec89cf	ヒジャブの着用、ヒジャーブ	model:claude-opus-5-6	draft
+hawala	noun	ea93bc79f66b	ハワラ	model:claude-opus-5-6	draft
+lever arm	noun	9c556682ec19	モーメントアーム、腕の長さ	model:claude-opus-5-6	draft
+same-sex	adj	db73bb8d6b10	同性の、同性間の	model:claude-opus-5-6	draft
+stand one's ground	verb	efe140f9b065	陣地を守り抜く、踏みとどまる	model:claude-opus-5-6	draft
+stand one's ground	verb	f58bdb1e211c	一歩も引かない、主張を曲げない	model:claude-opus-5-6	draft
+with flying colors	prep_phrase	20e2f68aefe1	見事に、大成功で	model:claude-opus-5-6	draft
+pull someone's leg	verb	30f6bc09a14b	からかう、担ぐ	model:claude-opus-5-6	draft
+-stan	suffix	935aba5d3343	〜スタン	model:claude-opus-5-6	draft
+-stan	suffix	218765bbe0c6	〜スタン	model:claude-opus-5-6	draft
+Wahhabi	noun	6e9c3bbd0951	ワッハーブ派の信徒	model:claude-opus-5-6	draft
+Wahhabi	adj	1085b158929b	ワッハーブ派の	model:claude-opus-5-6	draft
+adoptee	noun	3b4a2ddd647a	養親、採用者	model:claude-opus-5-6	draft
+caesura	noun	9b772ded5d24	韻脚内の語の切れ目、カエスーラ	model:claude-opus-5-6	draft
+caesura	noun	0b993ab958e1	中間休止記号	model:claude-opus-5-6	draft
+hangul	noun	a8bba837b936	カシミールアカシカ	model:claude-opus-5-6	draft
+thiocyanic acid	noun	c1a261898bc8	チオシアン酸	model:claude-opus-5-6	draft
+mustard oil	noun	c462eb757aac	からし油、マスタードオイル	model:claude-opus-5-6	draft
+mustard oil	noun	3a0bd7c830b4	アリルイソチオシアネート、からし油	model:claude-opus-5-6	draft
+in-your-face	adj	12cea234a2a3	けんか腰の、挑発的な	model:claude-opus-5-6	draft
+Japanimation	noun	8b2690c58188	20世紀の日本アニメ	model:claude-opus-5-6	draft
+kaizen	noun	cc57da6104a6	継続的改善、改善	model:claude-opus-5-6	draft
+kaizen	verb	d6cc3b695601	改善する	model:claude-opus-5-6	draft
+pastiche	noun	b0b62d97c265	メドレー、接続曲	model:claude-opus-5-6	draft
+pastiche	noun	1a7633bace41	寄せ集め、ごた混ぜ	model:claude-opus-5-6	draft
+pastiche	noun	0c3b476f5b66	パスティーシュ	model:claude-opus-5-6	draft
+pastiche	verb	3a371f205ebc	さまざまな様式を混ぜて作る	model:claude-opus-5-6	draft
+foreground	noun	c88ed6d7a5c2	前景	model:claude-opus-5-6	draft
+foreground	noun	d6027955cef4	フォアグラウンド	model:claude-opus-5-6	draft
+foreground	verb	ddf7a0d23456	前景に置く、前面に出す	model:claude-opus-5-6	draft
+bioterrorism	noun	fdaec91e724f	バイオテロ、生物テロ	model:claude-opus-5-6	draft
+Epicureanism	noun	4a5fdc6cab74	享楽主義、快楽主義、美食趣味	model:claude-opus-5-6	draft
+titanium dioxide	noun	62eb7b80fce3	二酸化チタン、酸化チタン	model:claude-opus-5-6	draft
+sun protection factor	noun	66d948ad45cf	日焼け防止指数、紫外線防御指数	model:claude-opus-5-6	draft
+V sign	noun	94932e451df2	裏ピース、侮辱のVサイン	model:claude-opus-5-6	draft
+upstart	noun	48b3f669c8cc	イヌサフラン	model:claude-opus-5-6	draft
+upstart	adj	dddc12d2b6fa	成り上がりの、成金じみた	model:claude-opus-5-6	draft
+upstart	adj	07e9596a869f	生意気な、思い上がった	model:claude-opus-5-6	draft
+upstart	verb	4a32871ebf9a	急に立ち上がる、跳ね起きる	model:claude-opus-5-6	draft
+passacaglia	noun	79eab90c3eae	パッサカリア	model:claude-opus-5-6	draft
+agrobiology	noun	608604a7a59b	農業生物学	model:claude-opus-5-6	draft
+daddy longlegs	noun	1e1905e0b365	ガガンボ	model:claude-opus-5-6	draft
+daddy longlegs	noun	c73efd5d072a	ユウレイグモ	model:claude-opus-5-6	draft
+cankle	noun	2e749005b89b	くびれのない足首	model:claude-opus-5-6	draft
+ovoid	adj	19fec37dbea6	楕円形の、卵形の	model:claude-opus-5-6	draft
+ovoid	adj	6ed0ef2b3c2f	卵形の	model:claude-opus-5-6	draft
+high-octane	adj	309ecfc00473	強力な、エネルギッシュな	model:claude-opus-5-6	draft
+high-octane	adj	06e36ec7e289	度数の強い、カフェインの多い	model:claude-opus-5-6	draft
+oneiromancy	noun	ab43acfa3ffa	夢占い、夢判断	model:claude-opus-5-6	draft
+oneiromancy	noun	9709afcf7cf7	夢占い、夢解き	model:claude-opus-5-6	draft
+trans fatty acid	noun	15daa725da2d	トランス脂肪酸	model:claude-opus-5-6	draft
+angiology	noun	20a3d048e75e	脈管学	model:claude-opus-5-6	draft
+urbanization	noun	b5f0da447e94	都市化	model:claude-opus-5-6	draft
+urbanization	noun	66ba0c422e7b	都市化率、都市人口率	model:claude-opus-5-6	draft
+urbanist	noun	6abf0c13fb1a	都市研究者、都市学者	model:claude-opus-5-6	draft
+urbanist	noun	59475d1f43cf	都市計画家、都市プランナー	model:claude-opus-5-6	draft
+urban planner	noun	183018af5fd4	都市計画家、都市プランナー	model:claude-opus-5-6	draft
+urban planning	noun	9e8f011f4fb2	都市計画学、都市計画	model:claude-opus-5-6	draft
+urbanize	verb	44ebb366d3da	都市化する	model:claude-opus-5-6	draft
+urbanize	verb	c31227cb7e5c	都会風の生活をする、都会化する	model:claude-opus-5-6	draft
+remuneration	noun	5a5feac82c7d	補償、賠償金	model:claude-opus-5-6	draft
+hubbub	noun	6da20e5c67fc	騒ぎ、喧騒	model:claude-opus-5-6	draft
+hubbub	noun	cbd8ed430996	鉢を使う北米先住民の賭け遊び	model:claude-opus-5-6	draft
+ivory tower	adj	99b3661260f8	象牙の塔の、浮世離れした	model:claude-opus-5-6	draft
+up for grabs	prep_phrase	7656354a7fa8	早い者勝ちの、誰でも手に入る	model:claude-opus-5-6	draft
+disjunction	noun	8081cf2eedea	分離、分断	model:claude-opus-5-6	draft
+disjunction	noun	63935ca5e824	対立、分離状態	model:claude-opus-5-6	draft
+disjunction	noun	83a9132b2b64	論理和、選言	model:claude-opus-5-6	draft
+disjunction	noun	f60d548bdd5c	染色体分離、分離	model:claude-opus-5-6	draft
+thingamajig	noun	02ad0af728c0	例のあれ、何とかいうもの	model:claude-opus-5-6	draft
+freeloader	noun	3cda3ab5ebd4	期限切れ食品をあさる人	model:claude-opus-5-6	draft
+meatus	noun	ebd17538c381	管、開口部、管口	model:claude-opus-5-6	draft
+linear algebra	noun	47618b88b477	結合代数、線形代数	model:claude-opus-5-6	draft
+sperm whale	noun	42413dde191a	マッコウクジラ上科のクジラ	model:claude-opus-5-6	draft
+Jovian	adj	fd1c3091651a	木星の	model:claude-opus-5-6	draft
+Jovian	adj	af0be70261cd	ユピテルの、ユピテルのような	model:claude-opus-5-6	draft
+volte-face	noun	d2f90277141e	豹変、百八十度の転換	model:claude-opus-5-6	draft
+volte-face	noun	f20d44d05f08	急転、調子の一変	model:claude-opus-5-6	draft
+sulky	noun	af413d7430e8	サルキー、繋駕競走用二輪車	model:claude-opus-5-6	draft
+sulky	noun	4b78de199237	一人乗り馬車	model:claude-opus-5-6	draft
+secret admirer	noun	da7c15d10ee4	ひそかに慕う人	model:claude-opus-5-6	draft
+free rein	noun	04405b0dd7e8	緩めた手綱	model:claude-opus-5-6	draft
+free rein	noun	9c0834e2af19	行動の自由、自由裁量	model:claude-opus-5-6	draft
+scramjet	noun	55cc9fdb6dd9	スクラムジェットエンジン、スクラムジェット	model:claude-opus-5-6	draft
+scramjet	noun	359439405b2a	スクラムジェット機	model:claude-opus-5-6	draft
+allophone	noun	7d6a544af703	少数派言語の母語話者	model:claude-opus-5-6	draft
+allophone	noun	a509be916a6e	アロフォン、英仏語以外の母語話者	model:claude-opus-5-6	draft
+allophone	adj	115cd8fcea54	アロフォンの、英仏語以外を母語とする	model:claude-opus-5-6	draft
+allophone	adj	c7530e48c09c	少数派言語の、非主流言語の	model:claude-opus-5-6	draft
+retrofit	verb	ddf34e521278	後付けする	model:claude-opus-5-6	draft
+retrofit	verb	0759c0c09b4b	バックポートする、旧版に移植する	model:claude-opus-5-6	draft
+retrofit	verb	507249cec4a5	状況に合わせて作り変える	model:claude-opus-5-6	draft
+retrofit	verb	ff642fd1b69e	改修する、後付け改造をする	model:claude-opus-5-6	draft
+retrofit	noun	ce55c10f3802	後付け改造、改修箇所	model:claude-opus-5-6	draft
+local maximum	noun	af0935463778	極大値、局所最大値	model:claude-opus-5-6	draft
+dissident	adj	f994ce8442ba	意見の異なる、異議を唱える	model:claude-opus-5-6	draft
+dissident	adj	6b0f92d96573	停戦拒否派の	model:claude-opus-5-6	draft
+dissident	noun	6567481a3946	停戦拒否派の武装組織員	model:claude-opus-5-6	draft
+dissident	noun	023c211933a3	非国教徒、離教者	model:claude-opus-5-6	draft
+dissident	noun	e8f2d9592364	ポーランドの非カトリック教徒	model:claude-opus-5-6	draft
+curling iron	noun	fb2cbed0ae86	ヘアアイロン、カールアイロン	model:claude-opus-5-6	draft
+pragmatism	noun	e2714799c45a	プラグマティズム、実用主義	model:claude-opus-5-6	draft
+pragmatism	noun	c04648ab96d6	現実主義、実用主義	model:claude-opus-5-6	draft
+rocket-propelled grenade	noun	9b0ec8e821b9	携行式ロケット弾発射器、ロケットランチャー	model:claude-opus-5-6	draft
+rocket-propelled grenade	noun	3bdb800aed4a	ロケット弾、ロケット推進擲弾	model:claude-opus-5-6	draft
+on one's high horse	prep_phrase	8973ccdf5303	偉そうに、お高くとまって	model:claude-opus-5-6	draft
+woe is me	intj	7764366a20de	ああ悲しい、なんて不幸な私	model:claude-opus-5-6	draft
+take for granted	verb	c7909efd7e7b	当たり前だと思う、ありがたみを忘れる	model:claude-opus-5-6	draft
+take something in stride	verb	19daf270165c	冷静に受け止める、難なく乗り越える	model:claude-opus-5-6	draft
+high fidelity	noun	06eb44347f86	ハイファイ、高忠実度再生	model:claude-opus-5-6	draft
+high fidelity	adj	a8d457a4a947	ハイファイの、高忠実度の	model:claude-opus-5-6	draft
+precipitation	noun	208db3190b98	降水量	model:claude-opus-5-6	draft
+precipitation	noun	6345e5ef966b	真っ逆さまの落下、墜落	model:claude-opus-5-6	draft
+precipitation	noun	140d435bad78	性急さ、軽率	model:claude-opus-5-6	draft
+loganberry	noun	70f13ddd81ca	ローガンベリー	model:claude-opus-5-6	draft
+scatology	noun	b287863959b2	汚い罵り言葉、下品な言葉	model:claude-opus-5-6	draft
+scatology	noun	56a2d7443fb8	糞便愛好、スカトロジー	model:claude-opus-5-6	draft
+scatology	noun	61cb776f99f7	糞尿譚、スカトロもの	model:claude-opus-5-6	draft
+colitis	noun	0cd22d13cf51	大腸炎、結腸炎	model:claude-opus-5-6	draft
+phlebitis	noun	7af8f6ccac2d	静脈炎	model:claude-opus-5-6	draft
+duplicity	noun	15554ec9fc7d	二重性	model:claude-opus-5-6	draft
+androgyne	noun	9c16c1a36f6a	両性具有者、中性的な人	model:claude-opus-5-6	draft
+androgyne	noun	f71574682716	雌雄同株の植物	model:claude-opus-5-6	draft
+apples and oranges	noun	b453076f0d9f	比較にならないもの、まったくの別物	model:claude-opus-5-6	draft
+apples and oranges	noun	32abac17b9bc	リンゴとオレンジ	model:claude-opus-5-6	draft
+space shuttle	noun	f94d20d724c5	宇宙連絡船、スペースシャトル	model:claude-opus-5-6	draft
+gentrification	noun	a690e3b63627	ジェントリフィケーション、高級住宅地化	model:claude-opus-5-6	draft
+gentrification	noun	dfe6c89ffcab	高級化が進む地域	model:claude-opus-5-6	draft
+detoxify	verb	69c87ef0845c	無害化する、害を弱める	model:claude-opus-5-6	draft
+drawback	noun	1917bf71bc91	戻し税、関税の払い戻し	model:claude-opus-5-6	draft
+drawback	noun	0e99cb995897	煙を肺まで吸い込むこと	model:claude-opus-5-6	draft
+walk-on	noun	8ec54d2b0c04	奨学金なしの入部志願選手	model:claude-opus-5-6	draft
+walk-on	noun	1637816a42ac	端役の俳優、エキストラ	model:claude-opus-5-6	draft
+walk-on	noun	02734195a45c	端役、台詞のない役	model:claude-opus-5-6	draft
+walk-on	noun	8099ff386c81	予約なしの乗客	model:claude-opus-5-6	draft
+pockmark	noun	c38e00c75717	ポックマーク、海底の噴出孔	model:claude-opus-5-6	draft
+wildcard	noun	8c8e0218a8a9	ワイルドカード	model:claude-opus-5-6	draft
+wildcard	noun	0a6e3f8dbf51	不確定要素、予測できない要素	model:claude-opus-5-6	draft
+wildcard	noun	af90feb35abd	切り札、奥の手	model:claude-opus-5-6	draft
+wildcard	noun	b05e9969da51	代用記号、ワイルドカード	model:claude-opus-5-6	draft
+wildcard	verb	bcdbe0dca3f7	ワイルドカードに置き換える	model:claude-opus-5-6	draft
+pock	noun	bd056b4692fa	膿疱、痘疱	model:claude-opus-5-6	draft
+pock	noun	e9a02ac799d1	くぼみ、あばた	model:claude-opus-5-6	draft
+pock	verb	98a5bd96503a	あばたを残す、くぼみだらけにする	model:claude-opus-5-6	draft
+counterintuitive	adj	9ef2d2c652c9	直感に反する、反直観的な	model:claude-opus-5-6	draft
+ileus	noun	284890c1a877	イレウス、麻痺性腸閉塞	model:claude-opus-5-6	draft
+recapitulate	verb	342130b27d91	再現する	model:claude-opus-5-6	draft
+recapitulate	verb	20b74d19a784	反復する、発生過程で繰り返す	model:claude-opus-5-6	draft
+kinesiology	noun	b7fc0759c083	キネシオロジー、身体運動学	model:claude-opus-5-6	draft
+kinesiology	noun	f212d400656d	キネシオロジー、運動機能療法	model:claude-opus-5-6	draft
+interoperability	noun	fc08bd9ed5e9	相互運用性	model:claude-opus-5-6	draft
+alliteration	noun	b5b20b881bf8	頭韻	model:claude-opus-5-6	draft
+sebaceous gland	noun	e25a5fa6eff0	皮脂腺、脂腺	model:claude-opus-5-6	draft
+stanchion	noun	39f76de12e98	スタンチョン、牛の繋留枠	model:claude-opus-5-6	draft
+stanchion	verb	da1d927ae49d	支柱を立てる、支柱を取り付ける	model:claude-opus-5-6	draft
+stanchion	verb	0f17787de4fd	スタンチョンでつなぐ	model:claude-opus-5-6	draft
+artifice	noun	f5e960529aad	狡猾さ、欺瞞	model:claude-opus-5-6	draft
+artifice	noun	3bf91503708c	策略、計略、トリック	model:claude-opus-5-6	draft
+artifice	noun	f1d0df941a1c	巧妙な逃げの策	model:claude-opus-5-6	draft
+artifice	noun	8a1717f4879e	駆け引き、策略	model:claude-opus-5-6	draft
+artifice	noun	f75c54463417	巧妙さ、技巧	model:claude-opus-5-6	draft
+artifice	verb	bca19db9494c	巧みに作る、技巧を凝らして作る	model:claude-opus-5-6	draft
+unagi	noun	de483d2eecb2	うなぎの握り寿司、うなぎ寿司	model:claude-opus-5-6	draft
+flash in the pan	noun	689df08c60a4	一時的なブーム、線香花火のようなもの	model:claude-opus-5-6	draft
+flash in the pan	noun	532551ed949b	束の間の成功、一発屋の経歴	model:claude-opus-5-6	draft
+hearth and home	noun	228427d9686f	温かい家庭、家庭生活	model:claude-opus-5-6	draft
+sippy cup	noun	9119ebbfd4bd	トレーニングマグ、こぼれないコップ	model:claude-opus-5-6	draft
+distingue	adj	e9cf1f174d06	上品な、気品のある	model:claude-opus-5-6	draft
+rheum	noun	a00161ca9416	鼻水、粘液の分泌物	model:claude-opus-5-6	draft
+rheum	noun	ace7282f26bd	カタル、風邪、リウマチ	model:claude-opus-5-6	draft
+rheum	noun	35f23601ef40	涙	model:claude-opus-5-6	draft
+checksum	verb	c923d40482dc	チェックサムを計算する	model:claude-opus-5-6	draft
+cyclic redundancy check	noun	0c067351c904	巡回冗長検査	model:claude-opus-5-6	draft
+hash function	noun	c8350d2c1289	ハッシュ関数	model:claude-opus-5-6	draft
+tapioca pudding	noun	7b6c56a936fb	タピオカプディング	model:claude-opus-5-6	draft
+milk pudding	noun	e30258bd0627	ミルクプディング	model:claude-opus-5-6	draft
+tariff	noun	1b103d0a234f	料金表、料金体系	model:claude-opus-5-6	draft
+tariff	noun	2a27668d735c	基準刑	model:claude-opus-5-6	draft
+tariff	verb	b8f3b4eaa29d	関税をかける	model:claude-opus-5-6	draft
+tatter	noun	e68ccf74796b	ぼろ切れ、ぼろ	model:claude-opus-5-6	draft
+tatter	verb	6354e995b923	ずたずたに裂く、ぼろぼろにする	model:claude-opus-5-6	draft
+tatter	verb	8f6dc2329bcd	ぼろぼろになる	model:claude-opus-5-6	draft
+tatter	noun	80b0bf4a74c1	タティングレースを編む人	model:claude-opus-5-6	draft
+rat-a-tat-tat	noun	4bc705b36f5a	トントンという音、ダダダという音	model:claude-opus-5-6	draft
+rat-a-tat-tat	intj	7a9a825c2b44	トントン、ダダダ	model:claude-opus-5-6	draft
+judder	noun	826b6f7d4c3d	激しい振動、ガタガタという揺れ	model:claude-opus-5-6	draft
+judder	noun	7a657e531aaf	ジャダー	model:claude-opus-5-6	draft
+judder	verb	09d1e2ec4da5	激しく揺れる、ガタガタ震える	model:claude-opus-5-6	draft
+judder	verb	22cbb4009f82	ガクガクしながら動く	model:claude-opus-5-6	draft
+beaker	noun	ff736b7a89b6	コップ、タンブラー	model:claude-opus-5-6	draft
+beaker	noun	f0c5b7492bcd	マグカップ	model:claude-opus-5-6	draft
+beaker	noun	7e936df362c8	鐘形杯、ビーカー土器	model:claude-opus-5-6	draft
+beaker	noun	f4e609dea2c5	科学者	model:claude-opus-5-6	draft
+fistula	noun	360a23f4e898	聖血拝領用の管	model:claude-opus-5-6	draft
+anisette	noun	d991987fa5db	アニゼット、アニス酒	model:claude-opus-5-6	draft
+tax avoidance	noun	566cf5b7ca75	節税、租税回避	model:claude-opus-5-6	draft
+polyhedral	adj	97432c0234b6	多面体の	model:claude-opus-5-6	draft
+polyhedral	adj	032fafba374d	多段上反角の	model:claude-opus-5-6	draft
+antineutron	noun	16d2a50f713c	反中性子	model:claude-opus-5-6	draft
+palliative	adj	ceffb767fba2	緩和する、軽減する	model:claude-opus-5-6	draft
+palliative	noun	0e43bb84eca6	緩和剤、緩和薬	model:claude-opus-5-6	draft
+litterbug	noun	434fe5b5e65a	ポイ捨てする人	model:claude-opus-5-6	draft
+anticoagulant	noun	f249e0d895e5	抗凝固薬、抗凝固剤	model:claude-opus-5-6	draft
+anticoagulant	adj	e8331cdcd113	抗凝固性の、血液凝固を防ぐ	model:claude-opus-5-6	draft
+diuresis	noun	f8d68544af35	多尿	model:claude-opus-5-6	draft
+diuresis	noun	b3be51f66b34	利尿	model:claude-opus-5-6	draft
+diuresis	noun	39786902a6eb	利尿薬の投与、利尿療法	model:claude-opus-5-6	draft
+curette	verb	9263072fdd83	掻爬する	model:claude-opus-5-6	draft
+metabolite	noun	0eabb1c00a72	代謝物、代謝産物	model:claude-opus-5-6	draft
+cochlea	noun	761a3e65f247	渦巻き状の殻、カタツムリの殻	model:claude-opus-5-6	draft
+cilice	noun	cbdfb9d5c38b	苦行衣、ヘアシャツ	model:claude-opus-5-6	draft
+cilice	noun	b6501b3e0a3d	シリス、とげ付きの苦行帯	model:claude-opus-5-6	draft
+embolus	noun	34b24b7d07ac	塞栓子、塞栓、栓子	model:claude-opus-5-6	draft
+embolus	noun	87efdb92dde5	栓子、挿入器	model:claude-opus-5-6	draft
+embolism	noun	c15029b153f3	置閏、閏日の挿入	model:claude-opus-5-6	draft
+embolism	noun	1a532261eb33	副文、主の祈りの後の祈り	model:claude-opus-5-6	draft
+embolism	noun	3f8f99a513e3	叙唱の主部	model:claude-opus-5-6	draft
+belligerence	noun	5c781d05189c	喧嘩腰、敵意	model:claude-opus-5-6	draft
+piggy bank	noun	e1409cb53151	蓄え、貯金	model:claude-opus-5-6	draft
+harelip	verb	8cfdf8987ed8	罵る、呪う	model:claude-opus-5-6	draft
+euphonic	adj	8078b4c18223	響きのよい、耳に快い	model:claude-opus-5-6	draft
+landing craft	noun	450a7a44e207	上陸用舟艇	model:claude-opus-5-6	draft
+antihypertensive	noun	1ab9d332d5bf	降圧薬、降圧剤	model:claude-opus-5-6	draft
+antihypertensive	adj	6ad0c995601e	降圧性の、血圧を下げる	model:claude-opus-5-6	draft
+coagulation	noun	c26400581bd0	凝析、凝固	model:claude-opus-5-6	draft
+coagulation	noun	9227cce12dab	血液凝固、凝血	model:claude-opus-5-6	draft
+coagulation	noun	013c53d2ce67	凝固	model:claude-opus-5-6	draft
+instigate	verb	9558c2a59021	扇動する、引き起こす、そそのかす	model:claude-opus-5-6	draft
+quokka	noun	bbd9f4f6f617	クアッカワラビー、クオッカ	model:claude-opus-5-6	draft
+anaphylaxis	noun	38c0d0e1e481	アナフィラキシー、過敏症	model:claude-opus-5-6	draft
+autocracy	noun	01257aebafc6	独裁国家、専制国家	model:claude-opus-5-6	draft
+illiteracy	noun	6e15d0be71c0	非識字率、文盲率	model:claude-opus-5-6	draft
+illiteracy	noun	5ecdc3d46e64	無教養な言い回し、言葉の誤用	model:claude-opus-5-6	draft
+illiteracy	noun	aa1c3c99aed4	無学、無知	model:claude-opus-5-6	draft
+tetracycline	noun	a8fb708d8f0a	テトラサイクリン	model:claude-opus-5-6	draft
+tetracycline	noun	da57ca3e2f11	テトラサイクリン系抗生物質	model:claude-opus-5-6	draft
+lactation	noun	ac07385bc8ba	乳汁分泌、泌乳	model:claude-opus-5-6	draft
+lactation	noun	309675d65d01	授乳期、泌乳期	model:claude-opus-5-6	draft
+rock paper scissors	noun	37d29eb90e23	三すくみ	model:claude-opus-5-6	draft
+vise	noun	5570b8417662	板挟み、身動きの取れない状況	model:claude-opus-5-6	draft
+vise	verb	539f8389a592	万力で締める、締め付ける	model:claude-opus-5-6	draft
+teapoy	noun	fbce10f3b3cb	ティーポイ、三脚の小卓、茶卓	model:claude-opus-5-6	draft
+teacup	noun	5a568f9a0107	ティーカップ一杯分	model:claude-opus-5-6	draft
+teacup	adj	4e114edcfaf3	ティーカップサイズの、超小型の	model:claude-opus-5-6	draft
+phonology	noun	1aeafaa1919e	手話音韻論、音韻論	model:claude-opus-5-6	draft
+tearful	adj	d7b01093f174	悲しげな、悲しみに満ちた	model:claude-opus-5-6	draft
+dental floss	noun	7d916595666c	ひものような服、布地の極端に少ない服	model:claude-opus-5-6	draft
+pro forma	adj	00ec5d5b09d2	プロフォーマの、書式の	model:claude-opus-5-6	draft
+pro forma	adj	43eedbe0499d	見積もりの、仮定に基づく	model:claude-opus-5-6	draft
+pro forma	adv	734babe9980c	形式的に、形だけ	model:claude-opus-5-6	draft
+pro forma	noun	328c708313e8	書式見本、ひな形	model:claude-opus-5-6	draft
+peritoneum	noun	4295d7ab6a82	体腔膜、腹膜	model:claude-opus-5-6	draft
+pescetarian	noun	4ec14bdd234b	ペスカタリアン、魚菜食主義者	model:claude-opus-5-6	draft
+pescetarian	adj	6fff2b524d80	魚菜食の、ペスカタリアンの	model:claude-opus-5-6	draft
+Anglo-	prefix	140fbcef461c	英国の、英国系の、アングロ	model:claude-opus-5-6	draft
+Anglo-	prefix	1b01bf6baa5e	英語の	model:claude-opus-5-6	draft
+telegraphy	noun	0a3cb8eeda38	電信、電報通信	model:claude-opus-5-6	draft
+telegraphy	noun	da2d249092b4	電信技術、電信術	model:claude-opus-5-6	draft
+telegraphy	noun	bd695fad97d8	電信設備、電信網	model:claude-opus-5-6	draft
+endocrine	adj	574da9e9c8e5	内分泌の、内分泌腺の	model:claude-opus-5-6	draft
+endocrine	noun	ee9a415739e7	内分泌物、ホルモン	model:claude-opus-5-6	draft
+endocrine	noun	d51107310de8	内分泌腺	model:claude-opus-5-6	draft
+disclaimer	noun	6cc9962f9313	否認者、放棄者	model:claude-opus-5-6	draft
+disclaimer	noun	1fac22218770	否認声明、免責声明	model:claude-opus-5-6	draft
+disclaimer	noun	6003c6bb2e42	利害関係の開示、情報開示	model:claude-opus-5-6	draft
+disclaimer	verb	938e6f41948c	免責を表明する、責任を否認する	model:claude-opus-5-6	draft
+web page	noun	ae97e2d29058	ウェブサイト、ホームページ	model:claude-opus-5-6	draft
+birdcage	noun	bcbf8cc582d2	チャックアラック、サイコロ賭博	model:claude-opus-5-6	draft
+thumbtack	verb	aed2f40a58bf	画鋲で留める	model:claude-opus-5-6	draft
+Calvinist	adj	1fedde6d8525	カルヴァン主義の、カルヴァン派の	model:claude-opus-5-6	draft
+gastropod	noun	e3f638934f19	腹足類	model:claude-opus-5-6	draft
+Bicolano	noun	bb05ff20fdc7	ビコール人、ビコラノ	model:claude-opus-5-6	draft
+Bicolano	adj	e4e78e96821a	ビコール地方の、ビコール人の	model:claude-opus-5-6	draft
+bitumen	noun	e12537a573a2	瀝青、天然炭化水素	model:claude-opus-5-6	draft
+bitumen	noun	72ecb3e56194	アスファルト道路、舗装道路	model:claude-opus-5-6	draft
+bitumen	noun	42786b89b098	オイルサンド、ビチューメン鉱床	model:claude-opus-5-6	draft
+bitumen	verb	fbe2d8e8c809	瀝青で覆う、アスファルトで舗装する	model:claude-opus-5-6	draft
+oseltamivir	noun	558a59f69412	オセルタミビル	model:claude-opus-5-6	draft
+restaurateur	noun	5428b3b1e8f8	レストラン経営者	model:claude-opus-5-6	draft
+electorate	noun	00a2342b3031	選帝侯領、選帝侯の位	model:claude-opus-5-6	draft
+electorate	noun	9fb23a8a9dc6	選挙区	model:claude-opus-5-6	draft
+contortion	noun	34096ffd8f55	よじれ、ねじれ	model:claude-opus-5-6	draft
+contortion	noun	452bc8fb6930	コントーション、軟体芸	model:claude-opus-5-6	draft
+glowworm	noun	5085448f30ad	ツチボタル、ヒカリキノコバエの幼虫	model:claude-opus-5-6	draft
+tone-deaf	adj	7faac95ae073	音楽のわからない、音楽センスのない	model:claude-opus-5-6	draft
+tone-deaf	adj	951fd0d7b998	庶民感覚のない、浮世離れした	model:claude-opus-5-6	draft
+tone-deaf	adj	50d4fd8a7737	空気の読めない、無神経な	model:claude-opus-5-6	draft
+modernize	verb	c98f769f2158	近代化する、現代化する	model:claude-opus-5-6	draft
+moggy	noun	cac9367756ba	雑種猫、猫	model:claude-opus-5-6	draft
+moggy	noun	3ff54f683836	ネズミ、ハツカネズミ	model:claude-opus-5-6	draft
+moggy	noun	8b2b0486112b	ジンジャーケーキ	model:claude-opus-5-6	draft
+moggy	adj	bd01a7e2836c	いかれた、常軌を逸した	model:claude-opus-5-6	draft
+changeable	adj	8fa52d0122d7	体色を変えられる、変色する	model:claude-opus-5-6	draft
+preempt	verb	8824fae6197a	先取りする、先に占有する	model:claude-opus-5-6	draft
+preempt	verb	6f7722084e0e	取って代わる、置き換える	model:claude-opus-5-6	draft
+preempt	verb	233512774e3e	先手を打つ、機先を制する、未然に防ぐ	model:claude-opus-5-6	draft
+preempt	verb	a2be4aa1d31d	先買権で取得する	model:claude-opus-5-6	draft
+preempt	verb	4e08dc6edfd5	プリエンプティブビッドをする	model:claude-opus-5-6	draft
+preempt	noun	9d08305d546d	プリエンプティブビッド	model:claude-opus-5-6	draft
+preempt	noun	852c4988ff55	先買いによる独占出版契約	model:claude-opus-5-6	draft
+heartstrings	noun	9391c5e99bea	腱索	model:claude-opus-5-6	draft
+electoral college	noun	5b1f16de6d3c	選挙人団	model:claude-opus-5-6	draft
+backspace	noun	9485cf6825ab	後退文字、バックスペース文字	model:claude-opus-5-6	draft
+backspace	verb	81e2019f27dc	バックスペースで消す	model:claude-opus-5-6	draft
+backspace	verb	6937b79efbd6	1ブロック巻き戻す、バックスペースする	model:claude-opus-5-6	draft
+saturation	noun	7ea448bc5a47	飽和化、飽和集合	model:claude-opus-5-6	draft
+saturation	noun	42c00a7b850f	飽和、飽和状態	model:claude-opus-5-6	draft
+saturation	noun	474e4b411b9a	彩度	model:claude-opus-5-6	draft
+saturation	noun	aa14cdcc86d4	色純度、彩度	model:claude-opus-5-6	draft
+saturation	noun	efb8e43059f2	集中爆撃、飽和爆撃	model:claude-opus-5-6	draft
+saturation	noun	2848b188355f	市場飽和、供給過剰	model:claude-opus-5-6	draft
+saturation	noun	fb0681b5cfe3	サチュレーション、歪み	model:claude-opus-5-6	draft
+saturation	noun	a1cbbd7b79b6	飽和、回線飽和	model:claude-opus-5-6	draft
+saturation	noun	9c4f5fbe2329	飽和	model:claude-opus-5-6	draft
+saturation	noun	c78dedb3516f	飽和演算	model:claude-opus-5-6	draft
+delocalization	noun	6eeae714a410	非局在化	model:claude-opus-5-6	draft
+delocalization	noun	c0a10d8139ab	非局在化	model:claude-opus-5-6	draft
+endianness	noun	5224013537d8	エンディアン、バイト順	model:claude-opus-5-6	draft
+phenomenology	noun	246e1ed13800	現象学	model:claude-opus-5-6	draft
+phenomenology	noun	5973ed015876	現象論、症状偏重の診療	model:claude-opus-5-6	draft
+phenomenology	noun	ab69ef990805	現象論	model:claude-opus-5-6	draft
+tonality	noun	30c4cfdcbf4b	音色、音質	model:claude-opus-5-6	draft
+tonality	noun	b509d2565380	調性	model:claude-opus-5-6	draft
+tonality	noun	c413e2000e32	色調	model:claude-opus-5-6	draft
+malignancy	noun	ad731aa7e743	悪性、悪性度	model:claude-opus-5-6	draft
+malignancy	noun	de91c88957fa	悪性腫瘍、がん	model:claude-opus-5-6	draft
+malignancy	noun	eda3ea65a4a0	悪意、邪悪	model:claude-opus-5-6	draft
+sawfly	noun	1e8f099440d1	ハバチ	model:claude-opus-5-6	draft
+corm	noun	01e865a079a1	球茎	model:claude-opus-5-6	draft
+corm	noun	d46c32334772	鵜	model:claude-opus-5-6	draft
+paramagnetism	noun	aded37a31e8c	常磁性	model:claude-opus-5-6	draft
+diamagnetism	noun	0f2b4aa2ffd3	反磁性	model:claude-opus-5-6	draft
+take out of context	verb	4e0aab199688	文脈を無視して引用する、都合よく切り取る	model:claude-opus-5-6	draft
+wee-wee	noun	ac232d9108cd	おしっこ	model:claude-opus-5-6	draft
+wee-wee	noun	1d5ee5af1c04	おしっこ	model:claude-opus-5-6	draft
+wee-wee	noun	7e7ea3b574af	おちんちん	model:claude-opus-5-6	draft
+thick-skinned	adj	b6da5f5b78d2	皮の厚い	model:claude-opus-5-6	draft
+thick-skinned	adj	082c78f48e9c	打たれ強い、批判に動じない	model:claude-opus-5-6	draft
+thick-skinned	adj	5602d0688eaa	無神経な、鈍感な	model:claude-opus-5-6	draft
+cannon fodder	noun	4878defe7285	かませ犬	model:claude-opus-5-6	draft
+cannon fodder	noun	8238ac140c6e	かませ犬、引き立て役	model:claude-opus-5-6	draft
+defibrillate	verb	e6d498ec5928	除細動する	model:claude-opus-5-6	draft
+clotted cream	noun	7e475ba0ad55	クロテッドクリーム	model:claude-opus-5-6	draft
+beguile	verb	872461f85086	欺く、だます	model:claude-opus-5-6	draft
+beguile	verb	26cbc98014d0	魅了する、うっとりさせる	model:claude-opus-5-6	draft
+beguile	verb	5e4e2573d287	紛らす、楽しく過ごす	model:claude-opus-5-6	draft
+exceptionalism	noun	a8afbbdcbba6	例外性、特別さ、独自性	model:claude-opus-5-6	draft
+exceptionalism	noun	c478d4ff10ad	例外主義	model:claude-opus-5-6	draft
+exceptionalism	noun	6191b8436997	例外主義	model:claude-opus-5-6	draft
+fence sitter	noun	4be37901ebe1	どっちつかずの人、日和見主義者、中立派	model:claude-opus-5-6	draft
+fence sitter	noun	cba1528c3e8c	両刀使い、性的指向の定まらない人	model:claude-opus-5-6	draft
+valence electron	noun	188bb6bbc004	価電子	model:claude-opus-5-6	draft
+crucifer	noun	c927a984cbe7	十字架捧持者	model:claude-opus-5-6	draft
+crucifer	noun	9fe1d1922893	アブラナ科の植物	model:claude-opus-5-6	draft
+remora	noun	5fc22a10390a	蛇	model:claude-opus-5-6	draft
+caudal	adj	d0d084090a93	尾側の	model:claude-opus-5-6	draft
+caudal	noun	ab3eeca6fae1	尾椎	model:claude-opus-5-6	draft
+lampblack	verb	071a90cc5a0f	油煙で黒く塗る、すすで黒くする	model:claude-opus-5-6	draft
+goo goo ga ga	intj	c93117c64436	ばぶばぶ	model:claude-opus-5-6	draft
+xenomorph	noun	120b4f387f65	異形の生物、エイリアン	model:claude-opus-5-6	draft
+xenomorph	noun	d04ed7987088	他形結晶	model:claude-opus-5-6	draft
+orthorexia	noun	43d713a43687	オルトレキシア	model:claude-opus-5-6	draft
+oeuvre	noun	a695863fb4b1	作品、芸術作品	model:claude-opus-5-6	draft
+oeuvre	noun	09f52ef3b238	全作品	model:claude-opus-5-6	draft
+curvature	noun	9060a7f7973f	曲率	model:claude-opus-5-6	draft
+curvature	noun	246c012d533a	曲率	model:claude-opus-5-6	draft
+coffee grinder	noun	fdf35423f3c4	コーヒーグラインダー、旋回足払い	model:claude-opus-5-6	draft
+astuteness	noun	76041c4f708c	抜け目なさ、明敏さ	model:claude-opus-5-6	draft
+rhinarium	noun	231c1d2db47c	鼻鏡	model:claude-opus-5-6	draft
+gerontology	noun	e0363fc12ae4	老年学	model:claude-opus-5-6	draft
+farsightedness	noun	865107855386	先見の明、先見性	model:claude-opus-5-6	draft
+trapezohedron	noun	41ab43f41832	凧形二十四面体、偏菱二十四面体	model:claude-opus-5-6	draft
+decaffeinated	adj	9951d9f43586	カフェイン抜きの、デカフェの	model:claude-opus-5-6	draft
+decaffeinated	noun	684e2e5d592c	デカフェ、カフェイン抜き飲料	model:claude-opus-5-6	draft
+fly in the ointment	noun	a92591e88a01	玉に瑕、水を差すもの	model:claude-opus-5-6	draft
+cosmetic surgery	noun	46925b8a6f39	美容整形、美容外科手術	model:claude-opus-5-6	draft
+bee balm	noun	dc3e1f9fd19d	タイマツバナ、ベルガモット	model:claude-opus-5-6	draft
+bee balm	noun	3ea72d1da2ba	モナルダ、ヤグルマハッカ属の植物	model:claude-opus-5-6	draft
+menthol	noun	bbd7f6b1afa7	メンソールたばこ	model:claude-opus-5-6	draft
+green pepper	noun	d16d5adcdbf3	グリーンペッパー	model:claude-opus-5-6	draft
+dugout	noun	59597803adaa	時代遅れの人、再召集された老兵	model:claude-opus-5-6	draft
+dugout	noun	0d82cb05abfa	大麻用の携帯ケース	model:claude-opus-5-6	draft
+dugout	noun	b4de07671d26	貯水穴、ため池	model:claude-opus-5-6	draft
+dugout	noun	8669a7f75933	半地下小屋、竪穴住居	model:claude-opus-5-6	draft
+dugout	noun	58c5515e182a	掩蔽壕、待避壕	model:claude-opus-5-6	draft
+jet-black	adj	73372bd8aa2b	漆黒の、真っ黒な	model:claude-opus-5-6	draft
+apologetics	noun	227f667de480	キリスト教弁証学、護教論	model:claude-opus-5-6	draft
+personage	noun	245f1a34d162	登場人物	model:claude-opus-5-6	draft
+personage	noun	7e1b98c8d576	存命人物の名を冠した法人の設立	model:claude-opus-5-6	draft
+personage	noun	75f5053ed7ba	役柄、外見、ペルソナ	model:claude-opus-5-6	draft
+defamiliarisation	noun	63c4f1ee782c	異化	model:claude-opus-5-6	draft
+pie-in-the-sky	adj	9c7a2b44ae07	絵空事の、実現しそうにない	model:claude-opus-5-6	draft
+glossy	adj	5330601620b8	見た目が華やかな、見かけ倒しの	model:claude-opus-5-6	draft
+glossy	noun	fffbe475fa1f	光沢紙の雑誌、豪華雑誌	model:claude-opus-5-6	draft
+glossy	noun	967986f5ba40	光沢写真	model:claude-opus-5-6	draft
+glossy	noun	60261b543302	華やかな生活を描く映画	model:claude-opus-5-6	draft
+chough	noun	a2f97a73ea3b	ベニハシガラス、キバシガラス	model:claude-opus-5-6	draft
+chough	noun	fa38f8d186da	オオツチスドリ	model:claude-opus-5-6	draft
+Diels-Alder reaction	noun	6ad1248787f1	ディールス・アルダー反応	model:claude-opus-5-6	draft
+addition reaction	noun	432ebbaab9cf	付加反応	model:claude-opus-5-6	draft
+capital expenditure	noun	c91049fc3e01	資本的支出、設備投資	model:claude-opus-5-6	draft
+allheal	noun	682714881df5	ウツボグサ、セイヨウウツボグサ	model:claude-opus-5-6	draft
+allheal	noun	e24cab8b83ca	イヌゴマ属の植物	model:claude-opus-5-6	draft
+allheal	noun	64fbc53c1f38	セイヨウカノコソウ	model:claude-opus-5-6	draft
+backbiting	adj	e1ab190f47b7	陰口をたたく、中傷的な	model:claude-opus-5-6	draft
+conflate	verb	6df65d9fcefa	意図的に混同する、故意に同一視する	model:claude-opus-5-6	draft
+conflate	adj	66b9e54dce4e	異文融合の、混成本文の	model:claude-opus-5-6	draft
+conflate	noun	a69d35df32ab	混成本文、異文融合本文	model:claude-opus-5-6	draft
+embouchure	noun	85d8b0b14977	アンブシュア	model:claude-opus-5-6	draft
+antiquary	noun	83b2d0ccaf8f	古物収集家、古物研究家	model:claude-opus-5-6	draft
+antiquary	noun	e5d396380d8e	好古家、古物研究家	model:claude-opus-5-6	draft
+antiquary	adj	7670605e301d	古代の、古代に関する	model:claude-opus-5-6	draft
+discursive	adj	82e990e4b091	散漫な、とりとめのない、脱線しがちな	model:claude-opus-5-6	draft
+discursive	adj	282ccd3a2489	論証的な、論弁的な	model:claude-opus-5-6	draft
+weft	noun	efb3c429927c	横糸、緯糸	model:claude-opus-5-6	draft
+weft	noun	044cca369c58	貼り付けエクステ	model:claude-opus-5-6	draft
+taconite	noun	456c9e31081b	タコナイト	model:claude-opus-5-6	draft
+cofactor	noun	bbe5824755b1	一因、寄与因子	model:claude-opus-5-6	draft
+cofactor	noun	e501d7c9b092	補因子、コファクター	model:claude-opus-5-6	draft
+cofactor	noun	e691682c1892	余因数	model:claude-opus-5-6	draft
+cofactor	noun	89dad301fc84	余因子	model:claude-opus-5-6	draft
+dotterel	noun	37942de8b65a	だまされやすい老人、間抜け	model:claude-opus-5-6	draft
+dotterel	noun	43cc5ca429f7	コバシチドリ	model:claude-opus-5-6	draft
+dotterel	noun	8b44919fbc44	オセアニアの小型のチドリ	model:claude-opus-5-6	draft
+dotterel	adj	e2156be68be6	朽ちた、衰えた	model:claude-opus-5-6	draft
+electret	noun	56717fbcd568	エレクトレット	model:claude-opus-5-6	draft
+epoxide	noun	68a4b9ab1222	エポキシド	model:claude-opus-5-6	draft
+epoxide	noun	0885ed53c613	環状エーテル	model:claude-opus-5-6	draft
+syntactician	noun	f059cd583e27	統語論学者、統語論研究者	model:claude-opus-5-6	draft
+tropism	noun	20dfabb06207	指向性、トロピズム、親和性	model:claude-opus-5-6	draft
+tropism	noun	6e64716cd50a	性向、好み、傾向	model:claude-opus-5-6	draft
+backstab	noun	a93193c8e9c4	裏切り、だまし討ち	model:claude-opus-5-6	draft
+houseplant	noun	d3b9c2aeb9e5	観葉植物、室内植物	model:claude-opus-5-6	draft
+houseplant	noun	9f7270acca1b	観葉植物、室内植物	model:claude-opus-5-6	draft
+flambé	adj	d83257e8f293	フランベした	model:claude-opus-5-6	draft
+flambé	adj	aad352a155f7	窯変釉の、火焔釉の	model:claude-opus-5-6	draft
+encampment	noun	88755efc9c16	仮の居場所、仮の宿	model:claude-opus-5-6	draft
+encampment	noun	0f421683f6a8	先史時代の砦、丘上要塞	model:claude-opus-5-6	draft
+encampment	noun	e55c81a5d226	キャンプ大会、野営大会	model:claude-opus-5-6	draft
+encampment	noun	1193bd480a7a	野営、宿営	model:claude-opus-5-6	draft
+vanillin	noun	499ac62ce5fd	合成バニリン、人工バニラ香料	model:claude-opus-5-6	draft
+vanilla extract	noun	23c53e9dd1a5	バニラエキストラクト、バニラエッセンス	model:claude-opus-5-6	draft
+healthful	adj	e52582f4ec67	ためになる、有益な、健全な	model:claude-opus-5-6	draft
+hot tub	noun	1bbb48f8f64e	ホットタブ、屋外ジャグジー	model:claude-opus-5-6	draft
+cavitation	noun	b495e06c1335	孔食、点食	model:claude-opus-5-6	draft
+cavitation	noun	639ead9fb1ed	空洞形成、空洞化	model:claude-opus-5-6	draft
+dressed to the nines	adj	df4291f759fb	盛装した、めかし込んだ	model:claude-opus-5-6	draft
+zymology	noun	ccdc80712b48	醸造学書、発酵論の書	model:claude-opus-5-6	draft
+Zouave	noun	1e3dbeaa05b8	ズアーブ風の兵、ズアーブ兵	model:claude-opus-5-6	draft
+zokor	noun	62664e0571b5	モグラネズミ	model:claude-opus-5-6	draft
+zoetrope	noun	d726ec3d423b	ゾートロープ、回転のぞき絵	model:claude-opus-5-6	draft
+simplification	noun	be12e85da548	連言除去、単純化	model:claude-opus-5-6	draft
+kawaii	noun	5220f612996e	かわいさ、かわいらしさ	model:claude-opus-5-6	draft
+kawaii	noun	f02630ac43cd	かわいい文化、カワイイ	model:claude-opus-5-6	draft
+alfalfa	noun	651f87655c7f	アルファルファの品種	model:claude-opus-5-6	draft
+abura	noun	79e3da4b7a93	アカネ科のアフリカ産中高木	model:claude-opus-5-6	draft
+abura	noun	461366180de5	アブラ材	model:claude-opus-5-6	draft
+cohesion	noun	2494fbbf0177	合着	model:claude-opus-5-6	draft
+cohesion	noun	c9153ed7089c	結束性	model:claude-opus-5-6	draft
+ikebana	noun	cae24229b554	生け花、生花	model:claude-opus-5-6	draft
+elision	noun	0af670896e3d	省略、割愛	model:claude-opus-5-6	draft
+Europeanisation	noun	4f214bbc7cad	欧州化、ヨーロッパ化	model:claude-opus-5-6	draft
+exegete	noun	380a26fe55fd	釈義者、注釈者	model:claude-opus-5-6	draft
+exegete	verb	1f9b6aa36e71	釈義する、解釈する	model:claude-opus-5-6	draft
+epistemic	adj	d6fae7268679	認識的な、認識様態の	model:claude-opus-5-6	draft
+epistemic	adj	6e2a6aa49415	認識論的な、認識論の	model:claude-opus-5-6	draft
+esparto	noun	70b4d6f2fc21	エスパルト、地中海産のイネ科の草	model:claude-opus-5-6	draft
+bronchoscope	noun	bd2fb3d13c6e	気管支鏡	model:claude-opus-5-6	draft
+colonoscope	noun	5d41342b7f73	大腸内視鏡、結腸鏡	model:claude-opus-5-6	draft
+geode	noun	a5c2c4e692f1	晶洞、ジオード	model:claude-opus-5-6	draft
+koan	noun	ad6b75242ffc	公案	model:claude-opus-5-6	draft
+koan	noun	7c2011411f37	公案療法	model:claude-opus-5-6	draft
+tin can	noun	2f91a5b01bc0	駆逐艦	model:claude-opus-5-6	draft
+tin can	noun	10d9efe0a3c6	安物の車、安い車	model:claude-opus-5-6	draft
+tin can	noun	1794842f97dc	キャンピングカー、トレーラーハウス	model:claude-opus-5-6	draft
+tin can	noun	7fe505574a34	金属製の宇宙船、宇宙ステーション	model:claude-opus-5-6	draft
+tin can	noun	b78e27a410b6	ブリキ野郎、ポンコツロボット	model:claude-opus-5-6	draft
+corrosion	noun	8b29e1813b9f	腐食	model:claude-opus-5-6	draft
+corrosion	noun	a7813f676064	腐食生成物、さび	model:claude-opus-5-6	draft
+corrosion	noun	0784211b9b09	崩壊、衰退	model:claude-opus-5-6	draft
+stroboscope	noun	bceeaaa8bb2f	ストロボ	model:claude-opus-5-6	draft
+stroboscope	noun	f8f1ef6416dd	ストロボ写真	model:claude-opus-5-6	draft
+longus	noun	8fdccc2681c7	長筋	model:claude-opus-5-6	draft
+empyrean	adj	5eebd3e0b441	最高天の、天空の	model:claude-opus-5-6	draft
+empyrean	adj	0b7b45fa27e7	最高天の、天上の	model:claude-opus-5-6	draft
+encapsulate	verb	47b881e50a00	カプセルに入れる、包み込む	model:claude-opus-5-6	draft
+encapsulate	verb	60ecbc3c561b	要約する、凝縮する	model:claude-opus-5-6	draft
+encapsulate	verb	b0a6ded77e4c	カプセル化する	model:claude-opus-5-6	draft
+encapsulate	verb	cb24e711e566	カプセル化する	model:claude-opus-5-6	draft
+espadrille	noun	a924c40866aa	エスパドリーユ	model:claude-opus-5-6	draft
+phytosanitary	adj	efbd1203c946	植物衛生の、植物検疫の	model:claude-opus-5-6	draft
+ferrite	noun	87b1915a54bc	フェライト	model:claude-opus-5-6	draft
+ferrite	noun	738d13a8417e	亜鉄酸塩、亜鉄酸イオン	model:claude-opus-5-6	draft
+northern snakehead	noun	483db4321413	カムルチー、雷魚	model:claude-opus-5-6	draft
+coldness	noun	88a0753095a2	寒さ、冷たさ	model:claude-opus-5-6	draft
+coldness	noun	108cd68b4cee	逆温度	model:claude-opus-5-6	draft
+plebs	noun	30162a486e5c	平民、プレブス	model:claude-opus-5-6	draft
+speculum	noun	56734198a9b7	検鏡、スペキュラム	model:claude-opus-5-6	draft
+speculum	noun	b7c02495447d	反射鏡、金属鏡	model:claude-opus-5-6	draft
+speculum	noun	617fe7c26d48	見張り所、展望所	model:claude-opus-5-6	draft
+rockery	noun	b58c248e4dab	アザラシの繁殖地	model:claude-opus-5-6	draft
+rebar	noun	03a3b8aceb55	鉄筋格子、鉄筋網	model:claude-opus-5-6	draft
+rebar	verb	4962d2f13942	鉄筋で補強する	model:claude-opus-5-6	draft
+rebar	verb	b9d4c3ffbdd0	再びかんぬきを掛ける	model:claude-opus-5-6	draft
+rebar	verb	652de790a170	小節割りを変える、小節線を引き直す	model:claude-opus-5-6	draft
+bravado	noun	34f16ed74a92	虚勢、空威張り	model:claude-opus-5-6	draft
+food web	noun	8d0d135311da	食物網	model:claude-opus-5-6	draft
+G-string	noun	a4f8e076c102	ふんどし、腰布	model:claude-opus-5-6	draft
+G-string	noun	3c735a663f88	G線	model:claude-opus-5-6	draft
+Eurocentric	adj	d38898512419	ヨーロッパ中心主義の、ヨーロッパ中心の	model:claude-opus-5-6	draft
+dongle	noun	843db4f37c3d	ドングル	model:claude-opus-5-6	draft
+gild the lily	verb	16dd8ed2be99	蛇足を加える、屋上屋を架す	model:claude-opus-5-6	draft
+galimatias	noun	1910b1460000	たわごと、ちんぷんかんぷんな話	model:claude-opus-5-6	draft
+galimatias	noun	5ef570852b11	ごた混ぜ、寄せ集め	model:claude-opus-5-6	draft
+meninges	noun	b39bbace87b5	髄膜、脳脊髄膜	model:claude-opus-5-6	draft
+suspender	noun	a36ab9986406	つるすもの、つるす人	model:claude-opus-5-6	draft
+suspender	noun	0466fe108ad1	サスペンダー、ズボンつり	model:claude-opus-5-6	draft
+tarpaper	verb	4447feb25221	タール紙で覆う	model:claude-opus-5-6	draft
+topology	noun	b15750570afb	位相幾何学、トポロジー	model:claude-opus-5-6	draft
+topology	noun	00df6b27c1f5	位相	model:claude-opus-5-6	draft
+topology	noun	9d3c9f4fc104	局所解剖学的構造	model:claude-opus-5-6	draft
+topology	noun	c9f9ab278191	トポロジー、接続形態	model:claude-opus-5-6	draft
+topology	noun	d7b32d97f00f	地誌学、地誌研究	model:claude-opus-5-6	draft
+topology	noun	07eebb333a13	場所法、場所記憶術	model:claude-opus-5-6	draft
+protium	noun	ba8832f5a617	軽水素原子、プロチウム原子	model:claude-opus-5-6	draft
+demerit	noun	597925303458	功罪、当然の報い	model:claude-opus-5-6	draft
+kaoliang	noun	0d4928048f46	高粱酒	model:claude-opus-5-6	draft
+kaoliang	noun	55fd0433f7d3	コウリャン	model:claude-opus-5-6	draft
+keen on	adj	44f27458e8dd	〜が好きな、〜に夢中な	model:claude-opus-5-6	draft
+khanate	noun	775f589f7dd6	ハン国、汗国	model:claude-opus-5-6	draft
+knowledge worker	noun	b9e0212c673e	知識労働者、ナレッジワーカー	model:claude-opus-5-6	draft
+kombucha	noun	dd60d4a3d470	コンブチャ、紅茶キノコ	model:claude-opus-5-6	draft
+recyclable	adj	48878b06137c	リサイクル可能な、再生利用できる	model:claude-opus-5-6	draft
+recyclable	noun	3b031c49f6a9	リサイクルできるもの、資源ごみ	model:claude-opus-5-6	draft
+neocon	noun	6e4c7d267d3c	ネオコン、新保守主義者	model:claude-opus-5-6	draft
+neocon	adj	cab2ac7e31c6	ネオコンの、新保守主義の	model:claude-opus-5-6	draft
+corpus juris	noun	0fd9e8bfd42c	法大全、法体系	model:claude-opus-5-6	draft
+benighted	adj	58191469d3fe	蒙昧な、無知な、不道徳な	model:claude-opus-5-6	draft
+bento	noun	f50b8a4ed619	弁当箱	model:claude-opus-5-6	draft
+bento	noun	c8b9b3ef693d	弁当、使い捨て容器の弁当	model:claude-opus-5-6	draft
+bento	noun	4793e2572bf3	9点メニューアイコン、弁当メニュー	model:claude-opus-5-6	draft
+bento	noun	e173a3bcb55f	弁当風グリッドレイアウト	model:claude-opus-5-6	draft
+bento box	noun	c149d7269902	弁当	model:claude-opus-5-6	draft
+oxidation state	noun	2b9ff5f938ee	酸化状態	model:claude-opus-5-6	draft
+-ide	suffix	7f43129473a1	〜化物、〜化合物	model:claude-opus-5-6	draft
+-ide	suffix	ddee595d35cf	〜系元素、〜族元素	model:claude-opus-5-6	draft
+egg on one's face	noun	58526256bbf9	赤恥、面目丸つぶれ	model:claude-opus-5-6	draft
+narratology	noun	53c79b96225a	物語論、ナラトロジー	model:claude-opus-5-6	draft
+social Darwinism	noun	f36891912d29	社会ダーウィニズム、社会進化論	model:claude-opus-5-6	draft
+social butterfly	noun	7f0bb3dc61f9	社交家、パーティー好き	model:claude-opus-5-6	draft
+bowtie	noun	39b9b3ce8120	ボウタイ型交差点	model:claude-opus-5-6	draft
+bowtie	adj	b9d9061ad695	蝶ネクタイ形の	model:claude-opus-5-6	draft
+fuel injection	noun	f3d8ef83669d	燃料噴射	model:claude-opus-5-6	draft
+fuel injection	noun	4fac8411a054	燃料噴射装置	model:claude-opus-5-6	draft
+contrail	verb	20536bccd73c	飛行機雲を作る	model:claude-opus-5-6	draft
+amblyopia	noun	99bc3487931f	弱視、かすみ目	model:claude-opus-5-6	draft
+amblyopia	noun	2120863df8b1	弱視	model:claude-opus-5-6	draft
+Ali Baba	noun	6cfa1263734d	幸運児、棚ぼたで大金を得た人	model:claude-opus-5-6	draft
+Ali Baba	noun	7eb9030dfbd2	大きな壺、大型のかご	model:claude-opus-5-6	draft
+sodomite	noun	333219be8694	ソドムの住民、ソドム人	model:claude-opus-5-6	draft
+sanderling	noun	dda5d79da441	ミユビシギ	model:claude-opus-5-6	draft
+spoonbill	noun	db6796c53bf8	ヘラチョウザメ	model:claude-opus-5-6	draft
+puffed rice	noun	56b75f687751	パフライス、ポン菓子	model:claude-opus-5-6	draft
+puffed rice	noun	a07afd35e91a	ライスシリアル、米のシリアル	model:claude-opus-5-6	draft
+Khanty	adj	a4c9b7f26b4f	ハンティ人の、ハンティ語の	model:claude-opus-5-6	draft
+Samoyed	noun	2ceb12baba05	サモエード人	model:claude-opus-5-6	draft
+Samoyed	noun	d6f251562d7a	サモエド	model:claude-opus-5-6	draft
+animism	noun	de01c376103d	アニミズム、物活論	model:claude-opus-5-6	draft
+animism	noun	6083796694ea	霊魂説、アニミズム	model:claude-opus-5-6	draft
+marabou	noun	7e4f14b48763	黒人の血を8分の5引く人	model:claude-opus-5-6	draft
+marabou	noun	3bfd095f56d7	マラブー生糸	model:claude-opus-5-6	draft
+marabou	noun	0517e66d6a3d	マラブー織、薄手の絹織物	model:claude-opus-5-6	draft
+galvanometer	noun	2b0b43fdbd22	検流計、ガルバノメーター	model:claude-opus-5-6	draft
+bustard	noun	60fb0eb1f337	くそ野郎、ろくでなし	model:claude-opus-5-6	draft
+cinder	noun	c344153901ae	燃えさし、残り火	model:claude-opus-5-6	draft
+cinder	noun	f7dab6f6f92c	鉱滓、スラグ	model:claude-opus-5-6	draft
+cinder	noun	0c220e733670	飲み物に加える強い酒	model:claude-opus-5-6	draft
+cinder	verb	9fed82068e84	灰にする、燃え殻にする	model:claude-opus-5-6	draft
+cinder	verb	6c29a59ba748	燃え殻を敷く	model:claude-opus-5-6	draft
+decolonization	noun	1bc77dd98c5e	脱植民地化	model:claude-opus-5-6	draft
+decolonization	noun	3c97d7bc1359	除菌、保菌の除去	model:claude-opus-5-6	draft
+curtilage	noun	ccab81c70833	宅地、住宅の付属地	model:claude-opus-5-6	draft
+prima facie	adv	522a2b918802	一応、一見したところ	model:claude-opus-5-6	draft
+prima facie	adj	8d41702b863e	一応の、一応証明された	model:claude-opus-5-6	draft
+presage	noun	84ea81baeb67	前兆、予兆	model:claude-opus-5-6	draft
+presage	noun	5ce10f3388bd	予感、虫の知らせ	model:claude-opus-5-6	draft
+presage	verb	d6529da09afa	予言する、予告する	model:claude-opus-5-6	draft
+presage	verb	3592df1ea005	予言する、予測する	model:claude-opus-5-6	draft
+presage	verb	35a97f6e01c8	予感する	model:claude-opus-5-6	draft
+birr	noun	5dc58a617f34	活力、力強さ	model:claude-opus-5-6	draft
+birr	noun	350542e80d60	勢い、推進力	model:claude-opus-5-6	draft
+birr	noun	f9478e66f67d	ブーンという音、うなり	model:claude-opus-5-6	draft
+birr	noun	902017d16fb0	強い震え声、強い巻き舌音	model:claude-opus-5-6	draft
+birr	verb	32f33284bb4f	ブーンとうなる	model:claude-opus-5-6	draft
+birr	verb	1ed85d81038d	よろめく、回り出す	model:claude-opus-5-6	draft
+birr	noun	13e9ae5ca0fd	ブル	model:claude-opus-5-6	draft
+egalitarian	adj	677d52851a3f	平等主義の	model:claude-opus-5-6	draft
+egalitarian	noun	3e13a989e722	平等主義者	model:claude-opus-5-6	draft
+headgear	noun	da9bd7fc535f	頭絡	model:claude-opus-5-6	draft
+headgear	noun	bd6008e11d93	立坑の巻上げ装置	model:claude-opus-5-6	draft
+headgear	noun	e57bbe91704f	前帆の索具	model:claude-opus-5-6	draft
+headgear	noun	fbbbb2f170cf	ヘッドギア	model:claude-opus-5-6	draft
+lawlessness	noun	0703d07bca51	無法、無法状態	model:claude-opus-5-6	draft
+white phosphorus	noun	2b83474f7ba6	白リン、黄リン	model:claude-opus-5-6	draft
+red phosphorus	noun	1427ead34900	赤リン	model:claude-opus-5-6	draft
+phosphorus pentoxide	noun	bb9de8765c25	五酸化二リン、五酸化リン	model:claude-opus-5-6	draft
+liberal arts	noun	931e56795535	リベラルアーツ、一般教養、教養科目	model:claude-opus-5-6	draft
+liberal arts	noun	43a5af947e9a	自由七科	model:claude-opus-5-6	draft
+lecher	verb	5e7b286f9e0d	みだらなことをする、放蕩する	model:claude-opus-5-6	draft
+lectern	noun	b51fa6207236	聖書台、書見台	model:claude-opus-5-6	draft
+lectern	noun	ea1ed9299676	演台、講演台	model:claude-opus-5-6	draft
+lignin	noun	6e4cb8fd0057	リグニン、木質素	model:claude-opus-5-6	draft
+logogram	noun	043b488b3a89	文字なぞ、言葉なぞ	model:claude-opus-5-6	draft
+lumpenproletariat	noun	b9c921d7990d	ルンペンプロレタリアート	model:claude-opus-5-6	draft
+debase	verb	ad60e4cc1abb	品位を落とす、貨幣の質を下げる	model:claude-opus-5-6	draft
+footle	verb	d135aff6d804	時間を浪費する、だらだら過ごす	model:claude-opus-5-6	draft
+footle	verb	25b905e2637a	くだらないことを言う、ばかなことを言う	model:claude-opus-5-6	draft
+footle	noun	c92faa53a335	たわごと、ばかげたこと	model:claude-opus-5-6	draft
+leitmotif	noun	43127ff7f958	ライトモチーフ、示導動機	model:claude-opus-5-6	draft
+leitmotif	noun	34e4e2aa37dd	繰り返し現れるテーマ	model:claude-opus-5-6	draft
+fossilize	verb	8d7b334ab800	硬直化する、時代遅れになる	model:claude-opus-5-6	draft
+fossilize	verb	1d3ae7b6fab4	硬直化させる、時代遅れにする	model:claude-opus-5-6	draft
+catamite	verb	daeda9ed7705	少年愛の関係を持つ	model:claude-opus-5-6	draft
+maple syrup	noun	9b5a16690d9e	メープル風味シロップ	model:claude-opus-5-6	draft
+thematic	adj	e1a3359203e3	主題の	model:claude-opus-5-6	draft
+thematic	adj	bda6143a5595	語幹形成母音を持つ	model:claude-opus-5-6	draft
+thematic	adj	372a70542740	テマの、軍管区の	model:claude-opus-5-6	draft
+thematic	noun	79b9398e994b	テーマ切手	model:claude-opus-5-6	draft
+thematic	noun	936cb75002d2	主題格	model:claude-opus-5-6	draft
+mediastinum	noun	0b93e47e4314	縦隔	model:claude-opus-5-6	draft
+monolithic	adj	7c11240e0ad7	一体成形の、単一素材の	model:claude-opus-5-6	draft
+monolithic	adj	fc8dac71b1d9	単一構造の、一体型の	model:claude-opus-5-6	draft
+monolithic	adj	917d9a9d8e1f	モノリシックな、一枚岩の	model:claude-opus-5-6	draft
+harquebus	noun	87ce5372fc38	火縄銃、アルケブス	model:claude-opus-5-6	draft
+fontanelle	noun	89193b9ed748	フォンタネル、キーを覆う筒	model:claude-opus-5-6	draft
+federalization	noun	5cbc14d1e59b	連邦政府への移管、連邦化	model:claude-opus-5-6	draft
+rejuvenation	noun	2b7154fe0eff	活性化、再生	model:claude-opus-5-6	draft
+pangram	noun	050537e99a10	全文字入りクロスワード	model:claude-opus-5-6	draft
+apraxia	noun	182cc659ed16	失行、失行症	model:claude-opus-5-6	draft
+apraxia	noun	a04bb6a92c90	無行為、アプラクシア	model:claude-opus-5-6	draft
+voicing	noun	ccef00dd5ae6	整音	model:claude-opus-5-6	draft
+voicing	noun	bcc46e060e70	声帯振動、有声発音	model:claude-opus-5-6	draft
+voicing	noun	822b101ab0d4	有声化、濁音化	model:claude-opus-5-6	draft
+voicing	noun	a0dac9bc8bec	発声、声	model:claude-opus-5-6	draft
+haberdashery	noun	2d7c2f5453b7	紳士用品店、紳士服飾店	model:claude-opus-5-6	draft
+plug-in	adj	b3bc0b31df77	プラグ式の、コンセント接続の	model:claude-opus-5-6	draft
+plug-in	adj	67380c0f8c1b	拡張可能な、プラグイン方式の	model:claude-opus-5-6	draft
+plug-in	noun	18425b61b25a	差し込み式のもの、差し込み部品	model:claude-opus-5-6	draft
+plug-in	noun	d928620003ce	プラグイン車、充電式電気自動車	model:claude-opus-5-6	draft
+plug-in	noun	dceba0210116	コンセント式芳香剤	model:claude-opus-5-6	draft
+Shadow Cabinet	noun	f2d38a1acaf5	影の内閣、シャドーキャビネット	model:claude-opus-5-6	draft
+wading bird	noun	c9bcd47bb2e2	渉禽、渉禽類	model:claude-opus-5-6	draft
+wading bird	noun	a011a4107195	浅瀬を歩く鳥	model:claude-opus-5-6	draft
+wigeon	noun	1c8b830bf8e6	ばか者、間抜け	model:claude-opus-5-6	draft
+woodcock	noun	5e951cf707db	間抜け、お人よし	model:claude-opus-5-6	draft
+geomagnetism	noun	2d98b8dc1c2b	地磁気	model:claude-opus-5-6	draft
+geomagnetism	noun	f3d1e2d80e9c	地磁気学	model:claude-opus-5-6	draft
+suppletion	noun	9233a12c8e1a	補充、補足	model:claude-opus-5-6	draft
+suppletion	noun	ff89f5e9394c	補充法	model:claude-opus-5-6	draft
+harrier	noun	5862b0155134	略奪者、悩ます人	model:claude-opus-5-6	draft
+harrier	noun	cf05c4bf172e	クロスカントリー走者、ランナー	model:claude-opus-5-6	draft
+harrier	noun	43f3f34e4770	ハリア	model:claude-opus-5-6	draft
+avoision	noun	4b6ea8a51473	グレーゾーンの租税回避	model:claude-opus-5-6	draft
+tropic	noun	cedd308b8753	語調的要素、修辞的要素	model:claude-opus-5-6	draft
+tropic	adj	f54a57747453	熱帯の	model:claude-opus-5-6	draft
+tropic	adj	c6c4601f95d4	間接的に変化を誘導する	model:claude-opus-5-6	draft
+tropic	adj	1159227b288a	比喩の、転義的な	model:claude-opus-5-6	draft
+resound	verb	967f003f4254	響かせる、高らかに言う	model:claude-opus-5-6	draft
+resound	verb	93ad4cd6334c	反響させる、こだまさせる	model:claude-opus-5-6	draft
+resound	verb	bd93e20b1fd2	たたえる、称揚する	model:claude-opus-5-6	draft
+resound	verb	0da9f6e8599a	繰り返す、おうむ返しに言う	model:claude-opus-5-6	draft
+resound	verb	6ff3b371b8da	響き渡る、鳴り響く	model:claude-opus-5-6	draft
+resound	verb	a97b35d871b1	鳴り響く	model:claude-opus-5-6	draft
+resound	verb	786828f1101c	大きな反響を呼ぶ、鳴り響く	model:claude-opus-5-6	draft
+resound	verb	267eb379b38e	名声がとどろく、名が知れ渡る	model:claude-opus-5-6	draft
+resound	noun	7c19f2598fa3	反響音、響き	model:claude-opus-5-6	draft
+resound	noun	cb04fe246d49	反響、響き	model:claude-opus-5-6	draft
+resound	verb	d21392a11922	反響させる、響き返す	model:claude-opus-5-6	draft
+resound	verb	dd34650f1d43	再び鳴る	model:claude-opus-5-6	draft
+microburst	noun	5b7a35921ec3	マイクロバースト	model:claude-opus-5-6	draft
+bullfinch	noun	d5889b73d256	ウソ、ウソ属の鳥	model:claude-opus-5-6	draft
+bullfinch	noun	5568f2d75f0c	生け垣付きの障害物	model:claude-opus-5-6	draft
+Sloane Ranger	noun	74e5022d6444	ロンドン上流階級のおしゃれな若い女性	model:claude-opus-5-6	draft
+manwhore	noun	64b9a57ac1fd	ヤリチン、女たらし	model:claude-opus-5-6	draft
+manwhore	verb	92d7be44dce9	男娼をする、体を売る	model:claude-opus-5-6	draft
+yellowhammer	noun	513387f5603a	ハシボソキツツキ	model:claude-opus-5-6	draft
+yellowhammer	noun	68db6bb5e162	アラバマ州民、アラバマ州出身者	model:claude-opus-5-6	draft
+ceramics	noun	6163f7d3051f	陶磁器、セラミックス	model:claude-opus-5-6	draft
+agrarianism	noun	1e7e8080ebea	土地均分論、農地均分主義	model:claude-opus-5-6	draft
+air cushion	noun	659b39a54e06	エアクッション、空気緩衝器	model:claude-opus-5-6	draft
+air cushion	noun	c7bf3bd26311	エアクッション、空気座布団	model:claude-opus-5-6	draft
+submarine sandwich	noun	c481e2016daa	サブマリンサンドイッチ	model:claude-opus-5-6	draft
+quantize	verb	b5a65340f20f	クオンタイズする	model:claude-opus-5-6	draft
+quantize	verb	faef9b287508	量子化する、離散化する	model:claude-opus-5-6	draft
+modality	noun	b5df99ce4b31	様相性、様態性	model:claude-opus-5-6	draft
+modality	noun	8db2dd1914c5	叙法、法	model:claude-opus-5-6	draft
+modality	noun	93b0060a9378	診断法、治療法	model:claude-opus-5-6	draft
+modality	noun	418cb4502605	感覚モダリティ、感覚様相	model:claude-opus-5-6	draft
+modality	noun	9f6c4ced914a	モダリティ、様態	model:claude-opus-5-6	draft
+modality	noun	7fb949bf9275	教会組織、モダリティ	model:claude-opus-5-6	draft
+modality	noun	fdc61d2d1732	旋法	model:claude-opus-5-6	draft
+modality	noun	9ea16f20a8b6	モダリティ、様態	model:claude-opus-5-6	draft
+modality	noun	1e420cf73bb9	条件付きであること、条件性	model:claude-opus-5-6	draft
+modality	noun	7c26d4e3a1f5	三区分	model:claude-opus-5-6	draft
+tenesmus	noun	2f2aeb8b5be0	しぶり腹、裏急後重	model:claude-opus-5-6	draft
+tinderbox	noun	827a16d2099c	火のつきやすい場所、火災の危険がある場所	model:claude-opus-5-6	draft
+tinderbox	noun	14d41d8fabae	火種、一触即発の状況、火薬庫	model:claude-opus-5-6	draft
+top-down	adj	822c0c4657ff	トップダウンの、上意下達の	model:claude-opus-5-6	draft
+top-down	adj	e88164e63030	見下ろし型の	model:claude-opus-5-6	draft
+top-down	adj	427b2ee1185e	幌を下ろした、オープンにした	model:claude-opus-5-6	draft
+bottom-up	adj	63bb4627472e	ボトムアップの、下意上達の	model:claude-opus-5-6	draft
+dissatisfaction	noun	370023f82add	不満の種、不満の原因	model:claude-opus-5-6	draft
+fallibilism	noun	be8f0981ffbc	可謬主義	model:claude-opus-5-6	draft
+fallibilist	noun	2713b25d7405	可謬主義者	model:claude-opus-5-6	draft
+glisten	noun	49b84836705f	濡れたようなつや、きらめき	model:claude-opus-5-6	draft
+genetic drift	noun	1fb36164a8e9	遺伝的浮動	model:claude-opus-5-6	draft
+generalist	noun	2e0b5c428c84	一般医、総合診療医	model:claude-opus-5-6	draft
+generalist	noun	4474aeec3a6d	広適応種、ジェネラリスト	model:claude-opus-5-6	draft
+gooseherd	noun	9ce7b25fb19d	ガチョウ番、ガチョウ飼い	model:claude-opus-5-6	draft
+backslide	verb	f2eff3bfb1b4	逆戻りする、後退する、悪化する	model:claude-opus-5-6	draft
+backslide	verb	c6cb485bb1e9	責任を逃れる、約束を破る	model:claude-opus-5-6	draft
+backslide	verb	66b8bbb6b609	再び罪に陥る、信仰から離れる	model:claude-opus-5-6	draft
+backslide	noun	02d1236354d0	後退、逆戻り	model:claude-opus-5-6	draft
+backslide	noun	a186c0013962	ムーンウォーク	model:claude-opus-5-6	draft
+trefoil	noun	7d4ab2cc2aa7	三つ葉模様、三つ葉飾り	model:claude-opus-5-6	draft
+depressant	noun	d2affdeeb5a2	抑制薬、抑制剤	model:claude-opus-5-6	draft
+depressant	noun	aeeafcc46e9d	抑制剤、浮選抑制剤	model:claude-opus-5-6	draft
+depressant	adj	3b077f7f4903	抑制性の、抑制作用のある	model:claude-opus-5-6	draft
+pikeman	noun	5901660e302e	槍兵、パイク兵	model:claude-opus-5-6	draft
+pikeman	noun	352618ac9ddf	有料道路の料金徴収人	model:claude-opus-5-6	draft
+pikeman	noun	af9aef54f2e2	つるはしを使う鉱夫	model:claude-opus-5-6	draft
+gambier	noun	b3fec6704383	ガンビール、阿仙薬	model:claude-opus-5-6	draft
+paleoanthropologist	noun	98b46756ed72	古人類学者	model:claude-opus-5-6	draft
+sidestroke	noun	39795b98ee6b	横泳ぎ、サイドストローク	model:claude-opus-5-6	draft
+sidestroke	verb	e0f01b07d6c1	横泳ぎで泳ぐ	model:claude-opus-5-6	draft
+doggy style	adv	3b2ab375b2b5	後背位で、バックで	model:claude-opus-5-6	draft
+doggy style	adj	deb3cfdd9f55	後背位の、バックの	model:claude-opus-5-6	draft
+fundament	noun	789ccaba6d93	基礎、土台	model:claude-opus-5-6	draft
+fundament	noun	fffb587c664b	尻、肛門	model:claude-opus-5-6	draft
+fundament	noun	f64d2b55a478	基本原理、根本原理	model:claude-opus-5-6	draft
+lorikeet	noun	fbedfd9658d6	ヒインコ	model:claude-opus-5-6	draft
+transhumance	noun	4c8a377003c4	移牧	model:claude-opus-5-6	draft
+PlayStation	noun	04777d2083ee	初代プレイステーション、初代プレステ	model:claude-opus-5-6	draft
+devalue	verb	92e133d20f78	価値を下げる、軽んじる	model:claude-opus-5-6	draft
+devalue	verb	9d21963d390a	価値が下がる	model:claude-opus-5-6	draft
+feasibility	noun	ffbdb818642b	実現可能性、実行可能性	model:claude-opus-5-6	draft
+dolour	noun	0124663bca2e	苦痛の単位	model:claude-opus-5-6	draft
+wudu	noun	40f58c55d968	清浄な状態、清浄	model:claude-opus-5-6	draft
+mise en scène	noun	fcee8a250354	環境、周囲の状況	model:claude-opus-5-6	draft
+emigrant	noun	ec727648c015	ウスキシロチョウ属のチョウ	model:claude-opus-5-6	draft
+positivism	noun	d9ee85c71d5d	法実証主義	model:claude-opus-5-6	draft
+colonialism	noun	6a34ff23c7ea	植民地支配、植民地主義	model:claude-opus-5-6	draft
+colonialism	noun	25ac42fdbf29	外国の不当な干渉、文化的植民地主義	model:claude-opus-5-6	draft
+colonialism	noun	0d43a37978ef	植民地特有の語句、植民地の風習	model:claude-opus-5-6	draft
+colonialism	noun	230f118d578f	植民地生活	model:claude-opus-5-6	draft
+orientalism	noun	df2a368ffb50	東洋の語句、東洋の風習	model:claude-opus-5-6	draft
+orientalism	noun	d3303a76b2bc	オリエンタリズム	model:claude-opus-5-6	draft
+spiritualism	noun	2e01a58c27e9	心霊主義、交霊術	model:claude-opus-5-6	draft
+spiritualism	noun	672d370cec51	霊性、精神性	model:claude-opus-5-6	draft
+shearwater	noun	067d71a1723e	ミズナギドリ科の鳥	model:claude-opus-5-6	draft
+mandolin	noun	6b2f540cfb5d	スライサー、千切り器	model:claude-opus-5-6	draft
+mandolin	verb	a5d974490341	スライサーで切る、千切りにする	model:claude-opus-5-6	draft
+mockumentary	noun	1a80c87f6d63	モキュメンタリー	model:claude-opus-5-6	draft
+credentialism	noun	e1a539ae641a	学歴偏重主義、資格偏重主義	model:claude-opus-5-6	draft
+immediate family	noun	5fd4efa6835b	核家族、肉親	model:claude-opus-5-6	draft
+malevolence	noun	3836f5ff9c0a	悪意、敵意	model:claude-opus-5-6	draft
+malevolence	noun	4deeba03b16b	悪意ある行為、敵対的な振る舞い	model:claude-opus-5-6	draft
+jiggery-pokery	noun	18d6a4cb8954	裏工作、不正操作	model:claude-opus-5-6	draft
+jiggery-pokery	noun	c6578a702674	情事、お楽しみ	model:claude-opus-5-6	draft
+admonition	noun	b86c47682268	訓戒、戒告、叱責	model:claude-opus-5-6	draft
+nonuplet	noun	b1525255543d	九つ組、9連符	model:claude-opus-5-6	draft
+copyedit	verb	7e78ed413ce6	原稿を整理する、校閲する	model:claude-opus-5-6	draft
+copyedit	noun	a00fe9c0f22d	原稿整理、校閲	model:claude-opus-5-6	draft
+copyedit	noun	ea8207d0d1f2	校閲済み原稿	model:claude-opus-5-6	draft
+copyedit	noun	09167f1def1e	校閲による修正、修正箇所	model:claude-opus-5-6	draft
+ethnonym	noun	1e26fb05da78	民族名、エスノニム	model:claude-opus-5-6	draft
+brown recluse spider	noun	91b014e956c5	ドクイトグモ	model:claude-opus-5-6	draft
+causal	noun	a2b1ee816e31	原因を表す語、理由を表す語	model:claude-opus-5-6	draft
+bird's-eye view	noun	270c5a4b8a4e	概観、全体像	model:claude-opus-5-6	draft
+thoroughgoing	adj	edb2718132f5	徹底的な、綿密な	model:claude-opus-5-6	draft
+isosceles	adj	2c255581be20	二等辺の、等脚の	model:claude-opus-5-6	draft
+bleen	adj	62d697c3a418	ブリーンの	model:claude-opus-5-6	draft
+hypercorrect	adj	34b519b32633	過剰修正の、過剰訂正の	model:claude-opus-5-6	draft
+hypercorrect	verb	0a875ad69f31	過剰修正する、過剰訂正する	model:claude-opus-5-6	draft
+hijra	noun	1be759dd332b	ヒジュラ、去勢者	model:claude-opus-5-6	draft
+hijra	noun	18ce356f1959	脱出、移住	model:claude-opus-5-6	draft
+hijra	noun	7d961e1651bf	イスラム圏への移住、ヒジュラ	model:claude-opus-5-6	draft
+counterbalance	noun	51bad46b51c6	釣り合いおもり、カウンターウエート	model:claude-opus-5-6	draft
+counterbalance	noun	246eaca72120	対抗勢力、均衡をもたらす力	model:claude-opus-5-6	draft
+counterbalance	verb	e92f4ecf08cd	釣り合わせる、釣り合いを取る	model:claude-opus-5-6	draft
+counterbalance	verb	dfb0b0b92e70	拮抗する、相殺する、釣り合う	model:claude-opus-5-6	draft
+table of contents	noun	7a87ae80a82e	目次情報、TOC	model:claude-opus-5-6	draft
+midriff	noun	75707dbc9d01	腹部、胴の中央部	model:claude-opus-5-6	draft
+barbel	noun	df7b5672e4c3	バーベル、バルブス属の魚	model:claude-opus-5-6	draft
+barbel	noun	0161ba6e7f3a	舌下の乳頭状突起	model:claude-opus-5-6	draft
+barbel	noun	67ce21f40d4f	ひげ、触鬚	model:claude-opus-5-6	draft
+cohabitation	noun	926c32d8a960	同棲、内縁関係	model:claude-opus-5-6	draft
+cohabitation	noun	e69ce6402bef	同居先、共同の住まい	model:claude-opus-5-6	draft
+cohabitation	noun	347171e5a225	共存、共生	model:claude-opus-5-6	draft
+cohabitation	noun	2900756656f5	コアビタシオン、保革共存	model:claude-opus-5-6	draft
+guerrilla warfare	noun	2d2a58f8a4b3	ゲリラ戦	model:claude-opus-5-6	draft
+stele	noun	0623d8d8faae	石碑、碑	model:claude-opus-5-6	draft
+stele	noun	ec5b28c38123	中心柱	model:claude-opus-5-6	draft
+stretch mark	noun	b54c9e5bbd32	肉割れ、皮膚線条、妊娠線	model:claude-opus-5-6	draft
+bodybuilding	noun	aba1e1e6772a	車体製造、車体修理、板金	model:claude-opus-5-6	draft
+weightlifter	noun	3eb1da801ef1	ウエイトトレーニングをする人	model:claude-opus-5-6	draft
+pumping iron	noun	64dd05e5b310	筋トレ、ウエイトトレーニング	model:claude-opus-5-6	draft
+buckwheat	noun	3b5dd4cba18e	エリオゴナム、野生のソバ	model:claude-opus-5-6	draft
+buckwheat	noun	a288c691a71c	見せしめの惨殺	model:claude-opus-5-6	draft
+buckwheat	noun	3874eee5e715	黒人の縮れ毛	model:claude-opus-5-6	draft
+buckwheat	noun	5ece243ad578	陰毛	model:claude-opus-5-6	draft
+hexagonal	adj	c27b0038bfcf	六角形の、六角の	model:claude-opus-5-6	draft
+hexagonal	adj	dce1f5cf78b8	六方晶系の	model:claude-opus-5-6	draft
+polyurethane	verb	106e1102ec4d	ポリウレタンを塗る	model:claude-opus-5-6	draft
+know like the back of one's hand	verb	691b987dcdf0	知り尽くしている、熟知している	model:claude-opus-5-6	draft
+isomorphic	adj	84cdc4eadf60	同形の、同型の	model:claude-opus-5-6	draft
+isomorphic	adj	10bbae02e679	同型の、同形の	model:claude-opus-5-6	draft
+isomorphic	adj	05eb8b844f4c	アイソモーフィックな	model:claude-opus-5-6	draft
+loofah	noun	2c972ea3f1e2	ヘチマたわし、ヘチマ	model:claude-opus-5-6	draft
+loofah	noun	1f8908fc53cd	ボディスポンジ、柄付きスポンジ	model:claude-opus-5-6	draft
+loofah	verb	6defc1dd5a97	ヘチマたわしでこする	model:claude-opus-5-6	draft
+drown one's sorrows	verb	beb6cdacbe0b	やけ酒を飲む、酒で憂さを晴らす	model:claude-opus-5-6	draft
+deadlock	noun	408cde8022f5	デッドボルト、本締錠	model:claude-opus-5-6	draft
+deadlock	verb	255915fe0005	行き詰まる、膠着する	model:claude-opus-5-6	draft
+deadlock	verb	8592b51856e5	行き詰まらせる、膠着させる	model:claude-opus-5-6	draft
+dumbstruck	adj	11b634e0c9dc	唖然とした、呆然とした	model:claude-opus-5-6	draft
+disquisition	noun	b978ca01d8a2	探究、調査	model:claude-opus-5-6	draft
+disquisition	noun	e785d732de5e	論考、論文、論述	model:claude-opus-5-6	draft
+sunny side up	adv	941437a641ad	片面焼きで、目玉焼きで	model:claude-opus-5-6	draft
+sunny side up	adv	4cf170900fcb	顔を上に向けて、後方後頭位で	model:claude-opus-5-6	draft
+crossbowman	noun	e776d8e7fae4	弩兵、クロスボウ兵	model:claude-opus-5-6	draft
+anastasis	noun	1dc827a701e8	回復、蘇生	model:claude-opus-5-6	draft
+anastasis	noun	d6f023471c8a	再生、生まれ変わり	model:claude-opus-5-6	draft
+anastasis	noun	3482d36e0151	復活、キリストの復活	model:claude-opus-5-6	draft
+pendentive	noun	77396dab33d0	ペンデンティブ、穹隅	model:claude-opus-5-6	draft
+make hay while the sun shines	verb	3bfd5179f39b	晴れた日に干し草を作る	model:claude-opus-5-6	draft
+Cheddar cheese	noun	935b1c56dbe1	チェダーチーズ	model:claude-opus-5-6	draft
+beta blocker	noun	c1ebb5872619	β遮断薬、ベータブロッカー	model:claude-opus-5-6	draft
+asymptotic	adj	7a0dcbe12347	漸近的な、漸近の	model:claude-opus-5-6	draft
+hindrance	noun	e727e6e162b4	妨害、妨げ、邪魔	model:claude-opus-5-6	draft
+mangrove	noun	7904bcdbcaac	マングローブ林、マングローブ	model:claude-opus-5-6	draft
+mangrove	noun	8f8de5e6f91d	マングローブに似た植物	model:claude-opus-5-6	draft
+mangrove	noun	e3b1654b3bca	マングローブ林、マングローブ湿地	model:claude-opus-5-6	draft
+allomorph	noun	cb6f8017cbe8	同質異形体、多形体	model:claude-opus-5-6	draft
+sales tax	noun	ba8dbc1e994a	売上税	model:claude-opus-5-6	draft
+sales tax	noun	b5b429f9e448	売上税、使用税	model:claude-opus-5-6	draft
+night watchman state	noun	34da71c571ab	夜警国家	model:claude-opus-5-6	draft
+gamma globulin	noun	404a83789e02	ガンマグロブリン、γグロブリン	model:claude-opus-5-6	draft
+gamma globulin	noun	a68270364326	ガンマグロブリン、γグロブリン	model:claude-opus-5-6	draft
+contrarian	noun	439b0ee16a99	天邪鬼、へそ曲がり	model:claude-opus-5-6	draft
+contrarian	noun	0b949e9b1aea	逆張り投資家	model:claude-opus-5-6	draft
+contrarian	adj	ac32e33b1628	天邪鬼な、へそ曲がりな	model:claude-opus-5-6	draft
+contrarian	adj	61f4009bde7c	逆張りの	model:claude-opus-5-6	draft
+late bloomer	noun	12cc9e680e1b	奥手、晩熟の人	model:claude-opus-5-6	draft
+late bloomer	noun	45e504ed91d8	恋愛に奥手な人、奥手	model:claude-opus-5-6	draft
+late bloomer	noun	63a1b1ed64b2	遅咲きの人、大器晩成の人	model:claude-opus-5-6	draft
+late bloomer	noun	2883d016c327	遅咲きの植物、晩生の花	model:claude-opus-5-6	draft
+rubber tree	noun	c627714e1121	パラゴムノキ、ゴムの木	model:claude-opus-5-6	draft
+rubber tree	noun	db18dde223f0	インドゴムノキ、ゴムの木	model:claude-opus-5-6	draft
+sandalwood	noun	7cd6267e3582	白檀、白檀材	model:claude-opus-5-6	draft
+polyphony	noun	c5fd41488031	多声性、ポリフォニー	model:claude-opus-5-6	draft
+verbal assault	noun	ecbe081dacc7	言葉による攻撃、暴言	model:claude-opus-5-6	draft
+verbal assault	noun	ec935308e4c3	言葉による脅迫、脅迫	model:claude-opus-5-6	draft
+protozoan	adj	3acc4047d545	原生動物の、原虫の	model:claude-opus-5-6	draft
+deltoid	noun	3d5e725bb62e	凧形	model:claude-opus-5-6	draft
+deltoid	noun	ebf6e55c9b3f	デルトイド、三尖形	model:claude-opus-5-6	draft
+deltoid	adj	43f7d48a0145	三角形の、デルタ形の	model:claude-opus-5-6	draft
+deltoid	adj	0dd6faca1d60	三角形の、三角状の	model:claude-opus-5-6	draft
+deltoid	adj	c0e412537efe	三角筋の	model:claude-opus-5-6	draft
+up one's sleeve	prep_phrase	85de1ffb5bcc	取っておきの、奥の手として	model:claude-opus-5-6	draft
+fission	noun	8747d22cb250	核分裂	model:claude-opus-5-6	draft
+fission	noun	cdaac746efca	分裂、二分裂	model:claude-opus-5-6	draft
+fission	verb	9ac1cd88a239	分裂させる、核分裂させる	model:claude-opus-5-6	draft
+fission	verb	aabd3096ee7c	分裂する、核分裂する	model:claude-opus-5-6	draft
+partitive	adj	cd3efbdf1dce	分割する、区分する	model:claude-opus-5-6	draft
+partitive	adj	3555b409ef9b	部分を表す、部分の	model:claude-opus-5-6	draft
+partitive	noun	f319ba45fe32	部分詞、部分格	model:claude-opus-5-6	draft
+laryngoscope	noun	0d6d6ce83d7c	喉頭鏡	model:claude-opus-5-6	draft
+contemn	verb	3b8ce9dc769b	法廷侮辱を犯す、侮辱罪を犯す	model:claude-opus-5-6	draft
+lamina	noun	86f9a9fb7403	層、板、薄板	model:claude-opus-5-6	draft
+lamina	noun	e31b6ddefaca	葉身	model:claude-opus-5-6	draft
+lamina	noun	269b71742e5d	蹄葉、葉状層	model:claude-opus-5-6	draft
+inhume	verb	adfa1b1e8399	埋葬する、土葬する	model:claude-opus-5-6	draft
+bibliomania	noun	9f19d0ceeead	蔵書癖、愛書狂、ビブリオマニア	model:claude-opus-5-6	draft
+cobblestone	noun	4084191fa645	丸石、玉石	model:claude-opus-5-6	draft
+environmentalism	noun	0b3f1da26eb6	環境決定論、環境論	model:claude-opus-5-6	draft
+godhead	noun	f107710be015	神性、神格	model:claude-opus-5-6	draft
+godhead	noun	8c684fe40573	神	model:claude-opus-5-6	draft
+godhead	noun	3539be1b2181	崇拝の的、カリスマ	model:claude-opus-5-6	draft
+-st	suffix	f9ae5f400b21	意味を変えない添加接尾辞	model:claude-opus-5-6	draft
+myrrh	noun	12f0c79b5942	聖香油、聖油	model:claude-opus-5-6	draft
+myrrh	noun	7d109a8f2704	チャービル、セルフィーユ	model:claude-opus-5-6	draft
+trans fat	noun	fbae87aedd0f	トランス脂肪、トランス脂肪酸	model:claude-opus-5-6	draft
+character assassination	noun	e509d610e585	人格攻撃、中傷、誹謗	model:claude-opus-5-6	draft
+hospitalization	noun	d624b3c9ec7d	入院保険	model:claude-opus-5-6	draft
+hosanna	noun	d1e5b0397922	ホサナの叫び、ホサナ	model:claude-opus-5-6	draft
+hosanna	verb	172d015185f3	ホサナと叫ぶ	model:claude-opus-5-6	draft
+divergent	adj	6859457d4346	分岐する、離れていく	model:claude-opus-5-6	draft
+divergent	adj	a09daebc10c8	発散する	model:claude-opus-5-6	draft
+divergent	adj	a4eb3ddd150b	異なる、相違する	model:claude-opus-5-6	draft
+divergent	adj	f1606a15b3ad	発散させる、発散性の	model:claude-opus-5-6	draft
+postgraduate	adj	60f6ba2f7cf5	大学院の、学部卒業後の	model:claude-opus-5-6	draft
+acculturation	noun	7e17c274a84c	文化変容	model:claude-opus-5-6	draft
+acculturation	noun	ecf2cbee4517	文化化、文化習得	model:claude-opus-5-6	draft
+autocephalous	adj	e27359a7e869	独立教会の、自主独立の	model:claude-opus-5-6	draft
+autocephalous	adj	21695d0a060e	独立教会を統括する	model:claude-opus-5-6	draft
+autocephalous	adj	bab862fa0bf0	独立した、自治の	model:claude-opus-5-6	draft
+aborigine	noun	37cb837664b7	在来の動植物、土着の動植物	model:claude-opus-5-6	draft
+mud wrestling	noun	6fc09a7014c2	泥仕合、醜い争い	model:claude-opus-5-6	draft
+rhinoplasty	noun	70b6ed7af66d	鼻形成手術、鼻の整形手術	model:claude-opus-5-6	draft
+asbestosis	noun	4f391a8b7298	石綿肺、アスベスト肺	model:claude-opus-5-6	draft
+sclerosis	noun	137c7110850f	硬直化、硬直	model:claude-opus-5-6	draft
+damson	noun	a2d625b4dda8	ダムソンの木、ダムソンプラムの木	model:claude-opus-5-6	draft
+damson	noun	42e24afa2ff4	ダムソン、ダムソンプラム	model:claude-opus-5-6	draft
+damson	adj	d0c5392bb037	暗紫色の、濃い紫色の	model:claude-opus-5-6	draft
+downmarket	adj	5062c9d3431c	低所得者向けの、低価格帯の	model:claude-opus-5-6	draft
+downmarket	adj	ed8e9ea53b81	低級な、大衆向けの	model:claude-opus-5-6	draft
+downmarket	adv	fa9735d00a60	低級市場へ、大衆向けに	model:claude-opus-5-6	draft
+downmarket	verb	81ac6016aa1c	大衆向けにする、低級化する	model:claude-opus-5-6	draft
+anthropomorphize	verb	1c7836a26802	擬人化する、人間性を与える	model:claude-opus-5-6	draft
+anthropomorphize	verb	fd42ba6fea38	擬人化する	model:claude-opus-5-6	draft
+lovage	noun	6e6dc2bedb74	ラベージ、ロベージ	model:claude-opus-5-6	draft
+lovage	noun	6bf46cdf75b3	ラベージ酒	model:claude-opus-5-6	draft
+lovage	noun	c023b648e288	マルバトウキ属の植物	model:claude-opus-5-6	draft
+red dwarf	noun	fdd9e220948c	赤いドワーフ、赤い小人	model:claude-opus-5-6	draft
+redaction	noun	eca04960cc65	編集版、検閲済みの文書	model:claude-opus-5-6	draft
+redaction	noun	2bd966535141	修正箇所、編集箇所	model:claude-opus-5-6	draft
+redaction	noun	227b6449f029	編集、検閲、墨消し	model:claude-opus-5-6	draft
+pile driver	noun	e89d224f0add	強烈な一撃、強打者	model:claude-opus-5-6	draft
+pile driver	adj	3b2da510b0cd	強烈な、猛烈な	model:claude-opus-5-6	draft
+gravitational lens	noun	0bb9d67cc769	重力レンズ	model:claude-opus-5-6	draft
+dismember	verb	4060f1e25f45	ばらばらに切断する、解体する	model:claude-opus-5-6	draft
+electrical resistance	noun	9f8fe8ff0faf	電気抵抗、抵抗	model:claude-opus-5-6	draft
+alpha male	adj	14f280217acf	ボス的な、支配的な	model:claude-opus-5-6	draft
+alpha and omega	intj	1c5f1d5da4d4	なんてことだ、おやまあ	model:claude-opus-5-6	draft
+quadripartite	adj	c2f09b28577e	四部からなる、四分された	model:claude-opus-5-6	draft
+quadripartite	adj	5007389dd4d6	四者間の、四者による	model:claude-opus-5-6	draft
+quadripartite	noun	0adcdd73c6b7	四部からなる論文	model:claude-opus-5-6	draft
+molecular gastronomy	noun	9a3217e31b4e	分子ガストロノミー、分子料理	model:claude-opus-5-6	draft
+burnet	noun	cc39b05c9049	マダラガ	model:claude-opus-5-6	draft
+pick 'n' mix	noun	d2ed1d7db338	菓子の量り売り、よりどり	model:claude-opus-5-6	draft
+minesweeper	noun	edcc70934e77	地雷除去車、掃海艇、地雷処理員	model:claude-opus-5-6	draft
+minesweeper	noun	b23a49ee73c5	掃海艇、掃海艦	model:claude-opus-5-6	draft
+cordillera	noun	11be63359f96	山系、大山脈	model:claude-opus-5-6	draft
+pull one's socks up	verb	6dc131010c69	気を引き締める、奮起する	model:claude-opus-5-6	draft
+crossbar	noun	ea5594e57d38	横木、かんぬき、横棒	model:claude-opus-5-6	draft
+crossbar	noun	e1a8bdbab376	トップチューブ、上パイプ	model:claude-opus-5-6	draft
+crossbar	verb	31f5bd89c6bb	横縞をつける	model:claude-opus-5-6	draft
+throw-in	noun	6a8481f1aef9	スローイン	model:claude-opus-5-6	draft
+throw-in	noun	9ddc3df00b81	試合開始時刻、試合開始	model:claude-opus-5-6	draft
+all-round	adj	338acb730de5	総合的な、全般的な、幅広い	model:claude-opus-5-6	draft
+all-round	adj	e6b5836a3c94	万能の、多才な、オールラウンドの	model:claude-opus-5-6	draft
+all-round	adj	217eaa4a533a	四方の、周囲一面の	model:claude-opus-5-6	draft
+gluey	adj	f4ed23547dd4	ねばねばした、べとべとした	model:claude-opus-5-6	draft
+pork rind	noun	fbd34d32384d	豚の皮、豚皮	model:claude-opus-5-6	draft
+civil procedure	noun	ee7f14c6af04	民事訴訟手続、民事手続	model:claude-opus-5-6	draft
+spinal canal	noun	4e94310f3426	脊柱管	model:claude-opus-5-6	draft
+myalgia	noun	faedd347947e	筋肉痛、筋痛	model:claude-opus-5-6	draft
+tikka masala	adj	7694e8cd6bb4	ティッカマサラの	model:claude-opus-5-6	draft
+tandoor	noun	9703bc3d7541	タンドール、タンドール窯	model:claude-opus-5-6	draft
+mulled wine	noun	2e9f57129eb7	ホットワイン、グリューワイン	model:claude-opus-5-6	draft
+canapé	noun	f92f087087ca	カナペ、長椅子	model:claude-opus-5-6	draft
+ganache	noun	6b07e3becebd	短袖の外衣	model:claude-opus-5-6	draft
+ganache	verb	6a54c52b7946	ガナッシュを塗る	model:claude-opus-5-6	draft
+electroencephalogram	noun	f27f749a6798	脳波図、脳波	model:claude-opus-5-6	draft
+ubuntu	noun	58f6dada1386	ウブントゥ	model:claude-opus-5-6	draft
+Pomeranian	adj	6e6a4201d152	ポメラニアの、ポメラニア地方の	model:claude-opus-5-6	draft
+Pomeranian	adj	0fa6f75987f9	ポメラニアの、ポメラニア地方の	model:claude-opus-5-6	draft
+Pomeranian	noun	89b86159790e	ポメラニア人	model:claude-opus-5-6	draft
+largesse	noun	21d7ef9a77e3	気前のよさ、寛大さ	model:claude-opus-5-6	draft
+largesse	noun	c261c2e72f26	大盤振る舞い、気前のよい施し	model:claude-opus-5-6	draft
+largesse	noun	72983774743d	施しの金品、祝儀	model:claude-opus-5-6	draft
+largesse	noun	c25170026faf	豊かな恵み、潤沢	model:claude-opus-5-6	draft
+largesse	noun	560811641a1c	気前のよい寄付、施し	model:claude-opus-5-6	draft
+largesse	noun	11da121e11c6	寄付金、心付け、祝儀	model:claude-opus-5-6	draft
+sachet	noun	cdf114e65c41	匂い袋、サシェ	model:claude-opus-5-6	draft
+sachet	noun	c414aaa8a28e	小袋、個包装	model:claude-opus-5-6	draft
+embroil	verb	83e4cdf7e71e	混乱させる、紛糾させる	model:claude-opus-5-6	draft
+perfective	adj	ebee2b5241fa	完結相の、完了体の	model:claude-opus-5-6	draft
+perfective	noun	9d6e5537c3eb	完了体動詞、完結相	model:claude-opus-5-6	draft
+premiership	noun	e0fc997d66c1	首相の職、首相の地位	model:claude-opus-5-6	draft
+premiership	noun	eb0e8eae1042	シーズン優勝、リーグ優勝	model:claude-opus-5-6	draft
+salmonellosis	noun	937d56eede06	サルモネラ症、サルモネラ感染症	model:claude-opus-5-6	draft
+typesetter	noun	19f4b0d5350e	植字工	model:claude-opus-5-6	draft
+typesetter	noun	fcede67af80d	植字機	model:claude-opus-5-6	draft
+sauté	noun	18189d391f84	ソテー	model:claude-opus-5-6	draft
+old-growth forest	noun	c72fa9830268	原生林、老齢林	model:claude-opus-5-6	draft
+second-growth forest	noun	b0fc93bc389c	二次林、再生林	model:claude-opus-5-6	draft
+lifehack	noun	e03c681cb639	生活の知恵の共有	model:claude-opus-5-6	draft
+sacrament of reconciliation	noun	2f968d742a47	ゆるしの秘跡、告解	model:claude-opus-5-6	draft
+arthroscope	noun	547900810ff8	関節鏡	model:claude-opus-5-6	draft
+get a grip	verb	779026fe290c	つかむ、握る	model:claude-opus-5-6	draft
+get a grip	verb	7541a553af78	理解する、把握する	model:claude-opus-5-6	draft
+closeout	noun	0247d7d0cd59	クローズアウト、一斉に崩れる波	model:claude-opus-5-6	draft
+camphor	noun	42480f7eb98e	竜脳、ボルネオール	model:claude-opus-5-6	draft
+brazier	noun	46e0f72f5a07	真鍮細工師	model:claude-opus-5-6	draft
+halter	noun	481848cf9700	絞首索、首吊り縄	model:claude-opus-5-6	draft
+halter	noun	b3ec9bd972ae	ホルタートップ、ホルターネック	model:claude-opus-5-6	draft
+halter	verb	ceab4dce9d98	端綱をつける	model:claude-opus-5-6	draft
+halter	noun	c8f77d901cd3	足を引きずる人、足の不自由な人	model:claude-opus-5-6	draft
+main sequence	noun	8f7ae2c613ca	主な順序、主要な並び	model:claude-opus-5-6	draft
+magnetar	noun	c3d3f65df8d9	マグネター	model:claude-opus-5-6	draft
+cardiac muscle	noun	e39cbd7f5e95	心筋	model:claude-opus-5-6	draft
+skeletal muscle	noun	12b4934d8006	骨格筋	model:claude-opus-5-6	draft
+smooth muscle	noun	b837a5faa044	平滑筋	model:claude-opus-5-6	draft
+voluntary muscle	noun	1d94eed1f17e	随意筋	model:claude-opus-5-6	draft
+involuntary muscle	noun	39a89cd641d4	不随意筋	model:claude-opus-5-6	draft
+muscle dysmorphia	noun	61134ebf9045	筋肉醜形恐怖症、筋肉醜形障害	model:claude-opus-5-6	draft
+discontinuity	noun	f003ecfaca4f	不連続性、断絶	model:claude-opus-5-6	draft
+discontinuity	noun	75878acf2ea2	不連続点	model:claude-opus-5-6	draft
+discontinuity	noun	13097fdec5bb	不連続面	model:claude-opus-5-6	draft
+voiced	adj	b9b2f7d6fbec	〜声の、〜な声をした	model:claude-opus-5-6	draft
+voiced	adj	58254d8226b7	有声の、音声を含む	model:claude-opus-5-6	draft
+cross one's fingers	verb	aa0f1da326e5	人差し指に中指を重ねる	model:claude-opus-5-6	draft
+cross one's fingers	verb	2303574cd4d0	嘘をつきながら指を交差させる	model:claude-opus-5-6	draft
+abessive	adj	284c7c537970	欠格の	model:claude-opus-5-6	draft
+abessive	noun	f87a174f368a	欠格	model:claude-opus-5-6	draft
+mechanized cavalry	noun	ae23fa077be3	機械化騎兵	model:claude-opus-5-6	draft
+sea serpent	noun	08684b8f8bd0	シーサーペント、大海蛇	model:claude-opus-5-6	draft
+illative	adj	982db92f5006	推論の、推論的な	model:claude-opus-5-6	draft
+illative	adj	cc35f7558468	入格の	model:claude-opus-5-6	draft
+illative	noun	59eff6cac114	推論を表す語	model:claude-opus-5-6	draft
+illative	noun	543a23e8984c	推論、推断	model:claude-opus-5-6	draft
+Mennonite	adj	843451ad6eac	メノナイトの、メノー派の	model:claude-opus-5-6	draft
+sandfly	noun	739dc502a45c	サシチョウバエ	model:claude-opus-5-6	draft
+sandfly	noun	bc11ec85ea30	ブユ、ニュージーランドのブユ	model:claude-opus-5-6	draft
+sandfly	noun	c1035c650108	ヌカカ	model:claude-opus-5-6	draft
+loose cannon	noun	026a42953432	固定の外れた大砲	model:claude-opus-5-6	draft
+loose cannon	noun	a918f20ce15d	危険人物、何をするか分からない人	model:claude-opus-5-6	draft
+loose cannon	verb	edb846677f95	暴走する	model:claude-opus-5-6	draft
+coagulate	noun	8a25c5699a0f	凝塊、凝固物	model:claude-opus-5-6	draft
+enamel	noun	7b6a2fc1499f	エナメル塗料、エナメル	model:claude-opus-5-6	draft
+enamel	noun	757d41ecb0d7	美肌用化粧品	model:claude-opus-5-6	draft
+enamel	verb	85addb1cd9a6	エナメルを塗る、琺瑯をかける	model:claude-opus-5-6	draft
+enamel	verb	44ab458b001f	色とりどりに彩る	model:claude-opus-5-6	draft
+enamel	verb	a076cb221228	光沢をつける、艶出しする	model:claude-opus-5-6	draft
+enamel	verb	b3bc8bd21134	化粧で隠す	model:claude-opus-5-6	draft
+immunize	verb	1f1bc8ab92ba	免れさせる、免疫を与える	model:claude-opus-5-6	draft
+immunize	verb	4cd015c560b1	免疫をつける、予防接種をする	model:claude-opus-5-6	draft
+algebraic integer	noun	98438a07d8e0	代数的整数	model:claude-opus-5-6	draft
+parallax	noun	36ee057cda9f	年周視差、恒星視差	model:claude-opus-5-6	draft
+parallax	noun	871fdba139b1	視差法、視差による測距	model:claude-opus-5-6	draft
+parallax	verb	e912fbf970c6	視差で測定する	model:claude-opus-5-6	draft
+parallax	verb	06ed63039741	視差効果をつける	model:claude-opus-5-6	draft
+propaedeutic	noun	af13809ebb57	入門課程、予備課程	model:claude-opus-5-6	draft
+paralyze	verb	21bdf22d2d61	麻痺させる、動けなくする	model:claude-opus-5-6	draft
+paralyze	verb	5502e56a2ea6	麻痺させる、機能を停止させる	model:claude-opus-5-6	draft
+rub someone the wrong way	verb	5106ea55fbeb	気に障る、神経を逆なでする	model:claude-opus-5-6	draft
+especial	adj	085f12920306	格別の、特別な	model:claude-opus-5-6	draft
+especial	adj	b56717763800	特定の、特別の	model:claude-opus-5-6	draft
+inner ear	noun	c5a238d91b0d	心の耳	model:claude-opus-5-6	draft
+earache	noun	a4a710a18b52	うるさい小言、小言	model:claude-opus-5-6	draft
+vaginitis	noun	e90da7c0feda	膣炎	model:claude-opus-5-6	draft
+bovarysm	noun	f1c461248e8a	ボヴァリスム、自己幻想	model:claude-opus-5-6	draft
+collocation	noun	61d4ee85e918	配列、並置	model:claude-opus-5-6	draft
+collocation	noun	4d3a6c7c4268	組み合わせ、配列	model:claude-opus-5-6	draft
+collocation	noun	bc4c8c77c654	選点法、コロケーション法	model:claude-opus-5-6	draft
+collocation	noun	41da64dc8c16	コロケーション	model:claude-opus-5-6	draft
+costal	adj	88a8eb03fb92	肋骨の	model:claude-opus-5-6	draft
+costal	adj	b6c7ed321e5a	肋の、中肋の	model:claude-opus-5-6	draft
+costal	adj	d1da8ba0a2ce	前縁脈の、前縁の	model:claude-opus-5-6	draft
+costal	noun	b5c73e5bc3ac	スペインの古い乾量単位	model:claude-opus-5-6	draft
+siphon	noun	dbd6f5a3a4df	ソーダサイフォン、サイフォン瓶	model:claude-opus-5-6	draft
+siphon	noun	5e6442e4a35d	水管、管状器官	model:claude-opus-5-6	draft
+siphon	verb	ec7073e11d6a	サイフォンで吸い出す	model:claude-opus-5-6	draft
+siphon	verb	6b8e6757e88d	直接移す	model:claude-opus-5-6	draft
+siphon	verb	567568fce2f6	くすねる、横領する、着服する	model:claude-opus-5-6	draft
+carpenter ant	noun	3de1b4a085b1	オオアリ	model:claude-opus-5-6	draft
+deep-water	adj	0d5c52042d17	深水の、水深の深い	model:claude-opus-5-6	draft
+deep-water	adj	175db0a4d146	深海での、大水深の	model:claude-opus-5-6	draft
+deep-water	adj	2dd90dc884b5	深海の、大水深の	model:claude-opus-5-6	draft
+deep-water	adj	986f66acb81c	深海性の、深海にすむ	model:claude-opus-5-6	draft
+muscleman	noun	fbf2a8b485eb	用心棒、ボディーガード	model:claude-opus-5-6	draft
+muscleman	noun	40e41e4a73f2	筋肉男、マッチョ	model:claude-opus-5-6	draft
+aorist	noun	7480818420b8	アオリスト形の動詞	model:claude-opus-5-6	draft
+aorist	adj	e2b4a70a693a	アオリストの	model:claude-opus-5-6	draft
+stage-phoner	noun	662207d9a459	携帯で話すふりをする人	model:claude-opus-5-6	draft
+Paralympian	adj	1caad1730f8f	パラリンピック選手の	model:claude-opus-5-6	draft
+Paralympian	adj	07067262011a	パラリンピックの	model:claude-opus-5-6	draft
+vox pop	noun	63b2ca4ecb75	街頭インタビュー、街の声	model:claude-opus-5-6	draft
+amyl nitrite	noun	e497066b0758	亜硝酸アミル	model:claude-opus-5-6	draft
+tendinitis	noun	e72afa325d95	腱炎	model:claude-opus-5-6	draft
+plasmid	noun	8f0ab2f62743	プラスミド	model:claude-opus-5-6	draft
+pole dance	verb	284d1b836be0	ポールダンスを踊る	model:claude-opus-5-6	draft
+technocracy	noun	6689ef1fcbdd	テクノクラシー、技術官僚制	model:claude-opus-5-6	draft
+pothole	noun	877cbcde9576	甌穴、ポットホール	model:claude-opus-5-6	draft
+pothole	noun	1d0b9cc163ac	縦穴、竪穴洞窟	model:claude-opus-5-6	draft
+pothole	noun	670db673cc32	盗掘坑、盗掘穴	model:claude-opus-5-6	draft
+pothole	noun	868a317c5cee	試掘坑	model:claude-opus-5-6	draft
+pothole	noun	bb890a7ab190	別名表示のリンク	model:claude-opus-5-6	draft
+pothole	noun	201adda2ec95	こんろの鍋穴	model:claude-opus-5-6	draft
+premolar	adj	f9504fc15488	前臼歯の、臼歯の前の	model:claude-opus-5-6	draft
+rhinitis	noun	c59fc44e991c	風邪、鼻風邪	model:claude-opus-5-6	draft
+Brownian motion	noun	043799a1e893	ウィーナー過程、ブラウン運動	model:claude-opus-5-6	draft
+Brownian motion	noun	b623ce813792	無秩序、混乱状態	model:claude-opus-5-6	draft
+Gregorian chant	noun	ce2d96025e10	グレゴリオ聖歌	model:claude-opus-5-6	draft
+caducity	noun	c0b6853cfbdd	耄碌、老衰	model:claude-opus-5-6	draft
+caducity	noun	76025724d80b	はかなさ、無常	model:claude-opus-5-6	draft
+educated guess	noun	4faf2843deb7	根拠のある推測、経験に基づく推測	model:claude-opus-5-6	draft
+call it quits	verb	b6e741da5237	切り上げる、おしまいにする	model:claude-opus-5-6	draft
+throughput	noun	d3ced20f85f2	スループット、転送速度	model:claude-opus-5-6	draft
+throughput	noun	29d628a07d34	処理量、生産量、処理能力	model:claude-opus-5-6	draft
+throughput	noun	c279cb60af0f	エタンデュ	model:claude-opus-5-6	draft
+sedimentary	adj	b9f48a65fcca	堆積性の、堆積岩の	model:claude-opus-5-6	draft
+sedimentary	noun	030a0582a7f9	堆積岩	model:claude-opus-5-6	draft
+jook-sing	noun	0a55db063a3d	西洋化した華人、中国語のできない華人	model:claude-opus-5-6	draft
+sigmoid colon	noun	6ffb5688e6b8	S状結腸	model:claude-opus-5-6	draft
+anamnesis	noun	6a888cb23b39	想起、回想	model:claude-opus-5-6	draft
+anamnesis	noun	2b39ac17da38	アナムネーシス、記念	model:claude-opus-5-6	draft
+anamnesis	noun	b81a787d195a	想起、アナムネーシス	model:claude-opus-5-6	draft
+anamnesis	noun	e93ba43b58ac	記憶による引用、故事の引用	model:claude-opus-5-6	draft
+torrent	noun	7b2bb16122dc	急流、激流、奔流	model:claude-opus-5-6	draft
+torrent	noun	f2a920ec7924	殺到、連発、嵐	model:claude-opus-5-6	draft
+torrent	adj	6754c663bab8	急流の、奔流する	model:claude-opus-5-6	draft
+torrent	verb	8d5c563ffe22	奔流する、激しく流れ落ちる	model:claude-opus-5-6	draft
+torrent	verb	5206013dea0c	トレントでダウンロードする	model:claude-opus-5-6	draft
+polychlorinated biphenyl	noun	718d39ac3b7a	ポリ塩化ビフェニル、PCB	model:claude-opus-5-6	draft
+monitor lizard	noun	1eeb781f2629	ミミナシオオトカゲ	model:claude-opus-5-6	draft
+reconnoiter	noun	e6d12a42cb9b	偵察	model:claude-opus-5-6	draft
+signatory	noun	e5b342d52a37	署名者、調印者	model:claude-opus-5-6	draft
+signatory	adj	e59a0be457ea	押印用の、印章の	model:claude-opus-5-6	draft
+signatory	adj	23c638354ef4	署名した、調印した	model:claude-opus-5-6	draft
+trump up	verb	d6c3d62e6c4f	でっち上げる、捏造する	model:claude-opus-5-6	draft
+trump up	verb	4664a8a70b5a	大々的に宣伝する、売り込む	model:claude-opus-5-6	draft
+prettify	verb	9ae4a9e16342	きれいに見せる、飾り立てる、美化する	model:claude-opus-5-6	draft
+prettify	verb	f485bb172333	整形表示する、整形出力する	model:claude-opus-5-6	draft
+bivalve	noun	2d8f10808be6	二片に裂ける果皮	model:claude-opus-5-6	draft
+thistle	noun	405e36c66dc3	アザミ	model:claude-opus-5-6	draft
+thistle	noun	8dc74f1128ea	スコットランド国花のアザミ	model:claude-opus-5-6	draft
+thistle	noun	3f115ad53637	シッスル勲章、アザミ勲章	model:claude-opus-5-6	draft
+thoroughness	noun	810a29d29499	徹底、徹底ぶり	model:claude-opus-5-6	draft
+thoroughness	noun	821d3203f85d	綿密さ、入念さ	model:claude-opus-5-6	draft
+hypergamy	noun	87c51291c4f6	上昇婚、上方婚	model:claude-opus-5-6	draft
+transitivity	noun	5b6558455726	他動性	model:claude-opus-5-6	draft
+transitivity	noun	3fe96b790b63	推移性、推移律	model:claude-opus-5-6	draft
+ovaritis	noun	1f1bb431a031	卵巣炎	model:claude-opus-5-6	draft
+progesterone	noun	462116df3eb2	合成黄体ホルモン、合成プロゲステロン	model:claude-opus-5-6	draft
+ergot	noun	34a4df56424c	麦角	model:claude-opus-5-6	draft
+ergot	noun	de0f5c9665f3	球節の角質のこぶ	model:claude-opus-5-6	draft
+bracket fungus	noun	fb0d06992700	サルノコシカケ	model:claude-opus-5-6	draft
+domicile	noun	adf9ef033e66	住所、永住地	model:claude-opus-5-6	draft
+domicile	noun	566d9efa9100	支配宮、ドミサイル	model:claude-opus-5-6	draft
+domicile	verb	90e9ca126c95	住所を有する、定住する	model:claude-opus-5-6	draft
+ambit claim	noun	ae912b9ebed0	過大な初期要求、吹っかけ	model:claude-opus-5-6	draft
+Irish coffee	noun	e174593ed420	アイリッシュコーヒー	model:claude-opus-5-6	draft
+trim tab	noun	fb2cea753c69	トリムタブ	model:claude-opus-5-6	draft
+lunar month	noun	99397061b721	太陰月、朔望月	model:claude-opus-5-6	draft
+lunar month	noun	542b5ede83cd	朔望月	model:claude-opus-5-6	draft
+lunar month	noun	0f66de7dedbc	恒星月	model:claude-opus-5-6	draft
+Ash Wednesday	noun	f530a3ecca04	アッシュ・ウェンズデー	model:claude-opus-5-6	draft
+dyspraxia	noun	313965b2cdf0	統合運動障害、協調運動障害	model:claude-opus-5-6	draft
+pilcrow	noun	7fe336cc4878	段落記号	model:claude-opus-5-6	draft
+modulation	noun	cf76ff3fb1fa	調節、調整	model:claude-opus-5-6	draft
+modulation	noun	1a6bdce27d97	濃淡の変化、明暗の変化	model:claude-opus-5-6	draft
+modulation	noun	f4a4d63f75da	変調、調節変化	model:claude-opus-5-6	draft
+modulation	noun	9dd6d69c6f39	抑揚	model:claude-opus-5-6	draft
+modulation	noun	481c9ae2f155	転調	model:claude-opus-5-6	draft
+modulation	noun	dc89b6c98273	線の太さの変化	model:claude-opus-5-6	draft
+modulation	noun	10fc7b17f104	変化、変換、変形	model:claude-opus-5-6	draft
+stevia	noun	27ef285b492a	ステビア、ステビア甘味料	model:claude-opus-5-6	draft
+photonics	noun	4ccf1cd9b989	フォトニクス、光工学	model:claude-opus-5-6	draft
+intercalate	verb	c585e7f83016	閏日を入れる	model:claude-opus-5-6	draft
+intercalate	verb	e02ace20c13b	閏月を入れる	model:claude-opus-5-6	draft
+intercalate	verb	ed4644ab3e62	挿入する、インターカレートする	model:claude-opus-5-6	draft
+intercalate	verb	cc1a28c8ca0b	挿入する、差し込む	model:claude-opus-5-6	draft
+intercalate	noun	d6c49c49374b	層間挿入物質、インターカラント	model:claude-opus-5-6	draft
+intercalate	noun	b9fd437c0115	層間化合物	model:claude-opus-5-6	draft
+potbellied pig	noun	72c7d2e0009e	ポットベリーピッグ、ミニブタ	model:claude-opus-5-6	draft
+helot	noun	5da9f4b19804	ヘイロータイ、ヘロット	model:claude-opus-5-6	draft
+helot	noun	cff47facd929	農奴、奴隷	model:claude-opus-5-6	draft
+obscurantism	noun	4f4e89f05890	蒙昧主義、反啓蒙主義	model:claude-opus-5-6	draft
+operculum	noun	7d6a443253f5	蓋、鰓蓋	model:claude-opus-5-6	draft
+operculum	noun	e69fa1e4e63b	蘚蓋、蓋	model:claude-opus-5-6	draft
+operculum	noun	410dd7836b1f	歯肉弁	model:claude-opus-5-6	draft
+operculum	noun	4033996024d2	蓋、蓋状構造	model:claude-opus-5-6	draft
+operculum	noun	e9cf76599d35	弁蓋	model:claude-opus-5-6	draft
+goose egg	noun	faf1bbf9d10c	ゼロ、零点	model:claude-opus-5-6	draft
+goose egg	noun	fab42878ade0	たんこぶ、こぶ	model:claude-opus-5-6	draft
+proctology	noun	85d9832257cf	直腸肛門病学、肛門学	model:claude-opus-5-6	draft
+proctology	noun	e3eb09e07b63	肛門外科	model:claude-opus-5-6	draft
+proctology	noun	40cbf9c293bd	大腸肛門外科	model:claude-opus-5-6	draft
+proctology	noun	542fd5cd7f7d	肛門科	model:claude-opus-5-6	draft
+Kurd	noun	7aa8bd06896a	クルド人	model:claude-opus-5-6	draft
+seductress	noun	945b4481b0eb	妖婦、魔性の女	model:claude-opus-5-6	draft
+over-the-counter	adj	2ff338ca2e04	店頭の、相対取引の	model:claude-opus-5-6	draft
+radiation sickness	noun	178349e18216	放射線病、放射線障害	model:claude-opus-5-6	draft
+ethnicity	noun	da300fe08231	民族性、エスニシティ	model:claude-opus-5-6	draft
+ethnicity	noun	4860a77c1c1d	人種、民族	model:claude-opus-5-6	draft
+ethnicity	noun	697c010c5f35	出身国、出自	model:claude-opus-5-6	draft
+military-industrial complex	noun	16384de15a88	軍産複合施設	model:claude-opus-5-6	draft
+arsenate	noun	a8ab942294c4	ヒ酸イオン	model:claude-opus-5-6	draft
+hyperbolic function	noun	588c1f62e905	双曲線関数	model:claude-opus-5-6	draft
+antaphrodisiac	adj	e51a369fc52f	性欲を抑える	model:claude-opus-5-6	draft
+golden calf	noun	cbed8d8ac927	金銭崇拝、拝金	model:claude-opus-5-6	draft
+golden calf	noun	33c93a0bec4f	偽りの偶像	model:claude-opus-5-6	draft
+nitride	verb	ceaafb7d8d1b	窒化する、窒化処理する	model:claude-opus-5-6	draft
+cane toad	noun	fdf5f965bcf2	クイーンズランド人、クイーンズランド野郎	model:claude-opus-5-6	draft
+apple seed	noun	300a15692a34	リンゴの種	model:claude-opus-5-6	draft
+arousal	noun	72345aaa1600	覚醒、覚醒状態	model:claude-opus-5-6	draft
+arousal	noun	dd04f7d3de54	覚醒、目覚め	model:claude-opus-5-6	draft
+yokozuna	noun	25d5a55a0212	横綱	model:claude-opus-5-6	draft
+selenide	noun	21672be32a0a	セレン化物	model:claude-opus-5-6	draft
+selenide	noun	1e4a79075c5e	セレニド	model:claude-opus-5-6	draft
+icepick	noun	c70e9841f7ae	アイスピック型のニキビ跡	model:claude-opus-5-6	draft
+icepick	verb	bde73c1b46cc	アイスピックで砕く、アイスピックで刺す	model:claude-opus-5-6	draft
+protractor	noun	689829004d0b	長引かせる人、引き延ばすもの	model:claude-opus-5-6	draft
+protractor	noun	eb65203b6922	異物摘出器具	model:claude-opus-5-6	draft
+protractor	noun	e978b56bdb5b	牽引筋、伸筋	model:claude-opus-5-6	draft
+protractor	noun	ea32d62908b8	仕立て用の調整式型紙	model:claude-opus-5-6	draft
+pleroma	noun	b8c9bd53b399	シコンノボタンの仲間	model:claude-opus-5-6	draft
+folk song	noun	ea07c7756172	民謡、民俗音楽	model:claude-opus-5-6	draft
+folk song	noun	ff756af64af2	フォークソング	model:claude-opus-5-6	draft
+conjoin	verb	6da979445654	結合する、結びつける	model:claude-opus-5-6	draft
+conjoin	verb	3ea606aca44c	結婚させる、夫婦にする	model:claude-opus-5-6	draft
+conjoin	verb	1474e7c2eb22	等位接続する	model:claude-opus-5-6	draft
+conjoin	verb	ee0a083ae143	論理積をとる、共通部分をとる	model:claude-opus-5-6	draft
+conjoin	verb	ad49833b6387	結合する、連合する	model:claude-opus-5-6	draft
+conjoin	noun	95b783a86568	等位項、等位接続された語句	model:claude-opus-5-6	draft
+conjoin	noun	d9566f87fa4d	接合資料	model:claude-opus-5-6	draft
+teahouse	noun	63f1ed46722d	公衆便所	model:claude-opus-5-6	draft
+teahouse	noun	a3a7b4ef0de2	ゲイのたまり場	model:claude-opus-5-6	draft
+dolmen	noun	db73df4e3235	巨石墓	model:claude-opus-5-6	draft
+cryolite	noun	5ef446f995a0	氷晶石	model:claude-opus-5-6	draft
+bluestocking	noun	9196a57dc0b1	ブルーストッキング協会の会員	model:claude-opus-5-6	draft
+bluestocking	noun	4b3f7703ab52	ベアボーンズ議会の議員	model:claude-opus-5-6	draft
+dexterous	adj	0f5298c4062e	巧みな、器用な	model:claude-opus-5-6	draft
+dexterous	adj	d0f726d3b636	機敏な、しなやかな	model:claude-opus-5-6	draft
+radiance	noun	f8d52a3f9ee4	放射輝度	model:claude-opus-5-6	draft
+geniculate	adj	8e7ac5276bbe	膝状の、膝状に曲がった	model:claude-opus-5-6	draft
+geniculate	adj	49b5a476a3af	膝状の関節をもつ	model:claude-opus-5-6	draft
+geniculate	adj	a9fcd7c39e19	膝状体の	model:claude-opus-5-6	draft
+lipophilic	adj	6e0f73d71b9e	親油性の、脂溶性の	model:claude-opus-5-6	draft
+stir-fry	noun	035b7ab63e9d	炒め物	model:claude-opus-5-6	draft
+cordovan	adj	64de6d441138	コルドバの	model:claude-opus-5-6	draft
+cordovan	noun	9fc8b618c59b	コードバンの靴	model:claude-opus-5-6	draft
+cordovan	adj	ba9c854b21b5	コードバン製の	model:claude-opus-5-6	draft
+cordovan	adj	1fae5bc74186	暗い赤褐色の	model:claude-opus-5-6	draft
+nosey parker	verb	c18f3e9b99ef	詮索する、嗅ぎ回る	model:claude-opus-5-6	draft
+peregrinate	verb	e6a5ffc899d6	遍歴する、旅して回る	model:claude-opus-5-6	draft
+peregrinate	verb	8ec9487a6d16	旅して巡る、踏破する	model:claude-opus-5-6	draft
+red pepper	noun	43bcac56aa51	赤パプリカ、赤ピーマン	model:claude-opus-5-6	draft
+differential diagnosis	noun	f49564cfa304	鑑別診断	model:claude-opus-5-6	draft
+differential diagnosis	noun	8f992514195b	鑑別疾患リスト、鑑別診断	model:claude-opus-5-6	draft
+Klein bottle	noun	641302a33165	クラインの壺	model:claude-opus-5-6	draft
+foreword	noun	1f7cbe425a75	序文、まえがき	model:claude-opus-5-6	draft
+fin de siècle	adj	e5e439ccd7e4	世紀末の、世紀末的な	model:claude-opus-5-6	draft
+fin de siècle	adj	1555b9379966	世紀末の	model:claude-opus-5-6	draft
+fin de siècle	noun	f57a6dba5163	世紀末、時代の終わり	model:claude-opus-5-6	draft
+carrageenan	noun	1a8275a53b9c	カラギーナン、カラギナン	model:claude-opus-5-6	draft
+bissextile	noun	6d2dedfef392	閏年	model:claude-opus-5-6	draft
+intercalary	adj	a7a32c690a92	間に挿入された、介在する	model:claude-opus-5-6	draft
+intercalary	adj	9f600b5bcd3e	介在の、節間の	model:claude-opus-5-6	draft
+intercalary	adj	d4af98ae5f81	挿入脈の	model:claude-opus-5-6	draft
+intercalary	noun	322564172f27	閏日、閏月	model:claude-opus-5-6	draft
+blacklist	verb	6c3094cdf5d1	ブラックリストに載せる	model:claude-opus-5-6	draft
+whitelist	verb	694359e6316b	ホワイトリストに載せる	model:claude-opus-5-6	draft
+down-to-earth	adj	f5b1be0166ef	平凡な、ありふれた	model:claude-opus-5-6	draft
+apical	adj	84d0643e4415	頂点の、先端の	model:claude-opus-5-6	draft
+apical	adj	29b35632a86b	頂端の	model:claude-opus-5-6	draft
+apical	adj	493e9e148508	舌尖の、舌尖音の	model:claude-opus-5-6	draft
+apical	noun	3f3ae702edb9	舌尖音	model:claude-opus-5-6	draft
+mesquite	noun	dd1d14c910d8	メスキート	model:claude-opus-5-6	draft
+mesquite	noun	200f0993024d	メスキート材、メスキート炭	model:claude-opus-5-6	draft
+mesquite	noun	c46e1bfe7036	メスキートの茂る土地	model:claude-opus-5-6	draft
+smear campaign	noun	c0894676a6da	中傷キャンペーン、組織的な中傷	model:claude-opus-5-6	draft
+midden	noun	9474e5565f80	糞の山、堆肥の山	model:claude-opus-5-6	draft
+midden	noun	b19c6a59f93e	ごみの山、ごみ捨て場	model:claude-opus-5-6	draft
+midden	noun	dd00ba8df3ec	モリネズミの巣	model:claude-opus-5-6	draft
+midden	noun	cc7a304efdb1	ハイラックスの糞尿の堆積	model:claude-opus-5-6	draft
+distrustful	adj	6bef42ab6a84	不信を招く、信用できない	model:claude-opus-5-6	draft
+encroach	verb	d995fd57c484	侵食する、食い込む、侵入する	model:claude-opus-5-6	draft
+world-weariness	noun	10f7db3433f6	厭世、厭世観	model:claude-opus-5-6	draft
+hyperthermia	noun	aabfd3f4b280	温熱療法、ハイパーサーミア	model:claude-opus-5-6	draft
+cryptanalysis	noun	a65d0caf7b62	暗号解読、暗号解析	model:claude-opus-5-6	draft
+cryptanalysis	noun	919da0b6478a	暗号解読	model:claude-opus-5-6	draft
+tricameralism	noun	b2143a6c7b75	三院制	model:claude-opus-5-6	draft
+secularism	noun	6613dabec25d	世俗主義、政教分離主義	model:claude-opus-5-6	draft
+caudillo	noun	afbecb4c1abe	指導者、首領	model:claude-opus-5-6	draft
+sirocco	noun	ac9dbac21e52	熱風	model:claude-opus-5-6	draft
+connive	verb	9f2faedc41d0	共謀する、示し合わせる	model:claude-opus-5-6	draft
+debauch	noun	48e285661aa9	放蕩、乱行	model:claude-opus-5-6	draft
+debauch	noun	4bb9946eeabe	乱痴気騒ぎ、乱交パーティー	model:claude-opus-5-6	draft
+debauch	verb	3044f280a8e8	堕落させる、誘惑する	model:claude-opus-5-6	draft
+debauch	verb	44bfe913cc03	価値を下げる、品位を落とす	model:claude-opus-5-6	draft
+debauch	verb	6123a607a482	放蕩にふける、どんちゃん騒ぎをする	model:claude-opus-5-6	draft
+glove box	noun	ac7c5e4cc40f	グローブボックス	model:claude-opus-5-6	draft
+glove box	noun	d95d67407225	グローブボックス	model:claude-opus-5-6	draft
+pathobiology	noun	3f38a5a3f9f4	病理生物学	model:claude-opus-5-6	draft
+pathobiology	noun	80b12ae98547	病理学、病理	model:claude-opus-5-6	draft
+pathobiology	noun	39e1468650bf	発病の生物学的機序	model:claude-opus-5-6	draft
+periodicity	noun	20b1ec453009	月経	model:claude-opus-5-6	draft
+periodicity	noun	ff11b2b6d11e	周期性	model:claude-opus-5-6	draft
+post-	prefix	f9d73e6fbb5a	後、以後、ポスト	model:claude-opus-5-6	draft
+post-	prefix	2ca8ed2cb6bd	後、後方	model:claude-opus-5-6	draft
+quatrain	noun	08fa98242f63	四行詩	model:claude-opus-5-6	draft
+quadrature	noun	280d8c256b95	正方形化	model:claude-opus-5-6	draft
+quadrature	noun	cdee91cea658	求積、等積正方形の作図	model:claude-opus-5-6	draft
+quadrature	noun	403cc7c156fb	数値積分、数値求積	model:claude-opus-5-6	draft
+quadrature	noun	7db5cf1cbe61	求積法、不定積分の計算	model:claude-opus-5-6	draft
+quadrature	noun	e7f6ee52f9b3	直交位相、直角位相	model:claude-opus-5-6	draft
+quadrature	noun	2aded3e2ebd3	板絵	model:claude-opus-5-6	draft
+decathlon	noun	da9585b3dc45	学力十種競技	model:claude-opus-5-6	draft
+birdwatching	noun	e8a21bd91ac2	ロケット打ち上げ見物	model:claude-opus-5-6	draft
+birdwatching	noun	b8963206aeaa	ガールウォッチング	model:claude-opus-5-6	draft
