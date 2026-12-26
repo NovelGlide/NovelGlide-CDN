@@ -9,14 +9,15 @@
 //
 // What it drops, and counts:
 //   • proper names (`pos: name`) and entries of other languages;
-//   • senses tagged obsolete, archaic, rare or dialectal, and senses with no
-//     definition;
+//   • senses tagged rare or dialectal, and senses with no definition. An
+//     obsolete or archaic sense is kept, whatever else it is, with `isArchaic`;
 //   • quotations as examples (only usage examples are kept, two at most, each
 //     no longer than MAX_EXAMPLE_CHARS).
 //
 // A sense that only says "simple past of go" or "alternative form of colour"
 // is not kept as a sense: it becomes a form row (went → go), which is how the
-// lookup gets from a form to its headword.
+// lookup gets from a form to its headword. Each row says how the two relate
+// (english_links.mjs), and an `other` one what Wiktionary says of it.
 //
 // Each kept sense carries its key (toSenseKey), which the data files of the
 // English → 日 / 繁 / 简 packs match on, and the equivalents its Wiktionary
@@ -25,11 +26,18 @@
 // The parse is pure (records in, rows out); download and pack writing stay
 // with the caller.
 // =============================================================================
+import {
+    classifyLinkTags, describeListedForm, LINK_KINDS, NOT_A_LINK, pickLinkKind,
+} from './english_links.mjs';
 import { readWiktionaryEquivalents, toSenseKey } from './english_translations.mjs';
 
-
-const DROP_SENSE_TAGS = new Set(['obsolete', 'archaic', 'rare', 'dialectal']);
-const FORM_SKIP_TAGS = new Set(['table-tags', 'inflection-template', 'class', 'romanization', 'canonical']);
+const ARCHAIC_SENSE_TAGS = new Set(['obsolete', 'archaic']);
+const DROP_SENSE_TAGS = new Set(['rare', 'dialectal']);
+const FORM_SKIP_TAGS = new Set([
+    'table-tags', 'inflection-template', 'class', 'romanization', 'canonical',
+    // The entry is the form there, and what it lists is the headword (yourself lists you).
+    'reflexive-of', 'plural-of', 'positive',
+]);
 const MAX_EXAMPLES = 2;
 export const MAX_EXAMPLE_CHARS = 200;
 
@@ -43,6 +51,17 @@ export const PHRASE_SKIP_WORDS = new Set([
 
 const US_TAGS = new Set(['US', 'General-American']);
 const UK_TAGS = new Set(['UK', 'Received-Pronunciation']);
+
+// A region or dialect in the label a definition opens with, "(Southern US or
+// African-American Vernacular)". The dump's tags leave many of them out.
+const REGION_LABEL = new RegExp(`^\\([^)]*\\b(?:${[
+    'US', 'UK', 'British', 'Britain', 'America', 'American', 'African-American', 'MLE', 'Scotland', 'Scottish', 'Scots',
+    'Ireland', 'Irish', 'England', 'Ulster', 'Wales', 'Welsh', 'Geordie', 'Northumbria', 'Yorkshire', 'Lancashire',
+    'Cumbria', 'Cornwall', 'Devon', 'Midlands', 'West Country', 'Canada', 'Canadian', 'Australia', 'Australian',
+    'New Zealand', 'South Africa', 'India', 'Pakistan', 'Singapore', 'Singlish', 'Malaysia', 'Manglish', 'Philippines',
+    'Hong Kong', 'Jamaica', 'Caribbean', 'Nigeria', 'Commonwealth', 'Appalachia', 'New England', 'Texas', 'Cockney',
+    'regional', 'dialect', 'dialectal',
+].join('|')})\\b[^)]*\\)`);
 
 // One line of plain text, with none of the control characters the pack
 // format uses as separators.
@@ -94,11 +113,13 @@ const readFormTarget = (sense) => {
 // the lookup only maps one word to a headword.
 const readListedForms = (record, headword) => (record.forms ?? [])
     .filter((f) => !(f.tags ?? []).some((t) => FORM_SKIP_TAGS.has(t)))
-    .map((f) => tidy(f.form))
-    .filter((form) => form !== '' && form !== headword && !form.includes(' ') && form !== '-');
+    .map((f) => ({ form: tidy(f.form), tags: f.tags ?? [] }))
+    .filter(({ form }) => form !== '' && form !== headword && !form.includes(' ') && form !== '-');
 
 // Parses one dump record into { headword, pos, ipa, senses, forms }, or null
-// when the record is dropped whole. `forms` are { form, lemma } pairs.
+// when the record is dropped whole. `forms` are the links { form,
+// lemma, kind, pos, note, isListed }: `isListed` when the headword's entry only
+// lists the form, and its note is ours.
 export const parseEnglishRecord = (record, stats) => {
     stats.records += 1;
     if (record.lang_code !== 'en') {
@@ -115,23 +136,31 @@ export const parseEnglishRecord = (record, stats) => {
     }
     const pos = tidy(record.pos);
     const senses = [];
-    const forms = readListedForms(record, headword).map((form) => ({ form, lemma: headword }));
+    const forms = readListedForms(record, headword).map(({ form, tags }) => ({
+        form, lemma: headword, kind: classifyLinkTags(tags), pos, note: describeListedForm(tags, headword), isListed: true,
+    }));
     for (const sense of record.senses ?? []) {
         const target = readFormTarget(sense);
+        const definition = tidy((sense.raw_glosses ?? sense.glosses ?? []).at(-1));
+        const tags = sense.tags ?? [];
         if (target !== null) {
             stats.formSenses += 1;
             if (target !== headword) {
-                forms.push({ form: headword, lemma: target });
+                forms.push({
+                    form: headword, lemma: target, kind: classifyLinkTags(sense.tags), pos, note: definition, isListed: false,
+                });
             }
             continue;
         }
-        const definition = tidy((sense.raw_glosses ?? sense.glosses ?? []).at(-1));
-        if (definition === '' || (sense.tags ?? []).some((t) => DROP_SENSE_TAGS.has(t))) {
+        const isArchaic = tags.some((t) => ARCHAIC_SENSE_TAGS.has(t));
+        if (definition === '' || (!isArchaic && tags.some((t) => DROP_SENSE_TAGS.has(t)))) {
             stats.sensesDropped += 1;
             continue;
         }
         stats.sensesKept += 1;
-        const kept = { pos, definition, examples: readExamples(sense), key: toSenseKey(headword, pos, definition) };
+        const kept = {
+            pos, definition, examples: readExamples(sense), key: toSenseKey(headword, pos, definition), isArchaic,
+        };
         const wiktionary = readWiktionaryEquivalents(sense);
         if (wiktionary.ja.length + wiktionary.zhHant.length + wiktionary.zhHans.length > 0) {
             kept.wiktionary = wiktionary;
@@ -158,8 +187,9 @@ export const listPhraseWords = (headword) => {
 
 // Collects parsed records into the rows a pack holds. Records sharing a
 // headword (one per part of speech) become one word with all their senses,
-// in dump order; its IPA is the first non-empty one of each kind.
-export const createEnglishCollector = () => {
+// in dump order; its IPA is the first non-empty one of each kind. `reviewedLinks`
+// is what readReviewedLinks gives.
+export const createEnglishCollector = (reviewedLinks = new Map()) => {
     const words = new Map();
     const forms = new Map();
 
@@ -167,10 +197,10 @@ export const createEnglishCollector = () => {
         if (parsed === null) {
             return;
         }
-        for (const { form, lemma } of parsed.forms) {
-            const lemmas = forms.get(form) ?? new Set();
-            lemmas.add(lemma);
-            forms.set(form, lemmas);
+        for (const { form, lemma, ...link } of parsed.forms) {
+            const linksByLemma = forms.get(form) ?? new Map();
+            linksByLemma.set(lemma, [...(linksByLemma.get(lemma) ?? []), link]);
+            forms.set(form, linksByLemma);
         }
         if (parsed.senses.length === 0) {
             return;
@@ -185,14 +215,45 @@ export const createEnglishCollector = () => {
         words.set(parsed.headword, word);
     };
 
-    // Forms whose every lemma has a word, and phrases indexed by word.
+    const pickKind = (form, lemma, links) => pickLinkKind(form, lemma, links.map((link) => link.kind), reviewedLinks);
+
+    // Whether a form has something to show without its `other` links: senses of
+    // its own (give), or a word it inflects or respells (grew → grow).
+    const hasOwnContent = (form, linksByLemma) => words.has(form)
+        || [...linksByLemma].some(([lemma, links]) => words.has(lemma)
+            && [LINK_KINDS.inflection, LINK_KINDS.regional].includes(pickKind(form, lemma, links)));
+
+    // The rows of one form and lemma: one, or for an `other` link one for each
+    // thing Wiktionary says of it. A form with nothing else to show is read as
+    // the word its `other` link points at (labor → labour).
+    const toFormRows = (form, lemma, links, keepsOther) => {
+        const kind = pickKind(form, lemma, links);
+        if (kind === NOT_A_LINK) {
+            return [];
+        }
+        if (kind !== LINK_KINDS.other || !keepsOther) {
+            return [{ form, lemma, kind: kind === LINK_KINDS.other ? LINK_KINDS.regional : kind, pos: '', note: '' }];
+        }
+        const noted = links.filter((link) => !link.isListed && link.note !== '');
+        const rows = (noted.length > 0 ? noted : links).map(({ pos, note }) => ({ form, lemma, kind, pos, note }));
+        return [...new Map(rows.map((row) => [`${row.pos}\t${row.note}`, row])).values()];
+    };
+
+    // Whether a word's present-day senses are all of one region or dialect.
+    const isRegionalWord = (word) => {
+        const senses = word.senses.filter((sense) => !sense.isArchaic);
+        return senses.length > 0 && senses.every((sense) => REGION_LABEL.test(sense.definition));
+    };
+
+    // Forms whose lemma has a word, and phrases indexed by word.
     const finish = () => {
         const formRows = [];
         let formsWithoutLemma = 0;
-        for (const [form, lemmas] of forms) {
-            for (const lemma of lemmas) {
+        for (const [form, linksByLemma] of forms) {
+            const keepsOther = hasOwnContent(form, linksByLemma);
+            for (const [lemma, links] of linksByLemma) {
                 if (words.has(lemma)) {
-                    formRows.push({ form, lemma });
+                    formRows.push(...toFormRows(form, lemma, links, keepsOther));
                 } else {
                     formsWithoutLemma += 1;
                 }
@@ -204,7 +265,8 @@ export const createEnglishCollector = () => {
                 phraseRows.push({ word, phrase: headword });
             }
         }
-        return { words: [...words.values()], forms: formRows, phrases: phraseRows, formsWithoutLemma };
+        const wordRows = [...words.values()].map((word) => ({ ...word, isRegional: isRegionalWord(word) }));
+        return { words: wordRows, forms: formRows, phrases: phraseRows, formsWithoutLemma };
     };
 
     return { add, finish };

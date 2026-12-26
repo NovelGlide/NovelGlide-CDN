@@ -2,8 +2,10 @@
 // =============================================================================
 // tool/dictionary/build_packs.mjs
 //
-// Builds the Dictionary v2 PACK set — one SQLite db per (sourceLang, glossLang)
-// pair — plus the manifest that a consumer's signed-asset pipeline downloads.
+// Builds the Dictionary v2 PACK set — one per (sourceLang, glossLang) pair, cut
+// into SQLite files of at most 3 MB (shards; lib/pack_shards.mjs), one manifest
+// item per shard with a `shard` field — plus the manifest that a consumer's
+// signed-asset pipeline downloads.
 // Replaces the v1 single-bundled-db builder; the packs are download-on-demand
 // build artifacts (never committed), produced at release time + uploaded behind
 // the dictionary asset delegation.
@@ -21,9 +23,8 @@
 //                       our own definitions, equivalents and examples:
 //                       lib/ja_senses.mjs. A sense with no row of ours yet
 //                       shows JMdict's English glosses)
-//   英→英              (English Wiktionary via kaikki.org; cut into shards of at
-//                       most 3 MB, one manifest item per shard with a `shard`
-//                       field: lib/english_packs.mjs, lib/shard_key.mjs)
+//   英→英              (English Wiktionary via kaikki.org:
+//                       lib/english_wiktionary.mjs)
 //   英→日 · 英→繁 · 英→简 (the same, with an equivalent per sense from our own
 //                       data/translations/ files and Wiktionary's translation
 //                       tables: lib/english_translations.mjs; checked by
@@ -57,15 +58,12 @@
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
-import { createHash } from 'node:crypto';
-import {
-    mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync,
-} from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { buildEnglishPacksAsync } from './lib/english_packs.mjs';
 import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_checks.mjs';
+import { readEnglishPacksAsync } from './lib/english_wiktionary.mjs';
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
@@ -83,19 +81,17 @@ import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
     MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toWrittenRows,
 } from './lib/moe_translations.mjs';
-import { countPackRows, createPackDb, PACK_FORMAT } from './lib/pack_schema.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
     loadCedict, loadIdioms, loadJaFrequency, loadJmdictEntries, loadMoedict,
 } from './lib/sources.mjs';
+import { buildPackShards } from './lib/pack_shards.mjs';
 import { findPackSources } from './lib/pack_sources.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
 const OUT_DIR = resolve(WORK_DIR, 'dist');
 
-// asset_storage hard ceiling (_maxAssetBytes) — a pack over this can't download.
-const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // Floor row counts — a pack far below signals a parse/join regression (empty or
 // half-built pack) and fails the build closed rather than shipping a stub.
 // Floors are set just under the measured counts. 繁→繁 draws only from the
@@ -106,17 +102,24 @@ const MAX_PACK_BYTES = 64 * 1024 * 1024;
 // The packs bound to CC-CEDICT (繁→英, 简→英) and JMdict (日) get looser
 // floors that tolerate an upstream refresh while still catching an empty /
 // half-built pack.
+// The English packs come from one dump each build fetches anew (measured
+// 2026-12: 618k words, 811k senses), so every table of theirs has a floor.
+const ENGLISH_WIKTIONARY_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
 const MIN_ROWS = {
-    'zh-Hant-zh-Hant': 48000,
-    'zh-Hant-en': 48000,
-    'zh-Hant-ja': 48000,
-    'zh-Hans-zh-Hans': 70000,
-    'zh-Hans-en': 130000,
-    'zh-Hans-ja': 45000,
-    'ja-en': 300000,
-    'ja-ja': 300000,
-    'ja-zh-Hant': 300000,
-    'ja-zh-Hans': 300000,
+    'zh-Hant-zh-Hant': { words: 48000 },
+    'zh-Hant-en': { words: 48000 },
+    'zh-Hant-ja': { words: 48000 },
+    'zh-Hans-zh-Hans': { words: 70000 },
+    'zh-Hans-en': { words: 130000 },
+    'zh-Hans-ja': { words: 45000 },
+    'ja-en': { words: 300000 },
+    'ja-ja': { words: 300000 },
+    'ja-zh-Hant': { words: 300000 },
+    'ja-zh-Hans': { words: 300000 },
+    'en-en': ENGLISH_WIKTIONARY_MIN_ROWS,
+    'en-ja': ENGLISH_WIKTIONARY_MIN_ROWS,
+    'en-zh-Hant': ENGLISH_WIKTIONARY_MIN_ROWS,
+    'en-zh-Hans': ENGLISH_WIKTIONARY_MIN_ROWS,
 };
 
 // 成語典 reading blank-rate ceiling (fail-closed). A 本調 whose syllable count ≠
@@ -393,8 +396,6 @@ const assemblePacks = ({ moedict, moe, idioms, cedict, jaWords, hansWords, hansG
 
 // ── write + manifest ──────────────────────────────────────────────────────────
 
-const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
-
 const main = async () => {
     log('=== Building Dictionary v2 packs ===');
 
@@ -434,43 +435,26 @@ const main = async () => {
     mkdirSync(OUT_DIR, { recursive: true });
 
     const manifest = [];
+    // Every pack is written the same way, whatever its languages.
+    const writePack = (pack) => {
+        manifest.push(...buildPackShards({ ...pack, outDir: OUT_DIR, minRows: MIN_ROWS[pack.pair] }).manifest);
+    };
     for (const [key, { sourceLang, glossLang, words }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
-        const dbPath = resolve(OUT_DIR, `${key}.db`);
-        createPackDb(dbPath, {
-            meta: { format: PACK_FORMAT, pair: key },
-            words,
-            // The spellings of a Japanese word are words of their own.
-            sharesSenses: sourceLang === 'ja',
-            // 日→英 is mostly English, which UTF-16 would make larger.
-            isCjkText: sourceLang === 'ja' && glossLang !== 'en',
-        });
-
-        const rows = countPackRows(dbPath).words;
-        const sizeBytes = statSync(dbPath).size;
-        const floor = MIN_ROWS[key] ?? 0;
-        if (rows < floor) {
-            throw new Error(`pack ${key}: ${rows} rows < floor ${floor} (parse/join regression)`);
-        }
-        if (sizeBytes > MAX_PACK_BYTES) {
-            throw new Error(`pack ${key}: ${sizeBytes} bytes > ${MAX_PACK_BYTES} cap (split needed)`);
-        }
-        const sha = sha256File(dbPath);
-        // Content-address on disk (like build_fonts.sh) so the publish
-        // `aws s3 sync` maps dist 1:1 onto R2 — the file name must equal the
-        // basename a consumer resolves from the manifest id via p.basename(id).
-        const addressedName = `${key}.${sha}.db`;
-        renameSync(dbPath, resolve(OUT_DIR, addressedName));
-        manifest.push({
-            id: `dictionary/${addressedName}`,
-            sha256: sha,
-            sizeBytes,
+        writePack({
+            pair: key,
             sourceLang,
             glossLang,
+            words,
             sources: findPackSources(key, sourceLang === 'zh-Hant' && moe.complete.has(glossLang)
                 ? [...new Set([...moe.complete.get(glossLang).rows.values()].map((row) => row.source))]
                 : []),
+            packOptions: {
+                // The spellings of a Japanese word are words of their own.
+                sharesSenses: sourceLang === 'ja',
+                // 日→英 is mostly English, which UTF-16 would make larger.
+                isCjkText: sourceLang === 'ja' && glossLang !== 'en',
+            },
         });
-        log(`    ${key}: ${rows} rows, ${(sizeBytes / 1024 / 1024).toFixed(1)} MB`);
     }
 
     // Versioned catalog envelope ({version, generation, items}) — the
@@ -487,11 +471,13 @@ const main = async () => {
     }
     log(`    ${moeWords.size} 教育部 words for the English → 繁 check`);
     const checkContext = { charSets: buildScriptCharSets(cedict), taiwanTerms: readTaiwanTerms(), moeWords };
-    manifest.push(...await buildEnglishPacksAsync({ workDir: WORK_DIR, outDir: OUT_DIR, checkContext }));
+    for await (const pack of readEnglishPacksAsync({ workDir: WORK_DIR, checkContext })) {
+        writePack(pack);
+    }
 
     const catalog = { version: 1, generation: 1, items: manifest };
     writeFileSync(resolve(OUT_DIR, 'manifest.json'), `${JSON.stringify(catalog, null, 2)}\n`);
-    log(`=== Done: ${manifest.length} packs → ${OUT_DIR}`);
+    log(`=== Done: ${manifest.length} shards → ${OUT_DIR}`);
 };
 
 main().catch((e) => { console.error(e); process.exit(1); });

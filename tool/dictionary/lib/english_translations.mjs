@@ -41,7 +41,7 @@ export const TRANSLATION_SEPARATOR = '、';
 export const TRANSLATION_STATUSES = new Set(['draft', 'reviewed']);
 
 // The sources a data row may name. The ids are what the manifest's source
-// list is built from (english_packs.mjs), so a new one needs its entry in
+// list is built from (english_wiktionary.mjs), so a new one needs its entry in
 // pack_sources.mjs too.
 export const TRANSLATION_SOURCES = new Set([
     'wiktionary', 'jmdict', 'ejdict', 'cc-cedict', 'novelglide',
