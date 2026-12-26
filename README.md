@@ -54,6 +54,13 @@ font only means the system font, so that Worker logs App Check and serves
 everyone. The signed fonts already on the CDN stay there, unchanged, for the app
 versions that read them.
 
+The English packs also say how a word relates to the headword it points at: an
+inflection (went → go), the same word spelled for another region (colour →
+color), or anything else (give is also a spelling of gyve). Wiktionary's tags
+decide (`tool/dictionary/lib/english_links.mjs`), except for the commonest words,
+whose links were read one by one: `tool/dictionary/data/english_links.tsv` wins
+over the tags. Obsolete and archaic senses are kept and marked.
+
 ## Model-written equivalents
 
 The English → 日 / 繁 / 简 packs take a sense's equivalents from our own rows in

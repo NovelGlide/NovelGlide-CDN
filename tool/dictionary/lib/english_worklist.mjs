@@ -64,6 +64,13 @@ export const buildReverseHints = (cedict, jmdict, separator) => {
     return hints;
 };
 
+// The words with only their present-day senses. Archaic ones are not what a
+// reader most likely looks up, and a word with nothing else (made, a grub) must
+// not stand in for its headword (make).
+export const keepPresentDaySenses = (words) => words
+    .map((word) => ({ ...word, senses: word.senses.filter((sense) => !sense.isArchaic) }))
+    .filter((word) => word.senses.length > 0);
+
 // The headwords to work on, in order: each word of `frequency` (most common
 // first) taken to its headword through `lemmaOf`, kept once, at most
 // `wordCount`; then at most `phraseCount` phrases.

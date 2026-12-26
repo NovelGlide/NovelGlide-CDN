@@ -39,6 +39,32 @@ test('a shard holds its words with senses, forms and phrases, and each table has
     }
 });
 
+test('the usage columns are only in a pack that marks usage', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'en-shard-'));
+    try {
+        const pack = {
+            meta: { format: '3' },
+            words: [{ headword: 'been', isRegional: true, readings: [], senses: [{ definition: 'Now.' }, { definition: 'Once.', isArchaic: true }] }],
+            forms: [{ form: 'been', lemma: 'bee', kind: 'other', pos: 'noun', note: 'plural of bee' }],
+        };
+        const build = (name, options) => {
+            const db = join(dir, name);
+            createPackDb(db, { ...pack, ...options });
+            return (sql) => execFileSync(SQLITE3, [db, sql]).toString().trim();
+        };
+        const marked = build('marked.db', { marksUsage: true });
+        assert.equal(marked('SELECT headword, is_regional FROM words;'), 'been|1');
+        assert.equal(marked('SELECT definition, is_archaic FROM senses ORDER BY ord;'), 'Now.|0\nOnce.|1');
+        assert.equal(marked('SELECT form, lemma, kind, pos, note FROM forms;'), 'been|bee|other|noun|plural of bee');
+        const plain = build('plain.db', {});
+        assert.equal(plain("SELECT group_concat(name) FROM pragma_table_info('forms');"), 'form,lemma');
+        assert.equal(plain("SELECT count(*) FROM pragma_table_info('senses') WHERE name = 'is_archaic';"), '0');
+        assert.throws(() => build('both.db', { marksUsage: true, sharesSenses: true }), /no usage columns/);
+    } finally {
+        rmSync(dir, { recursive: true, force: true });
+    }
+});
+
 test('a pack that shares senses, or is stored as UTF-16, answers the same questions', () => {
     const dir = mkdtempSync(join(tmpdir(), 'pack-'));
     try {

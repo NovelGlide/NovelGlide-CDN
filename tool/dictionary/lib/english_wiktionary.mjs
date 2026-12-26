@@ -28,6 +28,7 @@ import { createGunzip } from 'node:zlib';
 
 import { fillUsIpa, loadCmudict } from './cmudict.mjs';
 import { createEnglishCollector, createEnglishParseStats, parseEnglishRecord } from './kaikki_en.mjs';
+import { readReviewedLinks } from './english_links.mjs';
 import { checkTranslationRows, isHantWordAccepted } from './english_translation_checks.mjs';
 import { pickEquivalents, readTranslationFile, TRANSLATION_PAIRS } from './english_translations.mjs';
 import { findPackSources } from './pack_sources.mjs';
@@ -63,7 +64,7 @@ export const fetchEnglishDump = (workDir) => {
 
 export const readDumpAsync = async (path) => {
     const stats = createEnglishParseStats();
-    const collector = createEnglishCollector();
+    const collector = createEnglishCollector(readReviewedLinks());
     const lines = createInterface({ input: createReadStream(path).pipe(createGunzip()), crlfDelay: Infinity });
     for await (const line of lines) {
         if (line !== '') {
@@ -80,6 +81,7 @@ export const toPackWord = (word) => ({
         ['ipa_us', word.ipaUs], ['ipa_uk', word.ipaUk], ['ipa', word.ipaOther],
     ].filter(([, text]) => text !== '').map(([kind, text]) => ({ kind, text })),
     senses: word.senses,
+    isRegional: word.isRegional,
 });
 
 // The words of `pair`: every word and sense of `words`, each sense with the
@@ -137,6 +139,7 @@ export async function* readEnglishPacksAsync({ workDir, checkContext }) {
         sourceLang: 'en',
         forms: parsed.forms,
         phrases: parsed.phrases,
+        packOptions: { marksUsage: true },
         meta: {
             source: 'English Wiktionary via kaikki.org (CC BY-SA 4.0)',
         },
