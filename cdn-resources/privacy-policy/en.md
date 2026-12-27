@@ -1,6 +1,6 @@
 # NovelGlide Privacy Policy
 
-Last updated: December 14, 2026
+Last updated: December 27, 2026
 
 Thank you for using NovelGlide. We understand that your privacy is of utmost importance to you, and we are committed to doing our best to protect the security of your personal data. This Privacy Policy explains in detail what data the app collects, where it is stored, and how it is used.
 
@@ -52,7 +52,7 @@ NovelGlide uses the following third-party services. Each operates under its own 
 - **On-device translation** — translation runs entirely on your device. On Android (and older iOS) the app uses Google ML Kit, which downloads language packs from Google when you install a language. ML Kit also sends Google usage and diagnostic information about its features (such as the device model, the app version and how long a translation took), but never the text. On supported iOS versions the app uses Apple's built-in translation framework. In either case, the text you translate is never sent to a server.
 - **Google Cloud Text-to-Speech** — used only for High-quality read-aloud. The text of the passage being read is sent through our server to Google to be turned into speech. Our server keeps neither the text nor the audio, and does not log the text.
 - **Google reCAPTCHA Enterprise** — confirms that requests on the account page and the contact form of our website come from the genuine website, using technical data about your browser and device.
-- **Vercel** — hosts our website and measures visits and page performance without cookies.
+- **Cloudflare** — hosts our website and measures visits and page performance without cookies. It also uses a cookie and technical data about your browser to protect the website from malicious bots.
 
 Our servers are in the United States, and the services above may also process your data outside your country or region.
 
