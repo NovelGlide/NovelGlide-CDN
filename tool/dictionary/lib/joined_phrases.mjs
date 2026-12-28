@@ -10,6 +10,10 @@
 // Punctuation, symbols and spaces: a consumer joins no words across them.
 const BREAK = /[\p{P}\p{S}\p{Z}]/u;
 
+// The reader page goes through the text by UTF-16 unit, so it can't join a
+// character of two units (𫗦) with others.
+const TWO_UNIT_CHARACTER = /[\u{10000}-\u{10FFFF}]/u;
+
 // 2 or 3 kana are nearly always grammar (には, である), not a word to offer.
 const MAX_GRAMMAR_KANA = 3;
 const KANA_ONLY = /^[\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u;
@@ -18,7 +22,7 @@ const isGrammarKana = (word) => word.length <= MAX_GRAMMAR_KANA && KANA_ONLY.tes
 // `splitWord` gives the words a tap finds in a headword (word_splitters.mjs).
 // They are listed in lower case, as a consumer asks for them.
 export const listJoinedPhrases = (headwords, splitWord) => [...new Set(headwords)]
-    .filter((phrase) => !BREAK.test(phrase) && !isGrammarKana(phrase))
+    .filter((phrase) => !BREAK.test(phrase) && !TWO_UNIT_CHARACTER.test(phrase) && !isGrammarKana(phrase))
     .flatMap((phrase) => {
         const parts = splitWord(phrase);
         return parts.length < 2 ? [] : [...new Set(parts.map((part) => part.toLowerCase()))]

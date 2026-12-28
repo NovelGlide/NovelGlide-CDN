@@ -21,6 +21,10 @@ test('a headword is listed once under each word a tap finds in it, and not at al
     ]);
 });
 
+test('a headword with a character of two UTF-16 units is left out', () => {
+    assert.deepEqual(listJoinedPhrases(['𫗦', '𫗦遠'], splitChinese), []);
+});
+
 describe('Japanese', () => {
     let tokenizer;
     before(async () => {
