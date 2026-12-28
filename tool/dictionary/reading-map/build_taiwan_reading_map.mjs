@@ -129,14 +129,22 @@ const MAX_DROP_RATE = 0.02;
 // ㄏㄨㄢˊ, "give back") or 都 (first ㄉㄨ, "capital"). Each value MUST be one of that
 // char's own 簡編本 readings (verified at build — an unmatched override is dropped + warned, never invented).
 // Curated by the maintainer. Ambiguous chars (地/得/子/頭/什/呀) keep the dictionary
-// default deliberately. Word readings are unaffected (了解→ㄌㄧㄠˇ ㄐㄧㄝˇ via FMM).
+// default deliberately: the renderer picks their reading by the text around them
+// (its taiwan_context_rules.txt). Word readings are unaffected (了解→ㄌㄧㄠˇ ㄐㄧㄝˇ via FMM).
 export const CHAR_OVERRIDES = {
     了: '˙ㄌㄜ', 的: '˙ㄉㄜ', 著: '˙ㄓㄜ', 們: '˙ㄇㄣ', 麼: '˙ㄇㄜ', 呢: '˙ㄋㄜ',
-    吧: '˙ㄅㄚ', 啊: '˙ㄚ', 嘛: '˙ㄇㄚ', 啦: '˙ㄌㄚ', 喔: '˙ㄛ', 囉: '˙ㄌㄛ',
+    吧: '˙ㄅㄚ', 啊: '˙ㄚ', 嘛: '˙ㄇㄚ', 啦: '˙ㄌㄚ', 囉: '˙ㄌㄛ',
     那: 'ㄋㄚˋ',
     哩: '˙ㄌㄧ', 罷: '˙ㄅㄚ', 兒: 'ㄦ', 阿: 'ㄚ',
     還: 'ㄏㄞˊ', 都: 'ㄉㄡ', 給: 'ㄍㄟˇ', 沒: 'ㄇㄟˊ', 更: 'ㄍㄥˋ', 倒: 'ㄉㄠˋ',
     曾: 'ㄘㄥˊ', 樂: 'ㄌㄜˋ', 嚇: 'ㄒㄧㄚˋ', 乾: 'ㄍㄢ', 彈: 'ㄊㄢˊ',
+    倆: 'ㄌㄧㄚˇ', 占: 'ㄓㄢˋ', 吭: 'ㄎㄥ', 哦: 'ㄛˊ', 喔: 'ㄛ', 噢: 'ㄛ',
+    埤: 'ㄆㄧˊ', 塞: 'ㄙㄞ', 姊: 'ㄐㄧㄝˇ', 姥: 'ㄌㄠˇ', 娜: 'ㄋㄚˋ', 娩: 'ㄇㄧㄢˇ',
+    帖: 'ㄊㄧㄝˇ', 怔: 'ㄌㄥˋ', 悖: 'ㄅㄟˋ', 扛: 'ㄎㄤˊ', 摟: 'ㄌㄡˇ', 撈: 'ㄌㄠ',
+    杓: 'ㄕㄠˊ', 桔: 'ㄐㄩˊ', 楞: 'ㄌㄥˋ', 沮: 'ㄐㄩˇ', 漲: 'ㄓㄤˇ', 炮: 'ㄆㄠˋ',
+    盛: 'ㄕㄥˋ', 祇: 'ㄓˇ', 秘: 'ㄇㄧˋ', 累: 'ㄌㄟˋ', 繆: 'ㄇㄧㄠˋ', 翹: 'ㄑㄧㄠˋ',
+    臊: 'ㄙㄠˋ', 莎: 'ㄕㄚ', 菲: 'ㄈㄟ', 虫: 'ㄔㄨㄥˊ', 蜚: 'ㄈㄟ', 褶: 'ㄓㄜˊ',
+    趿: 'ㄊㄚ', 逮: 'ㄉㄞˇ', 鎬: 'ㄍㄠˇ',
 };
 
 // Maintainer-curated WORD readings, for three kinds of polyphonic compound:
