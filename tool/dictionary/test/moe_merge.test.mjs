@@ -44,10 +44,30 @@ test('a reference to the same word is one sense, and never replaces the text', (
     });
 });
 
-test('under another reading only a word of one sense counts as the same', () => {
+test('a meaning under another reading is not the same one', () => {
     const base = buildWord('遠', 'ㄩㄢˇ', '離開。');
-    assert.deepEqual(separate(buildWord('遠', 'ㄩㄢˋ', '離開。'), base).newSenses, []);
-    assert.deepEqual(separate(buildWord('遠', 'ㄩㄢˋ', '離開。', '躲避。'), base).newSenses, ['離開。', '躲避。']);
+    assert.deepEqual(separate(buildWord('遠', 'ㄩㄢˋ', '離開。'), base).newSenses, ['離開。']);
+});
+
+test('a reading written without the space between syllables is the same reading', () => {
+    const base = buildWord('姪兒', 'ㄓˊ ㄦˊ', '姪子。');
+    assert.deepEqual(separate(buildWord('姪兒', 'ㄓˊㄦˊ', '姪子。'), base).newSenses, []);
+    const words = mergePackWords(
+        [buildPackWord('姪兒', 'ㄓˊ ㄦˊ', ['名詞', '姪子。'])], [buildPackWord('姪兒', 'ㄓˊㄦˊ', ['', '自稱。'])],
+    );
+    assert.equal(words.length, 1);
+    assert.equal(words[0].readings[0].text, 'ㄓˊ ㄦˊ');
+});
+
+test('a text that gives another name after its example is not dropped', () => {
+    const base = buildWord('向量', '', '有大小和方向的量。如：「速度」。也稱為「矢量」。');
+    const longer = '有大小和方向的量。如：「速度」、「加速度」、「力」、「動量」、「位移」。';
+    assert.deepEqual(separate(buildWord('向量', '', longer), base), { newSenses: [longer], definitions: [] });
+});
+
+test('a text that only starts with the words of the other is another meaning', () => {
+    const base = buildWord('先妣', '', '稱謂：');
+    assert.equal(separate(buildWord('先妣', '', '稱謂：(1)稱已故的母親。'), base).newSenses.length, 1);
 });
 
 const buildPackWord = (headword, zhuyin, ...senses) => ({

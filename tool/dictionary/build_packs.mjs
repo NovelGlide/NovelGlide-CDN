@@ -118,7 +118,7 @@ const OUT_DIR = resolve(WORK_DIR, 'dist');
 // 2026-12: 618k words, 811k senses), so every table of theirs has a floor.
 const ENGLISH_WIKTIONARY_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
 const MIN_ROWS = {
-    'zh-Hant-zh-Hant': { words: 163000, forms: 800, phrases: 270000 },
+    'zh-Hant-zh-Hant': { words: 163000, senses: 245000, forms: 800, phrases: 270000 },
     'zh-Hant-en': { words: 48000 },
     'zh-Hant-ja': { words: 48000 },
     'zh-Hans-zh-Hans': { words: 70000, phrases: 180000 },

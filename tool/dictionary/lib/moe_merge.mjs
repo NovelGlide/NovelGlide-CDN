@@ -1,9 +1,9 @@
 // =============================================================================
 // tool/dictionary/lib/moe_merge.mjs
 //
-// Puts what 重編本 says into the entries of the 繁 packs (spec 字典.md
-// 「重編本的舊詞和古義」). The pack is one dictionary and 重編本 a source of it,
-// so a word has one entry per reading, whichever sources its senses come from.
+// Puts what 重編本 says into the entries of the 繁 packs. The pack is one
+// dictionary and 重編本 a source of it, so a word has one entry per reading,
+// whichever sources its senses come from.
 //
 //   • An entry is a headword and its 注音. A reading only 重編本 has is an entry
 //     of its own, after the headword's others.
@@ -13,7 +13,7 @@
 //     otherwise comes last with none.
 //   • A meaning both sources word alike is one sense. It is alike when one text
 //     begins with the whole of the other, or when they differ only in their
-//     examples and quotations. The longer text is kept as it is written; no
+//     examples and quotations. Another name (「也作「覆姓」」) is no example. The longer text is kept as it is written; no
 //     text is put together from two.
 // =============================================================================
 import { listReferences } from './moe_revised.mjs';
@@ -35,21 +35,29 @@ const toExplanation = (sense) => {
 const isLeadingText = (text, longerText) => longerText.startsWith(text)
     && (text.length === longerText.length || /[。！？」』）]$/u.test(text));
 
+// The other names a text gives: 「也作「覆姓」」, 「也稱為「矢量」」.
+const listOtherNames = (text) => [...text.matchAll(/(?:也|亦|或|又|簡)(?:作|稱為|稱)「([^」]+)」/gu)].map(([, name]) => name);
+
+// Whether the shorter of the two texts gives a name the longer one lacks.
+const losesOtherName = (text, otherText) => {
+    const [shorter, longer] = text.length < otherText.length ? [text, otherText] : [otherText, text];
+    return listOtherNames(shorter).some((name) => !longer.includes(name));
+};
+
 const isSameMeaning = (sense, otherSense) => (
-    toExplanation(sense) !== '' && toExplanation(sense) === toExplanation(otherSense))
+    toExplanation(sense) !== '' && toExplanation(sense) === toExplanation(otherSense)
+        && !losesOtherName(sense.definition, otherSense.definition))
     || isLeadingText(sense.definition, otherSense.definition)
     || isLeadingText(otherSense.definition, sense.definition);
 
-// The base sense that says the same as `sense` of `word`. Under another reading
-// only a word of one sense counts, against an entry of one sense: a character's
-// readings may share a wording and still be told apart by it.
-const findSameSense = (word, sense, baseWords) => {
-    const sameReading = baseWords.filter((base) => base.zhuyin === word.zhuyin);
-    const candidates = sameReading.length > 0 || word.senses.length > 1
-        ? sameReading
-        : baseWords.filter((base) => base.senses.length === 1);
-    return candidates.flatMap((base) => base.senses).find((base) => isSameMeaning(base, sense));
-};
+// Some rows leave out the space between two syllables.
+const toReadingKey = (zhuyin) => zhuyin.replace(/\s/gu, '');
+
+// The base sense of the same reading that says the same as `sense` of `word`.
+const findSameSense = (word, sense, baseWords) => baseWords
+    .filter((base) => toReadingKey(base.zhuyin) === toReadingKey(word.zhuyin))
+    .flatMap((base) => base.senses)
+    .find((base) => isSameMeaning(base, sense));
 
 // Splits `words` (readRevisedWords) into what `baseWords` (mergeIdiomWords) don't
 // say yet and what they do: `words`, with only their new senses, and
@@ -96,7 +104,7 @@ const addSenses = (senses, newSenses) => {
 // them, put in: into the entry with the same headword and 注音, else as entries
 // of their own.
 export const mergePackWords = (packWords, newWords) => {
-    const toEntryKey = (word) => `${word.headword}\x1f${readZhuyin(word)}`;
+    const toEntryKey = (word) => `${word.headword}\x1f${toReadingKey(readZhuyin(word))}`;
     const entries = new Map();
     const merged = [];
     for (const word of [...packWords, ...newWords]) {
