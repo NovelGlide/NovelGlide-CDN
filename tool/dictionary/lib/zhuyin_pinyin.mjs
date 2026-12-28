@@ -52,7 +52,7 @@ export const toNumberedPinyin = (zhuyin) => {
 };
 
 // `zhuó` → `zhuo2`, a tone mark as a number.
-export const toToneNumber = (syllable) => {
+export const toNumberedSyllable = (syllable) => {
     const decomposed = syllable.normalize('NFD');
     const accent = [...decomposed].find((char) => TONE_ACCENTS.includes(char));
     const letters = decomposed.replace(accent ?? '', '').normalize('NFC');

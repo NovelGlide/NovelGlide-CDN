@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { findSameCharacter, parseKangxi } from '../lib/kangxi.mjs';
+import { findCharacterNamedByEntry, parseKangxi } from '../lib/kangxi.mjs';
 
 const read = (char, text) => parseKangxi(`${char}\t\t《康熙字典》〈子集上〉【乙字部】頁84第16${text}\n`).get(char);
 
@@ -29,12 +29,32 @@ test('a sentence with a character Unicode lacks is left out, and an entry with n
     assert.equal(parseKangxi('not an entry\n').size, 0);
 });
 
-test('findSameCharacter names the character an entry only equates this one with', () => {
-    assert.equal(findSameCharacter(['同懶。']), '懶');
-    assert.equal(findSameCharacter(['俗盲字。']), '盲');
-    assert.equal(findSameCharacter(['魙字之譌。']), '魙');
-    assert.equal(findSameCharacter(['與苑同。']), '苑');
-    assert.equal(findSameCharacter(['同嬾。《後漢·王丹傳》每歲農時。']), null);
-    assert.equal(findSameCharacter(['同井。', '姓。']), null);
-    assert.equal(findSameCharacter([]), null);
+test('sounds, pointers and what the editors discuss are left out wherever they stand', () => {
+    assert.deepEqual(read('甲', '【五音類聚】兩舉切，音呂。魚名，魚洽切。見【釋典】。見乾坤鑿度。'), ['魚名。']);
+    assert.deepEqual(read('甲', '【集成】力甘切。遮也。○按【集韻】作乙，非。◎按卽乙字之譌。'), ['遮也。乙字之譌。']);
+    assert.deepEqual(read('甲', '水名，見【字彙補】，在楚。《爾雅·釋草》莣，杜榮。'), ['水名。莣，杜榮。']);
+    assert.deepEqual(read('甲', '見也。'), ['見也。']);
+});
+
+test('another way to write the character counts only when the entry says nothing else', () => {
+    assert.deepEqual(read('甲', '水名。或作乙。'), ['水名。']);
+    assert.deepEqual(read('甲', '【集韻】或作乙。'), ['或作乙。']);
+});
+
+test('the notes of the modern editors, glyph descriptions and broken marks are left out', () => {
+    assert.deepEqual(read('甲', '水名。避讳玄烨，读音yuán。與〈㼌下䖵〉同。玉篇】五故切。'), ['水名。']);
+});
+
+test('findCharacterNamedByEntry names the character an entry starts by equating this one with', () => {
+    const find = (...senses) => findCharacterNamedByEntry(senses);
+    for (const [sentence, char] of [
+        ['同懶。', '懶'], ['俗盲字。', '盲'], ['魙字之譌。', '魙'], ['與苑同。', '苑'], ['牢古作𡘠。', '牢'], ['或作瞑。', '瞑'],
+    ]) {
+        assert.deepEqual(find(sentence), { char, isWhole: true });
+    }
+    assert.deepEqual(find('古文國字。唐武后所作。'), { char: '國', isWhole: false });
+    assert.deepEqual(find('同井。', '姓。'), { char: '井', isWhole: false });
+    assert.equal(find('女字。'), null);
+    assert.equal(find('或作瞑。水名。'), null);
+    assert.equal(find(), null);
 });

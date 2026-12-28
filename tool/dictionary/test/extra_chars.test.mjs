@@ -5,14 +5,17 @@ import { test } from 'node:test';
 import { emitExtraChars, EXTRA_CHARS_PATH, parseExtraChars, selectExtraChars } from '../lib/extra_chars.mjs';
 
 const READINGS = new Map([['著', 'ㄓㄨˋ'], ['眾', 'ㄓㄨㄥˋ'], ['傻', 'ㄕㄚˇ'], ['井', 'ㄐㄧㄥˇ'], ['喜', 'ㄒㄧˇ'], ['樵', 'ㄑㄧㄠˊ']]);
-const select = (chars, { own = {}, taiwan = {}, exact = {}, loose = {} } = {}) => selectExtraChars({
+const select = (chars, { own = {}, taiwan = {}, exact = {}, loose = {}, whole = {} } = {}) => selectExtraChars({
     chars,
     readings: READINGS,
     variants: new Map([['儍', ['傻']]]),
     listReadings: (char) => own[char] ?? [],
     findTaiwanReading: (char) => taiwan[char] ?? null,
-    exactSources: [(char) => exact[char] ?? []],
-    looseSources: [(char) => loose[char] ?? []],
+    sources: [
+        { listChars: (char) => exact[char] ?? [] },
+        { listChars: (char) => loose[char] ?? [], isLoose: true },
+        { listChars: (char) => whole[char] ?? [] },
+    ],
 });
 
 test('a variant has the reading of its standard character, also through another variant', () => {
@@ -29,6 +32,13 @@ test('a pair of a loose source counts only when the two share a reading or the c
     assert.deepEqual(selected.get('藮').standards, ['樵']);
     assert.deepEqual(selected.get('甲'), { zhuyin: 'ㄐㄧㄚˇ', standards: [] });
     assert.deepEqual(selected.get('㐂').standards, ['喜']);
+});
+
+test('a variant of a variant has the standard characters of that one, whichever comes first', () => {
+    const selected = select([...'甲乙丙'], { own: { 甲: ['ㄐㄧㄚˇ'] }, whole: { 甲: ['乙'], 乙: ['丙'] }, exact: { 丙: ['樵'] } });
+    assert.deepEqual([...selected].map(([char, { zhuyin, standards }]) => [char, zhuyin, standards]), [
+        ['甲', 'ㄑㄧㄠˊ', ['樵']], ['丙', 'ㄑㄧㄠˊ', ['樵']], ['乙', 'ㄑㄧㄠˊ', ['樵']],
+    ]);
 });
 
 test('a rare character reads as Unihan says for Taiwan when 全字庫 has that reading, else as 全字庫 says first', () => {
@@ -53,8 +63,10 @@ test('the file reads back as written, and another shape is refused', () => {
 
 test('the committed file reads the characters readers reported', () => {
     const byChar = new Map(parseExtraChars(readFileSync(EXTRA_CHARS_PATH, 'utf8')).map((row) => [row.char, row]));
-    assert.equal([...'着衆淸𠮟尙㐂'].map((char) => byChar.get(char).standards[0]).join(''), '著眾清叱尚喜');
+    assert.equal([...'着衆淸𠮟尙㐂圀囦𣐈'].map((char) => byChar.get(char).standards[0]).join(''), '著眾清叱尚喜國淵柿');
     assert.equal(byChar.get('㐖').zhuyin, 'ㄒㄧㄝˊ');
+    // 女字 is a woman's name, not the character 女.
+    assert.deepEqual(byChar.get('嫬').standards, []);
     // 全字庫 gives a character it has no reading of 某's.
     assert.equal(byChar.has('㐇'), false);
 });

@@ -27,4 +27,4 @@ const SAME_CHARACTER = /^(?:\(J\) )?\(?(?:an? )?(?:same as|variant of|(?:[a-z-]+
 
 // The character a gloss starts by calling this one a form of: 「(same as 作) to
 // make」, 「(non-classical form of 岡) ridge」; null when it names none.
-export const findGlossedSameChar = (definition = '') => SAME_CHARACTER.exec(definition)?.[1] ?? null;
+export const findCharacterNamedByGloss = (definition = '') => SAME_CHARACTER.exec(definition)?.[1] ?? null;

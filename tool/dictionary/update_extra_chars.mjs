@@ -28,10 +28,10 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { emitExtraChars, EXTRA_CHARS_PATH, OWN_STANDARDS, selectExtraChars } from './lib/extra_chars.mjs';
-import { findSameCharacter } from './lib/kangxi.mjs';
+import { findCharacterNamedByEntry } from './lib/kangxi.mjs';
 import { loadKangxi } from './lib/sources.mjs';
-import { findGlossedSameChar, listVariantChars, parseUnihan } from './lib/unihan.mjs';
-import { toNumberedPinyin, toToneNumber, toZhuyin } from './lib/zhuyin_pinyin.mjs';
+import { findCharacterNamedByGloss, listVariantChars, parseUnihan } from './lib/unihan.mjs';
+import { toNumberedPinyin, toNumberedSyllable, toZhuyin } from './lib/zhuyin_pinyin.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const UNIHAN_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary/unihan-15.1.0');
@@ -115,9 +115,16 @@ const main = () => {
         .map((zhuyin) => zhuyin.replace(/^(.*)˙$/u, '˙$1'))
         .filter((zhuyin) => toNumberedPinyin(zhuyin) !== null);
     // Two values are the mainland's and Taiwan's; one is both's.
-    const listMandarin = (char) => (unihan.get('kMandarin').get(char)?.split(' ') ?? []).map(toToneNumber);
+    const listMandarin = (char) => (unihan.get('kMandarin').get(char)?.split(' ') ?? []).map(toNumberedSyllable);
     const findTaiwanReading = (char) => toZhuyin(listMandarin(char).at(-1) ?? '');
     const listField = (field) => (char) => listVariantChars(unihan.get(field).get(char));
+
+    const listOwnStandards = (char) => [...OWN_STANDARDS.get(char) ?? ''];
+    const listOne = (char) => (char === null ? [] : [char, ...listOwnStandards(char)]);
+    const listNamedByEntry = (mustBeWhole) => (char) => {
+        const named = findCharacterNamedByEntry(kangxi.get(char) ?? []);
+        return named === null || (mustBeWhole && !named.isWhole) ? [] : listOne(named.char);
+    };
 
     const chars = [...unihan.get('kRSUnicode').keys()].sort((a, b) => a.codePointAt(0) - b.codePointAt(0));
     const selected = selectExtraChars({
@@ -126,18 +133,14 @@ const main = () => {
         variants,
         listReadings,
         findTaiwanReading,
-        exactSources: [
-            (char) => (OWN_STANDARDS.has(char) ? [OWN_STANDARDS.get(char)] : []),
-            ...openccTables.map((table) => (char) => table.get(char) ?? []),
-            listField('kTraditionalVariant'),
-        ],
-        looseSources: [
-            ...LOOSE_FIELDS.map(listField),
-            (char) => {
-                const same = findSameCharacter(kangxi.get(char) ?? []);
-                return same === null ? [] : [same, ...OWN_STANDARDS.has(same) ? [OWN_STANDARDS.get(same)] : []];
-            },
-            (char) => [findGlossedSameChar(unihan.get('kDefinition').get(char))].filter((same) => same !== null),
+        sources: [
+            { listChars: listOwnStandards },
+            ...openccTables.map((table) => ({ listChars: (char) => table.get(char) ?? [] })),
+            { listChars: listField('kTraditionalVariant') },
+            ...LOOSE_FIELDS.map((field) => ({ listChars: listField(field), isLoose: true })),
+            { listChars: listNamedByEntry(false), isLoose: true },
+            { listChars: (char) => listOne(findCharacterNamedByGloss(unihan.get('kDefinition').get(char))), isLoose: true },
+            { listChars: listNamedByEntry(true) },
         ],
     });
 
