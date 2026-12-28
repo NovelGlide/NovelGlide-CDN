@@ -23,7 +23,7 @@ test('every pack the build makes lists its sources, each with a name, a licence 
 test('a source named in Chinese has an id, so the app can translate it', () => {
     for (const key of PACKS) {
         for (const { id, name } of findPackSources(key)) {
-            assert.equal(id, /\p{Script=Han}/u.test(name) ? 'moe' : undefined, `${key}: ${name}`);
+            assert.equal(id !== undefined, /\p{Script=Han}/u.test(name), `${key}: ${name}`);
         }
     }
 });
@@ -55,9 +55,9 @@ test('every 日 pack lists JMdict, then our own text', () => {
 
 test('a translated 繁 pack lists 教育部, then the translations\' source', () => {
     assert.deepEqual(findPackSources('zh-Hant-ja', ['model:claude-sonnet-5-5']).map((s) => s.name), [
-        '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》', 'NovelGlide',
+        '教育部《國語辭典簡編本》、《成語典》', '教育部《重編國語辭典修訂本》', 'NovelGlide',
     ]);
-    assert.deepEqual(findPackSources('zh-Hant-en', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(1), [
+    assert.deepEqual(findPackSources('zh-Hant-en', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(2), [
         'NovelGlide', 'CC-CEDICT',
     ]);
     assert.throws(() => findPackSources('zh-Hant-en', ['someone']), /someone/);

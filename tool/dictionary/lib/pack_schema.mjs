@@ -28,7 +28,7 @@
 //     • translation  DICT_GS-joined equivalents in the pack's gloss language;
 //                 '' when the gloss language is the book's own and for a sense
 //                 with none yet
-//   forms(form, lemma)       `went` → `go`; the lemma's word may be in another shard
+//   forms(form, lemma)       `went` → `go`, 窵 → 窵遠; the lemma's word may be in another shard
 //   words.is_regional, senses.is_archaic, forms.kind, .pos, .note
 //     • only in a pack made with `marksUsage` (the English ones): 1 for a word
 //       whose present-day senses are all of one region or dialect; 1 for an
@@ -37,7 +37,11 @@
 //       speech and what the source says of it, one row for each; the rest have
 //       ''. They don't change the format: a reader that doesn't know them
 //       doesn't ask for them, and one that does looks whether they are there.
-//   phrases(word, phrase)    `up` → `give up`; the phrase's word may be in another shard
+//   words.is_supplement
+//     • only in a pack made with `marksSupplements` (the 繁 ones): 1 for an entry
+//       of 重編本 (moe_revised.mjs), which a reader shows under the other entries
+//       of the same headword. It doesn't change the format either.
+//   phrases(word, phrase)    `up` → `give up`, 頭 → 薦頭; the phrase's word may be in another shard
 //
 // Each table has an index on the column a lookup asks by. In a pack made with
 // `sharesSenses`, `senses` is a view instead: the text of a sense that several
@@ -105,7 +109,7 @@ const SENSE_TEXT_COLUMNS = 'pos TEXT NOT NULL, definition TEXT NOT NULL, example
 
 // The statements that make the tables a word's own rows are in, and those
 // that index them.
-const toWordStatements = (sharesSenses, marksUsage) => (sharesSenses ? {
+const toWordStatements = (sharesSenses, marksUsage, marksSupplements) => (sharesSenses ? {
     create: [
         'CREATE TABLE words (headword TEXT NOT NULL, id INTEGER NOT NULL, PRIMARY KEY (headword, id)) WITHOUT ROWID;',
         'CREATE TABLE readings (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, PRIMARY KEY (word_id, ord)) WITHOUT ROWID;',
@@ -116,7 +120,7 @@ const toWordStatements = (sharesSenses, marksUsage) => (sharesSenses ? {
     index: [],
 } : {
     create: [
-        `CREATE TABLE words (id INTEGER PRIMARY KEY, headword TEXT NOT NULL${marksUsage ? ', is_regional INTEGER NOT NULL' : ''});`,
+        `CREATE TABLE words (id INTEGER PRIMARY KEY, headword TEXT NOT NULL${marksUsage ? ', is_regional INTEGER NOT NULL' : ''}${marksSupplements ? ', is_supplement INTEGER NOT NULL' : ''});`,
         'CREATE TABLE readings (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL);',
         `CREATE TABLE senses (word_id INTEGER NOT NULL, ord INTEGER NOT NULL, ${SENSE_TEXT_COLUMNS}${marksUsage ? ', is_archaic INTEGER NOT NULL' : ''});`,
     ],
@@ -134,9 +138,13 @@ const toWordStatements = (sharesSenses, marksUsage) => (sharesSenses ? {
 // whose words often have the same senses, `isCjkText` for one whose text is
 // mostly kana and Chinese characters; both only make the file smaller.
 // `marksUsage` adds the usage columns: a word's `isRegional`, a sense's
-// `isArchaic`, a form's `kind`, `pos` and `note`.
-export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sharesSenses = false, isCjkText = false, marksUsage = false }) => {
-    if (sharesSenses && marksUsage) {
+// `isArchaic`, a form's `kind`, `pos` and `note`. `marksSupplements` adds a
+// word's `isSupplement`.
+export const createPackDb = (dbPath, {
+    meta, words, forms = [], phrases = [],
+    sharesSenses = false, isCjkText = false, marksUsage = false, marksSupplements = false,
+}) => {
+    if (sharesSenses && (marksUsage || marksSupplements)) {
         throw new Error(`pack ${dbPath}: a pack that shares senses has no usage columns`);
     }
     rmSync(dbPath, { force: true });
@@ -149,7 +157,11 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sh
     }
     const tables = {
         meta: Object.entries(meta).map(([key, value]) => [key, value]),
-        words: words.map((w, i) => (sharesSenses ? [w.headword, i + 1] : [i + 1, w.headword, ...(marksUsage ? [w.isRegional ? 1 : 0] : [])])),
+        words: words.map((w, i) => (sharesSenses ? [w.headword, i + 1] : [
+            i + 1, w.headword,
+            ...(marksUsage ? [w.isRegional ? 1 : 0] : []),
+            ...(marksSupplements ? [w.isSupplement ? 1 : 0] : []),
+        ])),
         readings: words.flatMap((w, i) => w.readings.map((r, ord) => [i + 1, ord, r.kind, r.text])),
         ...toSenseTables(words, sharesSenses, marksUsage),
         forms: forms.map((f) => [f.form, f.lemma, ...(marksUsage ? [f.kind, f.pos, f.note] : [])]),
@@ -160,7 +172,7 @@ export const createPackDb = (dbPath, { meta, words, forms = [], phrases = [], sh
         writeFileSync(files[name], rows.length === 0 ? '' : toLines(rows, MULTILINE_COLUMNS[name]));
     }
     const importIf = (name) => (tables[name].length === 0 ? '' : `.import "${files[name]}" ${name}`);
-    const wordStatements = toWordStatements(sharesSenses, marksUsage);
+    const wordStatements = toWordStatements(sharesSenses, marksUsage, marksSupplements);
     const script = [
         // Fixed by the first table, so it comes before everything.
         ...(isCjkText ? ["PRAGMA encoding='UTF-16le';"] : []),

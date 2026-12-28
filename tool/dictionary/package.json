@@ -10,6 +10,7 @@
     "test": "node --test 'reading-map/test/*.test.mjs' 'test/*.test.mjs'"
   },
   "dependencies": {
+    "@sglkc/kuromoji": "1.1.0",
     "pinyin-pro": "3.28.1",
     "read-excel-file": "9.2.0"
   }

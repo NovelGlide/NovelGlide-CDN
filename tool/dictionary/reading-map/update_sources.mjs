@@ -2,7 +2,7 @@
 // =============================================================================
 // tool/dictionary/reading-map/update_sources.mjs
 //
-// Checks the three pinned Taiwan reading sources against upstream and, with
+// Checks the four pinned Taiwan reading sources against upstream and, with
 // --write, re-pins them in build_taiwan_reading_map.mjs.
 //
 // WHY: 教育部 has no stable "latest" URL. Every release gets a new dated zip name
@@ -55,6 +55,14 @@ export const SOURCES = [
         filePrefix: 'dict_idioms_2020',
         fileConstant: 'IDIOMS_FILE',
         shaConstant: 'IDIOMS_ZIP_SHA256',
+    },
+    {
+        label: '重編本',
+        kind: 'moe',
+        pageUrl: `${MOE_BASE}/dict_reviseddict_download.html`,
+        filePrefix: 'dict_revised_2015',
+        fileConstant: 'REVISED_XLSX_FILE',
+        shaConstant: 'REVISED_ZIP_SHA256',
     },
     {
         label: '重編本 (g0v)',

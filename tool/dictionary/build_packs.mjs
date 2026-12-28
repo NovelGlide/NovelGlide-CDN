@@ -12,7 +12,9 @@
 //
 // PACKS (source → gloss; English is the floor — unsupported pairs fall back to
 // the source's en pack at runtime, so every source ships an en pack):
-//   繁→繁 · 繁→英      (教育部 簡編本 + 成語典: reading + 釋義/內容; 英 = CC-CEDICT)
+//   繁→繁 · 繁→英 · 繁→日 (教育部 簡編本 + 成語典: reading + 釋義/內容, then the old
+//                       words and senses of 重編本: lib/moe_revised.mjs; 英 and
+//                       日 = our own rows on the same senses)
 //   简→简 · 简→英 · 简→日 (our own headwords, definitions and examples on the 繁
 //                       packs' senses: lib/hans_senses.mjs; 英 and 日 are the
 //                       繁→英 and 繁→日 rows of the same sense. A word they lack
@@ -30,6 +32,10 @@
 //                       tables: lib/english_translations.mjs; checked by
 //                       lib/english_translation_checks.mjs)
 //
+// The Chinese and Japanese packs also list each headword a tap finds only parts
+// of under those parts (薦頭 under 薦 and 頭), as the English ones do their
+// phrases: lib/joined_phrases.mjs.
+//
 // A consumer keeps its own list of the pairs; it does not read this file.
 //
 // SOURCING:
@@ -44,7 +50,8 @@
 //     from the Chinese Wiktionary (CC BY-SA), minus what was copied from
 //     教育部, read from the committed
 //     tool/dictionary/data/zh_wiktionary_hans.tsv (update_hans_glosses.mjs).
-//   • 繁 universe = 教育部 簡編本 ∪ 成語典; 简→英 universe = our rows ∪
+//   • 繁 universe = 教育部 簡編本 ∪ 成語典 ∪ 重編本 (繁→英 and 繁→日 take a
+//     重編本 word once all its senses are written); 简→英 universe = our rows ∪
 //     CC-CEDICT simp; 简→简 universe = our rows ∪ the Wiktionary file;
 //     简→日 universe = our rows; ja = JMdict, for all four packs.
 //   • 日 words are ordered by JMdict's own marks and the FrequencyWords list,
@@ -53,8 +60,8 @@
 //     拼音 (numbered, verbatim — accented formatting is a deferred ticket).
 //
 // SCOPE: 教育部 = 簡編本 (45k modern defined words) ∪《成語典》(idioms — 釋義 +
-// 典故說明 + 用法說明-例句; an idiom wins a 繁 surface collision). 重編 gloss
-// coverage stays a deliberate follow-up (keeps packs small + uses verified columns).
+// 典故說明 + 用法說明-例句; an idiom wins a 繁 surface collision) ∪《重編國語辭典
+// 修訂本》, whose entries are supplements: shown under the other two's.
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
@@ -64,7 +71,7 @@ import { fileURLToPath } from 'node:url';
 
 import { buildScriptCharSets, readTaiwanTerms } from './lib/english_translation_checks.mjs';
 import { readEnglishPacksAsync } from './lib/english_wiktionary.mjs';
-import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
+import { readCsldRows, readRevisedJson, readRevisedRows } from './reading-map/build_taiwan_reading_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
 import {
@@ -75,18 +82,21 @@ import { HANS_NAME, readHansFile } from './lib/hans_senses.mjs';
 import { toJaPackWords } from './lib/ja_pack_words.mjs';
 import { readJaFile } from './lib/ja_senses.mjs';
 import { listRankedWords } from './lib/jmdict_senses.mjs';
+import { listJoinedPhrases } from './lib/joined_phrases.mjs';
 import { mergeIdiomWords, removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
+import { listReferenceForms, listRevisedPackWords, readRevisedWords } from './lib/moe_revised.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
     MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toWrittenRows,
 } from './lib/moe_translations.mjs';
 import { DICT_GS } from './lib/schema.mjs';
 import {
-    loadCedict, loadIdioms, loadJaFrequency, loadJmdictEntries, loadMoedict,
+    loadCedict, loadIdioms, loadJaFrequency, loadJmdictEntries, loadMoedict, loadReadingMapWords,
 } from './lib/sources.mjs';
 import { buildPackShards } from './lib/pack_shards.mjs';
 import { findPackSources } from './lib/pack_sources.mjs';
+import { buildJapaneseTokenizerAsync, splitChineseWord, splitJapaneseWord } from './lib/word_splitters.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
@@ -95,27 +105,28 @@ const OUT_DIR = resolve(WORK_DIR, 'dist');
 // Floor row counts — a pack far below signals a parse/join regression (empty or
 // half-built pack) and fails the build closed rather than shipping a stub.
 // Floors are set just under the measured counts. 繁→繁 draws only from the
-// two SHA-pinned 教育部 sources (簡編本 ∪ 成語典), so its count is deterministic
-// → a tight floor pins the idiom UNION (a dropped-idiom regression falls to ~45k).
+// three SHA-pinned 教育部 sources (簡編本 ∪ 成語典 ∪ 重編本), so its counts are
+// deterministic; without 重編本 it falls to ~49k words.
 // 简→简 and 简→日 read committed files, so their counts only move with those.
 // 简→英 is CC-CEDICT and our own words: under its floor, ours are missing.
 // The packs bound to CC-CEDICT (繁→英, 简→英) and JMdict (日) get looser
 // floors that tolerate an upstream refresh while still catching an empty /
-// half-built pack.
+// half-built pack. A `phrases` floor catches a reading map or a tokenizer that
+// no longer splits as the reader page does.
 // The English packs come from one dump each build fetches anew (measured
 // 2026-12: 618k words, 811k senses), so every table of theirs has a floor.
 const ENGLISH_WIKTIONARY_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
 const MIN_ROWS = {
-    'zh-Hant-zh-Hant': { words: 48000 },
+    'zh-Hant-zh-Hant': { words: 197000, forms: 800, phrases: 270000 },
     'zh-Hant-en': { words: 48000 },
     'zh-Hant-ja': { words: 48000 },
-    'zh-Hans-zh-Hans': { words: 70000 },
-    'zh-Hans-en': { words: 130000 },
-    'zh-Hans-ja': { words: 45000 },
-    'ja-en': { words: 300000 },
-    'ja-ja': { words: 300000 },
-    'ja-zh-Hant': { words: 300000 },
-    'ja-zh-Hans': { words: 300000 },
+    'zh-Hans-zh-Hans': { words: 70000, phrases: 180000 },
+    'zh-Hans-en': { words: 130000, phrases: 270000 },
+    'zh-Hans-ja': { words: 45000, phrases: 90000 },
+    'ja-en': { words: 300000, phrases: 400000 },
+    'ja-ja': { words: 300000, phrases: 400000 },
+    'ja-zh-Hant': { words: 300000, phrases: 400000 },
+    'ja-zh-Hans': { words: 300000, phrases: 400000 },
     'en-en': ENGLISH_WIKTIONARY_MIN_ROWS,
     'en-ja': ENGLISH_WIKTIONARY_MIN_ROWS,
     'en-zh-Hant': ENGLISH_WIKTIONARY_MIN_ROWS,
@@ -295,7 +306,7 @@ const loadJaWords = () => {
 // pack_schema.mjs. Rows from the older sources ({ surface, readingZhuyin,
 // readingPinyin, glosses }) go through cjk_pack_words.mjs; the 教育部 words
 // through moe_pack_words.mjs.
-const assemblePacks = ({ moedict, moe, idioms, cedict, jaWords, hansWords, hansGlosses }) => {
+const assemblePacks = ({ moedict, moe, idioms, revisedWords, cedict, jaWords, hansWords, hansGlosses }) => {
     const packs = new Map();
     const addWords = (sourceLang, glossLang, words) => {
         const key = packKey(sourceLang, glossLang);
@@ -367,6 +378,22 @@ const assemblePacks = ({ moedict, moe, idioms, cedict, jaWords, hansWords, hansG
         }
     }
 
+    // 重編本's words after the others, in every gloss language that has them.
+    const revisedPosRows = readMoeTranslationFile('revised-en');
+    for (const glossLang of ['zh-Hant', 'en', 'ja']) {
+        const pack = packs.get(packKey('zh-Hant', glossLang));
+        const words = listRevisedPackWords({
+            words: revisedWords,
+            baseWords: moe.words,
+            glossLang,
+            rows: glossLang === 'zh-Hant' ? new Map() : readMoeTranslationFile(`revised-${glossLang}`),
+            posRows: revisedPosRows,
+        });
+        log(`    zh-Hant-${glossLang}: ${words.length} 重編本 entries`);
+        addWords('zh-Hant', glossLang, words);
+        pack.forms = listReferenceForms({ words: revisedWords, moeWords: moe.words, packWords: pack.words });
+    }
+
     // 简 — our own words, then the ones we have no row for: 简→英 from
     // CC-CEDICT (its 大陸拼音 as the reading), 简→简 from the Chinese Wiktionary.
     const hansHeadwords = new Map();
@@ -394,6 +421,21 @@ const assemblePacks = ({ moedict, moe, idioms, cedict, jaWords, hansWords, hansG
     return packs;
 };
 
+// How a tap splits a headword of each source language: Map(sourceLang →
+// splitWord), for listJoinedPhrases.
+const loadWordSplittersAsync = async () => {
+    const tokenizer = await buildJapaneseTokenizerAsync();
+    const splitChinese = (sourceLang) => {
+        const readingMapWords = loadReadingMapWords(sourceLang);
+        return (word) => splitChineseWord(readingMapWords, word);
+    };
+    return new Map([
+        ['zh-Hant', splitChinese('zh-Hant')],
+        ['zh-Hans', splitChinese('zh-Hans')],
+        ['ja', (word) => splitJapaneseWord(tokenizer, word)],
+    ]);
+};
+
 // ── write + manifest ──────────────────────────────────────────────────────────
 
 const main = async () => {
@@ -415,6 +457,10 @@ const main = async () => {
     log('--- 教育部 簡編本 and 成語典 senses (綜合字典)');
     const moe = await loadMoeSenses(idioms);
 
+    log('--- 教育部《重編國語辭典修訂本》');
+    const revisedWords = readRevisedWords((await readRevisedRows()).rows);
+    log(`    ${revisedWords.length} words`);
+
     log('--- CC-CEDICT');
     const cedict = loadCedict();
     log(`    ${cedict.length} entries`);
@@ -429,8 +475,13 @@ const main = async () => {
     const hansGlosses = readHansGlosses();
     log(`    ${hansGlosses.length} senses`);
 
+    log('--- Word splitting of the reader page');
+    const wordSplitters = await loadWordSplittersAsync();
+
     // Assemble + write each pack; collect manifest rows.
-    const packs = assemblePacks({ moedict, moe, idioms, cedict, jaWords, hansWords, hansGlosses });
+    const packs = assemblePacks({
+        moedict, moe, idioms, revisedWords, cedict, jaWords, hansWords, hansGlosses,
+    });
     rmSync(OUT_DIR, { recursive: true, force: true });
     mkdirSync(OUT_DIR, { recursive: true });
 
@@ -439,18 +490,21 @@ const main = async () => {
     const writePack = (pack) => {
         manifest.push(...buildPackShards({ ...pack, outDir: OUT_DIR, minRows: MIN_ROWS[pack.pair] }).manifest);
     };
-    for (const [key, { sourceLang, glossLang, words }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
+    for (const [key, { sourceLang, glossLang, words, forms }] of [...packs].sort((a, b) => a[0].localeCompare(b[0]))) {
         writePack({
             pair: key,
             sourceLang,
             glossLang,
             words,
+            forms,
+            phrases: listJoinedPhrases(words.map((word) => word.headword), wordSplitters.get(sourceLang)),
             sources: findPackSources(key, sourceLang === 'zh-Hant' && moe.complete.has(glossLang)
                 ? [...new Set([...moe.complete.get(glossLang).rows.values()].map((row) => row.source))]
                 : []),
             packOptions: {
                 // The spellings of a Japanese word are words of their own.
                 sharesSenses: sourceLang === 'ja',
+                marksSupplements: sourceLang === 'zh-Hant',
                 // 日→英 is mostly English, which UTF-16 would make larger.
                 isCjkText: sourceLang === 'ja' && glossLang !== 'en',
             },

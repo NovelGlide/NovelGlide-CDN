@@ -82,6 +82,13 @@ const REVISED_URL = `https://github.com/g0v/moedict-data/raw/${REVISED_COMMIT}/d
 const REVISED_XZ = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(0, 12)}.json.xz`);
 const REVISED_JSON = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(0, 12)}.json`);
 
+// 重編 (revised) as 教育部 publishes it: a single XLSX inside the official zip.
+// Only build_taiwan_variant_map.mjs reads it, for its 「…的異體字」 rows; the pin
+// lives here because update_sources.mjs re-pins every source in this one file.
+const REVISED_XLSX_FILE = 'dict_revised_2015_20260929';
+const REVISED_ZIP_URL = `https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/${REVISED_XLSX_FILE}.zip`;
+const REVISED_XLSX = resolve(CSLD_CACHE_DIR, `${REVISED_XLSX_FILE}.xlsx`);
+
 // 成語典 (idioms): a single XLSX inside the official zip — the AUTHORITY for idiom
 // readings (教育部, Taiwan-colloquial: 血=ㄒㄧㄝˇ, 場=ㄔㄤˇ, not the 重編 文言 forms).
 // Its 注音 column carries the read-aloud (變調) form inline via a 「（變）」 marker.
@@ -96,6 +103,7 @@ const IDIOMS_XLSX = resolve(CSLD_CACHE_DIR, `${IDIOMS_FILE}.xlsx`);
 // Re-pin: `node tool/dictionary/reading-map/update_sources.mjs --write`.
 const CSLD_ZIP_SHA256 = '5bab99dac44ad7a6ccdcf481e770e8aca05ede7445c4cc25b8199e0e5df64cf2';
 const REVISED_XZ_SHA256 = '5cc4ec0efd7e549621edf9b46d261989230c1729d9dc2c8e2056f4b21c8a93da';
+const REVISED_ZIP_SHA256 = '65a24fff76d0fbfa078541f39761bb9f302bdf7ad6bb48be4ce1052d1b49f609';
 const IDIOMS_ZIP_SHA256 = '33dc230ceb126cccfe3dc6e17e3b38b99618b8d6c6ff85ee911493065dc2850e';
 
 // Decompression ceilings (zip-bomb guard) — the decompressed input is rejected
@@ -104,6 +112,7 @@ const IDIOMS_ZIP_SHA256 = '33dc230ceb126cccfe3dc6e17e3b38b99618b8d6c6ff85ee91149
 const MAX_CSLD_XLSX_BYTES = 20 * 1024 * 1024;
 const MAX_REVISED_JSON_BYTES = 160 * 1024 * 1024;
 const MAX_IDIOMS_XLSX_BYTES = 20 * 1024 * 1024;
+const MAX_REVISED_XLSX_BYTES = 80 * 1024 * 1024;
 
 const OUT_FILE = 'taiwan_reading_map.txt';
 
@@ -533,6 +542,22 @@ const ensureIdiomsXlsx = () => {
     assertSizeUnder(IDIOMS_XLSX, MAX_IDIOMS_XLSX_BYTES, '成語典 XLSX');
 };
 
+const ensureRevisedXlsx = () => {
+    if (existsSync(REVISED_XLSX) && statSync(REVISED_XLSX).size > 0) {
+        return;
+    }
+    console.error(`fetching 重編 XLSX → ${REVISED_XLSX}`);
+    mkdirSync(CSLD_CACHE_DIR, { recursive: true });
+    const zip = resolve(CSLD_CACHE_DIR, `${REVISED_XLSX_FILE}.zip`);
+    execFileSync('curl', ['-fsSL', '--retry', '3', '-o', zip, REVISED_ZIP_URL]);
+    verifySha256(zip, REVISED_ZIP_SHA256, '重編 zip');
+    execFileSync('bsdtar', ['-xf', zip, '-C', CSLD_CACHE_DIR]);
+    if (!existsSync(REVISED_XLSX)) {
+        throw new Error(`重編 XLSX not found after unzip: ${REVISED_XLSX}`);
+    }
+    assertSizeUnder(REVISED_XLSX, MAX_REVISED_XLSX_BYTES, '重編 XLSX');
+};
+
 // Exported so the Dictionary v2 pack builder (tool/dictionary/lib/sources.mjs)
 // reuses this SHA-pinned, cached 簡編本 fetch instead of duplicating the pin.
 export const readCsldRows = async () => {
@@ -558,6 +583,14 @@ export const readIdiomsRows = async () => {
 export const readRevisedJson = () => {
     ensureRevisedJson();
     return JSON.parse(readFileSync(REVISED_JSON, 'utf8'));
+};
+
+// Exported for build_taiwan_variant_map.mjs: the official 重編 release, with the
+// file name it is credited by.
+export const readRevisedRows = async () => {
+    ensureRevisedXlsx();
+    const wb = await readXlsxFile(REVISED_XLSX);
+    return { file: REVISED_XLSX_FILE, rows: Array.isArray(wb[0]) ? wb : wb[0].data };
 };
 
 const main = async () => {

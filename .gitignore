@@ -1,6 +1,7 @@
 # Reading maps are build products; they are generated, never committed.
 taiwan_reading_map.txt
 zhuyin_reading_map.txt
+taiwan_variant_map.txt
 
 # Font build output (published to R2 by publish-fonts.yml) and download cache.
 tool/fonts/dist/
