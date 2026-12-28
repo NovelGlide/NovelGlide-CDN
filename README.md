@@ -100,6 +100,24 @@ has checked it.
 See [`tool/asset_signing/README.md`](tool/asset_signing/README.md) for the
 commands and for how private keys are kept out of the tree.
 
+## Old words and longer words
+
+The 繁 packs also hold 教育部《重編國語辭典修訂本》 (`lib/moe_revised.mjs`), for the
+old words and senses 簡編本 leaves out. 繁→繁 has its text as it is. 繁→英 and
+繁→日 have a word once all its senses are written, in
+`tool/dictionary/data/translations/revised-en.tsv` and `revised-ja.tsv`, in the
+format of `zh-Hant-en.tsv`. Its entries are marked `is_supplement`: a reader
+shows them under the other entries of the same word.
+
+A tap finds the words the reader page splits the text into, which are often
+shorter than a headword: 薦 and 頭 for 薦頭, 気, に and なる for 気になる. So the
+`phrases` table of the Chinese and Japanese packs lists such a headword under
+each of its parts (`lib/joined_phrases.mjs`), as that of the English packs lists
+`give up` under `give`. The split must be the page's own. The build therefore
+takes the page's reading maps from a pinned commit of NovelGlide-Renderer
+(`lib/sources.mjs`) and the kuromoji version the page ships (`package.json`).
+When either changes there, change it here and publish again.
+
 ## Generated files
 
 Build products are not committed: the reading maps, font, dictionary and
