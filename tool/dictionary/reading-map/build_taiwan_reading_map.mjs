@@ -39,9 +39,9 @@
 //   • 重編 (revised): single-char defaults ONLY, for chars 簡編本 lacks. Its ~161k
 //     entries include archaic words/readings, so its WORDS are intentionally NOT
 //     added — they would mis-read modern prose, defeating the 簡編本-modern intent.
-//   • `多音排序` is the dictionary's SENSE order, NOT a frequency rank (pre-A: 了
-//     排序1=ㄌㄧㄠˇ, ˙ㄌㄜ=排序2). So the common 語助詞 char-defaults are corrected
-//     by CHAR_OVERRIDES — each override value is verified to be one of the char's
+//   • `多音排序` is the dictionary's SENSE order, NOT a frequency rank (了
+//     排序1=ㄌㄧㄠˇ, ˙ㄌㄜ=排序2). So a char whose everyday reading
+//     isn't its first is corrected by CHAR_OVERRIDES — each override value is verified to be one of the char's
 //     OWN 簡編本 readings (verbatim, never invented).
 //
 // LICENSE: 教育部 dictionaries are 創用CC 姓名標示-禁止改作 3.0 臺灣 (CC BY-ND 3.0 TW).
@@ -123,20 +123,30 @@ const MAX_BYTES = 2 * 1024 * 1024;
 // syllable-count mismatch signals the 注音 separator / column shape drifted.
 const MAX_DROP_RATE = 0.02;
 
-// `多音排序` is sense-order, not frequency, so the common neutral-tone
-// 語助詞 must be pinned to their 輕聲 reading (else 了→ㄌㄧㄠˇ, 的→ㄉㄧˋ leak in as
-// the standalone default). Each value MUST be one of that char's own 簡編本 readings
-// (verified at build — an unmatched override is dropped + warned, never invented).
-// Curated by the maintainer. Ambiguous chars (地/得/子/頭) keep the dictionary
+// `多音排序` is sense-order, not frequency, so a character whose everyday reading
+// isn't its first one must be pinned: the neutral-tone 語助詞 (else 了→ㄌㄧㄠˇ,
+// 的→ㄉㄧˋ leak in as the standalone default), and everyday words such as 還 (first
+// ㄏㄨㄢˊ, "give back") or 都 (first ㄉㄨ, "capital"). Each value MUST be one of that
+// char's own 簡編本 readings (verified at build — an unmatched override is dropped + warned, never invented).
+// Curated by the maintainer. Ambiguous chars (地/得/子/頭/什/呀) keep the dictionary
 // default deliberately. Word readings are unaffected (了解→ㄌㄧㄠˇ ㄐㄧㄝˇ via FMM).
 export const CHAR_OVERRIDES = {
     了: '˙ㄌㄜ', 的: '˙ㄉㄜ', 著: '˙ㄓㄜ', 們: '˙ㄇㄣ', 麼: '˙ㄇㄜ', 呢: '˙ㄋㄜ',
     吧: '˙ㄅㄚ', 啊: '˙ㄚ', 嘛: '˙ㄇㄚ', 啦: '˙ㄌㄚ', 喔: '˙ㄛ', 囉: '˙ㄌㄛ',
     那: 'ㄋㄚˋ',
+    哩: '˙ㄌㄧ', 罷: '˙ㄅㄚ', 兒: 'ㄦ', 阿: 'ㄚ',
+    還: 'ㄏㄞˊ', 都: 'ㄉㄡ', 給: 'ㄍㄟˇ', 沒: 'ㄇㄟˊ', 更: 'ㄍㄥˋ', 倒: 'ㄉㄠˋ',
+    曾: 'ㄘㄥˊ', 樂: 'ㄌㄜˋ', 嚇: 'ㄒㄧㄚˋ', 乾: 'ㄍㄢ', 彈: 'ㄊㄢˊ',
 };
 
-// Maintainer-curated WORD readings for polyphonic compounds present in NEITHER 簡編本
-// NOR 重編 (so neither the word map nor the char-default fallback reads them right).
+// Maintainer-curated WORD readings, for three kinds of polyphonic compound:
+//   • one in NEITHER 簡編本 NOR 重編 (著裝, 變調), which neither the word map nor the
+//     char-default fallback reads right;
+//   • one 簡編本 lists, whose first reading isn't the one modern prose uses: 東西
+//     (first "east and west"), and 那裡 / 那些 / 那樣 / 那般 (first the question
+//     word, now mostly written 哪). The value is another of 簡編本's own readings of
+//     that word;
+//   • 記得, which 簡編本 gives only as ㄐㄧˋ ˙ㄉㄜ and the maintainer pinned to ㄉㄜˊ.
 // Each value COMPOSES the 教育部 per-character readings (no reading is invented —
 // every syllable is one of that char's 教育部 readings; this only pins WHICH reading
 // the compound uses, e.g. 著=ㄓㄨㄛˊ not the ˙ㄓㄜ default). Extend as edge cases
@@ -145,6 +155,11 @@ export const WORD_OVERRIDES = {
     著裝: 'ㄓㄨㄛˊ ㄓㄨㄤ',
     變調: 'ㄅㄧㄢˋ ㄉㄧㄠˋ',
     記得: 'ㄐㄧˋ ㄉㄜˊ',
+    東西: 'ㄉㄨㄥ ˙ㄒㄧ',
+    那裡: 'ㄋㄚˋ ㄌㄧˇ',
+    那些: 'ㄋㄚˋ ㄒㄧㄝ',
+    那樣: 'ㄋㄚˋ ㄧㄤˋ',
+    那般: 'ㄋㄚˋ ㄅㄢ',
 };
 
 // Maintainer-curated 本調-enumeration idioms ABSENT from 教育部《成語典》 (a curated dict
@@ -367,7 +382,7 @@ export const buildCharDefaults = (csldCharEntries, revisedChars) => {
 //     generic 一/不 rule").
 //   • IDIOM_OVERRIDES (maintainer-curated 本調-enumeration idioms 成語典 omits) override
 //     成語典/簡編本 with a read-aloud col2, so branch A suppresses the generic 一 rule.
-//   • WORD_OVERRIDES (maintainer-curated dict-gap compounds) win over everything;
+//   • WORD_OVERRIDES (maintainer-curated word readings) win over everything;
 //     col1 only, syllable-count-validated.
 export const buildWordMap = (csldWords, idioms) => {
     const map = new Map(); // surface -> { benDiao, readAloud: string | null }
@@ -403,7 +418,7 @@ export const buildWordMap = (csldWords, idioms) => {
         stats.idiomOverrides += 1;
     }
 
-    // WORD_OVERRIDES: dict-gap compounds — highest priority, always win.
+    // WORD_OVERRIDES: curated word readings — highest priority, always win.
     for (const [surface, raw] of Object.entries(WORD_OVERRIDES)) {
         const zhuyin = normalizeReading(raw);
         if (!isAllHan(surface) || syllableCount(zhuyin) !== [...surface].length) {
