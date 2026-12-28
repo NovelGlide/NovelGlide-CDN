@@ -83,8 +83,9 @@ const REVISED_XZ = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(
 const REVISED_JSON = resolve(CSLD_CACHE_DIR, `dict-revised-${REVISED_COMMIT.slice(0, 12)}.json`);
 
 // 重編 (revised) as 教育部 publishes it: a single XLSX inside the official zip.
-// Only build_taiwan_variant_map.mjs reads it, for its 「…的異體字」 rows; the pin
-// lives here because update_sources.mjs re-pins every source in this one file.
+// build_taiwan_variant_map.mjs reads it for its 「…的異體字」 rows,
+// build_taiwan_word_readings.mjs for its readings, and build_packs.mjs for its
+// words; the pin lives here because update_sources.mjs re-pins every source in this one file.
 const REVISED_XLSX_FILE = 'dict_revised_2015_20260929';
 const REVISED_ZIP_URL = `https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/${REVISED_XLSX_FILE}.zip`;
 const REVISED_XLSX = resolve(CSLD_CACHE_DIR, `${REVISED_XLSX_FILE}.xlsx`);
@@ -585,7 +586,7 @@ export const readRevisedJson = () => {
     return JSON.parse(readFileSync(REVISED_JSON, 'utf8'));
 };
 
-// Exported for build_taiwan_variant_map.mjs: the official 重編 release, with the
+// Exported for the generators beside it and build_packs.mjs: the official 重編 release, with the
 // file name it is credited by.
 export const readRevisedRows = async () => {
     ensureRevisedXlsx();
