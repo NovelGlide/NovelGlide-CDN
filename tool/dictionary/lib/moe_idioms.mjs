@@ -22,7 +22,7 @@ import { toMoeSenseKey } from './moe_senses.mjs';
 const MAX_EXAMPLES = 2;
 const KEY_MARK = '成語典';
 
-const PICTURE = /&[^;\s]{1,30}\.(?:jpg|png);/gu;
+const PICTURE = /&[^;\s]{1,30}\.(?:gif|jpg|png);/gu;
 const MISSING_CHARACTER = '□';
 
 // A text with each pictured character as「□」.

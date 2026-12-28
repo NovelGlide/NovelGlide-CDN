@@ -65,6 +65,26 @@ test('the usage columns are only in a pack that marks usage', () => {
     }
 });
 
+test('the supplement column is only in a pack that marks supplements', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'pack-'));
+    try {
+        const words = [
+            { headword: '鈔', readings: [], senses: [{ definition: '紙幣。' }] },
+            { headword: '鈔', isSupplement: true, readings: [], senses: [{ definition: '謄寫。' }] },
+        ];
+        const build = (name, options) => {
+            const db = join(dir, name);
+            createPackDb(db, { meta: { format: '3' }, words, ...options });
+            return (sql) => execFileSync(SQLITE3, [db, sql]).toString().trim();
+        };
+        assert.equal(build('marked.db', { marksSupplements: true })('SELECT id, is_supplement FROM words;'), '1|0\n2|1');
+        assert.equal(build('plain.db', {})("SELECT group_concat(name) FROM pragma_table_info('words');"), 'id,headword');
+        assert.throws(() => build('both.db', { marksSupplements: true, sharesSenses: true }), /no usage columns/);
+    } finally {
+        rmSync(dir, { recursive: true, force: true });
+    }
+});
+
 test('a pack that shares senses, or is stored as UTF-16, answers the same questions', () => {
     const dir = mkdtempSync(join(tmpdir(), 'pack-'));
     try {

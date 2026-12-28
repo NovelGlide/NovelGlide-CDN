@@ -18,9 +18,16 @@ const CC_BY_SA_4 = { license: 'CC BY-SA 4.0', url: 'https://creativecommons.org/
 
 const MOE = {
     id: 'moe',
-    name: '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+    name: '教育部《國語辭典簡編本》、《成語典》',
     license: '© 教育部 · CC BY-ND 3.0 TW',
     url: 'https://creativecommons.org/licenses/by-nd/3.0/tw/',
+};
+// Its url is the ministry's terms of use (使用說明), which add to the licence.
+const MOE_REVISED = {
+    id: 'moe-revised',
+    name: '教育部《重編國語辭典修訂本》',
+    license: MOE.license,
+    url: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.pdf',
 };
 const CC_CEDICT = { name: 'CC-CEDICT', ...CC_BY_SA_4 };
 // The Chinese edition for 简→简, the English one for the English packs.
@@ -45,9 +52,10 @@ const EQUIVALENT_SOURCES = new Map([
 ]);
 
 const SOURCES = new Map([
-    ['zh-Hant-zh-Hant', [MOE]],
-    ['zh-Hant-en', [MOE, CC_CEDICT]],
-    ['zh-Hant-ja', [MOE]],
+    // 重編本 gives 繁→繁 its words and senses, and every 繁 pack parts of speech.
+    ['zh-Hant-zh-Hant', [MOE, MOE_REVISED]],
+    ['zh-Hant-en', [MOE, MOE_REVISED, CC_CEDICT]],
+    ['zh-Hant-ja', [MOE, MOE_REVISED]],
     // Our own text (hans_senses.mjs), then what fills the words it lacks, and
     // the readings. 教育部 gives only the split into senses, no text.
     ['zh-Hans-en', [NOVELGLIDE, CC_CEDICT]],
@@ -97,7 +105,7 @@ export const findPackSources = (key, equivalentSources = []) => {
             throw new Error(`pack ${key}: no source listed for equivalents from "${id}"`);
         }
         if (!listed.includes(source)) {
-            listed.splice(1, 0, source);
+            listed.splice(listed.findLastIndex((entry) => entry.id !== undefined) + 1, 0, source);
         }
     }
     return listed.map((source) => ({ ...source }));
