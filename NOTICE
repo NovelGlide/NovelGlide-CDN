@@ -52,7 +52,7 @@ keeps its own licence, and the AGPL does not apply to it.
   and the Traditional Chinese dictionary packs built from it hold data of
   - Unihan 15.1 (https://www.unicode.org/charts/unihan.html) -- Copyright (c)
     1991-2023 Unicode, Inc.; readings, variants and English glosses, under the
-    Unicode License v3 (https://www.unicode.org/license.txt).
+    Unicode License v3 (tool/dictionary/data/UNICODE-LICENSE.txt).
   - CNS11643 (全字庫, https://www.cns11643.gov.tw/) -- readings, provided by
     the Ministry of Digital Affairs, R.O.C. under the Open Government Data
     License, version 1.0 (https://data.gov.tw/license), as packed in
