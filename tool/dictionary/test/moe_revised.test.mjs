@@ -88,3 +88,17 @@ test('a character that every dictionary only refers elsewhere leads to that word
     // 鈔 says more of itself in 簡編本.
     assert.deepEqual(listForms(readRows(['鈔', 'ㄔㄠ', 'chāo', '參見「玻璃」條。'])), []);
 });
+
+test('a character that refers to several words leads to each of them, if the pack has them all', () => {
+    const words = readRows(['玻', 'ㄅㄛ', 'bō', '參見「玻璃」、「窵遠」等條。']);
+    const listForms = (packWords) => listReferenceForms({ words, moeWords: MOE, packWords });
+    assert.deepEqual(listForms([...REVISED, ...MOE]), [
+        { form: '玻', lemma: '玻璃' }, { form: '玻', lemma: '窵遠' },
+    ]);
+    assert.deepEqual(listForms(MOE), []);
+
+    const [reference] = listRevisedPackWords({
+        words: readRows(['娉', 'ㄆㄧㄥ', 'pīng', '參見「玻璃」、「書房」條。']), baseWords: MOE, glossLang: 'en',
+    });
+    assert.equal(reference.senses[0].definition, 'See 玻璃, 書房.');
+});

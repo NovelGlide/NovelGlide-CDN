@@ -17,9 +17,10 @@
 //     unless both have one sense and say the same.
 //   • Every word is a supplement (`isSupplement`): a consumer shows it under
 //     the other entries of the same headword, or alone when there are none.
-//   • Many characters only say 「參見「窵遠」條。」. The pack says that in its
-//     gloss language, and a `forms` row leads to the other word when no
-//     dictionary says more of the character.
+//   • Many characters only say 「參見「窵遠」條。」, or name several words,
+//     「參見「娉婷」、「娉娉褭褭」條。」. The pack says that in its gloss
+//     language, and a `forms` row leads to each word when no dictionary says
+//     more of the character.
 //   • 繁→英 and 繁→日 have a word once all its senses are written
 //     (data/translations/revised-<lang>.tsv).
 // =============================================================================
@@ -35,11 +36,11 @@ const KEY_MARK = '重編本';
 const VARIANT_ONLY = /^(?:「.」、?)+的異體字。?$/u;
 const READING_ONLY = /^[（(][一二三四五六七八九十]+[）)]之(?:又音|語音|讀音|或讀)。?$/u;
 // 簡編本 writes the same as 「→玻璃」.
-const REFERENCE = /^(?:參見「([^」]+)」條。|→([^→，。]+))$/u;
+const REFERENCE = /^(?:參見((?:「[^」]+」、?)+)等?條。|→([^→，。]+))$/u;
 
 const POINTER_TEXTS = Object.freeze({
-    en: (word) => `See ${word}.`,
-    ja: (word) => `「${word}」を参照。`,
+    en: (words) => `See ${words.join(', ')}.`,
+    ja: (words) => `${words.map((word) => `「${word}」`).join('')}を参照。`,
 });
 
 // 「[名]」, or 「[代、介]」, which takes the first. 嘆 is written 歎 elsewhere.
@@ -114,15 +115,15 @@ export const readRevisedWords = (rows) => {
 
 const indexByHeadword = (words) => Map.groupBy(words, (word) => word.headword);
 
-// The word a sense only points to, or ''.
-const findReference = (sense) => {
-    const match = REFERENCE.exec(sense.definition);
-    return match?.[1] ?? match?.[2] ?? '';
+// The words a sense only points to; none when it says anything else.
+const listReferences = (sense) => {
+    const [, quoted = '', arrowed] = REFERENCE.exec(sense.definition) ?? [];
+    return arrowed ? [arrowed] : [...quoted.matchAll(/「([^」]+)」/gu)].map((match) => match[1]);
 };
 
 // What a sense says before its first example or quotation, Chinese characters
-// only, or the word it refers to.
-const toComparedText = (sense) => findReference(sense)
+// only, or the words it refers to.
+const toComparedText = (sense) => listReferences(sense).join('')
     || sense.definition.split(/如：|《/u)[0].replace(/[^\p{Script=Han}]/gu, '');
 
 // Whether `word` says no more than one of `baseWords`, the entries of the same
@@ -131,21 +132,21 @@ const isRepeated = (word, baseWords) => word.senses.length === 1 && baseWords.so
     base.senses.length === 1 && toComparedText(base.senses[0]) === toComparedText(word.senses[0])));
 
 // `words` in English or Japanese: the words whose every sense
-// has its row, each reference to a word the pack has as 「See 窵遠.」. A
-// reference to any other word is dropped, and so is one under a headword that
-// has its own entry in `baseByHeadword`.
+// has its row, each reference to words the pack has as 「See 窵遠.」. A
+// reference to any word it lacks is dropped, and so is one under a headword
+// that has its own entry in `baseByHeadword`.
 const listTranslatedWords = ({ words, baseByHeadword, glossLang, rows, posRows }) => {
-    const isWritten = (word) => word.senses.every((sense) => findReference(sense) !== '' || rows.has(sense.key));
+    const isWritten = (word) => word.senses.every((sense) => listReferences(sense).length > 0 || rows.has(sense.key));
     const written = [...indexByHeadword(words).values()].filter((entries) => entries.every(isWritten)).flat();
     const headwords = new Set([
         ...baseByHeadword.keys(),
         ...written.filter((word) => word.senses.some((sense) => rows.has(sense.key))).map((word) => word.headword),
     ]);
     const isShown = (word, sense) => rows.has(sense.key)
-        || (headwords.has(findReference(sense)) && !baseByHeadword.has(word.headword));
+        || (listReferences(sense).every((lemma) => headwords.has(lemma)) && !baseByHeadword.has(word.headword));
     const pointers = new Map(written.flatMap((word) => word.senses)
         .filter((sense) => !rows.has(sense.key))
-        .map((sense) => [sense.key, { definition: POINTER_TEXTS[glossLang](findReference(sense)), equivalents: [] }]));
+        .map((sense) => [sense.key, { definition: POINTER_TEXTS[glossLang](listReferences(sense)), equivalents: [] }]));
     const shown = written
         .map((word) => ({ ...word, senses: word.senses.filter((sense) => isShown(word, sense)) }))
         .filter((word) => word.senses.length > 0);
@@ -173,9 +174,11 @@ export const listReferenceForms = ({ words, moeWords, packWords }) => {
     const moeByHeadword = indexByHeadword(moeWords);
     const packHeadwords = new Set(packWords.map((word) => word.headword));
     return [...indexByHeadword(words)].flatMap(([headword, entries]) => {
-        const references = [...entries, ...moeByHeadword.get(headword) ?? []]
-            .flatMap((word) => word.senses.map(findReference));
-        const isReferenceOnly = references.every((lemma) => lemma !== headword && packHeadwords.has(lemma));
+        const referencesBySense = [...entries, ...moeByHeadword.get(headword) ?? []]
+            .flatMap((word) => word.senses.map(listReferences));
+        const references = referencesBySense.flat();
+        const isReferenceOnly = referencesBySense.every((lemmas) => lemmas.length > 0)
+            && references.every((lemma) => lemma !== headword && packHeadwords.has(lemma));
         return packHeadwords.has(headword) && isReferenceOnly
             ? [...new Set(references)].map((lemma) => ({ form: headword, lemma }))
             : [];
