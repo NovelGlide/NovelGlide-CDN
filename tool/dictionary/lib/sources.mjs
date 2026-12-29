@@ -30,6 +30,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { parseFrequencyList, parseJmdictEntries } from './jmdict_senses.mjs';
+import { parseKangxi } from './kangxi.mjs';
 import { DICT_GS } from './schema.mjs';
 import { parseReadingMapWords } from './word_splitters.mjs';
 import {
@@ -67,6 +68,12 @@ const READING_MAPS = Object.freeze({
     'zh-Hans': { file: 'zhuyin_reading_map.txt', sha256: 'dbdcbf1200f50c1b58cb4b8ef62e097ed7d81b6f108b49e78b9ac0a8e694781e' },
 });
 
+// 《康熙字典》 as text, one entry per line (the text itself is public domain).
+// Pinned to a commit and checked by SHA-256.
+const KANGXI_URL = 'https://raw.githubusercontent.com/7468696e6b/kangxiDictText/b6d94ad625a8a332a44a3b4d5133d08e18c95ff4/kangxizidian-v3f.txt';
+const KANGXI_SHA256 = 'c8758d3cf693315a4ed2d0d2b49b9a77fce1c8fd7562fd5b8b36b07abecae8a7';
+const KANGXI_TXT = resolve(WORK_DIR, 'kangxi/kangxizidian-v3f.txt');
+
 // ── fetch (cached) ────────────────────────────────────────────────────────────
 
 // Download `url` to `downloadPath`, unless `outPath` holds an earlier download
@@ -91,6 +98,17 @@ const fetchGz = (url, outPath) => {
     if (fetchFile(url, outPath, `${outPath}.gz`)) {
         execFileSync('gunzip', ['-f', `${outPath}.gz`]);
     }
+};
+
+// The text at `url`, cached at `path`; anything but the pinned content throws.
+const readPinnedText = (url, path, sha256) => {
+    fetchFile(url, path);
+    const text = readFileSync(path, 'utf8');
+    const actual = createHash('sha256').update(text).digest('hex');
+    if (actual !== sha256) {
+        throw new Error(`${path.split('/').pop()} SHA-256 mismatch: got ${actual}, expected ${sha256}`);
+    }
+    return text;
 };
 
 // ── 教育部 簡編本 (繁中) ────────────────────────────────────────────────────────
@@ -367,11 +385,8 @@ export const loadJaFrequency = () => {
 export const loadReadingMapWords = (sourceLang) => {
     const { file, sha256 } = READING_MAPS[sourceLang];
     const path = resolve(WORK_DIR, 'reading_map', READING_MAP_COMMIT.slice(0, 12), file);
-    fetchFile(`${READING_MAP_URL}/${file}`, path);
-    const text = readFileSync(path, 'utf8');
-    const actual = createHash('sha256').update(text).digest('hex');
-    if (actual !== sha256) {
-        throw new Error(`${file} SHA-256 mismatch: got ${actual}, expected ${sha256}`);
-    }
-    return parseReadingMapWords(text);
+    return parseReadingMapWords(readPinnedText(`${READING_MAP_URL}/${file}`, path, sha256));
 };
+
+// character → its senses in 《康熙字典》.
+export const loadKangxi = () => parseKangxi(readPinnedText(KANGXI_URL, KANGXI_TXT, KANGXI_SHA256));
