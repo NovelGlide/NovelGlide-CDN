@@ -1,8 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/moe_pack_words.mjs
 //
-// The words of the 繁 packs built on the 教育部 senses (spec 字典.md
-// 「綜合字典」): 繁→繁, 繁→英 and 繁→日 show the same senses of each
+// The words of the 繁 packs built on the 教育部 senses: 繁→繁, 繁→英 and 繁→日 show the same senses of each
 // 簡編本 word, in its order, with the same part of speech and examples.
 //
 //   • 繁→繁: the 教育部 definition, its examples and quotations taken out

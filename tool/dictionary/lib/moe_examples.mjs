@@ -1,8 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/moe_examples.mjs
 //
-// Takes the examples out of a 教育部 definition (spec 字典.md 「重編本的舊詞和
-// 古義」): 重編本 writes them into the text, 「降低商品的售價。如：「…」」, and a
+// Takes the examples out of a 教育部 definition: 重編本 writes them into the text, 「降低商品的售價。如：「…」」, and a
 // pack shows them under it.
 //
 //   • 「如：「折壽」、「損兵折將」。」 is an example: phrases are one line, as

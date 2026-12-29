@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/own_senses.mjs
 //
-// The senses no 教育部 dictionary has, written for this one (spec 字典.md
-// 「自己補的義項」): 打折 read ㄉㄚˇ ㄕㄜˊ, to break by hitting. A sense is one
+// The senses no 教育部 dictionary has, written for this one:
+// 打折 read ㄉㄚˇ ㄕㄜˊ, to break by hitting. A sense is one
 // row of data/own_senses.tsv, tab-separated, with a header:
 //   headword  zhuyin  pinyin  pos  definition  example
 //   • zhuyin, pinyin  the reading, as 簡編本 writes them

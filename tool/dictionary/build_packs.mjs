@@ -234,7 +234,7 @@ const findCompleteLanguages = (words, what, posRows) => {
     return complete;
 };
 
-// The senses of the 繁 packs (spec 字典.md 「綜合字典」 and 「成語典的成語」).
+// The senses of the 繁 packs.
 // Our own (own_senses.mjs) go with 簡編本's: the 簡編本 words and the 成語典 idioms by headword, and each
 // translated pair's rows when they cover every sense of the group (a pair
 // with gaps keeps its old source, or is not built). The two groups are
