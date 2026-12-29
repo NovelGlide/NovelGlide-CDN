@@ -9,7 +9,7 @@
 //
 // USAGE: node tool/dictionary/update_extra_chars.mjs --maps <dir>
 // <dir> holds taiwan_reading_map.txt, taiwan_variant_map.txt and
-// zhuyin_reading_map.txt (data/reading-map/ of NovelGlide-Renderer). Run
+// zhuyin_reading_map.txt, as a pack build leaves them in .build/dictionary/reading_map. Run
 // `npm ci` in tool/dictionary first; the updater alone needs its
 // devDependencies.
 //

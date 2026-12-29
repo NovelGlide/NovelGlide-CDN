@@ -132,7 +132,9 @@ changes). `publish-dictionary.yml` uploads both with the packs.
 To fix a reading that depends on the text around the word, add a line to
 `tool/dictionary/data/taiwan_context_rules.txt`; its header explains the columns.
 The page's code that applies the rules is in NovelGlide-Renderer, whose tests read
-a copy of the maps: try the rule there first.
+a copy of the maps (`test/fixtures/reading_map/`): try the rule there first. A new
+release of 教育部's dictionaries can cut a sentence into other words, so a rule may
+stop matching; run those tests on the new maps before you publish.
 
 ## Variant and rare characters
 
