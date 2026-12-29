@@ -4,7 +4,7 @@
 // Turns the Chinese pack rows that build_packs.mjs assembles
 // ({ surface, readingZhuyin, readingPinyin, glosses }) into the words of the
 // shared pack schema (pack_schema.mjs), so every language pair has one
-// format (spec 字典.md 「字典包格式」).
+// format.
 //
 //   • One row is one word. A character with several readings (單字多音)
 //     comes as several rows, so it stays several words.

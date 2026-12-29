@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/hans_pack_words.mjs
 //
-// The words of the 简 packs (spec 字典.md 「簡體中文」), built on the rows of
+// The words of the 简 packs, built on the rows of
 // hans_senses.mjs: 简→简, 简→英 and 简→日 show the same senses of each word, in
 // the same order, with the same part of speech and example.
 //

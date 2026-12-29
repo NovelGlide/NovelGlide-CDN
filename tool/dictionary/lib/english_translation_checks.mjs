@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/english_translation_checks.mjs
 //
-// The automatic checks on the equivalents of the English → 日 / 繁 / 简 packs
-// (spec 字典.md, 「品質把關」). A row of our own data files that fails one
+// The automatic checks on the equivalents of the English → 日 / 繁 / 简 packs.
+// A row of our own data files that fails one
 // fails the build; a Wiktionary 繁 equivalent that fails one is just not
 // shown.
 //

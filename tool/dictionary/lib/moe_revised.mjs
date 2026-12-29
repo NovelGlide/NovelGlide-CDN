@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/moe_revised.mjs
 //
-// The words of 教育部《重編國語辭典修訂本》 in the 繁 packs (spec 字典.md
-// 「重編本的舊詞和古義」): the old words and old senses 簡編本 leaves out.
+// The words of 教育部《重編國語辭典修訂本》 in the 繁 packs:
+// the old words and old senses 簡編本 leaves out.
 //
 //   • Left out: a character that is only 「某」的異體字 (a consumer reads those
 //     through the variant map), a reading that is only 「(一)之又音。」, a cell

@@ -353,7 +353,7 @@ const assemblePacks = ({
         const enGloss = mergeGlosses((cedictByTrad.get(surface) ?? []).map((e) => e.glosses));
         const idiom = idioms.get(surface);
 
-        // 成語典 wins (spec 「成語典的成語」): one sense, its 本調 reading. 繁→英
+        // 成語典 wins: one sense, its 本調 reading. 繁→英
         // keeps CC-CEDICT until every idiom is translated.
         if (idiom !== undefined) {
             const idiomWords = moe.idiomsByHeadword.get(surface);

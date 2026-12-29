@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/translation_run.mjs
 //
-// The steps of one run of the model that writes English equivalents (spec
-// 字典.md 「模型怎麼寫」), as a state that moves from stage to stage. Pure: the
+// The steps of one run of the model that writes English equivalents, as a
+// state that moves from stage to stage. Pure: the
 // runner (translate/run_translation.mjs) sends the requests a stage plans,
 // waits for the batch, hands the answers back here and saves the state, so a
 // run that stops can go on from where it was.
@@ -15,7 +15,7 @@
 //            written again, with the rejected answer and why;
 //            the checks run again: what still fails is not written;
 //   review2  the review model judges the rewrites: what it still rejects is
-//            listed for Kai, not written;
+//            listed for a person, not written;
 //   done.
 //
 // Blind-test mode, for items whose reference equivalents Wiktionary gives:
@@ -203,7 +203,7 @@ const takeReviewAnswers = (state, answers, final) => {
         if (entry?.ok === true) {
             result.outcome = 'accepted';
         } else {
-            result.outcome = final ? 'forKai' : 'rejected';
+            result.outcome = final ? 'stillRejected' : 'rejected';
             result.problem = entry ? String(entry.problem || 'rejected by the review') : NO_ANSWER;
         }
     }
@@ -285,7 +285,7 @@ export const summarizeWrite = (state) => {
     const lines = [];
     const allusionLines = [];
     const accepted = [];
-    const forKai = [];
+    const stillRejected = [];
     const unwritten = [];
     for (const item of state.items) {
         const result = state.results[item.id];
@@ -303,13 +303,13 @@ export const summarizeWrite = (state) => {
                 allusionLines.push(toMoeAllusionLine(item, result.allusion));
             }
             accepted.push(row);
-        } else if (result?.outcome === 'forKai') {
-            forKai.push(row);
+        } else if (result?.outcome === 'stillRejected') {
+            stillRejected.push(row);
         } else {
             unwritten.push(row);
         }
     }
-    return { lines, allusionLines, accepted, forKai, unwritten };
+    return { lines, allusionLines, accepted, stillRejected, unwritten };
 };
 
 // What a finished blind test gives, per model: the counts, the rate, and

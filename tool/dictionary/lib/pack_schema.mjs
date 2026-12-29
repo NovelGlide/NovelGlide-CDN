@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/pack_schema.mjs
 //
-// The pack schema every language pair uses (format 3, spec 字典.md
-// 「字典包格式」): one SQLite file per shard (see pack_shards.mjs).
+// The pack schema every language pair uses (format 3): one SQLite file
+// per shard (see pack_shards.mjs).
 //
 //   meta(key, value)                       format, pair, shard, source
 //   words(id, headword)
