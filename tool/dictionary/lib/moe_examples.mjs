@@ -19,8 +19,9 @@
 const MAX_EXAMPLES = 2;
 
 const EXAMPLE_LEAD = /^(?:例)?如[：:](?=「)/u;
-// The name of a book or poem, with its author before it and its part after it.
-const BOOK_LEAD = /^[^。？！：；，「」()]{0,24}[《〈][^。：，「」]*[》〉](?:「[^」]*」句)?[^。：；「」]{0,24}[：:](?=「)/u;
+// The name of a book or poem, with its dynasty and author before it (「唐．杜甫」)
+// and its part after it. Anything longer is explanation that runs into the name.
+const BOOK_LEAD = /^(?:[^。？！：；，、「」()《〈的]{1,6}．){0,3}(?![如至又或後]|形容)(?:[^。？！：；，、「」()《〈的]{1,6}、){0,3}[^。？！：；，、「」()《〈的]{0,6}[《〈][^。：，「」]*[》〉](?:「[^」]*」句)?(?![^：]*(?:篇名|主張))[^。：；，「」]{0,24}[：:](?=「)/u;
 // What a scholar says of the quotation before it: 「漢．鄭玄．注：「…」」.
 const NOTE_LEAD = /^[^。：；「」《〈]{0,24}(?:注|箋|傳|疏|正義|集解|解詁|索隱|章句|按語|云|曰)[^。：；「」]{0,12}：(?=「)/u;
 const ORIGIN_LEAD = /^(?:[^《〈]*(?:語本|語出|語或本|語或出|典出|典源|本出|源出|出自|出於|根據)|(?:[^《〈：「」]*，)?(?:參見|參考|見|即|據|依|按))/u;
@@ -86,7 +87,9 @@ const readExampleSentence = (text) => {
         note = readLedQuotation(NOTE_LEAD, text.slice(quote.length));
         quote += note;
     }
-    return { lines: [], quotes: [quote], rest: text.slice(quote.length).replace(/^[。；]/u, '') };
+    const next = text.slice(quote.length);
+    // The sentence goes on after the quotation, so the quotation is part of it.
+    return /^[，、]/u.test(next) ? null : { lines: [], quotes: [quote], rest: next.replace(/^[。；]/u, '') };
 };
 
 // The first sentence of `text`, its end mark and the quotation marks after it
@@ -102,9 +105,16 @@ const readSentence = (text) => {
     return text;
 };
 
+const countChar = (text, char) => text.split(char).length - 1;
+
+const hasPairedMarks = (text) => ['「」', '『』'].every(([open, close]) => countChar(text, open) === countChar(text, close));
+
 // `text` without its example sentences, and those: { definition, lines, quotes }.
-// A text that is nothing else stays as it is.
+// A text that is nothing else, or lacks a quotation mark, stays as it is.
 export const splitExamples = (text) => {
+    if (!hasPairedMarks(text)) {
+        return { definition: text, lines: [], quotes: [] };
+    }
     const kept = [];
     const lines = [];
     const quotes = [];
@@ -127,19 +137,36 @@ export const splitExamples = (text) => {
 
 const listPhrases = (line) => line.split(/[、。]/u).map(toHanText).filter((phrase) => phrase !== '');
 
+// How much alike two sentences must be to count as one: the share of their
+// neighbouring character pairs they have in common.
+const ALIKE_SHARE = 0.85;
+
+const listCharacterPairs = (text) => [...text].slice(1).map((char, at) => [...text][at] + char);
+
+// 「他真是棒槌！」 and 「他真棒槌！」 are one sentence.
+const isAlike = (text, otherText) => {
+    const pairs = listCharacterPairs(text);
+    const otherPairs = listCharacterPairs(otherText);
+    const sharedCount = pairs.filter((pair) => otherPairs.includes(pair)).length;
+    return pairs.length > 0 && (2 * sharedCount) / (pairs.length + otherPairs.length) >= ALIKE_SHARE;
+};
+
 const isRepeated = (line, otherLine) => {
     const otherText = toHanText(otherLine);
     return listPhrases(line).every((phrase) => otherText.includes(phrase));
 };
 
 // The examples a sense shows: `examples`, the ones 簡編本 gives, then `lines`,
-// then `quotes`. A line another one holds the whole of is left out.
+// then `quotes`. A line another one holds the whole of is left out, and so is
+// one that is nearly the same as an earlier one.
 export const pickExamples = ({ examples, lines, quotes }) => {
     const picked = [];
     for (const line of [...examples, ...lines, ...quotes]) {
-        if (!picked.some((other) => isRepeated(line, other))) {
-            const at = picked.findIndex((other) => isRepeated(other, line));
-            picked.splice(at < 0 ? picked.length : at, at < 0 ? 0 : 1, line);
+        const at = picked.findIndex((other) => isRepeated(other, line));
+        if (at >= 0 && !picked.some((other) => isRepeated(line, other))) {
+            picked.splice(at, picked.length, line, ...picked.slice(at + 1).filter((other) => !isRepeated(other, line)));
+        } else if (!picked.some((other) => isRepeated(line, other) || isAlike(toHanText(line), toHanText(other)))) {
+            picked.push(line);
         }
     }
     return picked.slice(0, MAX_EXAMPLES);

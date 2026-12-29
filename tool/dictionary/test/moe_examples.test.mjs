@@ -65,3 +65,27 @@ test('a line another one holds the whole of is not repeated', () => {
     assert.deepEqual(pickExamples({ examples: ['他很直。'], lines: ['他很直。', '她也是。'], quotes: [] }), ['他很直。', '她也是。']);
     assert.deepEqual(pickExamples({ examples: ['折騰、折跟頭'], lines: ['折跟頭、折騰、折返'], quotes: [] }), ['折跟頭、折騰、折返']);
 });
+
+test('sentences that are nearly the same are shown once, and a line replaces every line it holds', () => {
+    assert.deepEqual(pickExamples({ examples: ['這樣一來，大家可以鬆一口氣了。'], lines: ['這樣一來，大家可鬆一口氣了。'], quotes: [] }), ['這樣一來，大家可以鬆一口氣了。']);
+    assert.deepEqual(pickExamples({ examples: ['甲乙', '丙丁'], lines: ['甲乙、丙丁'], quotes: [] }), ['甲乙、丙丁']);
+});
+
+test('an explanation that runs into the name of a book is no example', () => {
+    for (const text of [
+        '到各地兜售貨物的商人．《水滸傳》第六回：「行販都來。」也稱為「行賈」。',
+        '十分親近的人《左傳．昭公三十二年》：「我一二親昵甥舅。」也作「親暱」。',
+        '《詩經．小雅》的篇名，共八章，根據〈詩序〉：「白華，周人刺幽后也。」或以為婦人思念之詩。',
+        '意義相同。如張載的〈七哀〉詩：「漢祖想枌榆，光武思白水」為正對，皆言思念故鄉。',
+        '申明法令。《韓非子》：「明法親民。」，參見「法」條。',
+        '你死我活的戰鬥。《三國演義》第八九回：「決一死戰！」孔明不許。」',
+    ]) {
+        assert.deepEqual(splitExamples(text), { definition: text, lines: [], quotes: [] });
+    }
+});
+
+test('a poem several poets wrote and a double chapter are quotations', () => {
+    for (const quote of ['唐．韓愈、孟郊〈城南聯句〉：「鵝肪截佩璜。」', '《紅樓夢》第一七、一八回：「賈政搖頭。」']) {
+        assert.deepEqual(splitExamples(`解釋。${quote}`), { definition: '解釋。', lines: [], quotes: [quote] });
+    }
+});

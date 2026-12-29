@@ -11,7 +11,7 @@
 //
 // The words are shaped as readMoeWords's and take the same way into the 繁
 // and 简 packs, so each sense also needs its row in zh-Hant-en.tsv,
-// zh-Hant-ja.tsv and zh-Hans.tsv. Without one the build fails.
+// zh-Hant-ja.tsv and zh-Hans.tsv (test/own_senses.test.mjs checks it).
 // =============================================================================
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';

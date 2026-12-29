@@ -234,8 +234,8 @@ const findCompleteLanguages = (words, what, posRows) => {
     return complete;
 };
 
-// The 教育部 senses of the 繁 packs, and our own (own_senses.mjs) (spec 字典.md 「綜合字典」 and 「成語典的
-// 成語」): the 簡編本 words and the 成語典 idioms by headword, and each
+// The senses of the 繁 packs (spec 字典.md 「綜合字典」 and 「成語典的成語」).
+// Our own (own_senses.mjs) go with 簡編本's: the 簡編本 words and the 成語典 idioms by headword, and each
 // translated pair's rows when they cover every sense of the group (a pair
 // with gaps keeps its old source, or is not built). The two groups are
 // counted apart, so the 簡編本 words do not wait for the idioms. A 簡編本
