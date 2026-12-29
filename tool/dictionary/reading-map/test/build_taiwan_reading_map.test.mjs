@@ -235,6 +235,46 @@ describe('buildCharDefaults — CHAR_OVERRIDES applied only when override is '
         const { defaults } = gen.buildCharDefaults(csldCharEntries, new Map());
         assert.strictEqual(defaults.get('測'), 'ㄘㄜˋ');
     });
+
+    // Each row: the character, 簡編本's readings in 多音排序 order, the default.
+    for (const [char, readings, expected] of [
+        ['還', ['ㄏㄨㄢˊ', 'ㄏㄞˊ'], 'ㄏㄞˊ'],
+        ['都', ['ㄉㄨ', 'ㄉㄡ'], 'ㄉㄡ'],
+        ['給', ['ㄐㄧˇ', 'ㄍㄟˇ'], 'ㄍㄟˇ'],
+        ['沒', ['ㄇㄛˋ', 'ㄇㄟˊ'], 'ㄇㄟˊ'],
+        ['更', ['ㄍㄥ', 'ㄍㄥˋ'], 'ㄍㄥˋ'],
+        ['倒', ['ㄉㄠˇ', 'ㄉㄠˋ'], 'ㄉㄠˋ'],
+        ['曾', ['ㄗㄥ', 'ㄘㄥˊ'], 'ㄘㄥˊ'],
+        ['樂', ['ㄩㄝˋ', 'ㄌㄜˋ', 'ㄧㄠˋ'], 'ㄌㄜˋ'],
+        ['嚇', ['ㄏㄜˋ', 'ㄒㄧㄚˋ'], 'ㄒㄧㄚˋ'],
+        ['乾', ['ㄑㄧㄢˊ', 'ㄍㄢ'], 'ㄍㄢ'],
+        ['彈', ['ㄉㄢˋ', 'ㄊㄢˊ'], 'ㄊㄢˊ'],
+        ['阿', ['ㄜ', 'ㄚ'], 'ㄚ'],
+        ['兒', ['ㄦˊ', 'ㄋㄧˊ', 'ㄦ'], 'ㄦ'],
+        ['哩', ['ㄌㄧ', '˙ㄌㄧ', 'ㄌㄧˇ'], '˙ㄌㄧ'],
+        ['罷', ['ㄅㄚˋ', '˙ㄅㄚ', 'ㄆㄧˊ'], '˙ㄅㄚ'],
+        // Kept at the dictionary's first reading on purpose.
+        ['得', ['ㄉㄜˊ', 'ㄉㄟˇ', '˙ㄉㄜ'], 'ㄉㄜˊ'],
+        ['子', ['ㄗˇ', '˙ㄗ'], 'ㄗˇ'],
+        ['地', ['ㄉㄧˋ', '˙ㄉㄜ'], 'ㄉㄧˋ'],
+        ['頭', ['ㄊㄡˊ', '˙ㄊㄡ'], 'ㄊㄡˊ'],
+        ['什', ['ㄕˊ', 'ㄕㄣˊ'], 'ㄕˊ'],
+        ['呀', ['ㄧㄚ', '˙ㄧㄚ'], 'ㄧㄚ'],
+    ]) {
+        it(`${char} on its own reads ${expected}`, () => {
+            const entries = readings.map((zhuyin, i) => ({ order: i + 1, zhuyin }));
+            const { defaults, warnings } = gen.buildCharDefaults(new Map([[char, entries]]), new Map());
+            assert.strictEqual(defaults.get(char), expected);
+            assert.deepStrictEqual(warnings.filter((w) => w.startsWith(`override ${char}→`)), []);
+        });
+    }
+
+    it('an override that is not one of the char\'s 簡編本 readings is dropped with a warning', () => {
+        const { defaults, warnings } = gen.buildCharDefaults(
+            new Map([['還', [{ order: 1, zhuyin: 'ㄏㄨㄢˊ' }]]]), new Map());
+        assert.strictEqual(defaults.get('還'), 'ㄏㄨㄢˊ');
+        assert.ok(warnings.some((w) => w.startsWith('override 還→')));
+    });
 });
 
 // ── buildWordMap v2 — no pruning; idioms priority; IDIOM_OVERRIDES ─────────
@@ -256,6 +296,19 @@ describe('buildWordMap v2 — no pruning; idioms parameter; IDIOM_OVERRIDES + WO
             assert.strictEqual(wordMap.has('著裝'), true);
         }
     });
+
+    for (const [word, first, expected] of [
+        ['東西', 'ㄉㄨㄥ ㄒㄧ', 'ㄉㄨㄥ ˙ㄒㄧ'],
+        ['那裡', 'ㄋㄚˇ ㄌㄧˇ', 'ㄋㄚˋ ㄌㄧˇ'],
+        ['那些', 'ㄋㄚˇ ㄒㄧㄝ', 'ㄋㄚˋ ㄒㄧㄝ'],
+        ['那樣', 'ㄋㄚˇ ㄧㄤˋ', 'ㄋㄚˋ ㄧㄤˋ'],
+        ['那般', 'ㄋㄚˇ ㄅㄢ', 'ㄋㄚˋ ㄅㄢ'],
+    ]) {
+        it(`${word} reads ${expected}, not 簡編本's first reading`, () => {
+            const { map: wordMap } = gen.buildWordMap(new Map([[word, first]]), new Map());
+            assert.deepStrictEqual(wordMap.get(word), { benDiao: expected, readAloud: null });
+        });
+    }
 
     it('簡編本 word NOT pruned even when reading == char-default concat '
         + '(v2 no-prune contract; mutation pin: re-enabling pruning would drop '
