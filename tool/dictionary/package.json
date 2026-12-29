@@ -13,5 +13,9 @@
     "@sglkc/kuromoji": "1.1.0",
     "pinyin-pro": "3.28.1",
     "read-excel-file": "9.2.0"
+  },
+  "devDependencies": {
+    "@lazy-cjk/cns-11643": "2.0.0",
+    "opencc-data": "1.4.2"
   }
 }

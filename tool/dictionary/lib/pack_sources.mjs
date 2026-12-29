@@ -29,6 +29,17 @@ const MOE_REVISED = {
     license: MOE.license,
     url: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.pdf',
 };
+// The variant and rare characters of the 繁 packs (extra_char_words.mjs): their
+// readings, their standard characters, and what they mean.
+const CNS11643 = { id: 'cns11643', name: '全字庫 CNS11643', license: 'OGDL-Taiwan-1.0', url: 'https://data.gov.tw/license' };
+const UNIHAN = { name: 'Unihan', license: '© Unicode, Inc. · Unicode License V3', url: 'https://www.unicode.org/license.txt' };
+const OPENCC = { name: 'OpenCC', license: 'Apache-2.0', url: 'https://www.apache.org/licenses/LICENSE-2.0' };
+const KANGXI = {
+    id: 'kangxi',
+    name: '《康熙字典》',
+    license: 'Public Domain',
+    url: 'https://creativecommons.org/publicdomain/mark/1.0/',
+};
 const CC_CEDICT = { name: 'CC-CEDICT', ...CC_BY_SA_4 };
 // The Chinese edition for 简→简, the English one for the English packs.
 const WIKTIONARY = { name: 'Wiktionary', ...CC_BY_SA_4 };
@@ -53,9 +64,9 @@ const EQUIVALENT_SOURCES = new Map([
 
 const SOURCES = new Map([
     // 重編本 gives 繁→繁 its words and senses, and every 繁 pack parts of speech.
-    ['zh-Hant-zh-Hant', [MOE, MOE_REVISED]],
-    ['zh-Hant-en', [MOE, MOE_REVISED, CC_CEDICT]],
-    ['zh-Hant-ja', [MOE, MOE_REVISED]],
+    ['zh-Hant-zh-Hant', [MOE, MOE_REVISED, KANGXI, CNS11643, UNIHAN, OPENCC]],
+    ['zh-Hant-en', [MOE, MOE_REVISED, CC_CEDICT, CNS11643, UNIHAN, OPENCC, KANGXI]],
+    ['zh-Hant-ja', [MOE, MOE_REVISED, UNIHAN, OPENCC, KANGXI]],
     // Our own text (hans_senses.mjs), then what fills the words it lacks, and
     // the readings. 教育部 gives only the split into senses, no text.
     ['zh-Hans-en', [NOVELGLIDE, CC_CEDICT]],
@@ -105,7 +116,7 @@ export const findPackSources = (key, equivalentSources = []) => {
             throw new Error(`pack ${key}: no source listed for equivalents from "${id}"`);
         }
         if (!listed.includes(source)) {
-            listed.splice(listed.findLastIndex((entry) => entry.id !== undefined) + 1, 0, source);
+            listed.splice(listed.findLastIndex((entry) => entry === MOE || entry === MOE_REVISED) + 1, 0, source);
         }
     }
     return listed.map((source) => ({ ...source }));

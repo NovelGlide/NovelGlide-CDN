@@ -12,9 +12,9 @@ Third-party data
 ----------------
 
 The build tools in this repository download the following data at build time.
-Apart from the file named under the Chinese Wiktionary below, none of it is
-committed to this repository; each keeps its own licence, and the AGPL does
-not apply to it.
+Apart from the files named under the Chinese Wiktionary and under the variant
+and rare characters below, none of it is committed to this repository; each
+keeps its own licence, and the AGPL does not apply to it.
 
 * CC-CEDICT (https://cc-cedict.org) -- Chinese-English dictionary, licensed
   CC BY-SA 4.0. The dictionary packs and the zhuyin reading map built from it
@@ -47,6 +47,21 @@ not apply to it.
   build time and reproduces the readings verbatim (format conversion only,
   as allowed by the Ministry's terms of use); the downloaded files and the
   reading map built from them are not committed to this repository.
+
+* Variant and rare characters: tool/dictionary/data/extra_chars.tsv, the maps
+  and the Traditional Chinese dictionary packs built from it hold data of
+  - Unihan 15.1 (https://www.unicode.org/charts/unihan.html) -- Copyright (c)
+    1991-2023 Unicode, Inc.; readings, variants and English glosses, under the
+    Unicode License v3 (tool/dictionary/data/UNICODE-LICENSE.txt).
+  - CNS11643 (全字庫, https://www.cns11643.gov.tw/) -- readings, provided by
+    the Ministry of Digital Affairs, R.O.C. under the Open Government Data
+    License, version 1.0 (https://data.gov.tw/license), as packed in
+    @lazy-cjk/cns-11643.
+  - OpenCC (https://github.com/BYVoid/OpenCC) -- character tables, Apache-2.0,
+    as packed in opencc-data.
+  - The Kangxi Dictionary (《康熙字典》, 1716) -- public domain. The digital text
+    is that of https://github.com/7468696e6b/kangxiDictText (MIT), downloaded
+    at build time; sounds and references to other entries are left out.
 
 * pinyin-pro (https://github.com/zh-lingua/pinyin-pro) -- MIT. Used at build
   time only.

@@ -13,10 +13,8 @@
 //     sense or a list numbered 「1.」「2.」…. The text stays as 教育部 wrote it,
 //     its quotations included; only a character given as a picture becomes
 //     「□」, as in the 成語典 text.
-//   • A word another 教育部 dictionary has too is kept with its whole entry,
-//     unless both have one sense and say the same.
-//   • Every word is a supplement (`isSupplement`): a consumer shows it under
-//     the other entries of the same headword, or alone when there are none.
+//   • What another 教育部 dictionary says too is left out, and the rest goes
+//     into the entry of the same headword and reading (moe_merge.mjs).
 //   • Many characters only say 「參見「窵遠」條。」, or name several words,
 //     「參見「娉婷」、「娉娉褭褭」條。」. The pack says that in its gloss
 //     language, and a `forms` row leads to each word when no dictionary says
@@ -116,20 +114,10 @@ export const readRevisedWords = (rows) => {
 const indexByHeadword = (words) => Map.groupBy(words, (word) => word.headword);
 
 // The words a sense only points to; none when it says anything else.
-const listReferences = (sense) => {
+export const listReferences = (sense) => {
     const [, quoted = '', arrowed] = REFERENCE.exec(sense.definition) ?? [];
     return arrowed ? [arrowed] : [...quoted.matchAll(/「([^」]+)」/gu)].map((match) => match[1]);
 };
-
-// What a sense says before its first example or quotation, Chinese characters
-// only, or the words it refers to.
-const toComparedText = (sense) => listReferences(sense).join('')
-    || sense.definition.split(/如：|《/u)[0].replace(/[^\p{Script=Han}]/gu, '');
-
-// Whether `word` says no more than one of `baseWords`, the entries of the same
-// headword: one sense each, in the same words or referring to the same word.
-const isRepeated = (word, baseWords) => word.senses.length === 1 && baseWords.some((base) => (
-    base.senses.length === 1 && toComparedText(base.senses[0]) === toComparedText(word.senses[0])));
 
 // `words` in English or Japanese: the words whose every sense
 // has its row, each reference to words the pack has as 「See 窵遠.」. A
@@ -153,17 +141,15 @@ const listTranslatedWords = ({ words, baseByHeadword, glossLang, rows, posRows }
     return toMoePackWords({ words: shown, glossLang, posRows, rows: new Map([...rows, ...pointers]) });
 };
 
-// The pack words of `words` (readRevisedWords) for `glossLang`. `baseWords`
+// The pack words of `words` (separateNewSenses) for `glossLang`. `baseWords`
 // are the 簡編本 and 成語典 words (mergeIdiomWords), `rows` those of
 // revised-<glossLang>.tsv and `posRows` those of revised-en.tsv, which give
 // the part of speech.
 export const listRevisedPackWords = ({ words, baseWords, glossLang, rows = new Map(), posRows = new Map() }) => {
     const baseByHeadword = indexByHeadword(baseWords);
-    const kept = words.filter((word) => !isRepeated(word, baseByHeadword.get(word.headword) ?? []));
-    const packWords = glossLang === 'zh-Hant'
-        ? toMoePackWords({ words: kept, glossLang, posRows, rows })
-        : listTranslatedWords({ words: kept, baseByHeadword, glossLang, rows, posRows });
-    return packWords.map((word) => ({ ...word, isSupplement: true }));
+    return glossLang === 'zh-Hant'
+        ? toMoePackWords({ words, glossLang, posRows, rows })
+        : listTranslatedWords({ words, baseByHeadword, glossLang, rows, posRows });
 };
 
 // The `forms` rows of a pack: 窵 → 窵遠 for each headword of `words`
