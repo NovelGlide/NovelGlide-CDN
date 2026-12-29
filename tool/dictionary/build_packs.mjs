@@ -61,7 +61,7 @@
 //
 // SCOPE: 教育部 = 簡編本 (45k modern defined words) ∪《成語典》(idioms — 釋義 +
 // 典故說明 + 用法說明-例句; an idiom wins a 繁 surface collision) ∪《重編國語辭典
-// 修訂本》, whose entries are supplements: shown under the other two's.
+// 修訂本》, whose new senses go into the other two's entries (lib/moe_merge.mjs).
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
@@ -85,6 +85,7 @@ import { listRankedWords } from './lib/jmdict_senses.mjs';
 import { listJoinedPhrases } from './lib/joined_phrases.mjs';
 import { mergeIdiomWords, removeIdiomHeadwords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
+import { mergePackWords, separateNewSenses } from './lib/moe_merge.mjs';
 import { listReferenceForms, listRevisedPackWords, readRevisedWords } from './lib/moe_revised.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
 import {
@@ -117,7 +118,7 @@ const OUT_DIR = resolve(WORK_DIR, 'dist');
 // 2026-12: 618k words, 811k senses), so every table of theirs has a floor.
 const ENGLISH_WIKTIONARY_MIN_ROWS = { words: 500000, senses: 650000, forms: 300000, phrases: 100000 };
 const MIN_ROWS = {
-    'zh-Hant-zh-Hant': { words: 197000, forms: 800, phrases: 270000 },
+    'zh-Hant-zh-Hant': { words: 163000, senses: 245000, forms: 800, phrases: 270000 },
     'zh-Hant-en': { words: 48000 },
     'zh-Hant-ja': { words: 48000 },
     'zh-Hans-zh-Hans': { words: 70000, phrases: 180000 },
@@ -308,6 +309,7 @@ const loadJaWords = () => {
 // through moe_pack_words.mjs.
 const assemblePacks = ({ moedict, moe, idioms, revisedWords, cedict, jaWords, hansWords, hansGlosses }) => {
     const packs = new Map();
+    const revised = separateNewSenses(revisedWords, moe.words);
     const addWords = (sourceLang, glossLang, words) => {
         const key = packKey(sourceLang, glossLang);
         const pack = packs.get(key) ?? { sourceLang, glossLang, words: [] };
@@ -326,6 +328,7 @@ const assemblePacks = ({ moedict, moe, idioms, revisedWords, cedict, jaWords, ha
         posRows: moe.posRows,
         rows: complete.get(glossLang)?.rows ?? new Map(),
         allusions: complete.get(glossLang)?.allusions ?? new Map(),
+        definitions: revised.definitions,
     }));
 
     // 繁 head → its CC-CEDICT English glosses (the 繁→英 join).
@@ -378,19 +381,19 @@ const assemblePacks = ({ moedict, moe, idioms, revisedWords, cedict, jaWords, ha
         }
     }
 
-    // 重編本's words after the others, in every gloss language that has them.
+    // What 重編本 adds, in every gloss language that has it.
     const revisedPosRows = readMoeTranslationFile('revised-en');
     for (const glossLang of ['zh-Hant', 'en', 'ja']) {
         const pack = packs.get(packKey('zh-Hant', glossLang));
         const words = listRevisedPackWords({
-            words: revisedWords,
+            words: revised.words,
             baseWords: moe.words,
             glossLang,
             rows: glossLang === 'zh-Hant' ? new Map() : readMoeTranslationFile(`revised-${glossLang}`),
             posRows: revisedPosRows,
         });
-        log(`    zh-Hant-${glossLang}: ${words.length} 重編本 entries`);
-        addWords('zh-Hant', glossLang, words);
+        log(`    zh-Hant-${glossLang}: ${words.length} words with new senses from 重編本`);
+        pack.words = mergePackWords(pack.words, words);
         pack.forms = listReferenceForms({ words: revisedWords, moeWords: moe.words, packWords: pack.words });
     }
 
@@ -504,7 +507,6 @@ const main = async () => {
             packOptions: {
                 // The spellings of a Japanese word are words of their own.
                 sharesSenses: sourceLang === 'ja',
-                marksSupplements: sourceLang === 'zh-Hant',
                 // 日→英 is mostly English, which UTF-16 would make larger.
                 isCjkText: sourceLang === 'ja' && glossLang !== 'en',
             },

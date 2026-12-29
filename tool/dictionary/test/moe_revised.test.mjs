@@ -54,11 +54,10 @@ test('rows that explain nothing, or that no tap can reach, are left out', () => 
     assert.throws(() => readRevisedWords([['字詞名']]), /注音一式/);
 });
 
-test('繁→繁 has every word as a supplement, but not one 簡編本 says the same of', () => {
+test('繁→繁 has every word, with its text and parts of speech', () => {
     const words = listRevisedPackWords({ words: REVISED, baseWords: MOE, glossLang: 'zh-Hant' });
-    assert.deepEqual(words.map((word) => word.headword), ['窵', '窵遠', '鈔']);
-    assert.ok(words.every((word) => word.isSupplement));
-    assert.deepEqual(words[2].senses.map((sense) => [sense.pos, sense.definition]), [
+    assert.deepEqual(words.map((word) => word.headword), ['窵', '窵遠', '玻', '鈔', '書房']);
+    assert.deepEqual(words[3].senses.map((sense) => [sense.pos, sense.definition]), [
         ['名詞', '紙幣。'], ['動詞', '掠取。'], ['動詞', '謄寫。'],
     ]);
 });
@@ -76,7 +75,6 @@ test('繁→英 and 繁→日 have a word once every sense is written, and say w
     assert.deepEqual(reference.senses.map((sense) => sense.definition), ['See 窵遠.']);
     assert.equal(word.headword, '窵遠');
     assert.equal(word.senses[0].pos, 'verb');
-    assert.ok(word.isSupplement);
     assert.equal(listHeadwords(rows, 'ja')[0].senses[0].definition, '「窵遠」を参照。');
 });
 

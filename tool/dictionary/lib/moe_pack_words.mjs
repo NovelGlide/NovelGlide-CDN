@@ -70,8 +70,9 @@ const toReadings = (word) => [
 // The pack words of `words` (readMoeWords, mergeIdiomWords) for `glossLang`.
 // `posRows` are the zh-Hant-en rows; `rows` and `allusions` are the pack's
 // own translation rows and translated allusions, required for a gloss
-// language other than zh-Hant.
-export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = new Map() }) => {
+// language other than zh-Hant. `definitions` are the longer texts 重編本 has for
+// some senses, by key (moe_merge.mjs), used by 繁→繁 alone.
+export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = new Map(), definitions = new Map() }) => {
     const isOwnLanguage = glossLang === 'zh-Hant';
     return words.map((word) => ({
         headword: word.headword,
@@ -81,7 +82,9 @@ export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = ne
             if (isOwnLanguage) {
                 return {
                     pos,
-                    definition: toDefinitionWithAllusion(glossLang, sense.definition, sense.allusion),
+                    definition: toDefinitionWithAllusion(
+                        glossLang, definitions.get(sense.key) ?? sense.definition, sense.allusion,
+                    ),
                     examples: sense.examples,
                     key: sense.key,
                 };

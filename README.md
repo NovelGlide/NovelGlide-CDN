@@ -106,8 +106,9 @@ The 繁 packs also hold 教育部《重編國語辭典修訂本》 (`lib/moe_rev
 old words and senses 簡編本 leaves out. 繁→繁 has its text as it is. 繁→英 and
 繁→日 have a word once all its senses are written, in
 `tool/dictionary/data/translations/revised-en.tsv` and `revised-ja.tsv`, in the
-format of `zh-Hant-en.tsv`. Its entries are marked `is_supplement`: a reader
-shows them under the other entries of the same word.
+format of `zh-Hant-en.tsv`. The senses of 重編本 go into the word's own entry, by
+part of speech, and a meaning the other sources word alike is kept once
+(`lib/moe_merge.mjs`).
 
 A tap finds the words the reader page splits the text into, which are often
 shorter than a headword: 薦 and 頭 for 薦頭, 気, に and なる for 気になる. So the
