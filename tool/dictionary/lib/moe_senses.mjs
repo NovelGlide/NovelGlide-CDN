@@ -174,8 +174,7 @@ export const findRevisedPos = (index, headword, zhuyin, definition) => {
 };
 
 // The readings of our own dictionary where they differ from 教育部's, the same as
-// the reader page's (WORD_OVERRIDES of build_taiwan_reading_map.mjs; Kai
-// 2026-12-29).
+// the reader page's (WORD_OVERRIDES of build_taiwan_reading_map.mjs).
 const OWN_READINGS = new Map([
     ['記得', { zhuyin: 'ㄐㄧˋ ㄉㄜˊ', pinyin: 'jì dé' }],
 ]);
