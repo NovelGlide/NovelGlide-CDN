@@ -65,6 +65,9 @@
 // 典故說明 + 用法說明-例句; an idiom wins a 繁 surface collision) ∪《重編國語辭典
 // 修訂本》, whose new senses go into the other two's entries (lib/moe_merge.mjs).
 //
+// The same run generates the reading maps of the reader page and writes them as
+// two reading files with a manifest of their own (lib/reading_files.mjs).
+//
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -102,11 +105,14 @@ import {
 } from './lib/sources.mjs';
 import { buildPackShards } from './lib/pack_shards.mjs';
 import { findPackSources } from './lib/pack_sources.mjs';
+import { writeReadingFiles } from './lib/reading_files.mjs';
+import { generateReadingMaps } from './lib/reading_maps.mjs';
 import { buildJapaneseTokenizerAsync, splitChineseWord, splitJapaneseWord } from './lib/word_splitters.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const WORK_DIR = resolve(SCRIPT_DIR, '../../.build/dictionary');
 const OUT_DIR = resolve(WORK_DIR, 'dist');
+const READING_MAP_DIR = resolve(WORK_DIR, 'reading_map');
 
 // Floor row counts — a pack far below signals a parse/join regression (empty or
 // half-built pack) and fails the build closed rather than shipping a stub.
@@ -443,7 +449,7 @@ const assemblePacks = ({
 const loadWordSplittersAsync = async () => {
     const tokenizer = await buildJapaneseTokenizerAsync();
     const splitChinese = (sourceLang) => {
-        const readingMapWords = loadReadingMapWords(sourceLang);
+        const readingMapWords = loadReadingMapWords(READING_MAP_DIR, sourceLang);
         return (word) => splitChineseWord(readingMapWords, word);
     };
     return new Map([
@@ -498,6 +504,9 @@ const main = async () => {
     log('--- Chinese Wiktionary (简→简 words we have no row for, committed file)');
     const hansGlosses = readHansGlosses();
     log(`    ${hansGlosses.length} senses`);
+
+    log('--- Reading maps of the reader page');
+    generateReadingMaps(READING_MAP_DIR);
 
     log('--- Word splitting of the reader page');
     const wordSplitters = await loadWordSplittersAsync();
@@ -554,6 +563,9 @@ const main = async () => {
 
     const catalog = { version: 1, generation: 1, items: manifest };
     writeFileSync(resolve(OUT_DIR, 'manifest.json'), `${JSON.stringify(catalog, null, 2)}\n`);
+    for (const { notation, sizeBytes } of writeReadingFiles({ mapDir: READING_MAP_DIR, outDir: OUT_DIR })) {
+        log(`    reading file ${notation}: ${sizeBytes} bytes`);
+    }
     log(`=== Done: ${manifest.length} shards → ${OUT_DIR}`);
 };
 

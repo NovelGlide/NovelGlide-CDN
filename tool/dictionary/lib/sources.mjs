@@ -56,17 +56,9 @@ const JMDICT_XML = resolve(WORK_DIR, 'jmdict/JMdict_e');
 const JA_FREQUENCY_URL = 'https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/ja/ja_full.txt';
 const JA_FREQUENCY_TXT = resolve(WORK_DIR, 'frequency_words/ja_full.txt');
 
-// The reading maps the reader page splits Chinese text by, from the release of
-// NovelGlide-Renderer the app ships. joined_phrases.mjs needs the page's own
-// copies, not freshly generated ones: a word split another way than a tap finds
-// it is never matched. Pinned to a commit and checked by SHA-256; pin again when
-// the page's maps change.
-const READING_MAP_COMMIT = '14600fe3f3223815c427d3a168fe6cbe26f1924a';
-const READING_MAP_URL = `https://raw.githubusercontent.com/NovelGlide/NovelGlide-Renderer/${READING_MAP_COMMIT}/data/reading-map`;
-const READING_MAPS = Object.freeze({
-    'zh-Hant': { file: 'taiwan_reading_map.txt', sha256: 'ec7209f58f50016784e32acfe13c1afd418be0b0ece8ceb4950e704f0fa4841c' },
-    'zh-Hans': { file: 'zhuyin_reading_map.txt', sha256: 'dbdcbf1200f50c1b58cb4b8ef62e097ed7d81b6f108b49e78b9ac0a8e694781e' },
-});
+// The reading map that splits the text of each Chinese source language on the
+// reader page.
+const READING_MAP_FILES = Object.freeze({ 'zh-Hant': 'taiwan_reading_map.txt', 'zh-Hans': 'zhuyin_reading_map.txt' });
 
 // 《康熙字典》 as text, one entry per line (the text itself is public domain).
 // Pinned to a commit and checked by SHA-256.
@@ -381,12 +373,11 @@ export const loadJaFrequency = () => {
     return parseFrequencyList(readFileSync(JA_FREQUENCY_TXT, 'utf8'));
 };
 
-// The words of the reader page's reading map for `sourceLang`.
-export const loadReadingMapWords = (sourceLang) => {
-    const { file, sha256 } = READING_MAPS[sourceLang];
-    const path = resolve(WORK_DIR, 'reading_map', READING_MAP_COMMIT.slice(0, 12), file);
-    return parseReadingMapWords(readPinnedText(`${READING_MAP_URL}/${file}`, path, sha256));
-};
+// The words of the reader page's reading map for `sourceLang`, from the maps in
+// `mapDir` (reading_maps.mjs).
+export const loadReadingMapWords = (mapDir, sourceLang) => parseReadingMapWords(
+    readFileSync(resolve(mapDir, READING_MAP_FILES[sourceLang]), 'utf8'),
+);
 
 // character → its senses in 《康熙字典》.
 export const loadKangxi = () => parseKangxi(readPinnedText(KANGXI_URL, KANGXI_TXT, KANGXI_SHA256));

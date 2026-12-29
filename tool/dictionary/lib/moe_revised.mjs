@@ -25,7 +25,7 @@
 import { isAllHan } from '../reading-map/build_taiwan_reading_map.mjs';
 import { replacePictures } from './moe_idioms.mjs';
 import { toMoePackWords } from './moe_pack_words.mjs';
-import { MOE_PARTS_OF_SPEECH, toMoeSenseKey } from './moe_senses.mjs';
+import { MOE_PARTS_OF_SPEECH, toMoeSenseKey, toOwnReading } from './moe_senses.mjs';
 
 // The longest word a consumer looks up, as in the reading map.
 const MAX_WORD_CHARS = 8;
@@ -105,7 +105,7 @@ export const readRevisedWords = (rows) => {
                 examples: [],
             }));
         if (senses.length > 0) {
-            words.push({ headword, zhuyin, pinyin: cleanLine(String(row[iPinyin] ?? '')), senses });
+            words.push(toOwnReading({ headword, zhuyin, pinyin: cleanLine(String(row[iPinyin] ?? '')), senses }));
         }
     }
     return words;

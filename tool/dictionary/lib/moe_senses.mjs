@@ -173,6 +173,16 @@ export const findRevisedPos = (index, headword, zhuyin, definition) => {
     return best.share >= MIN_OVERLAP ? best.type : '';
 };
 
+// The readings of our own dictionary where they differ from 教育部's, the same as
+// the reader page's (WORD_OVERRIDES of build_taiwan_reading_map.mjs; Kai
+// 2026-12-29).
+const OWN_READINGS = new Map([
+    ['記得', { zhuyin: 'ㄐㄧˋ ㄉㄜˊ', pinyin: 'jì dé' }],
+]);
+
+// `word` with our own reading, when it has one.
+export const toOwnReading = (word) => ({ ...word, ...OWN_READINGS.get(word.headword) });
+
 // The 簡編本 words with their senses: [{ headword, zhuyin, pinyin, senses:
 // [{ key, pos, definition, examples }] }], in the 簡編本's order. Columns are
 // found by name, so a renamed column fails loudly.
@@ -202,7 +212,7 @@ export const readMoeWords = (rows, posIndex) => {
             ...sense,
         }));
         if (senses.length > 0) {
-            words.push({ headword, zhuyin, pinyin: squashSpaces(String(row[iPinyin] ?? '')), senses });
+            words.push(toOwnReading({ headword, zhuyin, pinyin: squashSpaces(String(row[iPinyin] ?? '')), senses }));
         }
     }
     return words;

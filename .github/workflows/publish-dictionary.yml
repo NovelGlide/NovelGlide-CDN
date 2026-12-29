@@ -5,19 +5,23 @@ name: Publish dictionary packs
 # deploy-dictionary-worker.yml) can read. The app downloads
 #   https://<the Worker's workers.dev address>/manifest.json
 #   https://<the Worker's workers.dev address>/<pair>.<sha>.db
+#   https://<the Worker's workers.dev address>/reading-manifest.json
+#   https://<the Worker's workers.dev address>/<notation>.<sha>.gz
 # (the same keys as in the bucket)
 # and the Worker answers only a request that passes Firebase App Check. The
-# manifest is not signed: App Check, HTTPS and the private bucket decide who
-# gets the packs, and each pack's sha256 in the manifest catches a broken
+# manifests are not signed: App Check, HTTPS and the private bucket decide who
+# gets the files, and each file's sha256 in its manifest catches a broken
 # download.
 #
 # The packs on the public CDN under dictionaries/ are frozen for app versions
 # that read them there; this workflow never touches that bucket.
 #
 # Content-addressed and immutable: a rebuilt pack has a new sha, so a new file
-# name, and a pack is never overwritten, only added. The manifest is uploaded
-# LAST, so it never points at a pack not yet in the bucket. A prune step then
-# removes the packs neither the new nor the previous manifest names
+# name, and a pack is never overwritten, only added. The same holds for the
+# reading files of the reader page (tool/dictionary/lib/reading_files.mjs), which
+# have a manifest of their own. The manifests are uploaded LAST, so they never
+# point at a file not yet in the bucket. A prune step then removes the files
+# neither the new nor the previous manifest names
 # (tool/cdn/prune-orphans.sh), so the bucket keeps about two generations.
 #
 # The Worker keeps nothing in Cloudflare's cache, so nothing is purged.
@@ -86,7 +90,7 @@ jobs:
 
       - name: Show manifest + dist contents
         run: |
-          cat "$DIST/manifest.json"; echo
+          cat "$DIST/manifest.json" "$DIST/reading-manifest.json"; echo
           ls -la "$DIST"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -116,25 +120,27 @@ jobs:
           name: dictionary
           path: ${{ env.DIST }}
 
-      # Keep the published manifest from before this run, so the prune step
-      # keeps the previous generation's packs for a client still holding it.
+      # Keep the published manifests from before this run, so the prune step
+      # keeps the previous generation's files for a client still holding them.
       # Absent on the first publish.
-      - name: Capture the live manifest
+      - name: Capture the live manifests
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
           R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
         run: |
-          aws s3 cp "s3://$R2_BUCKET/manifest.json" dict-old-manifest.json \
-            --endpoint-url "$R2_ENDPOINT" --no-progress \
-            || echo "No published manifest yet (first publish): nothing to keep."
+          for manifest in manifest.json reading-manifest.json; do
+            aws s3 cp "s3://$R2_BUCKET/$manifest" "old-$manifest" \
+              --endpoint-url "$R2_ENDPOINT" --no-progress \
+              || echo "No published $manifest yet (first publish): nothing to keep."
+          done
 
-      # Packs FIRST, manifest LAST. `sync --size-only` skips packs already in
+      # Files FIRST, manifests LAST. `sync --size-only` skips files already in
       # the bucket (same name, same bytes) and never deletes. The Worker sets
       # each response's type and cache lifetime from the path, so the objects
       # need no metadata.
-      - name: Upload packs
+      - name: Upload packs and reading files
         if: ${{ !inputs.dry_run }}
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
@@ -144,9 +150,9 @@ jobs:
         run: |
           aws s3 sync "$DIST/" "s3://$R2_BUCKET/" \
             --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
-            --exclude "*" --include "*.db"
+            --exclude "*" --include "*.db" --include "*.gz"
 
-      - name: Upload manifest (last)
+      - name: Upload manifests (last)
         if: ${{ !inputs.dry_run }}
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
@@ -154,12 +160,14 @@ jobs:
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
           R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
         run: |
-          aws s3 cp "$DIST/manifest.json" "s3://$R2_BUCKET/manifest.json" \
-            --endpoint-url "$R2_ENDPOINT" --no-progress
+          for manifest in manifest.json reading-manifest.json; do
+            aws s3 cp "$DIST/$manifest" "s3://$R2_BUCKET/$manifest" \
+              --endpoint-url "$R2_ENDPOINT" --no-progress
+          done
 
       # A prune failure leaves orphans for the next run and never fails a good
       # publish. In a dry run it only lists what it would delete.
-      - name: Prune packs no manifest names (keep current + previous generation)
+      - name: Prune files no manifest names (keep current + previous generation)
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.DICTIONARY_R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.DICTIONARY_R2_SECRET_ACCESS_KEY }}
@@ -167,10 +175,14 @@ jobs:
           R2_BUCKET: ${{ secrets.DICTIONARY_BUCKET }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          flags=(dictionary --keep "$DIST/manifest.json" --keep dict-old-manifest.json)
-          [ "$DRY_RUN" = "true" ] || flags+=(--commit)
-          tool/cdn/prune-orphans.sh "${flags[@]}" \
-            || echo "::warning::dictionary prune failed: orphans remain until the next publish"
+          commit=()
+          [ "$DRY_RUN" = "true" ] || commit=(--commit)
+          prune() { # <namespace> <manifest>
+            tool/cdn/prune-orphans.sh "$1" --keep "$DIST/$2" --keep "old-$2" "${commit[@]}" \
+              || echo "::warning::$1 prune failed: orphans remain until the next publish"
+          }
+          prune dictionary manifest.json
+          prune reading reading-manifest.json
 
       - name: Dry-run summary
         if: ${{ inputs.dry_run }}
