@@ -9075,6 +9075,7 @@ headword	reading	key	definition	example	traditional	source	status
 打知名度	da3 zhi1 ming2 du4	40681ffc66af	通过广告、媒体等做宣传，让公众知道自己或产品。	新品牌靠赞助比赛打知名度。	打知名度	model:claude-sonnet-5-6	draft
 打制	da3 zhi4	4955b42ce5b4	通过敲打制作器物，多指金属器具。	老银匠正在打制一只手镯。	打製	model:claude-sonnet-5-6	draft
 打折	da3 zhe2	1eccf77da016	按低于原价的价格出售商品。	这家店的衣服全场打折。	打折	model:claude-sonnet-5-6	draft
+打折	da3 she2	1132b1a3530b	用力击打，使东西断开。	他一拳把木板打折了。	打折	model:claude-opus-5-6	draft
 打折扣	da3 zhe2 kou4	979a5e144413	降低商品价格出售。	老顾客买东西可以打折扣。	打折扣	model:claude-sonnet-5-6	draft
 打折扣	da3 zhe2 kou4	df7113edc149	比喻做事达不到承诺或规定的要求。	答应的事可不能打折扣。	打折扣	model:claude-sonnet-5-6	draft
 打招呼	da3 zhao1 hu5	a91093fe75df	用言语或挥手、点头等向人问好。	邻居笑着向我打招呼。	打招呼	model:claude-sonnet-5-6	draft
