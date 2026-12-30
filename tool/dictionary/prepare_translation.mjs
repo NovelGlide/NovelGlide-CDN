@@ -42,6 +42,7 @@ import { loadCedict, loadIdioms, loadJmdict, loadMoedict } from './lib/sources.m
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { mergeIdiomWords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
+import { readOwnWords } from './lib/own_senses.mjs';
 import {
     isMoePair, MOE_POS_PAIR, MOE_TRANSLATION_PAIRS, readMoeTranslationFile,
 } from './lib/moe_translations.mjs';
@@ -98,7 +99,7 @@ const prepareMoeAsync = async (pair, mode, count) => {
         ? buildMoeBlindTestItems({ words, cedictByTrad, count })
         : buildMoeItems({
             pair, cedictByTrad, count,
-            words: mergeIdiomWords(words, toIdiomWords((await loadIdioms()).idioms)),
+            words: mergeIdiomWords([...words, ...readOwnWords()], toIdiomWords((await loadIdioms()).idioms)),
             ownRows: readMoeTranslationFile(pair),
             posRows: readMoeTranslationFile(MOE_POS_PAIR),
         });

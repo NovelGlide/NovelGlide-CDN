@@ -39,6 +39,7 @@ import { buildHansItems } from './lib/hans_worklist.mjs';
 import { mergeIdiomWords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { listMoeSegments, normalizeMoeSegments } from './lib/moe_overlap.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
+import { readOwnWords } from './lib/own_senses.mjs';
 import {
     MOE_ALLUSION_HEADER, MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toMoeAllusionLine,
 } from './lib/moe_translations.mjs';
@@ -93,7 +94,8 @@ const prepareAsync = async () => {
     const csldRows = await readCsldRows();
     const revised = readRevisedJson();
     const words = mergeIdiomWords(
-        readMoeWords(csldRows, buildRevisedPosIndex(revised)), toIdiomWords((await loadIdioms()).idioms),
+        [...readMoeWords(csldRows, buildRevisedPosIndex(revised)), ...readOwnWords()],
+        toIdiomWords((await loadIdioms()).idioms),
     );
     const readingsBySimp = indexCedictReadings(cedict);
     const items = buildHansItems({

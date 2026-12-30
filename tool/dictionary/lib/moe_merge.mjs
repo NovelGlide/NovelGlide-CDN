@@ -13,8 +13,9 @@
 //     otherwise comes last with none.
 //   • A meaning both sources word alike is one sense. It is alike when one text
 //     begins with the whole of the other, or when they differ only in their
-//     examples and quotations. Another name (「也作「覆姓」」) is no example. The longer text is kept as it is written; no
-//     text is put together from two.
+//     examples and quotations. Another name (「也作「覆姓」」) is no
+//     example. The longer text is kept as it is written; no text is put together
+//     from two. The packs take its examples out later (moe_examples.mjs).
 // =============================================================================
 import { listReferences } from './moe_revised.mjs';
 

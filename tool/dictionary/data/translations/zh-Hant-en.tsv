@@ -7575,6 +7575,7 @@ headword	reading	pos	key	translation	definition	source	status
 口不擇言	ㄎㄡˇ ㄅㄨˋ ㄗㄜˊ ㄧㄢˊ	形	1ecbee715e6e	blurting things out、speaking without thinking	Saying whatever comes into your head without stopping to think, often something you later regret.	model:claude-opus-5-5	draft
 飄忽	ㄆㄧㄠ ㄏㄨ	形	1ecc0c545fe8	elusive、unpredictable、fleeting	Shifting so much that you can never be sure where it is or what it will do next.	model:claude-opus-5-5	draft
 打折	ㄉㄚˇ ㄓㄜˊ	動	1eccf77da016	to give a discount、to mark down、to discount	To sell goods for less than the usual price.	model:claude-opus-5-5	draft
+打折	ㄉㄚˇ ㄕㄜˊ	動	1132b1a3530b	to break、to snap	To hit something so hard that it breaks in two.	model:claude-opus-5-6	draft
 突變	ㄊㄨˊ ㄅㄧㄢˋ	名	1ecd1364a61c	mutation	In biology, a sudden change in the genes of a living thing that can change its form or how its body works.	model:claude-opus-5-5	draft
 但書	ㄉㄢˋ ㄕㄨ	名	1ecd80569364	proviso、qualifying clause、condition	A part of a law or agreement that adds an exception or condition to what has just been stated.	model:claude-opus-5-5	draft
 炒地皮	ㄔㄠˇ ㄉㄧˋ ㄆㄧˊ	動	1ecfe5ac6b36	to speculate in land、to flip land	To buy up land cheaply and sell it at a much higher price to make a quick profit.	model:claude-opus-5-5	draft

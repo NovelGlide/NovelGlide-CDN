@@ -7585,6 +7585,7 @@ headword	reading	pos	key	translation	definition	source	status
 搦	ㄋㄨㄛˋ	動	1ec9ef010ebc	握る、執る、持つ	手でしっかり持つ。	model:claude-opus-5-5	draft
 口不擇言	ㄎㄡˇ ㄅㄨˋ ㄗㄜˊ ㄧㄢˊ	形	1ecbee715e6e	言葉を選ばない、不用意な	よく考えず、思いついたことをそのまま口にするさま。	model:claude-opus-5-5	draft
 打折	ㄉㄚˇ ㄓㄜˊ	動	1eccf77da016	値引きする、割引する、安売りする	商品を定価より安くして売る。	model:claude-opus-5-5	draft
+打折	ㄉㄚˇ ㄕㄜˊ	動	1132b1a3530b	叩き折る、打ち折る	強く打って、物を折る。	model:claude-opus-5-6	draft
 突變	ㄊㄨˊ ㄅㄧㄢˋ	名	1ecd1364a61c	突然変異、変異	遺伝子や染色体が変化して、親にない形や性質が子に急に現れること。	model:claude-opus-5-5	draft
 但書	ㄉㄢˋ ㄕㄨ	名	1ecd80569364	但し書き、付帯条件	法律の条文で、「ただし」で始めて例外や条件を述べる部分。また、契約などに付ける条件。	model:claude-opus-5-5	draft
 炒地皮	ㄔㄠˇ ㄉㄧˋ ㄆㄧˊ	動	1ecfe5ac6b36	土地転がしをする、土地投機をする	土地を安く買い集め、高値で売って大もうけをねらう。	model:claude-opus-5-5	draft

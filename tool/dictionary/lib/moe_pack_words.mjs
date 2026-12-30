@@ -1,11 +1,11 @@
 // =============================================================================
 // tool/dictionary/lib/moe_pack_words.mjs
 //
-// The words of the 繁 packs built on the 教育部 senses (spec 字典.md
-// 「綜合字典」): 繁→繁, 繁→英 and 繁→日 show the same senses of each
+// The words of the 繁 packs built on the 教育部 senses: 繁→繁, 繁→英 and 繁→日 show the same senses of each
 // 簡編本 word, in its order, with the same part of speech and examples.
 //
-//   • 繁→繁: the 教育部 definition.
+//   • 繁→繁: the 教育部 definition, its examples and quotations taken out
+//     (moe_examples.mjs). They join the examples in every gloss language.
 //   • 繁→英, 繁→日: each sense's equivalents and its translated definition
 //     from data/translations/<pair>.tsv (moe_translations.mjs). The examples
 //     stay in Chinese.
@@ -17,6 +17,7 @@
 //   • A translated pack is built only when every sense has its row (see
 //     findMissingSenses): a pack with gaps would show fewer senses than 繁→繁.
 // =============================================================================
+import { pickExamples, splitExamples } from './moe_examples.mjs';
 import { toToneMarkedPinyin } from './pinyin_tone_marks.mjs';
 
 // What heads the allusion paragraph, by gloss language.
@@ -71,7 +72,7 @@ const toReadings = (word) => [
 // `posRows` are the zh-Hant-en rows; `rows` and `allusions` are the pack's
 // own translation rows and translated allusions, required for a gloss
 // language other than zh-Hant. `definitions` are the longer texts 重編本 has for
-// some senses, by key (moe_merge.mjs), used by 繁→繁 alone.
+// some senses, by key (moe_merge.mjs).
 export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = new Map(), definitions = new Map() }) => {
     const isOwnLanguage = glossLang === 'zh-Hant';
     return words.map((word) => ({
@@ -79,13 +80,13 @@ export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = ne
         readings: toReadings(word),
         senses: word.senses.map((sense) => {
             const pos = toPosLabel(glossLang, posRows.get(sense.key)?.pos ?? sense.pos);
+            const { definition, lines, quotes } = splitExamples(definitions.get(sense.key) ?? sense.definition);
+            const examples = pickExamples({ examples: sense.examples, lines, quotes });
             if (isOwnLanguage) {
                 return {
                     pos,
-                    definition: toDefinitionWithAllusion(
-                        glossLang, definitions.get(sense.key) ?? sense.definition, sense.allusion,
-                    ),
-                    examples: sense.examples,
+                    definition: toDefinitionWithAllusion(glossLang, definition, sense.allusion),
+                    examples,
                     key: sense.key,
                 };
             }
@@ -100,7 +101,7 @@ export const toMoePackWords = ({ words, glossLang, posRows, rows, allusions = ne
             return {
                 pos,
                 definition: toDefinitionWithAllusion(glossLang, row.definition, allusion),
-                examples: sense.examples,
+                examples,
                 key: sense.key,
                 translation: row.equivalents,
             };

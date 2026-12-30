@@ -93,6 +93,7 @@ import { findMissingSenses, toMoePackWords } from './lib/moe_pack_words.mjs';
 import { mergePackWords, separateNewSenses } from './lib/moe_merge.mjs';
 import { listReferenceForms, listRevisedPackWords, readRevisedWords } from './lib/moe_revised.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
+import { readOwnWords } from './lib/own_senses.mjs';
 import {
     MOE_POS_PAIR, readMoeAllusionFile, readMoeTranslationFile, toWrittenRows,
 } from './lib/moe_translations.mjs';
@@ -233,15 +234,18 @@ const findCompleteLanguages = (words, what, posRows) => {
     return complete;
 };
 
-// The 教育部 senses of the 繁 packs (spec 字典.md 「綜合字典」 and 「成語典的
-// 成語」): the 簡編本 words and the 成語典 idioms by headword, and each
+// The senses of the 繁 packs.
+// Our own (own_senses.mjs) go with 簡編本's: the 簡編本 words and the 成語典 idioms by headword, and each
 // translated pair's rows when they cover every sense of the group (a pair
 // with gaps keeps its old source, or is not built). The two groups are
 // counted apart, so the 簡編本 words do not wait for the idioms. A 簡編本
 // word that is also an idiom is left out of the count: the idiom replaces it
 // in every pack, so its 簡編本 senses have no rows.
 const loadMoeSenses = async (idioms) => {
-    const words = readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson()));
+    const words = [
+        ...readMoeWords(await readCsldRows(), buildRevisedPosIndex(readRevisedJson())),
+        ...readOwnWords(),
+    ];
     const idiomWords = toIdiomWords(idioms);
     const posRows = readMoeTranslationFile(MOE_POS_PAIR);
     return {
@@ -348,7 +352,7 @@ const assemblePacks = ({
 
     // 繁-source packs — universe = 教育部 簡編本 ∪《成語典》(idioms win a surface
     // collision); reading from 教育部.
-    const tradSurfaces = new Set([...moedict.bySurface.keys(), ...idioms.keys()]);
+    const tradSurfaces = new Set([...moedict.bySurface.keys(), ...idioms.keys(), ...moe.byHeadword.keys()]);
     for (const surface of tradSurfaces) {
         const enGloss = mergeGlosses((cedictByTrad.get(surface) ?? []).map((e) => e.glosses));
         const idiom = idioms.get(surface);
@@ -376,7 +380,7 @@ const assemblePacks = ({
         for (const glossLang of moeWords.length > 0 ? moe.complete.keys() : []) {
             addMoe(glossLang, moeWords);
         }
-        for (const { zhuyin, pinyin, gloss } of moedict.bySurface.get(surface)) {
+        for (const { zhuyin, pinyin, gloss } of moedict.bySurface.get(surface) ?? []) {
             if (moeWords.length === 0) {
                 add('zh-Hant', 'zh-Hant', { surface, readingZhuyin: zhuyin, readingPinyin: pinyin, glosses: gloss });
             }
