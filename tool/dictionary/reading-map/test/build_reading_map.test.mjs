@@ -6,7 +6,7 @@ import { buildCharDefaults, buildWordReadings, parseCedict } from '../build_read
 // pinyin-pro's reading of each character by itself.
 const NAMES = {
     前: 'qian2', 面: 'mian4', 的: 'de5', 了: 'liao3', 解: 'jie3', 新: 'xin1', 市: 'shi4', 長: 'zhang3', 长: 'chang2',
-    當: 'dang1', 当: 'dang1', 年: 'nian2', 銀: 'yin2', 银: 'yin2', 行: 'xing2', 家: 'jia1', 服: 'fu2', 士: 'shi4', 好: 'hao3',
+    當: 'dang1', 当: 'dang1', 年: 'nian2', 銀: 'yin2', 银: 'yin2', 行: 'xing2', 家: 'jia1', 服: 'fu2', 士: 'shi4', 好: 'hao3', 許: 'xu1', 许: 'xu3',
 };
 const LINES = [
     '前面 前面 [qian2 mian4] /ahead/',
@@ -24,6 +24,9 @@ const LINES = [
     '銀行家 银行家 [yin2 hang2 jia1] /banker/',
     '好了面 好了面 [hao3 liao3 mian4] /read otherwise than its characters/',
     'AA制 AA制 [A A zhi4] /to split the bill/',
+    '好了面家 好了面家 [hao3 liao3 mian4 jia1] /read as its first three characters/',
+    '許 许 [Xu3] /surname Xu/',
+    '許 许 [xu3] /to allow/',
     '# a comment',
 ];
 const build = (lines) => {
@@ -35,6 +38,10 @@ const build = (lines) => {
 test('a character has the reading of running text, not that of its name', () => {
     assert.equal(build(LINES).charDefaults.get('了'), 'le5');
     assert.equal(build(LINES).charDefaults.get('前'), 'qian2');
+});
+
+test('a character never gets a reading CC-CEDICT does not list for it', () => {
+    assert.equal(build(LINES).charDefaults.get('許'), 'xu3');
 });
 
 test('a word of two characters stays also where the characters read it right', () => {
@@ -64,6 +71,7 @@ test('a longer word stays only where the shorter ones read it wrong', () => {
     const { words } = build(LINES);
     assert.equal(words.has('銀行家'), false);
     assert.equal(words.get('好了面'), 'hao3 liao3 mian4');
+    assert.equal(words.has('好了面家'), false);
 });
 
 test('a pinned reading CC-CEDICT no longer lists fails the build', () => {

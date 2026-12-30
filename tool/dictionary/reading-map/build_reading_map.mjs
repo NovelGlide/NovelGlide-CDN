@@ -3,8 +3,8 @@
 // tool/dictionary/reading-map/build_reading_map.mjs
 //
 // Generates the traditional-native Chinese reading map (zhuyin_reading_map.txt)
-// — the data behind a consumer's "zhuyin-pro" reading engine. Run ON DEMAND
-// (not in the dictionary pack build).
+// — the data behind a consumer's pinyin reading engine. The dictionary pack build
+// runs it (lib/reading_maps.mjs); it also runs by itself.
 //
 // USAGE: node tool/dictionary/reading-map/build_reading_map.mjs [--out <dir>]
 // The map is written to <dir>, default: next to this script. Run `npm ci` in
@@ -70,6 +70,8 @@ export const CHAR_OVERRIDES = {
     干: 'gan4', 缝: 'feng2', 哄: 'hong1', 载: 'zai4', 丧: 'sang1', 豁: 'huo4', 挣: 'zheng1', 咽: 'yan1', 铺: 'pu1',
     曲: 'qu1', 闷: 'men4', 钻: 'zuan1', 咳: 'ke2', 撇: 'pie1', 劃: 'hua4', 划: 'hua2', 暈: 'yun1', 嘩: 'hua1',
     哗: 'hua1', 翹: 'qiao4', 瞭: 'liao3', 禪: 'chan2', 罷: 'ba5', 祇: 'zhi3', 镐: 'gao3', 於: 'yu2',
+    嗎: 'ma5', 車: 'che1', 嚇: 'xia4', 搶: 'qiang3', 間: 'jian1', 麼: 'me5', 麽: 'me5', 倆: 'lia3', 麗: 'li4',
+    徵: 'zheng1', 繫: 'ji4', 啦: 'la5', 哩: 'li5', 夹: 'jia1', 粘: 'zhan1', 輾: 'zhan3', 靚: 'liang4', 嘍: 'lou5', 剋: 'ke4',
 };
 
 // CC-CEDICT gives these words several readings, or one that only fits another
@@ -93,14 +95,15 @@ export const WORD_OVERRIDES = {
     罷了: 'ba4 le5', 大汗: 'da4 han4', 拉手: 'la1 shou3', 摩挲: 'mo2 suo1', 老公: 'lao3 gong1', 不差: 'bu4 cha4',
     兩相: 'liang3 xiang1', 居處: 'ju1 chu4', 挑嘴: 'tiao1 zui3', 教會: 'jiao4 hui4', 發包: 'fa1 bao1', 粒子: 'li4 zi3',
     纖手: 'xian1 shou3', 迫降: 'po4 jiang4', 顫聲: 'chan4 sheng1', 年下: 'nian2 xia4',
+    大都: 'da4 dou1', 禁用: 'jin4 yong4', 外傳: 'wai4 chuan2', 朝陽: 'zhao1 yang2', 標識: 'biao1 shi2',
+    長毛: 'chang2 mao2', 咱家: 'zan2 jia1', 呱呱: 'gua1 gua1', 嘩啦: 'hua1 la1',
 };
 
 // Words left out, because in running text these characters are nearly always
 // something else side by side: 這一面的 is 「面」 and 「的」, not a taxi, 走到了 is
-// 「到」 and 「了」, not "at last". Curated from where the words turn up in 62,000
-// example sentences and four public-domain books. In both scripts.
+// 「到」 and 「了」, not "at last". In both scripts.
 export const CHANCE_WORDS = new Set(`
-小女 到了 得直 大碼 大码 過得 过得 中的 人相 何為 何为 明了 的哥 的士 的姐 的款 的當 的当 引著
+都會 都会 正著 正着 地推 地接 地核 地積 地积 地調 地调 端的 把頭 把头 上相 性地 小女 到了 得直 大碼 大码 過得 过得 中的 人相 何為 何为 明了 的哥 的士 的姐 的款 的當 的当 引著
 引着 找著 找着 倒把 倒替 倒弄 把兒 把儿 著數 着数 更深 上都 中都 合著 合着 著衣 着衣 著法 着法
 著勁 着劲 著邊 着边 著床 着床 著筆 着笔 著棋 着棋 要著 要着 著花 着花 內傳 内传 後傳 后传 了局
 了無 了无 了知 日沒 日没 都安 把子 水相 氣相 气相 海相 夫妻相 才分 花都 鹽都 盐都 信都 三都 新都
@@ -164,24 +167,34 @@ export const parseCedict = (text) => {
     return records;
 };
 
-const checkCharOverrides = (records) => {
-    const singles = records.flatMap(({ trad, simp, reading }) => [[trad, reading], [simp, reading]])
-        .filter(([char]) => CHAR_OVERRIDES[char] !== undefined);
-    const readingsByChar = Map.groupBy(singles, ([char]) => char);
-    for (const [char, listed] of readingsByChar) {
-        if (!listed.some(([, reading]) => reading === CHAR_OVERRIDES[char])) {
-            throw new Error(`${char}: CC-CEDICT doesn't list ${CHAR_OVERRIDES[char]}`);
-        }
+// character → the readings CC-CEDICT lists for it by itself, a name's last.
+const listCharReadings = (records) => {
+    const readings = records
+        .toSorted((a, b) => a.isName - b.isName)
+        .flatMap(({ trad, simp, reading }) => [...new Set([trad, simp])].map((char) => ({ char, reading })))
+        .filter(({ reading }) => /^(?!xx)[a-zü]+[1-5]$/u.test(reading));
+    return new Map([...Map.groupBy(readings, ({ char }) => char)]
+        .map(([char, listed]) => [char, listed.map(({ reading }) => reading)]));
+};
+
+// The reading running text has, else the one `readChar` gives, else the first
+// one CC-CEDICT lists. A reading CC-CEDICT doesn't list is never used.
+const chooseCharReading = (char, listed, readChar) => {
+    const pinned = CHAR_OVERRIDES[char];
+    if (pinned !== undefined && listed !== undefined && !listed.includes(pinned)) {
+        throw new Error(`${char}: CC-CEDICT doesn't list ${pinned}`);
     }
+    const reading = pinned ?? readChar(char);
+    return listed === undefined || listed.includes(reading) ? reading : listed[0];
 };
 
 // The reading of each character by itself: every BMP Han character of the
-// records, read by `readChar`, which gives '' for one it doesn't know.
+// records. `readChar` gives '' for one it doesn't know.
 export const buildCharDefaults = (records, readChar) => {
-    checkCharOverrides(records);
+    const readingsByChar = listCharReadings(records);
     const chars = new Set(records.flatMap(({ trad, simp }) => [...trad, ...simp]).filter((c) => HAN_CHAR.test(c)));
     return new Map([...chars]
-        .map((c) => [c, CHAR_OVERRIDES[c] ?? readChar(c)])
+        .map((c) => [c, chooseCharReading(c, readingsByChar.get(c), readChar)])
         .filter(([, reading]) => reading !== ''));
 };
 
@@ -208,12 +221,12 @@ const readByShorterWords = (surface, readings, charDefaults) => splitChineseWord
 // right: they are two thirds of the size, and hardly ever change how the text
 // around them is cut.
 const dropReadWords = (words, charDefaults) => {
-    const kept = new Map([...words].filter(([surface]) => surface.length === 2));
-    [...words]
-        .filter(([surface]) => surface.length > 2)
-        .sort(([a], [b]) => a.length - b.length)
-        .filter(([surface, reading]) => readByShorterWords(surface, kept, charDefaults) !== reading)
-        .forEach(([surface, reading]) => kept.set(surface, reading));
+    const kept = new Map();
+    for (const [surface, reading] of [...words].sort(([a], [b]) => a.length - b.length)) {
+        if (surface.length === 2 || readByShorterWords(surface, kept, charDefaults) !== reading) {
+            kept.set(surface, reading);
+        }
+    }
     return kept;
 };
 

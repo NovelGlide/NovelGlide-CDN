@@ -137,7 +137,10 @@ Japanese text and reads its kanji with, taken as it is from the npm package.
 `publish-dictionary.yml` uploads them with the packs.
 
 To fix a reading that depends on the text around the word, add a line to
-`tool/dictionary/data/taiwan_context_rules.txt`; its header explains the columns.
+`tool/dictionary/data/taiwan_context_rules.txt` (注音) or
+`tool/dictionary/data/pinyin_context_rules.txt` (漢語拼音); the header of each
+explains the columns. A pinyin reading that is wrong whatever the text is fixed in
+the lists of `tool/dictionary/reading-map/build_reading_map.mjs`.
 The page's code that applies the rules is in NovelGlide-Renderer, whose tests read
 a copy of the maps (`test/fixtures/reading_map/`): try the rule there first. A new
 release of 教育部's dictionaries can cut a sentence into other words, so a rule may

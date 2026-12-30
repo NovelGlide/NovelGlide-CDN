@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
 import { afterEach, beforeEach, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
@@ -106,16 +106,20 @@ test('too few readings fail the build', () => {
     assert.throws(() => writeReadingFiles({ mapDir, outDir }), /taiwan-zhuyin: 2 readings/);
 });
 
-const SYLLABLE_PATTERNS = [/^˙?[ㄅ-ㄩ]+[ˊˇˋ]?$/u, /^[a-zü]+[1-5]$/u];
+const SYLLABLE_PATTERN_BY_FILE = {
+    'taiwan_context_rules.txt': /^˙?[ㄅ-ㄩ]+[ˊˇˋ]?$/u,
+    'pinyin_context_rules.txt': /^[a-zü]+[1-5]$/u,
+};
 
 test('every context rule has a word, valid patterns and a reading of its notation', () => {
-    CONTEXT_RULES_PATHS.forEach((path, index) => {
+    CONTEXT_RULES_PATHS.forEach((path) => {
+        const syllablePattern = SYLLABLE_PATTERN_BY_FILE[basename(path)];
         const text = readFileSync(path, 'utf8');
         const rules = [...parseContextRules(text).values()].flat();
         assert.ok(rules.length > 600);
         for (const { word, syllables } of rules) {
             assert.ok(word.length > 0 && syllables.length <= word.length, word);
-            assert.ok(syllables.every((syllable) => SYLLABLE_PATTERNS[index].test(syllable)), word);
+            assert.ok(syllables.every((syllable) => syllablePattern.test(syllable)), word);
         }
         for (const line of text.split('\n').filter((row) => row !== '' && !row.startsWith('#'))) {
             assert.equal(line.split('\t').length, 4, line);
