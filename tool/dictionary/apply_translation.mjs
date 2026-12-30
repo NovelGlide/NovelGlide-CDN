@@ -2,8 +2,8 @@
 // =============================================================================
 // tool/dictionary/apply_translation.mjs
 //
-// Takes the result of one run of translate/run_translation.mjs (spec 字典.md
-// 「模型怎麼寫」) to where a person sees it. It needs no API key and runs in
+// Takes the result of one run of translate/run_translation.mjs
+// to where a person sees it. It needs no API key and runs in
 // its own job.
 //
 // USAGE:
@@ -27,7 +27,7 @@ import {
 } from './lib/moe_translations.mjs';
 import { PASS_RATE } from './lib/translation_run.mjs';
 
-// The items a person reviews out of each run (spec: 200 of about 1,000).
+// The items a person reviews out of each run (200 of about 1,000).
 const SAMPLE_SIZE = 200;
 // GitHub's limit on a pull request body is 65,536 characters.
 const MAX_LIST_ROWS = 150;
@@ -118,7 +118,7 @@ const applyWrite = (result) => {
         '',
         `- Written and accepted: ${fresh.length}${rewrittenKeys.size > 0 ? ` (${rewrittenKeys.size} of them replace a row whose definition was translated)` : ''}${fresh.length < result.lines.length ? ` (${result.lines.length - fresh.length} skipped: the file already has their key)` : ''}`,
         ...(allusions > 0 ? [`- With an allusion, written to \`${result.pair}.allusions.tsv\`: ${allusions}`] : []),
-        `- Still rejected by the review after a rewrite, not written: ${result.forKai.length}`,
+        `- Still rejected by the review after a rewrite, not written: ${result.stillRejected.length}`,
         `- Failed the checks after a rewrite, or no answer, not written: ${result.unwritten.length}`,
         '',
         '### Tokens',
@@ -136,7 +136,7 @@ const applyWrite = (result) => {
         '',
         '<details><summary>Rejected by the review</summary>',
         '',
-        toTable(result.forKai, [
+        toTable(result.stillRejected, [
             ['Headword', (r) => r.headword], ['POS', (r) => r.pos], ['Definition', (r) => r.definition],
             ['Equivalents', (r) => r.equivalents.join('、')], ['Problem', (r) => r.problem],
         ]),

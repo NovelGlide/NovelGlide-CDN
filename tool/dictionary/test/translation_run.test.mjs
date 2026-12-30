@@ -175,7 +175,7 @@ describe('translation_run, write mode', () => {
         const summary = summarizeWrite(state);
         assert.deepEqual(summary.lines.map((l) => l.split('\t')[0]), ['word1', 'word2', 'word5']);
         assert.deepEqual(summary.accepted.map((r) => r.definition), ['sense 1', 'sense 2', 'sense 5']);
-        assert.deepEqual(summary.forKai.map((r) => [r.headword, r.problem]), [['word3', 'still wrong']]);
+        assert.deepEqual(summary.stillRejected.map((r) => [r.headword, r.problem]), [['word3', 'still wrong']]);
         assert.deepEqual(summary.unwritten.map((r) => r.headword), ['word4', 'word6']);
     });
 

@@ -1,11 +1,11 @@
 // =============================================================================
 // tool/dictionary/lib/moe_translations.mjs
 //
-// The English and Japanese of each 教育部 sense (spec 字典.md 「綜合字典」): the
+// The English and Japanese of each 教育部 sense: the
 // 繁→英 and 繁→日 packs show the senses of 繁→繁 (moe_senses.mjs), each with
 // its equivalents and a definition of our own. 教育部's text is CC BY-ND, so
-// the definition is written in the model's own words, never translated
-// (spec 「釋義自己寫，不翻譯原文」). A sense not yet written has no row here;
+// the definition is written in the model's own words, never translated.
+// A sense not yet written has no row here;
 // the build lists it.
 //
 // The part of speech: the 教育部 data gives one for some senses
@@ -126,7 +126,7 @@ export const toMoeTranslationLine = (item, { equivalents, definition, pos }, mod
     'draft',
 ].join('\t');
 
-// The translated allusions of the 成語典 idioms (spec 字典.md 「成語典的成語」),
+// The translated allusions of the 成語典 idioms,
 // in their own file, <pair>.allusions.tsv, one row per sense that has one:
 //   key  allusion
 // The sense's row in <pair>.tsv carries its source and status; the

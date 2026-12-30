@@ -2,7 +2,7 @@
 // tool/dictionary/lib/pack_shards.mjs
 //
 // Writes one pack, of any language pair, as shard files of at most
-// MAX_SHARD_BYTES each (spec 字典.md 「字典包的分片」): gives every row its
+// MAX_SHARD_BYTES each: gives every row its
 // shard key, plans the cut (shard_key.mjs), builds every shard
 // (pack_schema.mjs), and plans again with a smaller budget while one is too
 // large. Each shard is named after its content, `<pair>.<shard>.<sha256>.db`,

@@ -3,8 +3,8 @@
 //
 // The CMU Pronouncing Dictionary (CMUdict, © Carnegie Mellon University,
 // BSD-2-Clause): American pronunciations of about 135k words in ARPAbet. The
-// English packs take a word's US IPA from it when Wiktionary gives none
-// (spec 字典.md, 「音標的來源」), converted to IPA here.
+// English packs take a word's US IPA from it when Wiktionary gives none,
+// converted to IPA here.
 //
 // Pinned by commit and sha256: the file at another commit, or a changed file,
 // fails the build until the pin is moved on purpose.

@@ -6,7 +6,7 @@
 // more column: a sense with no equivalent still shows its English definition,
 // so every pack has every word from day one.
 //
-// Where an equivalent comes from, first match wins (spec 字典.md, 「翻譯從哪裡來」):
+// Where an equivalent comes from, first match wins:
 //   1. our own rows in data/translations/<pair>.tsv, which may also override
 //      or correct what Wiktionary gives;
 //   2. the Wiktionary translation table of the sense (kaikki.org keeps it per

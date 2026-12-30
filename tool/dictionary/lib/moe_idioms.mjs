@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/moe_idioms.mjs
 //
-// The 教育部《成語典》 idioms as words of the 繁 packs (spec 字典.md 「成語典的
-// 成語」): every idiom, also one 簡編本 has, is built on 成語典, with one sense
+// The 教育部《成語典》 idioms as words of the 繁 packs:
+// every idiom, also one 簡編本 has, is built on 成語典, with one sense
 // in every gloss language.
 //
 //   • Definition: the 【釋義】 cell. The「△」list of related idioms after it is

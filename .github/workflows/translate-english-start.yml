@@ -1,7 +1,7 @@
 name: Translate dictionary (start)
 
 # Starts one run of the model that writes the Japanese and Chinese equivalents
-# of English senses (spec 字典.md 「模型怎麼寫」), through the Anthropic Message
+# of English senses, through the Anthropic Message
 # Batches API. "Translate dictionary (collect)" takes the answers back, runs the
 # next stages and pushes the rows on a branch; give it this run's id.
 #

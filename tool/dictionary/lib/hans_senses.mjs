@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/hans_senses.mjs
 //
-// The senses of the 简 packs (spec 字典.md 「簡體中文」): the 教育部 senses of
+// The senses of the 简 packs: the 教育部 senses of
 // the 繁 packs, in the same split, order and part of speech, each under the
 // headword the mainland uses. Only those facts are 教育部's. The definition,
 // the example and an idiom's origin are written by a model for this
