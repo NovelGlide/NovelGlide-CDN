@@ -4,7 +4,7 @@
 // Loads library/catalog.json and checks it before anything is downloaded: the
 // shape, the ids, and the copyright rule every book must pass, because the
 // files are served worldwide (a book that is public domain in Japan can still
-// be protected in the US or the EU). The rule, from the product spec:
+// be protected in the US or the EU). The rule:
 //
 //   1. every author died in 1955 or earlier (public domain where the term is
 //      life + 70), and

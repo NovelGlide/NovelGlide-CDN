@@ -1,8 +1,8 @@
 // =============================================================================
 // tool/dictionary/lib/joined_phrases.mjs
 //
-// The `phrases` rows of the Chinese and Japanese packs (spec 字典.md
-// 「各語言走同一段流程找較長的詞」): each headword a tap finds only parts of,
+// The `phrases` rows of the Chinese and Japanese packs:
+// each headword a tap finds only parts of,
 // listed under every one of those parts (薦頭 under 薦 and 頭), as an English
 // phrase is under its words.
 // =============================================================================

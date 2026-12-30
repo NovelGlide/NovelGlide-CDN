@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/jmdict_senses.mjs
 //
-// JMdict's entries with their senses kept apart (spec 字典.md 「綜合字典」):
+// JMdict's entries with their senses kept apart:
 // the base every 日 pack shares, so 日→日, 日→繁, 日→簡 and 日→英 show the same
 // senses of a word in the same order. (sources.mjs parses the same file into
 // flat rows of glosses, for the reverse hints of the English packs.)

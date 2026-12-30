@@ -108,7 +108,12 @@ old words and senses 簡編本 leaves out. 繁→繁 has its text as it is. 繁�
 `tool/dictionary/data/translations/revised-en.tsv` and `revised-ja.tsv`, in the
 format of `zh-Hant-en.tsv`. The senses of 重編本 go into the word's own entry, by
 part of speech, and a meaning the other sources word alike is kept once
-(`lib/moe_merge.mjs`).
+(`lib/moe_merge.mjs`). 重編本 writes examples and quotations into a definition:
+they are taken out and shown as the sense's examples (`lib/moe_examples.mjs`).
+
+A sense no source has is a row of `tool/dictionary/data/own_senses.tsv`, with a
+row under the same key in `zh-Hant-en.tsv`, `zh-Hant-ja.tsv` and `zh-Hans.tsv`
+(`lib/own_senses.mjs`): 打折 read ㄉㄚˇ ㄕㄜˊ, to break by hitting.
 
 A tap finds the words the reader page splits the text into, which are often
 shorter than a headword: 薦 and 頭 for 薦頭, 気, に and なる for 気になる. So the

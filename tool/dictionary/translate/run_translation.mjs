@@ -3,7 +3,7 @@
 // tool/dictionary/translate/run_translation.mjs
 //
 // Sends one run of the model that writes English equivalents through the
-// Message Batches API and takes the answers back (spec 字典.md 「模型怎麼寫」).
+// Message Batches API and takes the answers back.
 // The stages and what each does are in ../lib/translation_run.mjs; this file
 // only talks to the API and keeps the state on disk.
 //

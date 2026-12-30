@@ -2,8 +2,8 @@
 // =============================================================================
 // tool/dictionary/prepare_translation.mjs
 //
-// Gets one run of the model that writes English equivalents ready (spec
-// 字典.md 「模型怎麼寫」): the items to send and what the checks need. It
+// Gets one run of the model that writes English equivalents ready:
+// the items to send and what the checks need. It
 // downloads and parses the sources, so it runs without the API key, in its
 // own job; translate/run_translation.mjs then needs nothing but these files.
 //
@@ -21,7 +21,7 @@
 //              does not see.
 //
 // The zh-Hant-en and zh-Hant-ja pairs translate the 教育部 senses of the 繁
-// packs instead (spec 字典.md 「綜合字典」, lib/moe_worklist.mjs). Their blind
+// packs instead (lib/moe_worklist.mjs). Their blind
 // test is English only, against CC-CEDICT.
 //
 // Output (.build/dictionary/translate/<pair>/):
@@ -42,6 +42,7 @@ import { loadCedict, loadIdioms, loadJmdict, loadMoedict } from './lib/sources.m
 import { readCsldRows, readRevisedJson } from './reading-map/build_taiwan_reading_map.mjs';
 import { mergeIdiomWords, toIdiomWords } from './lib/moe_idioms.mjs';
 import { buildRevisedPosIndex, readMoeWords } from './lib/moe_senses.mjs';
+import { readOwnWords } from './lib/own_senses.mjs';
 import {
     isMoePair, MOE_POS_PAIR, MOE_TRANSLATION_PAIRS, readMoeTranslationFile,
 } from './lib/moe_translations.mjs';
@@ -98,7 +99,7 @@ const prepareMoeAsync = async (pair, mode, count) => {
         ? buildMoeBlindTestItems({ words, cedictByTrad, count })
         : buildMoeItems({
             pair, cedictByTrad, count,
-            words: mergeIdiomWords(words, toIdiomWords((await loadIdioms()).idioms)),
+            words: mergeIdiomWords([...words, ...readOwnWords()], toIdiomWords((await loadIdioms()).idioms)),
             ownRows: readMoeTranslationFile(pair),
             posRows: readMoeTranslationFile(MOE_POS_PAIR),
         });

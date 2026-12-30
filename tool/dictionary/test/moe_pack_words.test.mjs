@@ -33,12 +33,14 @@ test('繁→繁 shows the 教育部 senses, taking the English rows\' part of sp
     ]);
 });
 
-test('a longer text from 重編本 is what 繁→繁 shows, and no other pack', () => {
+test('a longer text from 重編本 is what 繁→繁 shows, and its examples are in every pack', () => {
     const definitions = new Map([['bbbbbbbbbbbb', '寫字。如：「大書特書」。']]);
     const [hant] = toMoePackWords({ words: WORDS, glossLang: 'zh-Hant', posRows: EN_ROWS, rows: new Map(), definitions });
-    assert.deepEqual(hant.senses.map(({ definition }) => definition), ['裝訂成冊的著作。', '寫字。如：「大書特書」。']);
+    assert.deepEqual(hant.senses.map(({ definition }) => definition), ['裝訂成冊的著作。', '寫字。']);
+    assert.deepEqual(hant.senses[1].examples, ['大書特書']);
     const [en] = toMoePackWords({ words: WORDS, glossLang: 'en', posRows: EN_ROWS, rows: EN_ROWS, definitions });
     assert.equal(en.senses[1].definition, 'To write characters.');
+    assert.deepEqual(en.senses[1].examples, ['大書特書']);
 });
 
 test('繁→英 shows the same senses, translated, with the Chinese examples', () => {

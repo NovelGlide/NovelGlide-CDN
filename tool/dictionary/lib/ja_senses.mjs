@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/ja_senses.mjs
 //
-// Our own text for the 日 packs (spec 字典.md 「綜合字典」): for each JMdict
+// Our own text for the 日 packs: for each JMdict
 // sense (jmdict_senses.mjs) a definition and an example in Japanese, and the
 // equivalents and a definition in 繁 and in 简, each written in that language
 // by a model (ja_requests.mjs). 繁 is never made from 简, nor 简 from 繁.

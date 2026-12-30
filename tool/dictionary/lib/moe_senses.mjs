@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/moe_senses.mjs
 //
-// The senses of the 繁 packs (spec 字典.md 「綜合字典」): every 繁 pack, 繁→繁,
+// The senses of the 繁 packs: every 繁 pack, 繁→繁,
 // 繁→英 and 繁→日, shows the same senses, those of 教育部《國語辭典簡編本》, in
 // its order. 繁→繁 shows the 教育部 text; 繁→英 and 繁→日 show each sense
 // translated (moe_translations.mjs).

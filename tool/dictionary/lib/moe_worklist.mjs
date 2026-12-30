@@ -1,7 +1,7 @@
 // =============================================================================
 // tool/dictionary/lib/moe_worklist.mjs
 //
-// Which 教育部 senses a run of the model writes (spec 字典.md 「綜合字典」).
+// Which 教育部 senses a run of the model writes.
 // Pure: prepare_translation.mjs reads the sources and the data files and
 // hands them here.
 //

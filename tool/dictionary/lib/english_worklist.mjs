@@ -4,10 +4,9 @@
 // Picks the senses of the English packs that need an equivalent written, in
 // the order a reader is most likely to look them up, and gathers what the
 // other dictionaries say about each, for whoever writes the equivalent (a
-// person, or a model whose draft a person then reviews: spec 字典.md,
-// 「翻譯從哪裡來」「品質把關」). The worklist is a working file, never
-// committed and never shipped; what is written from it goes into
-// data/translations/<pair>.tsv.
+// person, or a model whose draft a person then reviews). The worklist is a
+// working file, never committed and never shipped; what is written from it
+// goes into data/translations/<pair>.tsv.
 //
 //   • Words: by a frequency list, the word as written and capitalized
 //     (`i` and `I`), or else each form taken to its headword (went → go),

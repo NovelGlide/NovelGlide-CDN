@@ -1,9 +1,9 @@
 // =============================================================================
 // tool/dictionary/lib/translation_batch.mjs
 //
-// The requests and answers of the model that writes English equivalents
-// (spec 字典.md 「模型怎麼寫」), and that writes the 教育部 senses of the 繁
-// packs in English and Japanese (「綜合字典」, the zh-Hant-* pairs: each
+// The requests and answers of the model that writes English equivalents,
+// and that writes the 教育部 senses of the 繁
+// packs in English and Japanese (the zh-Hant-* pairs: each
 // answer also gives a definition of its own, the part of speech where 教育部
 // gives none, and a 成語典 idiom's origin told in its own words). 教育部's
 // text is CC BY-ND, so its definitions and allusions are only read to tell
