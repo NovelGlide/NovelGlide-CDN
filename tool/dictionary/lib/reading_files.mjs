@@ -54,9 +54,9 @@ const NOTATIONS = Object.freeze({
     'hanyu-pinyin': {
         readings: ['pinyin_extra_reading_map.txt', 'zhuyin_reading_map.txt'],
         variants: [],
-        contextRules: [],
+        contextRules: ['pinyin_context_rules.txt'],
         wordReadings: [],
-        minReadings: 90000,
+        minReadings: 150000,
     },
 });
 

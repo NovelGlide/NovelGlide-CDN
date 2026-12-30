@@ -9,13 +9,17 @@
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, mkdirSync, rmSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { basename, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const TOOL_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
-// The readings that depend on the text around a word, written by hand.
-export const CONTEXT_RULES_PATH = resolve(TOOL_DIR, 'data/taiwan_context_rules.txt');
+// The readings that depend on the text around a word, written by hand: one file
+// for the zhuyin and one for the pinyin.
+export const CONTEXT_RULES_PATHS = Object.freeze([
+    resolve(TOOL_DIR, 'data/taiwan_context_rules.txt'),
+    resolve(TOOL_DIR, 'data/pinyin_context_rules.txt'),
+]);
 
 export const generateReadingMaps = (outDir) => {
     const run = (script, ...args) => execFileSync(
@@ -25,7 +29,7 @@ export const generateReadingMaps = (outDir) => {
     );
     rmSync(outDir, { recursive: true, force: true });
     mkdirSync(outDir, { recursive: true });
-    copyFileSync(CONTEXT_RULES_PATH, resolve(outDir, 'taiwan_context_rules.txt'));
+    CONTEXT_RULES_PATHS.forEach((path) => copyFileSync(path, resolve(outDir, basename(path))));
     run('build_taiwan_reading_map.mjs');
     run('build_taiwan_variant_map.mjs');
     run('build_extra_maps.mjs');
