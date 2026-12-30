@@ -3,13 +3,13 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
 import { afterEach, beforeEach, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 
 import { READING_MANIFEST_FILE, writeReadingFiles } from '../lib/reading_files.mjs';
-import { CONTEXT_RULES_PATH } from '../lib/reading_maps.mjs';
+import { CONTEXT_RULES_PATHS } from '../lib/reading_maps.mjs';
 import { parseContextRules } from '../reading-map/build_taiwan_word_readings.mjs';
 
 const MAPS = {
@@ -21,6 +21,7 @@ const MAPS = {
     'taiwan_word_readings.txt': '嘮嘮叨叨\tㄌㄠˊ ˙ㄌㄠ ㄉㄠ ㄉㄠ\n',
     'zhuyin_reading_map.txt': '# CC-CEDICT\n着\tzhe5\n',
     'pinyin_extra_reading_map.txt': '㐀\tqiu1\n',
+    'pinyin_context_rules.txt': '空\t没\t\tkong4\n',
 };
 
 const KUROMOJI_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'node_modules', '@sglkc', 'kuromoji');
@@ -52,14 +53,14 @@ test('the zhuyin file holds all of its maps, the main ones last', () => {
     });
 });
 
-test('the pinyin file has readings only', () => {
+test('the pinyin file has readings and context rules', () => {
     const [, pinyin] = write();
     assert.deepEqual(read(pinyin), {
         format: 1,
         notation: 'hanyu-pinyin',
         readings: '㐀\tqiu1\n# CC-CEDICT\n着\tzhe5\n',
         variants: '',
-        contextRules: '',
+        contextRules: '空\t没\t\tkong4\n',
         wordReadings: '',
     });
 });
@@ -105,11 +106,24 @@ test('too few readings fail the build', () => {
     assert.throws(() => writeReadingFiles({ mapDir, outDir }), /taiwan-zhuyin: 2 readings/);
 });
 
-test('every context rule has a word, valid patterns and a reading', () => {
-    const rules = [...parseContextRules(readFileSync(CONTEXT_RULES_PATH, 'utf8')).values()].flat();
-    assert.ok(rules.length > 600);
-    for (const { word, syllables } of rules) {
-        assert.ok(word.length > 0 && syllables.length <= word.length, word);
-        assert.ok(syllables.every((syllable) => /^˙?[ㄅ-ㄩ]+[ˊˇˋ]?$/u.test(syllable)), word);
-    }
+const SYLLABLE_PATTERN_BY_FILE = {
+    'taiwan_context_rules.txt': /^˙?[ㄅ-ㄩ]+[ˊˇˋ]?$/u,
+    'pinyin_context_rules.txt': /^[a-zü]+[1-5]$/u,
+};
+
+test('every context rule has a word, valid patterns and a reading of its notation', () => {
+    CONTEXT_RULES_PATHS.forEach((path) => {
+        const syllablePattern = SYLLABLE_PATTERN_BY_FILE[basename(path)];
+        const text = readFileSync(path, 'utf8');
+        const rules = [...parseContextRules(text).values()].flat();
+        assert.ok(rules.length > 600);
+        for (const { word, syllables } of rules) {
+            assert.ok(word.length > 0 && syllables.length <= word.length, word);
+            assert.ok(syllables.every((syllable) => syllablePattern.test(syllable)), word);
+        }
+        for (const line of text.split('\n').filter((row) => row !== '' && !row.startsWith('#'))) {
+            assert.equal(line.split('\t').length, 4, line);
+            assert.doesNotMatch(line, /\(\?<[=!]/, 'WebKit has lookbehind from iOS 16.4 only');
+        }
+    });
 });
