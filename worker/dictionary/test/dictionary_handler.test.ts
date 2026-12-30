@@ -9,6 +9,7 @@ const SHA = 'a'.repeat(64);
 const PACK = `zh-Hant-en.${SHA}.db`;
 const READING = `taiwan-zhuyin.${SHA}.gz`;
 const JAPANESE_READING = `japanese-furigana.${SHA}.tar`;
+const WORD_LISTS = [`traditional-chinese-words.${SHA}.tar`, `simplified-chinese-words.${SHA}.tar`];
 const SHARD = `en-en.sa.${SHA}.db`;
 
 class AnsweringVerifier extends AppCheckVerifier {
@@ -30,7 +31,7 @@ describe('DictionaryHandler', () => {
     function get(path: string, method = 'GET') { return new Request(`https://dictionary.example.workers.dev/${path}`, { method }); }
 
     beforeEach(() => {
-        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES', [SHARD]: 'SHARD BYTES', 'reading-manifest.json': '{"version":1,"items":[]}', [READING]: 'GZIP BYTES', [JAPANESE_READING]: 'TAR BYTES' });
+        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES', [SHARD]: 'SHARD BYTES', 'reading-manifest.json': '{"version":1,"items":[]}', [READING]: 'GZIP BYTES', [JAPANESE_READING]: 'TAR BYTES', ...Object.fromEntries(WORD_LISTS.map((name) => [name, 'WORD BYTES'])) });
         logs = [];
     });
 
@@ -69,6 +70,9 @@ describe('DictionaryHandler', () => {
         assert.equal(file.headers.get('content-encoding'), null);
         assert.equal(file.headers.get('cache-control'), 'private, max-age=31536000, immutable');
         assert.equal(await (await handler().handleAsync(get(JAPANESE_READING))).text(), 'TAR BYTES');
+        for (const name of WORD_LISTS) {
+            assert.equal(await (await handler().handleAsync(get(name))).text(), 'WORD BYTES');
+        }
     });
 
     it('refuses a request without a valid App Check token, before reading the bucket', async () => {

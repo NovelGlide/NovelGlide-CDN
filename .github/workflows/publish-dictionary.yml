@@ -8,6 +8,7 @@ name: Publish dictionary packs
 #   https://<the Worker's workers.dev address>/reading-manifest.json
 #   https://<the Worker's workers.dev address>/<notation>.<sha>.gz
 #   https://<the Worker's workers.dev address>/japanese-furigana.<sha>.tar
+#   https://<the Worker's workers.dev address>/<script>-chinese-words.<sha>.tar
 # (the same keys as in the bucket)
 # and the Worker answers only a request that passes Firebase App Check. The
 # manifests are not signed: App Check, HTTPS and the private bucket decide who

@@ -2,7 +2,7 @@
 // tool/dictionary/lib/reading_files.mjs
 //
 // The reading files the app downloads for the reader page: one for each
-// notation.
+// notation, and one word list for each Chinese script.
 //
 // A Chinese one holds all the reading maps of its notation (reading_maps.mjs),
 // because the maps are computed from each other and must not mix versions. It
@@ -21,6 +21,12 @@
 // each copy has to keep. The archive isn't compressed, so one file can be read
 // out of it where it lies.
 //
+// A word list (lib/chinese_word_list.mjs), FORMAT 1, is what a tap on Chinese
+// text is cut into words with. It is an archive like the Japanese one: the same
+// kuromoji files, and a notice with the credits and licences. Its `notation` in
+// the manifest is <traditional|simplified>-chinese-words. It is a file of its
+// own because a book needs the readings and the words of different scripts.
+//
 // A file is named after its content, <notation>.<sha256>.<gz or tar>, and listed in
 // reading-manifest.json, apart from the packs' manifest: an app that finds a
 // row it can't read there refuses the whole list.
@@ -31,11 +37,13 @@
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { copyFileSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
+
+import { buildWordListFiles, listScriptWords, WORD_LISTS } from './chinese_word_list.mjs';
 
 export const READING_MANIFEST_FILE = 'reading-manifest.json';
 const MANIFEST_VERSION = 1;
@@ -89,24 +97,74 @@ export const toReadingFile = (notation, readMap) => {
     };
 };
 
-// The archive of the kuromoji dictionary in `kuromojiDir`. The same files give
-// the same bytes: the order, the times and the owners are fixed.
+const WORD_LIST_NOTICE = `Word list for cutting Chinese text into words.
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).
+
+The words are the headwords of the NovelGlide dictionaries, whose sources are
+named in https://github.com/NovelGlide/NovelGlide-CDN/blob/main/NOTICE.
+How often a word is used is counted from:
+
+* UD_Chinese-GSD and UD_Chinese-GSDSimp (https://universaldependencies.org),
+  CC BY-SA 4.0.
+
+* jieba (https://github.com/fxsjy/jieba), under the MIT License:
+
+  The MIT License (MIT)
+
+  Copyright (c) 2013 Sun Junyi
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of
+  this software and associated documentation files (the "Software"), to deal in
+  the Software without restriction, including without limitation the rights to
+  use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+  the Software, and to permit persons to whom the Software is furnished to do so,
+  subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+  IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+  CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+`;
+
+// The ustar archive of `files` (name → bytes), in their order. The same files
+// give the same bytes: the times and the owners are fixed.
+const packArchive = (files) => {
+    const dir = mkdtempSync(join(tmpdir(), 'reading-files-'));
+    try {
+        files.forEach((bytes, name) => writeFileSync(join(dir, name), bytes));
+        return execFileSync('tar', [
+            '--create', '--format=ustar', '--mtime=@0', '--owner=0', '--group=0', '--numeric-owner', '--mode=0644',
+            '--directory', dir, ...files.keys(),
+        ], { maxBuffer: 64 * 1024 * 1024 });
+    } finally {
+        rmSync(dir, { recursive: true });
+    }
+};
+
+// The archive of the kuromoji dictionary in `kuromojiDir`.
 const packJapaneseFile = (kuromojiDir) => {
     const found = readdirSync(join(kuromojiDir, 'dict')).sort();
     if (found.join() !== KUROMOJI_FILES.join()) {
         throw new Error(`${JAPANESE_NOTATION}: the kuromoji dictionary holds ${found.join(', ') || 'nothing'}`);
     }
-    const dir = mkdtempSync(join(tmpdir(), 'kuromoji-'));
-    try {
-        KUROMOJI_FILES.forEach((name) => copyFileSync(join(kuromojiDir, 'dict', name), join(dir, name)));
-        KUROMOJI_NOTICES.forEach((name) => copyFileSync(join(kuromojiDir, name), join(dir, name)));
-        return execFileSync('tar', [
-            '--create', '--format=ustar', '--mtime=@0', '--owner=0', '--group=0', '--numeric-owner', '--mode=0644',
-            '--directory', dir, ...KUROMOJI_NOTICES, ...KUROMOJI_FILES,
-        ], { maxBuffer: 64 * 1024 * 1024 });
-    } finally {
-        rmSync(dir, { recursive: true });
-    }
+    return packArchive(new Map([
+        ...KUROMOJI_NOTICES.map((name) => [name, readFileSync(join(kuromojiDir, name))]),
+        ...KUROMOJI_FILES.map((name) => [name, readFileSync(join(kuromojiDir, 'dict', name))]),
+    ]));
+};
+
+const packWordList = (notation, words, minWords) => {
+    const files = buildWordListFiles(notation, words, minWords);
+    return packArchive(new Map([
+        ['NOTICE.txt', WORD_LIST_NOTICE],
+        ...KUROMOJI_FILES.map((name) => [name, files.get(name)]),
+    ]));
 };
 
 // Writes `bytes` to `outDir` under the name its content gives it. Returns its
@@ -118,9 +176,21 @@ const writeFile = ({ outDir, notation, extension, bytes }) => {
     return { id: `reading/${name}`, notation, format: FILE_FORMAT, sha256, sizeBytes: bytes.length };
 };
 
-// Writes every file and their manifest to `outDir`, from the maps in `mapDir`
-// and the kuromoji package in `kuromojiDir`. Returns the manifest's items.
-export const writeReadingFiles = ({ mapDir, outDir, minReadings, kuromojiDir = KUROMOJI_DIR }) => {
+// The words of each word list: Map(notation → words), from the headwords of the
+// packs, Map(script → headwords), and the maps in `mapDir`.
+export const listWordsByNotation = ({ mapDir, headwordsByScript }) => new Map(
+    Object.entries(WORD_LISTS).map(([notation, { script }]) => [
+        notation,
+        listScriptWords(notation, headwordsByScript.get(script), (name) => readFileSync(resolve(mapDir, name), 'utf8')),
+    ]),
+);
+
+// Writes every file and their manifest to `outDir`, from the maps in `mapDir`,
+// the words of each Chinese script (listWordsByNotation) and the kuromoji package
+// in `kuromojiDir`. Returns the manifest's items.
+export const writeReadingFiles = ({
+    mapDir, outDir, wordsByNotation, minReadings, minWords, kuromojiDir = KUROMOJI_DIR,
+}) => {
     const items = Object.keys(NOTATIONS).map((notation) => {
         const file = toReadingFile(notation, (name) => readFileSync(resolve(mapDir, name), 'utf8'));
         const rows = countRows(file.readings);
@@ -133,6 +203,9 @@ export const writeReadingFiles = ({ mapDir, outDir, minReadings, kuromojiDir = K
     });
     const bytes = packJapaneseFile(kuromojiDir);
     items.push(writeFile({ outDir, notation: JAPANESE_NOTATION, extension: 'tar', bytes }));
+    wordsByNotation.forEach((words, notation) => items.push(
+        writeFile({ outDir, notation, extension: 'tar', bytes: packWordList(notation, words, minWords) }),
+    ));
     writeFileSync(
         resolve(outDir, READING_MANIFEST_FILE),
         `${JSON.stringify({ version: MANIFEST_VERSION, items }, null, 2)}\n`,

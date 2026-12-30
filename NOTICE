@@ -12,7 +12,7 @@ Third-party data
 ----------------
 
 The build tools in this repository download the following data at build time.
-Apart from the files named under the Chinese Wiktionary and under the variant
+Apart from the files named under the Chinese Wiktionary, jieba and the variant
 and rare characters below, none of it is committed to this repository; each
 keeps its own licence, and the AGPL does not apply to it.
 
@@ -40,6 +40,15 @@ keeps its own licence, and the AGPL does not apply to it.
 * FrequencyWords (https://github.com/hermitdave/FrequencyWords), counted from
   the OpenSubtitles corpus -- word lists licensed CC BY-SA 4.0. The Japanese
   list is used only to order the words of the Japanese dictionary packs.
+
+* jieba (https://github.com/fxsjy/jieba) -- MIT, Copyright (c) 2013 Sun Junyi
+  -- and Universal Dependencies Chinese GSD (UD_Chinese-GSD and
+  UD_Chinese-GSDSimp, https://universaldependencies.org) -- CC BY-SA 4.0. How
+  often a word is used, and as which part of speech, is counted from jieba's
+  word list, the treebanks' training sentences and five public-domain novels
+  (Project Gutenberg 23818, 23863, 23910, 24032, 25146). The counts are in
+  tool/dictionary/data/chinese_word_counts.*.tsv; those files and the Chinese
+  word lists built from them are licensed CC BY-SA 4.0.
 
 * Dictionaries of the Ministry of Education, R.O.C. (Concised Mandarin
   Chinese Dictionary, Revised Mandarin Chinese Dictionary, Dictionary of
@@ -70,7 +79,8 @@ keeps its own licence, and the AGPL does not apply to it.
   https://github.com/takuyaa/kuromoji.js) and its dictionary, IPADIC --
   Apache-2.0; the package's NOTICE states IPADIC's own terms. Used at build
   time to split Japanese headwords. The dictionary is also published as the
-  Japanese reading file, with the package's licence and NOTICE inside it.
+  Japanese reading file, with the package's licence and NOTICE inside it. Its
+  dictionary builder writes the Chinese word lists.
 
 * Google Fonts sources: Varela Round, Zen Maru Gothic and Chiron GoRound TC,
   licensed under the SIL Open Font License 1.1. The font build downloads the

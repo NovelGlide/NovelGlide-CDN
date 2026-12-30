@@ -66,6 +66,29 @@ const KANGXI_URL = 'https://raw.githubusercontent.com/7468696e6b/kangxiDictText/
 const KANGXI_SHA256 = 'c8758d3cf693315a4ed2d0d2b49b9a77fce1c8fd7562fd5b8b36b07abecae8a7';
 const KANGXI_TXT = resolve(WORK_DIR, 'kangxi/kangxizidian-v3f.txt');
 
+// What the counts of the Chinese words are taken from
+// (update_chinese_word_counts.mjs), each pinned and checked by SHA-256.
+const JIEBA_URL = 'https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/extra_dict/dict.txt.big';
+const JIEBA_SHA256 = 'b16011275c42955ccd81fc1adecc93a59dbb7926af69d93fc95d4943d40f6aad';
+const TREEBANKS = Object.freeze({
+    'zh-Hant': {
+        url: 'https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/d01c0c04c7de341c85212f30c184d9b16a516ccc/zh_gsd-ud-train.conllu',
+        sha256: 'e49c17c615b3492073825a5c2abcd68b5087d58686db0f314553ba103d3c65e9',
+    },
+    'zh-Hans': {
+        url: 'https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSDSimp/b79a1c2f7ba7f9b264808d91c6886a67b7f847a3/zh_gsdsimp-ud-train.conllu',
+        sha256: 'afa9d230acde5173c779d9a1b270a1da0c2174df47fbc74151c4c9958d113d02',
+    },
+});
+// Project Gutenberg's numbers: 鏡花緣, 水滸傳, 封神演義, 儒林外史, 山水情.
+const NOVELS = Object.freeze({
+    23818: '0296d48102077d9a5aa5885f48978b3b002e2434721fc2a72f2c70c3aa22bfee',
+    23863: '9d5b723b57f462545d412593870e7f48157829777b9329350a29bc44fd654789',
+    23910: '390430ad7210e038614a50fe6e435be1ebb378f86017e0ab9a29558564b064fc',
+    24032: '98a08c88b154cfef2e6a4436f124b1e29254839c04cf0bc4538ce1fc87610393',
+    25146: '817c00335f2f577f54e2af293ac57927622bdbc88f226ccc6d998b27bba8ffa3',
+});
+
 // ── fetch (cached) ────────────────────────────────────────────────────────────
 
 // Download `url` to `downloadPath`, unless `outPath` holds an earlier download
@@ -381,3 +404,24 @@ export const loadReadingMapWords = (mapDir, sourceLang) => parseReadingMapWords(
 
 // character → its senses in 《康熙字典》.
 export const loadKangxi = () => parseKangxi(readPinnedText(KANGXI_URL, KANGXI_TXT, KANGXI_SHA256));
+
+// ── Chinese word counts ───────────────────────────────────────────────────────
+
+// The words of a script as build_packs.mjs leaves them, one a line.
+export const toChineseWordsPath = (script) => resolve(WORK_DIR, `chinese_words/${script}.txt`);
+
+export const loadJiebaWordList = () => readPinnedText(
+    JIEBA_URL, resolve(WORK_DIR, 'chinese_word_counts/jieba.txt'), JIEBA_SHA256,
+);
+
+export const loadChineseTreebank = (script) => {
+    const { url, sha256 } = TREEBANKS[script];
+    return readPinnedText(url, resolve(WORK_DIR, `chinese_word_counts/${url.split('/').pop()}`), sha256);
+};
+
+// The texts of the novels, with the line breaks inside a sentence taken out.
+export const loadChineseNovels = () => Object.entries(NOVELS).map(([id, sha256]) => readPinnedText(
+    `https://www.gutenberg.org/cache/epub/${id}/pg${id}.txt`,
+    resolve(WORK_DIR, `chinese_word_counts/pg${id}.txt`),
+    sha256,
+).replaceAll('\r', '').replace(/(?<=[\u3400-\u9fff，。])\n(?=[\u3400-\u9fff])/gu, ''));

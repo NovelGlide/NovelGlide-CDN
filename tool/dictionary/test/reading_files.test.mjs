@@ -8,7 +8,7 @@ import { afterEach, beforeEach, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 
-import { READING_MANIFEST_FILE, writeReadingFiles } from '../lib/reading_files.mjs';
+import { listWordsByNotation, READING_MANIFEST_FILE, writeReadingFiles } from '../lib/reading_files.mjs';
 import { CONTEXT_RULES_PATHS } from '../lib/reading_maps.mjs';
 import { parseContextRules } from '../reading-map/build_taiwan_word_readings.mjs';
 
@@ -30,7 +30,14 @@ let mapDir;
 let outDir;
 
 const writeMaps = (maps) => Object.entries(maps).forEach(([name, text]) => writeFileSync(join(mapDir, name), text));
-const write = () => writeReadingFiles({ mapDir, outDir, minReadings: 1 });
+const listWords = () => listWordsByNotation({
+    mapDir,
+    headwordsByScript: new Map([['zh-Hant', ['天氣', '今天', 'T恤']], ['zh-Hans', ['天气']]]),
+});
+const write = (options = {}) => writeReadingFiles({
+    mapDir, outDir, wordsByNotation: listWords(), minReadings: 1, minWords: 1, ...options,
+});
+const listArchive = (path) => execFileSync('tar', ['--list', '--file', path], { encoding: 'utf8' }).trim().split('\n');
 const read = (item) => JSON.parse(gunzipSync(readFileSync(join(outDir, item.id.replace('reading/', '')))).toString());
 
 beforeEach(() => {
@@ -69,8 +76,7 @@ test('the Japanese file is an archive of the kuromoji dictionary with its notice
     const [, , japanese] = write();
     assert.equal(japanese.notation, 'japanese-furigana');
     const archive = join(outDir, japanese.id.replace('reading/', ''));
-    const names = execFileSync('tar', ['--list', '--file', archive], { encoding: 'utf8' }).trim().split('\n');
-    assert.deepEqual(names, ['LICENSE-2.0.txt', 'NOTICE.md', ...readdirSync(join(KUROMOJI_DIR, 'dict')).sort()]);
+    assert.deepEqual(listArchive(archive), ['LICENSE-2.0.txt', 'NOTICE.md', ...readdirSync(join(KUROMOJI_DIR, 'dict')).sort()]);
     const base = execFileSync('tar', ['--extract', '--to-stdout', '--file', archive, 'base.dat.gz'], { maxBuffer: 2 ** 26 });
     assert.deepEqual(base, readFileSync(join(KUROMOJI_DIR, 'dict', 'base.dat.gz')));
 });
@@ -79,8 +85,32 @@ test('a kuromoji dictionary that lacks a file fails the build', () => {
     const kuromojiDir = mkdtempSync(join(tmpdir(), 'package-'));
     cpSync(KUROMOJI_DIR, kuromojiDir, { recursive: true });
     rmSync(join(kuromojiDir, 'dict', 'cc.dat.gz'));
-    assert.throws(() => writeReadingFiles({ mapDir, outDir, minReadings: 1, kuromojiDir }), /japanese-furigana/);
+    assert.throws(() => write({ kuromojiDir }), /japanese-furigana/);
     rmSync(kuromojiDir, { recursive: true });
+});
+
+test('the words of a script are the headwords of its packs and those of its reading maps, Chinese ones only', () => {
+    assert.deepEqual([...listWords()], [
+        ['traditional-chinese-words', ['㐀', '今天', '天氣', '著']],
+        ['simplified-chinese-words', ['㐀', '天气', '着']],
+    ]);
+});
+
+test('a word list is an archive of the files kuromoji loads, with its licences', () => {
+    const [, , japanese, traditional, simplified] = write();
+    assert.equal(traditional.notation, 'traditional-chinese-words');
+    assert.equal(simplified.notation, 'simplified-chinese-words');
+    const toPath = ({ id }) => join(outDir, id.replace('reading/', ''));
+    const kuromojiFiles = listArchive(toPath(japanese)).filter((name) => name.endsWith('.dat.gz'));
+    for (const item of [traditional, simplified]) {
+        assert.deepEqual(listArchive(toPath(item)), ['NOTICE.txt', ...kuromojiFiles]);
+    }
+    const notice = execFileSync('tar', ['--extract', '--to-stdout', '--file', toPath(traditional), 'NOTICE.txt'], { encoding: 'utf8' });
+    assert.match(notice, /CC BY-SA 4\.0[^]*Copyright \(c\) 2013 Sun Junyi/u);
+});
+
+test('too few words fail the build', () => {
+    assert.throws(() => write({ minWords: undefined }), /traditional-chinese-words: 4 words/);
 });
 
 test('the manifest lists each file by its content', () => {
@@ -93,7 +123,7 @@ test('the manifest lists each file by its content', () => {
         assert.equal(item.sizeBytes, bytes.length);
         assert.equal(item.format, 1);
     }
-    assert.equal(readdirSync(outDir).length, 4);
+    assert.equal(readdirSync(outDir).length, 6);
 });
 
 test('the same data generated on another day keeps its name', () => {
@@ -103,7 +133,7 @@ test('the same data generated on another day keeps its name', () => {
 });
 
 test('too few readings fail the build', () => {
-    assert.throws(() => writeReadingFiles({ mapDir, outDir }), /taiwan-zhuyin: 2 readings/);
+    assert.throws(() => write({ minReadings: undefined }), /taiwan-zhuyin: 2 readings/);
 });
 
 const SYLLABLE_PATTERN_BY_FILE = {
