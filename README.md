@@ -120,9 +120,26 @@ shorter than a headword: 薦 and 頭 for 薦頭, 気, に and なる for 気に�
 `phrases` table of the Chinese and Japanese packs lists such a headword under
 each of its parts (`lib/joined_phrases.mjs`), as that of the English packs lists
 `give up` under `give`. The split must be the page's own. The build therefore
-takes the page's reading maps from a pinned commit of NovelGlide-Renderer
-(`lib/sources.mjs`) and the kuromoji version the page ships (`package.json`).
-When either changes there, change it here and publish again.
+splits by the reading maps it publishes with the packs (below) and by the
+kuromoji version the page ships (`package.json`); when that changes there, change
+it here and publish again.
+
+## Reading files
+
+The readings the reader page draws over Chinese text (注音, 漢語拼音), and the
+words it cuts that text into, are downloaded too, so a correction needs no app
+release. `build_packs.mjs` generates the maps from the sources of the packs
+(`lib/reading_maps.mjs`), so the page reads a word as the dictionary does, and
+writes them as two files with `reading-manifest.json`
+(`lib/reading_files.mjs`, which describes the format and when its number
+changes). `publish-dictionary.yml` uploads both with the packs.
+
+To fix a reading that depends on the text around the word, add a line to
+`tool/dictionary/data/taiwan_context_rules.txt`; its header explains the columns.
+The page's code that applies the rules is in NovelGlide-Renderer, whose tests read
+a copy of the maps (`test/fixtures/reading_map/`): try the rule there first. A new
+release of 教育部's dictionaries can cut a sentence into other words, so a rule may
+stop matching; run those tests on the new maps before you publish.
 
 ## Variant and rare characters
 

@@ -56,13 +56,9 @@ date and sha256.
    `node tool/dictionary/write_hans_senses.mjs` (README, "Simplified Chinese
    senses"). `build_packs.mjs` logs how many senses are missing, and fails
    until there are none.
-4. Rebuild everything: `node tool/dictionary/build_packs.mjs` (packs in
-   `.build/dictionary/dist`), and the reading map with
-   `node tool/dictionary/reading-map/build_taiwan_reading_map.mjs --out <dir>`.
-   Copy the consumer's `taiwan_context_rules.txt` next to it, then generate the
-   word readings from both:
-   `node tool/dictionary/reading-map/build_taiwan_word_readings.mjs --data <dir> --out <dir>`.
-   All must finish. Run `npm test` in `tool/dictionary/`.
+4. Rebuild everything: `node tool/dictionary/build_packs.mjs` (packs and reading
+   files in `.build/dictionary/dist`, the reading maps in
+   `.build/dictionary/reading_map`). It must finish. Run `npm test` in `tool/dictionary/`.
 5. Compare readings with what is live. Get the `zh-Hant-zh-Hant` pack the
    live manifest names. The packs are published to the dictionary bucket,
    whose Worker answers only the app (App Check), so read them from the bucket

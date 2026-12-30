@@ -12,7 +12,7 @@
 #
 # SAFETY MODEL
 #   * Only content-addressed blobs are ever candidates — the per-namespace SUFFIX
-#     (.ttf / .db) filters the list, so manifest.json, manifest.json.sig, and the
+#     (.ttf / .db / .gz) filters the list, so manifest.json, manifest.json.sig, and the
 #     *-OFL.txt license files are structurally excluded (never deleted).
 #   * A blob is kept iff its basename is referenced by ANY --keep manifest. Pass
 #     the NEW (about-to-be-live) manifest AND the previous one to retain one
@@ -28,7 +28,7 @@
 #     list before ever committing.
 #
 # USAGE
-#   tool/cdn/prune-orphans.sh <fonts|dictionary> [--keep <manifest.json>]... [--commit]
+#   tool/cdn/prune-orphans.sh <fonts|dictionary|reading> [--keep <manifest.json>]... [--commit]
 #
 #   Standalone cleanup (dry-run, keep = whatever is live on the CDN now):
 #       tool/cdn/prune-orphans.sh fonts
@@ -43,10 +43,11 @@ set -uo pipefail
 die() { echo "prune: $*" >&2; exit 1; }
 
 NAMESPACE="${1:-}"; shift || true
-[ -n "$NAMESPACE" ] || die "usage: prune-orphans.sh <fonts|dictionary> [--keep <manifest>]... [--commit]"
+[ -n "$NAMESPACE" ] || die "usage: prune-orphans.sh <fonts|dictionary|reading> [--keep <manifest>]... [--commit]"
 
 # Per-namespace: the R2 prefix, the content-addressed blob suffix (the prune
 # filter), and a jq expression turning a manifest into its referenced basenames.
+MANIFEST="manifest.json"
 case "$NAMESPACE" in
   fonts)
     # The fonts bucket (FONTS_BUCKET, publish-fonts.yml) holds the fonts at
@@ -60,8 +61,13 @@ case "$NAMESPACE" in
     # bucket are never pruned.
     PREFIX=""; SUFFIX=".db"
     KEYEXPR='.items[] | (.id | sub("^dictionary/"; ""))' ;;  # id = dictionary/<pair>.<sha>.db -> basename
+  reading)
+    # The reading files, in the dictionary bucket too: the packs end in .db, so
+    # neither namespace ever lists the other's files.
+    PREFIX=""; SUFFIX=".gz"; MANIFEST="reading-manifest.json"
+    KEYEXPR='.items[] | (.id | sub("^reading/"; ""))' ;;  # id = reading/<notation>.<sha>.gz -> basename
   *)
-    die "unknown namespace '$NAMESPACE' (expected: fonts | dictionary)" ;;
+    die "unknown namespace '$NAMESPACE' (expected: fonts | dictionary | reading)" ;;
 esac
 
 KEEP_MANIFESTS=()
@@ -87,12 +93,12 @@ trap 'rm -rf "$TMP"' EXIT
 
 # No --keep given -> keep whatever is live on the CDN now (standalone cleanup).
 if [ "${#KEEP_MANIFESTS[@]}" -eq 0 ]; then
-  echo "prune: no --keep given; keeping the currently-published ${FOLDER}manifest.json"
-  if aws s3 cp "s3://$R2_BUCKET/${FOLDER}manifest.json" "$TMP/live.json" \
+  echo "prune: no --keep given; keeping the currently-published ${FOLDER}${MANIFEST}"
+  if aws s3 cp "s3://$R2_BUCKET/${FOLDER}${MANIFEST}" "$TMP/live.json" \
        --endpoint-url "$R2_ENDPOINT" --no-progress 2>/dev/null; then
     KEEP_MANIFESTS+=("$TMP/live.json")
   else
-    die "no live manifest at s3://$R2_BUCKET/${FOLDER}manifest.json — not pruning (empty keep set)"
+    die "no live manifest at s3://$R2_BUCKET/${FOLDER}${MANIFEST} — not pruning (empty keep set)"
   fi
 fi
 

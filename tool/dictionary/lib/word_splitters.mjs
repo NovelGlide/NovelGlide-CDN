@@ -4,8 +4,9 @@
 // Splits a headword into the words a tap finds in it, as the reader page does:
 // Chinese by the longest words of the page's own reading map, Japanese by the
 // same kuromoji release. joined_phrases.mjs lists the headword under each of
-// them, so the two must split alike: keep the map (sources.mjs) and the
-// kuromoji version (package.json) those the page ships.
+// them, so the two must split alike: the map is the one published with the packs
+// (reading_maps.mjs), and the kuromoji version (package.json) must stay the one
+// the page ships.
 // =============================================================================
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';

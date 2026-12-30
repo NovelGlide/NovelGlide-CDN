@@ -8,16 +8,23 @@
 //                         one shard of a pack cut by headword (the English
 //                         packs); a shard is one to five of a–z and _
 //
+//   /reading-manifest.json
+//                         the reading files on offer, rewritten on each publish
+//   /<notation>.<sha256>.gz
+//                         a reading file, never changed
+//
 // A pair is two language tags, such as zh-Hant-en or ja-en.
 import { DictionaryRoute } from './dictionary_route.ts';
 import { RouteKind } from './route_kind.ts';
 
 const LANGUAGE = '[a-z]{2,3}(?:-[A-Z][a-z]{3})?';
 const PACK = new RegExp(`^${LANGUAGE}-${LANGUAGE}(?:\\.[a-z_]{1,5})?\\.[0-9a-f]{64}\\.db$`);
+const READING = /^(?:taiwan-zhuyin|hanyu-pinyin)\.[0-9a-f]{64}\.gz$/;
 const MANIFEST = 'manifest.json';
+const READING_MANIFEST = 'reading-manifest.json';
 
-// The manifest is short-lived so a new publish reaches the app within a
-// minute; a pack's name changes with its bytes, so it can be kept for good.
+// A manifest is short-lived so a new publish reaches the app within a
+// minute; a file's name changes with its bytes, so it can be kept for good.
 const MANIFEST_CACHE_CONTROL = 'private, max-age=60';
 const PACK_CACHE_CONTROL = 'private, max-age=31536000, immutable';
 
@@ -29,6 +36,12 @@ export class RouteFinder {
         }
         if (PACK.test(path)) {
             return new DictionaryRoute(RouteKind.Pack, path, 'application/octet-stream', PACK_CACHE_CONTROL);
+        }
+        if (path === READING_MANIFEST) {
+            return new DictionaryRoute(RouteKind.ReadingManifest, path, 'application/json', MANIFEST_CACHE_CONTROL);
+        }
+        if (READING.test(path)) {
+            return new DictionaryRoute(RouteKind.Reading, path, 'application/octet-stream', PACK_CACHE_CONTROL);
         }
         return null;
     }

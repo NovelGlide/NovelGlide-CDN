@@ -90,3 +90,11 @@ test('words come with their senses, keys and parts of speech, columns found by n
     assert.equal(words[0].senses[0].key, toMoeSenseKey('書', 'ㄕㄨ', '裝訂成冊的著作。'));
     assert.throws(() => readMoeWords([['字詞名']], new Map()), /注音一式/);
 });
+
+test('a word our dictionary reads otherwise keeps the keys of its senses', () => {
+    const header = ['字詞名', '注音一式', '漢語拼音', '釋義'];
+    const [remember] = readMoeWords([header, ['記得', 'ㄐㄧˋ　˙ㄉㄜ', 'jì de', '不忘掉。']], new Map());
+    assert.equal(remember.zhuyin, 'ㄐㄧˋ ㄉㄜˊ');
+    assert.equal(remember.pinyin, 'jì dé');
+    assert.equal(remember.senses[0].key, toMoeSenseKey('記得', 'ㄐㄧˋ ˙ㄉㄜ', '不忘掉。'));
+});
