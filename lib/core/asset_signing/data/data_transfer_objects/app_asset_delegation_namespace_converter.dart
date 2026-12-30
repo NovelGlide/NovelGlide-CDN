@@ -19,6 +19,7 @@ class AppAssetDelegationNamespaceConverter
   String encode(AssetNamespace value) => switch (value) {
     AssetNamespace.fonts => 'fonts',
     AssetNamespace.dictionary => 'dictionary',
+    AssetNamespace.reading => 'reading',
   };
 
   /// The member a delegation names [code], or `null` when no member owns it —

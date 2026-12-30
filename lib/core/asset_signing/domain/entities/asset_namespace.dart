@@ -5,5 +5,6 @@
 /// signature only from a key delegated for *that manifest's* namespace —
 /// a `fonts` key can never validate a non-`fonts` manifest. `fonts` is the
 /// first consumer; `dictionary` (the downloadable multilingual dictionary
-/// packs) is the second.
-enum AssetNamespace { fonts, dictionary }
+/// packs) is the second, and `reading` (the readings drawn over a Chinese book)
+/// the third. No manifest of `reading` is signed.
+enum AssetNamespace { fonts, dictionary, reading }
