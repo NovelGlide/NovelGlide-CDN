@@ -10,7 +10,7 @@
 //
 //   /reading-manifest.json
 //                         the reading files on offer, rewritten on each publish
-//   /<notation>.<sha256>.gz
+//   /<notation>.<sha256>.gz, /japanese-furigana.<sha256>.tar
 //                         a reading file, never changed
 //
 // A pair is two language tags, such as zh-Hant-en or ja-en.
@@ -19,7 +19,7 @@ import { RouteKind } from './route_kind.ts';
 
 const LANGUAGE = '[a-z]{2,3}(?:-[A-Z][a-z]{3})?';
 const PACK = new RegExp(`^${LANGUAGE}-${LANGUAGE}(?:\\.[a-z_]{1,5})?\\.[0-9a-f]{64}\\.db$`);
-const READING = /^(?:taiwan-zhuyin|hanyu-pinyin)\.[0-9a-f]{64}\.gz$/;
+const READING = /^(?:(?:taiwan-zhuyin|hanyu-pinyin)\.[0-9a-f]{64}\.gz|japanese-furigana\.[0-9a-f]{64}\.tar)$/;
 const MANIFEST = 'manifest.json';
 const READING_MANIFEST = 'reading-manifest.json';
 

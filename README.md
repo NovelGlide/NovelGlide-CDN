@@ -130,9 +130,11 @@ The readings the reader page draws over Chinese text (注音, 漢語拼音), and
 words it cuts that text into, are downloaded too, so a correction needs no app
 release. `build_packs.mjs` generates the maps from the sources of the packs
 (`lib/reading_maps.mjs`), so the page reads a word as the dictionary does, and
-writes them as two files with `reading-manifest.json`
-(`lib/reading_files.mjs`, which describes the format and when its number
-changes). `publish-dictionary.yml` uploads both with the packs.
+writes them as one file per notation with `reading-manifest.json`
+(`lib/reading_files.mjs`, which describes the formats and when their number
+changes). A third file is the kuromoji dictionary, which the page splits
+Japanese text and reads its kanji with, taken as it is from the npm package.
+`publish-dictionary.yml` uploads them with the packs.
 
 To fix a reading that depends on the text around the word, add a line to
 `tool/dictionary/data/taiwan_context_rules.txt`; its header explains the columns.

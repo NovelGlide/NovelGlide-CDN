@@ -8,6 +8,7 @@ import { FakeBucket } from './support/fake_bucket.ts';
 const SHA = 'a'.repeat(64);
 const PACK = `zh-Hant-en.${SHA}.db`;
 const READING = `taiwan-zhuyin.${SHA}.gz`;
+const JAPANESE_READING = `japanese-furigana.${SHA}.tar`;
 const SHARD = `en-en.sa.${SHA}.db`;
 
 class AnsweringVerifier extends AppCheckVerifier {
@@ -29,7 +30,7 @@ describe('DictionaryHandler', () => {
     function get(path: string, method = 'GET') { return new Request(`https://dictionary.example.workers.dev/${path}`, { method }); }
 
     beforeEach(() => {
-        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES', [SHARD]: 'SHARD BYTES', 'reading-manifest.json': '{"version":1,"items":[]}', [READING]: 'GZIP BYTES' });
+        bucket = new FakeBucket({ 'manifest.json': '{"version":1}', [PACK]: 'SQLITE BYTES', [SHARD]: 'SHARD BYTES', 'reading-manifest.json': '{"version":1,"items":[]}', [READING]: 'GZIP BYTES', [JAPANESE_READING]: 'TAR BYTES' });
         logs = [];
     });
 
@@ -67,6 +68,7 @@ describe('DictionaryHandler', () => {
         assert.equal(file.headers.get('content-type'), 'application/octet-stream');
         assert.equal(file.headers.get('content-encoding'), null);
         assert.equal(file.headers.get('cache-control'), 'private, max-age=31536000, immutable');
+        assert.equal(await (await handler().handleAsync(get(JAPANESE_READING))).text(), 'TAR BYTES');
     });
 
     it('refuses a request without a valid App Check token, before reading the bucket', async () => {
@@ -83,7 +85,7 @@ describe('DictionaryHandler', () => {
     });
 
     it('404s paths outside the layout without reading the bucket', async () => {
-        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', '%2Fmanifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`, `en-en.SA.${SHA}.db`, `en-en.abcdef.${SHA}.db`, `en-en..${SHA}.db`, `en-en.s-a.${SHA}.db`, `bopomofo.${SHA}.gz`, 'taiwan-zhuyin.abc.gz', `zh-Hant-en.${SHA}.gz`]) {
+        for (const path of ['', 'manifest.json.sig', 'dictionaries/manifest.json', '%2Fmanifest.json', `zh-Hant-en.${SHA}.db.tmp`, `..%2F${PACK}`, `a/${PACK}`, 'zh-Hant-en.abc.db', `ZH-en.${SHA}.db`, `en-en.SA.${SHA}.db`, `en-en.abcdef.${SHA}.db`, `en-en..${SHA}.db`, `en-en.s-a.${SHA}.db`, `bopomofo.${SHA}.gz`, 'taiwan-zhuyin.abc.gz', `taiwan-zhuyin.${SHA}.tar`, `japanese-furigana.${SHA}.gz`, `zh-Hant-en.${SHA}.gz`]) {
             assert.equal((await handler().handleAsync(get(path))).status, 404, path);
         }
         assert.deepEqual(bucket.reads, []);

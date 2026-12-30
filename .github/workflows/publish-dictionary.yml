@@ -150,7 +150,7 @@ jobs:
         run: |
           aws s3 sync "$DIST/" "s3://$R2_BUCKET/" \
             --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
-            --exclude "*" --include "*.db" --include "*.gz"
+            --exclude "*" --include "*.db" --include "*.gz" --include "*.tar"
 
       - name: Upload manifests (last)
         if: ${{ !inputs.dry_run }}

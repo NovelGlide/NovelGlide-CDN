@@ -11,8 +11,8 @@
 # the manifest(s) we are told to keep.
 #
 # SAFETY MODEL
-#   * Only content-addressed blobs are ever candidates — the per-namespace SUFFIX
-#     (.ttf / .db / .gz) filters the list, so manifest.json, manifest.json.sig, and the
+#   * Only content-addressed blobs are ever candidates — the per-namespace BLOBS
+#     (.ttf / .db / .gz, .tar) filters the list, so manifest.json, manifest.json.sig, and the
 #     *-OFL.txt license files are structurally excluded (never deleted).
 #   * A blob is kept iff its basename is referenced by ANY --keep manifest. Pass
 #     the NEW (about-to-be-live) manifest AND the previous one to retain one
@@ -45,27 +45,27 @@ die() { echo "prune: $*" >&2; exit 1; }
 NAMESPACE="${1:-}"; shift || true
 [ -n "$NAMESPACE" ] || die "usage: prune-orphans.sh <fonts|dictionary|reading> [--keep <manifest>]... [--commit]"
 
-# Per-namespace: the R2 prefix, the content-addressed blob suffix (the prune
-# filter), and a jq expression turning a manifest into its referenced basenames.
+# Per-namespace: the R2 prefix, a pattern of the content-addressed blobs' suffixes
+# (the prune filter), and a jq expression turning a manifest into its referenced basenames.
 MANIFEST="manifest.json"
 case "$NAMESPACE" in
   fonts)
     # The fonts bucket (FONTS_BUCKET, publish-fonts.yml) holds the fonts at
     # its root. The frozen fonts under fonts/ on the CDN bucket are never
     # pruned.
-    PREFIX=""; SUFFIX=".ttf"
+    PREFIX=""; BLOBS='\.ttf$'
     KEYEXPR='.items[] | "\(.id).\(.sha256).ttf"' ;;      # file = <id>.<sha>.ttf
   dictionary)
     # The dictionary bucket (DICTIONARY_BUCKET, publish-dictionary.yml) holds
     # the packs at its root. The frozen packs under dictionaries/ on the CDN
     # bucket are never pruned.
-    PREFIX=""; SUFFIX=".db"
+    PREFIX=""; BLOBS='\.db$'
     KEYEXPR='.items[] | (.id | sub("^dictionary/"; ""))' ;;  # id = dictionary/<pair>.<sha>.db -> basename
   reading)
     # The reading files, in the dictionary bucket too: the packs end in .db, so
     # neither namespace ever lists the other's files.
-    PREFIX=""; SUFFIX=".gz"; MANIFEST="reading-manifest.json"
-    KEYEXPR='.items[] | (.id | sub("^reading/"; ""))' ;;  # id = reading/<notation>.<sha>.gz -> basename
+    PREFIX=""; BLOBS='\.(gz|tar)$'; MANIFEST="reading-manifest.json"
+    KEYEXPR='.items[] | (.id | sub("^reading/"; ""))' ;;  # id = reading/<notation>.<sha>.<gz|tar> -> basename
   *)
     die "unknown namespace '$NAMESPACE' (expected: fonts | dictionary | reading)" ;;
 esac
@@ -127,7 +127,7 @@ KEYS="$(aws s3api list-objects-v2 --bucket "$R2_BUCKET" --prefix "$FOLDER" \
 
 orphans=0; kept=0; failed=0
 for key in $KEYS; do
-  case "$key" in *"$SUFFIX") ;; *) continue ;; esac   # only content-addressed blobs
+  [[ "$key" =~ $BLOBS ]] || continue   # only content-addressed blobs
   # At a bucket's root, only the root is the folder: never a key in a subfolder.
   if [ -z "$FOLDER" ]; then case "$key" in */*) continue ;; esac; fi
   base="${key##*/}"

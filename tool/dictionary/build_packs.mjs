@@ -66,7 +66,7 @@
 // 修訂本》, whose new senses go into the other two's entries (lib/moe_merge.mjs).
 //
 // The same run generates the reading maps of the reader page and writes them as
-// two reading files with a manifest of their own (lib/reading_files.mjs).
+// reading files with a manifest of their own (lib/reading_files.mjs).
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
