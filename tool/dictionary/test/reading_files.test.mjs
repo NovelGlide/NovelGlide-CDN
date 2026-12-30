@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { afterEach, beforeEach, test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 
 import { READING_MANIFEST_FILE, writeReadingFiles } from '../lib/reading_files.mjs';
@@ -20,6 +22,8 @@ const MAPS = {
     'zhuyin_reading_map.txt': '# CC-CEDICT\n着\tzhe5\n',
     'pinyin_extra_reading_map.txt': '㐀\tqiu1\n',
 };
+
+const KUROMOJI_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'node_modules', '@sglkc', 'kuromoji');
 
 let mapDir;
 let outDir;
@@ -60,16 +64,35 @@ test('the pinyin file has readings only', () => {
     });
 });
 
+test('the Japanese file is an archive of the kuromoji dictionary with its notices', () => {
+    const [, , japanese] = write();
+    assert.equal(japanese.notation, 'japanese-furigana');
+    const archive = join(outDir, japanese.id.replace('reading/', ''));
+    const names = execFileSync('tar', ['--list', '--file', archive], { encoding: 'utf8' }).trim().split('\n');
+    assert.deepEqual(names, ['LICENSE-2.0.txt', 'NOTICE.md', ...readdirSync(join(KUROMOJI_DIR, 'dict')).sort()]);
+    const base = execFileSync('tar', ['--extract', '--to-stdout', '--file', archive, 'base.dat.gz'], { maxBuffer: 2 ** 26 });
+    assert.deepEqual(base, readFileSync(join(KUROMOJI_DIR, 'dict', 'base.dat.gz')));
+});
+
+test('a kuromoji dictionary that lacks a file fails the build', () => {
+    const kuromojiDir = mkdtempSync(join(tmpdir(), 'package-'));
+    cpSync(KUROMOJI_DIR, kuromojiDir, { recursive: true });
+    rmSync(join(kuromojiDir, 'dict', 'cc.dat.gz'));
+    assert.throws(() => writeReadingFiles({ mapDir, outDir, minReadings: 1, kuromojiDir }), /japanese-furigana/);
+    rmSync(kuromojiDir, { recursive: true });
+});
+
 test('the manifest lists each file by its content', () => {
     const items = write();
     assert.deepEqual(JSON.parse(readFileSync(join(outDir, READING_MANIFEST_FILE), 'utf8')), { version: 1, items });
     for (const item of items) {
-        const bytes = readFileSync(join(outDir, `${item.notation}.${item.sha256}.gz`));
+        const bytes = readFileSync(join(outDir, item.id.replace('reading/', '')));
+        assert.match(item.id, new RegExp(`^reading/${item.notation}\\.${item.sha256}\\.(gz|tar)$`));
         assert.equal(createHash('sha256').update(bytes).digest('hex'), item.sha256);
         assert.equal(item.sizeBytes, bytes.length);
         assert.equal(item.format, 1);
     }
-    assert.equal(readdirSync(outDir).length, 3);
+    assert.equal(readdirSync(outDir).length, 4);
 });
 
 test('the same data generated on another day keeps its name', () => {

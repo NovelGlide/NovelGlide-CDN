@@ -7,6 +7,7 @@ name: Publish dictionary packs
 #   https://<the Worker's workers.dev address>/<pair>.<sha>.db
 #   https://<the Worker's workers.dev address>/reading-manifest.json
 #   https://<the Worker's workers.dev address>/<notation>.<sha>.gz
+#   https://<the Worker's workers.dev address>/japanese-furigana.<sha>.tar
 # (the same keys as in the bucket)
 # and the Worker answers only a request that passes Firebase App Check. The
 # manifests are not signed: App Check, HTTPS and the private bucket decide who
@@ -150,7 +151,7 @@ jobs:
         run: |
           aws s3 sync "$DIST/" "s3://$R2_BUCKET/" \
             --endpoint-url "$R2_ENDPOINT" --size-only --no-progress \
-            --exclude "*" --include "*.db" --include "*.gz"
+            --exclude "*" --include "*.db" --include "*.gz" --include "*.tar"
 
       - name: Upload manifests (last)
         if: ${{ !inputs.dry_run }}
