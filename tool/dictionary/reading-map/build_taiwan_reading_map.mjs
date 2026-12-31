@@ -162,7 +162,8 @@ export const CHAR_OVERRIDES = {
 //     char-default fallback reads right;
 //   • one 簡編本 lists, whose first reading isn't the one modern prose uses: 東西
 //     (first "east and west"), and 那裡 / 那些 / 那樣 / 那般 (first the question
-//     word, now mostly written 哪). The value is another of 簡編本's own readings of
+//     word, now mostly written 哪), and 所長 (first "what one is good at", now mostly
+//     the head of an institute). The value is another of 簡編本's own readings of
 //     that word;
 //   • 記得, which 簡編本 gives only as ㄐㄧˋ ˙ㄉㄜ and the maintainer pinned to ㄉㄜˊ.
 // Each value COMPOSES the 教育部 per-character readings (no reading is invented —
@@ -178,6 +179,7 @@ export const WORD_OVERRIDES = {
     那些: 'ㄋㄚˋ ㄒㄧㄝ',
     那樣: 'ㄋㄚˋ ㄧㄤˋ',
     那般: 'ㄋㄚˋ ㄅㄢ',
+    所長: 'ㄙㄨㄛˇ ㄓㄤˇ',
 };
 
 // Maintainer-curated 本調-enumeration idioms ABSENT from 教育部《成語典》 (a curated dict

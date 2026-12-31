@@ -303,6 +303,7 @@ describe('buildWordMap v2 — no pruning; idioms parameter; IDIOM_OVERRIDES + WO
         ['那些', 'ㄋㄚˇ ㄒㄧㄝ', 'ㄋㄚˋ ㄒㄧㄝ'],
         ['那樣', 'ㄋㄚˇ ㄧㄤˋ', 'ㄋㄚˋ ㄧㄤˋ'],
         ['那般', 'ㄋㄚˇ ㄅㄢ', 'ㄋㄚˋ ㄅㄢ'],
+        ['所長', 'ㄙㄨㄛˇ ㄔㄤˊ', 'ㄙㄨㄛˇ ㄓㄤˇ'],
     ]) {
         it(`${word} reads ${expected}, not 簡編本's first reading`, () => {
             const { map: wordMap } = gen.buildWordMap(new Map([[word, first]]), new Map());
