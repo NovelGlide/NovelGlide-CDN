@@ -61,10 +61,10 @@ test('every 日 pack lists JMdict, then our own text', () => {
 });
 
 test('a translated 繁 pack lists 教育部, then the translations\' source', () => {
-    assert.deepEqual(findPackSources('zh-Hant-ja', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(0, 3), [
-        '教育部《國語辭典簡編本》、《成語典》', '教育部《重編國語辭典修訂本》', 'NovelGlide',
+    assert.deepEqual(findPackSources('zh-Hant-ja', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(0, 2), [
+        '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》', 'NovelGlide',
     ]);
-    assert.deepEqual(findPackSources('zh-Hant-en', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(2, 4), [
+    assert.deepEqual(findPackSources('zh-Hant-en', ['model:claude-sonnet-5-5']).map((s) => s.name).slice(1, 3), [
         'NovelGlide', 'CC-CEDICT',
     ]);
     assert.throws(() => findPackSources('zh-Hant-en', ['someone']), /someone/);

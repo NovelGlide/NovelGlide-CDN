@@ -19,7 +19,17 @@ export const APP_LANGUAGES = ['en', 'ja', 'zh-Hans', 'zh-Hant'];
 
 const CC_BY_SA_4 = { license: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 
-const MOE_LICENSE = {
+// The ministry's three dictionaries, one entry: they share an author and a
+// licence. Each has terms of its own (使用說明), which add to the licence, so the
+// url is the ministry's page that states the licence and links to all of them.
+const MOE = {
+    name: '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+    names: {
+        'en': 'Taiwan Ministry of Education: 《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+        'ja': '台湾教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+        'zh-Hans': '台湾教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+        'zh-Hant': '教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》',
+    },
     license: '© 教育部 · CC BY-ND 3.0 TW',
     licenses: {
         'en': '© Taiwan Ministry of Education · CC BY-ND 3.0 TW',
@@ -27,29 +37,7 @@ const MOE_LICENSE = {
         'zh-Hans': '© 台湾教育部 · CC BY-ND 3.0 TW',
         'zh-Hant': '© 教育部 · CC BY-ND 3.0 TW',
     },
-};
-const MOE = {
-    name: '教育部《國語辭典簡編本》、《成語典》',
-    names: {
-        'en': 'Taiwan Ministry of Education: 《國語辭典簡編本》、《成語典》',
-        'ja': '台湾教育部《國語辭典簡編本》、《成語典》',
-        'zh-Hans': '台湾教育部《國語辭典簡編本》、《成語典》',
-        'zh-Hant': '教育部《國語辭典簡編本》、《成語典》',
-    },
-    ...MOE_LICENSE,
-    url: 'https://creativecommons.org/licenses/by-nd/3.0/tw/',
-};
-// Its url is the ministry's terms of use (使用說明), which add to the licence.
-const MOE_REVISED = {
-    name: '教育部《重編國語辭典修訂本》',
-    names: {
-        'en': 'Taiwan Ministry of Education: 《重編國語辭典修訂本》',
-        'ja': '台湾教育部《重編國語辭典修訂本》',
-        'zh-Hans': '台湾教育部《重編國語辭典修訂本》',
-        'zh-Hant': '教育部《重編國語辭典修訂本》',
-    },
-    ...MOE_LICENSE,
-    url: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.pdf',
+    url: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/index.html',
 };
 // The variant and rare characters of the 繁 packs (extra_char_words.mjs): their
 // readings, their standard characters, and what they mean.
@@ -115,9 +103,9 @@ const EQUIVALENT_SOURCES = new Map([
 
 const SOURCES = new Map([
     // 重編本 gives 繁→繁 its words and senses, and every 繁 pack parts of speech.
-    ['zh-Hant-zh-Hant', [MOE, MOE_REVISED, KANGXI, CNS11643, UNIHAN, OPENCC]],
-    ['zh-Hant-en', [MOE, MOE_REVISED, CC_CEDICT, CNS11643, UNIHAN, OPENCC, KANGXI]],
-    ['zh-Hant-ja', [MOE, MOE_REVISED, UNIHAN, OPENCC, KANGXI]],
+    ['zh-Hant-zh-Hant', [MOE, KANGXI, CNS11643, UNIHAN, OPENCC]],
+    ['zh-Hant-en', [MOE, CC_CEDICT, CNS11643, UNIHAN, OPENCC, KANGXI]],
+    ['zh-Hant-ja', [MOE, UNIHAN, OPENCC, KANGXI]],
     // Our own text (hans_senses.mjs), then what fills the words it lacks, and
     // the readings. 教育部 gives only the split into senses, no text.
     ['zh-Hans-en', [NOVELGLIDE, CC_CEDICT]],
@@ -135,7 +123,7 @@ const SOURCES = new Map([
 
 // By the `notation` of a reading file (reading_files.mjs), word lists included.
 const READING_SOURCES = new Map([
-    ['taiwan-zhuyin', [MOE, MOE_REVISED, CNS11643, UNIHAN, OPENCC]],
+    ['taiwan-zhuyin', [MOE, CNS11643, UNIHAN, OPENCC]],
     ['hanyu-pinyin', [CC_CEDICT, CNS11643, UNIHAN, OPENCC]],
     ['traditional-chinese-words', [JIEBA, UD_CHINESE_GSD]],
     ['simplified-chinese-words', [JIEBA, UD_CHINESE_GSD]],
@@ -176,7 +164,7 @@ export const findPackSources = (key, equivalentSources = []) => {
             throw new Error(`pack ${key}: no source listed for equivalents from "${id}"`);
         }
         if (!listed.includes(source)) {
-            listed.splice(listed.findLastIndex((entry) => entry === MOE || entry === MOE_REVISED) + 1, 0, source);
+            listed.splice(listed.indexOf(MOE) + 1, 0, source);
         }
     }
     return listed.map((source) => ({ ...source }));

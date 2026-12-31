@@ -135,7 +135,7 @@ test('the manifest names the sources of each file', () => {
     }
     const words = ['jieba', 'Universal Dependencies Chinese GSD'];
     assert.deepEqual(items.map(({ notation, sources }) => [notation, sources.map(({ name }) => name)]), [
-        ['taiwan-zhuyin', ['教育部《國語辭典簡編本》、《成語典》', '教育部《重編國語辭典修訂本》', '全字庫 CNS11643', 'Unihan', 'OpenCC']],
+        ['taiwan-zhuyin', ['教育部《國語辭典簡編本》、《成語典》、《重編國語辭典修訂本》', '全字庫 CNS11643', 'Unihan', 'OpenCC']],
         ['hanyu-pinyin', ['CC-CEDICT', '全字庫 CNS11643', 'Unihan', 'OpenCC']],
         ['japanese-furigana', ['NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji']],
         ['traditional-chinese-words', words],
