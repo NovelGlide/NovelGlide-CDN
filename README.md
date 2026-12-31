@@ -44,10 +44,9 @@ own copy of them against.
 
 Every manifest item also carries `sources`: the name, licence and licence
 page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`),
-plus an `id` for a source whose name and licence the app shows in the reader's
-language. Those two texts are built into the app, so when such a source changes
-its name or licence, give it a new `id`: an app that doesn't know the `id` shows
-the name and licence of the manifest instead of its old ones.
+plus `names` and `licenses`, the same texts in each language of the app, for a
+source whose texts differ between languages. Nothing about a source is built
+into the app, so a changed name or licence needs no app release.
 The app shows them with the dictionary, so a pack's attribution travels with
 the pack.
 
@@ -138,8 +137,9 @@ writes them as one file per notation with `reading-manifest.json`
 changes). A third file is the kuromoji dictionary, which the page splits
 Japanese text and reads its kanji with, taken as it is from the npm package.
 `publish-dictionary.yml` uploads them with the packs. Each row of the manifest
-names the sources of its file (`lib/pack_sources.mjs`), which the app credits on
-its dictionary settings page: a new source needs no app release.
+holds the file's name in each language of the app and its sources
+(`lib/pack_sources.mjs`). The app's dictionary settings page lists the files and
+credits the sources from there, in this order, so neither needs an app release.
 
 Two more files are the word lists a tap on Chinese text is cut into words with,
 one for Traditional and one for Simplified (`lib/chinese_word_list.mjs`). Each

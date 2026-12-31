@@ -35,8 +35,8 @@
 // takes a NEW format number, and the build goes on writing the older format
 // next to it, both listed in the manifest.
 //
-// Each row names the sources of its file (pack_sources.mjs), which the app
-// credits in the order of the rows.
+// Each row holds the names and the sources of its file (pack_sources.mjs). The
+// app lists the files and credits the sources in the order of the rows.
 // =============================================================================
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -47,7 +47,7 @@ import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 
 import { buildWordListFiles, listScriptWords, WORD_LISTS } from './chinese_word_list.mjs';
-import { findReadingSources } from './pack_sources.mjs';
+import { findReadingNames, findReadingSources } from './pack_sources.mjs';
 
 export const READING_MANIFEST_FILE = 'reading-manifest.json';
 const MANIFEST_VERSION = 1;
@@ -183,6 +183,7 @@ const writeFile = ({ outDir, notation, extension, bytes }) => {
         format: FILE_FORMAT,
         sha256,
         sizeBytes: bytes.length,
+        ...findReadingNames(notation),
         sources: findReadingSources(notation),
     };
 };
@@ -212,11 +213,11 @@ export const writeReadingFiles = ({
         const bytes = gzipSync(JSON.stringify(file), { level: 9 });
         return writeFile({ outDir, notation, extension: 'gz', bytes });
     });
+    const bytes = packJapaneseFile(kuromojiDir);
+    items.push(writeFile({ outDir, notation: JAPANESE_NOTATION, extension: 'tar', bytes }));
     wordsByNotation.forEach((words, notation) => items.push(
         writeFile({ outDir, notation, extension: 'tar', bytes: packWordList(notation, words, minWords) }),
     ));
-    const bytes = packJapaneseFile(kuromojiDir);
-    items.push(writeFile({ outDir, notation: JAPANESE_NOTATION, extension: 'tar', bytes }));
     writeFileSync(
         resolve(outDir, READING_MANIFEST_FILE),
         `${JSON.stringify({ version: MANIFEST_VERSION, items }, null, 2)}\n`,
