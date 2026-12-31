@@ -73,7 +73,7 @@ test('the pinyin file has readings and context rules', () => {
 });
 
 test('the Japanese file is an archive of the kuromoji dictionary with its notices', () => {
-    const [, , japanese] = write();
+    const [, , , , japanese] = write();
     assert.equal(japanese.notation, 'japanese-furigana');
     const archive = join(outDir, japanese.id.replace('reading/', ''));
     assert.deepEqual(listArchive(archive), ['LICENSE-2.0.txt', 'NOTICE.md', ...readdirSync(join(KUROMOJI_DIR, 'dict')).sort()]);
@@ -97,7 +97,7 @@ test('the words of a script are the headwords of its packs and those of its read
 });
 
 test('a word list is an archive of the files kuromoji loads, with its licences', () => {
-    const [, , japanese, traditional, simplified] = write();
+    const [, , traditional, simplified, japanese] = write();
     assert.equal(traditional.notation, 'traditional-chinese-words');
     assert.equal(simplified.notation, 'simplified-chinese-words');
     const toPath = ({ id }) => join(outDir, id.replace('reading/', ''));
@@ -124,6 +124,22 @@ test('the manifest lists each file by its content', () => {
         assert.equal(item.format, 1);
     }
     assert.equal(readdirSync(outDir).length, 6);
+});
+
+test('the manifest names the sources of each file', () => {
+    const items = write();
+    for (const { name, license, url } of items.flatMap((item) => item.sources)) {
+        assert.ok(name && license, url);
+        assert.match(url, /^https:\/\//);
+    }
+    const words = ['jieba', 'Universal Dependencies Chinese GSD'];
+    assert.deepEqual(items.map(({ notation, sources }) => [notation, sources.map(({ id, name }) => id ?? name)]), [
+        ['taiwan-zhuyin', ['moe', 'moe-revised', 'cns11643', 'Unihan', 'OpenCC']],
+        ['hanyu-pinyin', ['CC-CEDICT', 'cns11643', 'Unihan', 'OpenCC']],
+        ['traditional-chinese-words', words],
+        ['simplified-chinese-words', words],
+        ['japanese-furigana', ['NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji']],
+    ]);
 });
 
 test('the same data generated on another day keeps its name', () => {

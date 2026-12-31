@@ -134,7 +134,9 @@ writes them as one file per notation with `reading-manifest.json`
 (`lib/reading_files.mjs`, which describes the formats and when their number
 changes). A third file is the kuromoji dictionary, which the page splits
 Japanese text and reads its kanji with, taken as it is from the npm package.
-`publish-dictionary.yml` uploads them with the packs.
+`publish-dictionary.yml` uploads them with the packs. Each row of the manifest
+names the sources of its file (`lib/pack_sources.mjs`), which the app credits on
+its dictionary settings page: a new source needs no app release.
 
 Two more files are the word lists a tap on Chinese text is cut into words with,
 one for Traditional and one for Simplified (`lib/chinese_word_list.mjs`). Each

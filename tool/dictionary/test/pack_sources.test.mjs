@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { findPackSources } from '../lib/pack_sources.mjs';
+import { findPackSources, findReadingSources } from '../lib/pack_sources.mjs';
 
 const PACKS = [
     'zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'zh-Hans-ja', 'ja-ja', 'ja-en',
@@ -61,4 +61,8 @@ test('a translated 繁 pack lists 教育部, then the translations\' source', ()
         'NovelGlide', 'CC-CEDICT',
     ]);
     assert.throws(() => findPackSources('zh-Hant-en', ['someone']), /someone/);
+});
+
+test('a reading file with no sources listed fails the build', () => {
+    assert.throws(() => findReadingSources('jyutping'), /jyutping/);
 });
