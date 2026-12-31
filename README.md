@@ -44,7 +44,10 @@ own copy of them against.
 
 Every manifest item also carries `sources`: the name, licence and licence
 page of each source the pack's text comes from (`tool/dictionary/lib/pack_sources.mjs`),
-plus an `id` for a source whose name the app translates.
+plus an `id` for a source whose name and licence the app shows in the reader's
+language. Those two texts are built into the app, so when such a source changes
+its name or licence, give it a new `id`: an app that doesn't know the `id` shows
+the name and licence of the manifest instead of its old ones.
 The app shows them with the dictionary, so a pack's attribution travels with
 the pack.
 
