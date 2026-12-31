@@ -65,8 +65,9 @@
 // 典故說明 + 用法說明-例句; an idiom wins a 繁 surface collision) ∪《重編國語辭典
 // 修訂本》, whose new senses go into the other two's entries (lib/moe_merge.mjs).
 //
-// The same run generates the reading maps of the reader page and writes them as
-// reading files with a manifest of their own (lib/reading_files.mjs).
+// The same run generates the reading maps of the reader page and the word lists
+// it cuts Chinese text with, and writes them as reading files with a manifest of
+// their own (lib/reading_files.mjs).
 //
 // USAGE:  node tool/dictionary/build_packs.mjs   (idempotent; caches downloads)
 // =============================================================================
@@ -79,6 +80,7 @@ import { readEnglishPacksAsync } from './lib/english_wiktionary.mjs';
 import { readCsldRows, readRevisedJson, readRevisedRows } from './reading-map/build_taiwan_reading_map.mjs';
 import { parseVariantRows } from './reading-map/build_taiwan_variant_map.mjs';
 import { readHansGlosses } from './lib/hans_glosses.mjs';
+import { WORD_LISTS } from './lib/chinese_word_list.mjs';
 import { toCjkPackWords } from './lib/cjk_pack_words.mjs';
 import {
     buildSimplifier, findMissingHansSenses, findUntranslatedHansSenses, groupHansWords, toHansPackWords,
@@ -103,10 +105,11 @@ import {
 import { DICT_GS } from './lib/schema.mjs';
 import {
     loadCedict, loadIdioms, loadJaFrequency, loadJmdictEntries, loadKangxi, loadMoedict, loadReadingMapWords,
+    toChineseWordsPath,
 } from './lib/sources.mjs';
 import { buildPackShards } from './lib/pack_shards.mjs';
 import { findPackSources } from './lib/pack_sources.mjs';
-import { writeReadingFiles } from './lib/reading_files.mjs';
+import { listWordsByNotation, writeReadingFiles } from './lib/reading_files.mjs';
 import { generateReadingMaps } from './lib/reading_maps.mjs';
 import { buildJapaneseTokenizerAsync, splitChineseWord, splitJapaneseWord } from './lib/word_splitters.mjs';
 
@@ -463,6 +466,24 @@ const loadWordSplittersAsync = async () => {
     ]);
 };
 
+// The words of the Chinese word lists: Map(notation → words). They are left in
+// the work folder too, for update_chinese_word_counts.mjs.
+const listChineseWords = (packs) => {
+    const headwordsByScript = new Map(Object.values(WORD_LISTS).map(({ script }) => [
+        script,
+        [...packs.values()].filter((pack) => pack.sourceLang === script)
+            .flatMap((pack) => pack.words.map((word) => word.headword)),
+    ]));
+    const wordsByNotation = listWordsByNotation({ mapDir: READING_MAP_DIR, headwordsByScript });
+    wordsByNotation.forEach((words, notation) => {
+        const path = toChineseWordsPath(WORD_LISTS[notation].script);
+        mkdirSync(dirname(path), { recursive: true });
+        writeFileSync(path, `${words.join('\n')}\n`);
+        log(`    ${notation}: ${words.length} words`);
+    });
+    return wordsByNotation;
+};
+
 // ── write + manifest ──────────────────────────────────────────────────────────
 
 const main = async () => {
@@ -519,6 +540,7 @@ const main = async () => {
     const packs = assemblePacks({
         moedict, moe, idioms, revisedWords, variants, extraChars, kangxi, cedict, jaWords, hansWords, hansGlosses,
     });
+    const wordsByNotation = listChineseWords(packs);
     rmSync(OUT_DIR, { recursive: true, force: true });
     mkdirSync(OUT_DIR, { recursive: true });
 
@@ -567,7 +589,7 @@ const main = async () => {
 
     const catalog = { version: 1, generation: 1, items: manifest };
     writeFileSync(resolve(OUT_DIR, 'manifest.json'), `${JSON.stringify(catalog, null, 2)}\n`);
-    for (const { notation, sizeBytes } of writeReadingFiles({ mapDir: READING_MAP_DIR, outDir: OUT_DIR })) {
+    for (const { notation, sizeBytes } of writeReadingFiles({ mapDir: READING_MAP_DIR, outDir: OUT_DIR, wordsByNotation })) {
         log(`    reading file ${notation}: ${sizeBytes} bytes`);
     }
     log(`=== Done: ${manifest.length} shards → ${OUT_DIR}`);
