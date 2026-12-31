@@ -1,9 +1,9 @@
 // =============================================================================
 // tool/dictionary/lib/pack_sources.mjs
 //
-// Which sources each pack is built from, for the manifest. The app lists them
-// under the dictionary it shows, so a pack's attribution travels with the pack
-// rather than living in the app. Every source the pack's text comes from is
+// Which sources each pack and each reading file is built from, for their
+// manifests. The app lists them on its dictionary settings page, so the
+// attribution travels with the data rather than living in the app. Every source the pack's text comes from is
 // listed, readings included; a source only consulted (the 教育部 overlap check
 // of the 简→简 pack) is not.
 //
@@ -50,6 +50,19 @@ const CMUDICT = {
 };
 const JMDICT = { name: 'JMdict', license: '© EDRDG · CC BY-SA 4.0', url: CC_BY_SA_4.url };
 
+const JIEBA = { name: 'jieba', license: 'MIT', url: 'https://github.com/fxsjy/jieba/blob/master/LICENSE' };
+const UD_CHINESE_GSD = { name: 'Universal Dependencies Chinese GSD', ...CC_BY_SA_4 };
+const NAIST_JDIC = {
+    name: 'NAIST Japanese Dictionary (IPADIC / naist-jdic)',
+    license: 'BSD',
+    url: 'https://github.com/sglkc/kuromoji.js/blob/master/NOTICE.md',
+};
+const KUROMOJI = {
+    name: '@sglkc/kuromoji',
+    license: 'Apache-2.0',
+    url: 'https://github.com/sglkc/kuromoji.js/blob/master/LICENSE-2.0.txt',
+};
+
 // The equivalents of the English → 日 / 繁 / 简 packs, by the source id their
 // rows name (english_translations.mjs). Our own and a model's drafts are
 // released as part of the pack, under its licence.
@@ -80,6 +93,15 @@ const SOURCES = new Map([
     ['ja-zh-Hant', [JMDICT, NOVELGLIDE]],
     ['ja-zh-Hans', [JMDICT, NOVELGLIDE]],
     ['en-en', [WIKTIONARY, CMUDICT]],
+]);
+
+// By the `notation` of a reading file (reading_files.mjs), word lists included.
+const READING_SOURCES = new Map([
+    ['taiwan-zhuyin', [MOE, MOE_REVISED, CNS11643, UNIHAN, OPENCC]],
+    ['hanyu-pinyin', [CC_CEDICT, CNS11643, UNIHAN, OPENCC]],
+    ['traditional-chinese-words', [JIEBA, UD_CHINESE_GSD]],
+    ['simplified-chinese-words', [JIEBA, UD_CHINESE_GSD]],
+    ['japanese-furigana', [NAIST_JDIC, KUROMOJI]],
 ]);
 
 // The sources of the pack `key` (`<sourceLang>-<glossLang>`). An English →
@@ -120,4 +142,14 @@ export const findPackSources = (key, equivalentSources = []) => {
         }
     }
     return listed.map((source) => ({ ...source }));
+};
+
+// The sources of the reading file `notation`. Throws for one with none listed,
+// so a new file cannot ship without its attribution.
+export const findReadingSources = (notation) => {
+    const sources = READING_SOURCES.get(notation);
+    if (sources === undefined) {
+        throw new Error(`${notation}: no sources listed in pack_sources.mjs`);
+    }
+    return sources.map((source) => ({ ...source }));
 };
