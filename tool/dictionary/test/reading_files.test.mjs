@@ -126,15 +126,19 @@ test('the manifest lists each file by its content', () => {
     assert.equal(readdirSync(outDir).length, 6);
 });
 
-test('the manifest names the sources of each file, in the order the app credits them', () => {
-    const sources = write().flatMap((item) => item.sources);
-    for (const { name, license, url } of sources) {
+test('the manifest names the sources of each file', () => {
+    const items = write();
+    for (const { name, license, url } of items.flatMap((item) => item.sources)) {
         assert.ok(name && license, url);
         assert.match(url, /^https:\/\//);
     }
-    assert.deepEqual([...new Set(sources.map(({ id, name }) => id ?? name))], [
-        'moe', 'moe-revised', 'cns11643', 'Unihan', 'OpenCC', 'CC-CEDICT', 'jieba',
-        'Universal Dependencies Chinese GSD', 'NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji',
+    const words = ['jieba', 'Universal Dependencies Chinese GSD'];
+    assert.deepEqual(items.map(({ notation, sources }) => [notation, sources.map(({ id, name }) => id ?? name)]), [
+        ['taiwan-zhuyin', ['moe', 'moe-revised', 'cns11643', 'Unihan', 'OpenCC']],
+        ['hanyu-pinyin', ['CC-CEDICT', 'cns11643', 'Unihan', 'OpenCC']],
+        ['traditional-chinese-words', words],
+        ['simplified-chinese-words', words],
+        ['japanese-furigana', ['NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji']],
     ]);
 });
 
