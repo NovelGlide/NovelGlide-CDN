@@ -8,6 +8,7 @@ import { afterEach, beforeEach, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
 
+import { APP_LANGUAGES } from '../lib/pack_sources.mjs';
 import { listWordsByNotation, READING_MANIFEST_FILE, writeReadingFiles } from '../lib/reading_files.mjs';
 import { CONTEXT_RULES_PATHS } from '../lib/reading_maps.mjs';
 import { parseContextRules } from '../reading-map/build_taiwan_word_readings.mjs';
@@ -73,7 +74,7 @@ test('the pinyin file has readings and context rules', () => {
 });
 
 test('the Japanese file is an archive of the kuromoji dictionary with its notices', () => {
-    const [, , , , japanese] = write();
+    const [, , japanese] = write();
     assert.equal(japanese.notation, 'japanese-furigana');
     const archive = join(outDir, japanese.id.replace('reading/', ''));
     assert.deepEqual(listArchive(archive), ['LICENSE-2.0.txt', 'NOTICE.md', ...readdirSync(join(KUROMOJI_DIR, 'dict')).sort()]);
@@ -97,7 +98,7 @@ test('the words of a script are the headwords of its packs and those of its read
 });
 
 test('a word list is an archive of the files kuromoji loads, with its licences', () => {
-    const [, , traditional, simplified, japanese] = write();
+    const [, , japanese, traditional, simplified] = write();
     assert.equal(traditional.notation, 'traditional-chinese-words');
     assert.equal(simplified.notation, 'simplified-chinese-words');
     const toPath = ({ id }) => join(outDir, id.replace('reading/', ''));
@@ -133,13 +134,21 @@ test('the manifest names the sources of each file', () => {
         assert.match(url, /^https:\/\//);
     }
     const words = ['jieba', 'Universal Dependencies Chinese GSD'];
-    assert.deepEqual(items.map(({ notation, sources }) => [notation, sources.map(({ id, name }) => id ?? name)]), [
-        ['taiwan-zhuyin', ['moe', 'moe-revised', 'cns11643', 'Unihan', 'OpenCC']],
-        ['hanyu-pinyin', ['CC-CEDICT', 'cns11643', 'Unihan', 'OpenCC']],
+    assert.deepEqual(items.map(({ notation, sources }) => [notation, sources.map(({ name }) => name)]), [
+        ['taiwan-zhuyin', ['教育部《國語辭典簡編本》、《成語典》', '教育部《重編國語辭典修訂本》', '全字庫 CNS11643', 'Unihan', 'OpenCC']],
+        ['hanyu-pinyin', ['CC-CEDICT', '全字庫 CNS11643', 'Unihan', 'OpenCC']],
+        ['japanese-furigana', ['NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji']],
         ['traditional-chinese-words', words],
         ['simplified-chinese-words', words],
-        ['japanese-furigana', ['NAIST Japanese Dictionary (IPADIC / naist-jdic)', '@sglkc/kuromoji']],
     ]);
+});
+
+test('the manifest names each file in every language of the app', () => {
+    for (const { notation, name, names } of write()) {
+        assert.deepEqual(Object.keys(names), APP_LANGUAGES, notation);
+        assert.ok(Object.values(names).every((text) => text.length > 0), notation);
+        assert.equal(name, names.en, notation);
+    }
 });
 
 test('the same data generated on another day keeps its name', () => {

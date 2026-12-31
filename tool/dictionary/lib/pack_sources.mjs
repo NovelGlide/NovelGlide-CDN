@@ -3,41 +3,79 @@
 //
 // Which sources each pack and each reading file is built from, for their
 // manifests. The app lists them on its dictionary settings page, so the
-// attribution travels with the data rather than living in the app. Every source the pack's text comes from is
-// listed, readings included; a source only consulted (the 教育部 overlap check
-// of the 简→简 pack) is not.
+// attribution travels with the data rather than living in the app. Every source
+// the pack's text comes from is listed, readings included; a source only
+// consulted (the 教育部 overlap check of the 简→简 pack) is not.
 //
-// `name` and `license` are shown as written, whatever language the reader uses,
-// so a name is one that reads the same in every language. A source that can't
-// have such a name also has an `id`: the app shows its own translated name for
-// an id it knows, and falls back to `name`. `url` is the licence's own page,
-// which the app opens when the reader taps the source.
+// `name` and `license` are shown as written when they read the same in every
+// language. A source whose name or licence doesn't also has `names` or
+// `licenses`: the text in each language of the app (APP_LANGUAGES), so nothing
+// about a source is built into the app. `url` is the licence's own page, which
+// the app opens when the reader taps the source.
 // =============================================================================
+
+// The languages the app has, as the keys of `names` and `licenses`.
+export const APP_LANGUAGES = ['en', 'ja', 'zh-Hans', 'zh-Hant'];
 
 const CC_BY_SA_4 = { license: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' };
 
-const MOE = {
-    id: 'moe',
-    name: '教育部《國語辭典簡編本》、《成語典》',
+const MOE_LICENSE = {
     license: '© 教育部 · CC BY-ND 3.0 TW',
+    licenses: {
+        'en': '© Taiwan Ministry of Education · CC BY-ND 3.0 TW',
+        'ja': '© 台湾教育部 · CC BY-ND 3.0 TW',
+        'zh-Hans': '© 台湾教育部 · CC BY-ND 3.0 TW',
+        'zh-Hant': '© 教育部 · CC BY-ND 3.0 TW',
+    },
+};
+const MOE = {
+    name: '教育部《國語辭典簡編本》、《成語典》',
+    names: {
+        'en': 'Taiwan Ministry of Education: 《國語辭典簡編本》、《成語典》',
+        'ja': '台湾教育部《國語辭典簡編本》、《成語典》',
+        'zh-Hans': '台湾教育部《國語辭典簡編本》、《成語典》',
+        'zh-Hant': '教育部《國語辭典簡編本》、《成語典》',
+    },
+    ...MOE_LICENSE,
     url: 'https://creativecommons.org/licenses/by-nd/3.0/tw/',
 };
 // Its url is the ministry's terms of use (使用說明), which add to the licence.
 const MOE_REVISED = {
-    id: 'moe-revised',
     name: '教育部《重編國語辭典修訂本》',
-    license: MOE.license,
+    names: {
+        'en': 'Taiwan Ministry of Education: 《重編國語辭典修訂本》',
+        'ja': '台湾教育部《重編國語辭典修訂本》',
+        'zh-Hans': '台湾教育部《重編國語辭典修訂本》',
+        'zh-Hant': '教育部《重編國語辭典修訂本》',
+    },
+    ...MOE_LICENSE,
     url: 'https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.pdf',
 };
 // The variant and rare characters of the 繁 packs (extra_char_words.mjs): their
 // readings, their standard characters, and what they mean.
-const CNS11643 = { id: 'cns11643', name: '全字庫 CNS11643', license: 'OGDL-Taiwan-1.0', url: 'https://data.gov.tw/license' };
+const CNS11643 = {
+    name: '全字庫 CNS11643',
+    names: {
+        'en': 'Taiwan Ministry of Digital Affairs: 全字庫',
+        'ja': '台湾デジタル発展省「全字庫」',
+        'zh-Hans': '台湾数位发展部「全字庫」',
+        'zh-Hant': '數位發展部「全字庫」',
+    },
+    license: 'OGDL-Taiwan-1.0',
+    licenses: {
+        'en': '© Taiwan Ministry of Digital Affairs · Open Government Data License 1.0',
+        'ja': '© 台湾デジタル発展省 · 政府資料開放授権条項 第1版',
+        'zh-Hans': '© 台湾数位发展部 · 政府资料开放授权条款 第 1 版',
+        'zh-Hant': '© 數位發展部 · 政府資料開放授權條款 第 1 版',
+    },
+    url: 'https://data.gov.tw/license',
+};
 const UNIHAN = { name: 'Unihan', license: '© Unicode, Inc. · Unicode License V3', url: 'https://www.unicode.org/license.txt' };
 const OPENCC = { name: 'OpenCC', license: 'Apache-2.0', url: 'https://www.apache.org/licenses/LICENSE-2.0' };
 const KANGXI = {
-    id: 'kangxi',
     name: '《康熙字典》',
     license: 'Public Domain',
+    licenses: { 'en': 'Public domain', 'ja': 'パブリックドメイン', 'zh-Hans': '公有领域', 'zh-Hant': '公有領域' },
     url: 'https://creativecommons.org/publicdomain/mark/1.0/',
 };
 const CC_CEDICT = { name: 'CC-CEDICT', ...CC_BY_SA_4 };
@@ -152,4 +190,28 @@ export const findReadingSources = (notation) => {
         throw new Error(`${notation}: no sources listed in pack_sources.mjs`);
     }
     return sources.map((source) => ({ ...source }));
+};
+
+// What the app calls each reading file on its dictionary settings page, by
+// `notation`. The page lists the files the manifest names, in its order.
+const READING_NAMES = new Map([
+    ['taiwan-zhuyin', { 'en': 'Taiwan Zhuyin (Bopomofo)', 'ja': '台湾注音', 'zh-Hans': '台湾注音', 'zh-Hant': '台灣注音' }],
+    ['hanyu-pinyin', { 'en': 'Hanyu Pinyin', 'ja': '漢語ピンイン', 'zh-Hans': '汉语拼音', 'zh-Hant': '漢語拼音' }],
+    ['japanese-furigana', { 'en': 'Japanese Furigana', 'ja': '日本語ふりがな', 'zh-Hans': '日文假名', 'zh-Hant': '日文假名' }],
+    ['traditional-chinese-words', {
+        'en': 'Traditional Chinese words', 'ja': '中国語（繁体字）の単語', 'zh-Hans': '繁体中文字词', 'zh-Hant': '繁體中文字詞',
+    }],
+    ['simplified-chinese-words', {
+        'en': 'Simplified Chinese words', 'ja': '中国語（簡体字）の単語', 'zh-Hans': '简体中文字词', 'zh-Hant': '簡體中文字詞',
+    }],
+]);
+
+// The names of the reading file `notation`, `name` for a language the app
+// doesn't have yet. Throws for one with none listed.
+export const findReadingNames = (notation) => {
+    const names = READING_NAMES.get(notation);
+    if (names === undefined) {
+        throw new Error(`${notation}: no names listed in pack_sources.mjs`);
+    }
+    return { name: names.en, names: { ...names } };
 };

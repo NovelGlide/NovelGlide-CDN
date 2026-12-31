@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { findPackSources, findReadingSources } from '../lib/pack_sources.mjs';
+import { APP_LANGUAGES, findPackSources, findReadingNames, findReadingSources } from '../lib/pack_sources.mjs';
 
 const PACKS = [
     'zh-Hant-zh-Hant', 'zh-Hant-en', 'zh-Hans-en', 'zh-Hans-zh-Hans', 'zh-Hans-ja', 'ja-ja', 'ja-en',
@@ -20,10 +20,17 @@ test('every pack the build makes lists its sources, each with a name, a licence 
     }
 });
 
-test('a source named in Chinese has an id, so the app can translate it', () => {
+test('a source with a text in Chinese has it in every language of the app', () => {
+    // A book title on its own is the same in every language.
+    const isTranslated = (text) => /\p{Script=Han}/u.test(text) && !/^《[^》]+》$/u.test(text);
     for (const key of PACKS) {
-        for (const { id, name } of findPackSources(key)) {
-            assert.equal(id !== undefined, /\p{Script=Han}/u.test(name), `${key}: ${name}`);
+        for (const { name, names, license, licenses } of findPackSources(key)) {
+            assert.equal(names !== undefined, isTranslated(name), `${key}: ${name}`);
+            assert.ok(licenses !== undefined || !isTranslated(license), `${key}: ${license}`);
+            for (const texts of [names, licenses].filter((entry) => entry !== undefined)) {
+                assert.deepEqual(Object.keys(texts), APP_LANGUAGES);
+                assert.ok(Object.values(texts).every((text) => text.length > 0));
+            }
         }
     }
 });
@@ -65,4 +72,8 @@ test('a translated 繁 pack lists 教育部, then the translations\' source', ()
 
 test('a reading file with no sources listed fails the build', () => {
     assert.throws(() => findReadingSources('jyutping'), /jyutping/);
+});
+
+test('a reading file with no names listed fails the build', () => {
+    assert.throws(() => findReadingNames('jyutping'), /jyutping/);
 });
